@@ -1,6 +1,16 @@
 {
   "metas": [
     {
+      "id": "tt14119302",
+      "type": "movie",
+      "name": "Hot Spot",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt14119302/img",
+      "background": "https://image.tmdb.org/t/p/w1280/mATo9RWAc7IWGVbetpmmKJqWDiJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/nLqBtLc0KXeXkDb84NNowQFka7U.png",
+      "description": "Posted on r/movieleaks 2026-11-28"
+    },
+    {
       "id": "tt34890576",
       "type": "movie",
       "name": "Clayface",
