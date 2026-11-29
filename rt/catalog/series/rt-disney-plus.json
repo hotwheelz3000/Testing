@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tt9170070",
+      "type": "series",
+      "name": "90 Day Fiancé: The Other Way",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p16849332_b_v12_cc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9jmxvWOt5xTjrJ03FNmViZCuZ5f.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hL4QYq289eNRwMgRhNmkjhJrEmY.png",
+      "description": ""
+    },
+    {
       "id": "tt0784896",
       "type": "series",
       "name": "Mickey Mouse Clubhouse",

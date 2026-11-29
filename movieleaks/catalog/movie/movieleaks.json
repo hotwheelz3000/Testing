@@ -1,6 +1,16 @@
 {
   "metas": [
     {
+      "id": "tt39126701",
+      "type": "movie",
+      "name": "Holiday Ever After: A Disney World Wish Come True",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt39126701/img",
+      "background": "https://image.tmdb.org/t/p/w1280/vp62d2pIFGMZ8NUXFD6meufC3pU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xIPvTGk5NjgyYP2myFvQPdPik4p.png",
+      "description": "Posted on r/movieleaks 2026-11-29"
+    },
+    {
       "id": "tt14119302",
       "type": "movie",
       "name": "Hot Spot",

@@ -88,7 +88,7 @@
       "description": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
       "poster": "https://image.tmdb.org/t/p/w500/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uxGoKyTnXylK5M4z1hyyaWbmBV7.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt33318732/img"
+      "logo": "https://image.tmdb.org/t/p/w500/u8hrzttxVgcoCbO8kNZDi0t21ZA.png"
     },
     {
       "id": "tt9174288",
@@ -136,7 +136,7 @@
       "name": "Premada Oorali",
       "releaseInfo": "",
       "description": "Premada Oorali is a heartfelt love story set in picturesque villages in the 2020s. The film intertwines romance and family drama, exploring the relationships between a father and son, as well as a boy and girl, as they navigate through intriguing, yet relatable, relationship challenges.",
-      "poster": "https://image.tmdb.org/t/p/w500/wJsUmiwuZ9eKnOiYLAVk8THFk7i.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/c72JR3kvkw6Qgj01eSy8NznAIWj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/r22LSVD46wOY3rkavnM4gWc3sz2.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/qeQdNFGoo6jh5k8U7lVjBFjSpP0.png"
     },
@@ -879,6 +879,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/enxF32km4P9gXYhAUXWgoVfQqg5.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4LdLJ5RquuJ8rnhKeMoZNM3Np8s.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/jk7tO1i4pl4qZk9MYH9tjLNmEWc.png"
+    },
+    {
+      "id": "tt31131384",
+      "type": "movie",
+      "name": "I Live Here Now",
+      "releaseInfo": "",
+      "description": "Struggling actress Rose finds her life upended by unexpected news. Things spiral further when her casual boyfriend, Travis, brings his overbearing mother into the fold, pushing Rose to the brink. She flees to The Crown Inn—a crumbling motel at the edge of nowhere—where time fractures and reality bends.",
+      "poster": "https://image.tmdb.org/t/p/w500/viyYF1ZymhTsnUDHj4v2z2ekYmj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eG4DBdOzkaXMhfq3jLRnCE1FMlt.jpg"
     },
     {
       "id": "tt21045208",
@@ -1940,16 +1949,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/osuxNst45U4d7CT02uYHBI1B9nK.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/h0bffxi9OL8XN7CEdCZW1pV5OzA.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/zKUwT0dkYDod2vwLQ49yHSlaKFo.png"
-    },
-    {
-      "id": "tt6105978",
-      "type": "movie",
-      "name": "Affinity",
-      "releaseInfo": "",
-      "description": "Chilean martial-arts star Marko Zaror is Bruno, an ex-SEAL struggling with PTSD. He lives a life in fear of his demons until one day when he discovers a beautiful woman with no past of her own. Together they begin to build a life, but when she disappears, Bruno must return to his violent past if he’s going to save her from a shocking conspiracy.",
-      "poster": "https://image.tmdb.org/t/p/w500/WKwQOPh2mQPRL12jSu2yFHk4A7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ekpdjcuVVU2LIFM3EyePYykYZ4b.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bQxtymivMijnlZnnPVUyjz5gYfr.png"
     }
   ]
 }

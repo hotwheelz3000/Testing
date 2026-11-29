@@ -251,6 +251,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/aVpQX4IVIEWiOCCZoXCffWusniA.png"
     },
     {
+      "id": "tt30768979",
+      "type": "movie",
+      "name": "Aadarsha Kutumbam House No: 47 - AK47",
+      "releaseInfo": "",
+      "description": "A tight-knit family faces an unexpected crisis that threatens their bond, forcing them to re-evaluate their values and fight to stay united.",
+      "poster": "https://image.tmdb.org/t/p/w500/uOo2T5pZmW4APO6o95yLycvTonU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/86tpN3ByXC3P5lK4GYhKym0rrwo.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/L3fVB1dWVgFwzjWmAxEiGzpdMi.png"
+    },
+    {
       "id": "tt38504402",
       "type": "movie",
       "name": "You, Me, Us",
@@ -266,7 +276,7 @@
       "name": "The Mosquito Bowl",
       "releaseInfo": "",
       "description": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
-      "poster": "https://image.tmdb.org/t/p/w500/uxYs0bNTF4XzM8LThJk2x3AJ0Iv.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/k2djfMwL3LhpvZMfPN7IFX4DG5N.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/dgzKCgjJECvZpclowYlRDgPKFPN.png"
     },
@@ -357,7 +367,8 @@
       "releaseInfo": "",
       "description": "Michael Che takes aim at racism, marriage, free speech and everything in between.",
       "poster": "https://image.tmdb.org/t/p/w500/1DbNbV9zWT29yAUr45qSbCGCtFz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ax5fGBSTqYEeYkgPmvYK47xdKHj.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/jfAvD40XLlFvDrvJx1yY2Bfkuyb.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wMFHT374xAiSSeYKjjCvfZfA8ll.png"
     },
     {
       "id": "tt48437216",
@@ -514,7 +525,7 @@
       "name": "Dhoomakethu",
       "releaseInfo": "",
       "description": "On the morning of his wedding, 36-year-old Kuttan wakes from a disturbing dream about his own death. As the day unfolds, familiar moments begin to repeat, and reality becomes increasingly difficult to distinguish from memory. Realising that something is terribly wrong, Kuttan races to uncover the truth before the day repeats itself.",
-      "poster": "https://image.tmdb.org/t/p/w500/kZCKwhUx7r9HRDqpGbavdMtd8f5.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/ma7nFrXqSiA8FxAxqhyk4zoP58x.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4YxZxGPt702wGaNqgXwN6Jaq390.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt38990864/img"
     },
@@ -961,7 +972,7 @@
       "name": "Hanuman Ansh",
       "releaseInfo": "",
       "description": "A grieving boy seeks God to meet his departed mother, and in finding the divine, learns to serve humanity with miracles of love, food and silent blessings, becoming Hanuman Ansh, Neem Karoli Baba.",
-      "poster": "https://image.tmdb.org/t/p/w500/as2Y3zGUa2IUS3uAx2sh6Ano3es.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/x82ZO5X7hpBCn8ePGGl1b3jKDQ1.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tKYOK8iMxkhJhug3LJ2yvC5QY8M.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/rYGC9fhc9z22cRlLc57BSVch3Zv.png"
     },
@@ -1978,16 +1989,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/3n3mGGQI1HkmzUlcPubMZ9QvcJA.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/53EmA2lkBQrhbRHZcGHZnzswj6F.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/uSqbj3GboIqorHPK3meqHrfxXh2.png"
-    },
-    {
-      "id": "tt31116965",
-      "type": "movie",
-      "name": "My Dearest Señorita",
-      "releaseInfo": "",
-      "description": "A young woman from a traditional family learns she's intersex, sparking a journey of self-discovery, gender identity and love found in unexpected places.",
-      "poster": "https://image.tmdb.org/t/p/w500/cTcJs2bEsJDhQEpeYSOZD3yayZI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/u0FLlb0vKQLvKmiGE6nyhHODFWH.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xb7GLP14ONQAodab860eqpgDwbo.png"
     }
   ]
 }

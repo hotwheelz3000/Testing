@@ -81,6 +81,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/eCqlnxEnLbsvB8cvoCSXQl1chQB.png"
     },
     {
+      "id": "tt38772225",
+      "type": "series",
+      "name": "Blue Murder Motel",
+      "releaseInfo": "2026",
+      "description": "When an Aussie cop couple trade their badges for a quiet life managing a beachside motel in New Zealand, they plan to leave police work behind them - that is until crime comes to them.",
+      "poster": "https://image.tmdb.org/t/p/w500/4UVBhyaUYTHLNXLW0Cl7lPC9FVb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yTcSHzP9KXX7gQ3Y64LuT77oN8b.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xZHuBVyxkyhfBG0LRcCg2lHNHqY.png"
+    },
+    {
       "id": "tt38856763",
       "type": "series",
       "name": "Cooper & Fry",
@@ -1951,16 +1961,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/6jsY1d4IfHa9ytsgWn1lxSMdMAb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hMjpZYPrsoQjAcBR7nGdsMFlsXO.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/uyqcHkIwMDPkqfoii85uOGnpe9w.png"
-    },
-    {
-      "id": "tt7298596",
-      "type": "series",
-      "name": "Mystery Road",
-      "releaseInfo": "2018",
-      "description": "When there is a mysterious disappearance on an outback cattle station, Detective Jay Swan is assigned to investigate. Working with local cop Emma James, Jay’s investigation uncovers a past injustice that threatens the fabric of the whole community.",
-      "poster": "https://image.tmdb.org/t/p/w500/mEQMiMIQg1xqlXlr06TbtoSMwrD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aakJp7VwL6oQYDl3nMKidcmicVF.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/reDuvpIwlKwCsJmcdaOsfLrFI7r.png"
     }
   ]
 }
