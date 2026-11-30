@@ -6,7 +6,7 @@
       "name": "The Hunchback, Soul of Paris",
       "releaseInfo": "",
       "description": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
-      "poster": "https://image.tmdb.org/t/p/w500/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/fILFJb7okqkNdzAataH4CxywwZX.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/hYC6e1iagZeagj67E1cWGpvRpz2.png"
     },
@@ -253,7 +253,7 @@
     {
       "id": "tt30768979",
       "type": "movie",
-      "name": "Aadarsha Kutumbam House No: 47 - AK47",
+      "name": "Aadarsha Kutumbam House No: 47",
       "releaseInfo": "",
       "description": "A tight-knit family faces an unexpected crisis that threatens their bond, forcing them to re-evaluate their values and fight to stay united.",
       "poster": "https://image.tmdb.org/t/p/w500/uOo2T5pZmW4APO6o95yLycvTonU.jpg",
@@ -1470,7 +1470,7 @@
       "name": "Sing Geetham",
       "releaseInfo": "",
       "description": "In an isolated village, young Prathap seeks opportunity but enters a world of deception. Drawn into uncontrollable forces, he's caught between progress and preservation, testing his beliefs and purpose.",
-      "poster": "https://image.tmdb.org/t/p/w500/3D9haHbuiovcDVjyZoNmlaBY8a.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/MeLmdDc1r2J0GZS4znh0ZRwco0.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/y3YZvFiuWJ0b4OpCvX9UY1AIprF.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt34547719/img"
     },
@@ -1979,16 +1979,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/fRE3KlLo0tBBRtwxThqClvSgk0J.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hGgXH6s3klnWW3x2cbQYlrSVg0U.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ieCliP5nnIIgJi7ELr0zT7EX6IC.png"
-    },
-    {
-      "id": "tt39847629",
-      "type": "movie",
-      "name": "Lorne",
-      "releaseInfo": "",
-      "description": "An unprecedented, behind-the-scenes glimpse at the man who built the inimitable empire of comedy, shaping television and culture for generations. The documentary features exclusive footage, archival treasures, and candid interviews with the show’s most iconic cast members and writers including Tina Fey, Maya Rudolph, John Mulaney, Andy Samberg, Conan O’Brien, Chris Rock and many more.",
-      "poster": "https://image.tmdb.org/t/p/w500/3n3mGGQI1HkmzUlcPubMZ9QvcJA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/53EmA2lkBQrhbRHZcGHZnzswj6F.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uSqbj3GboIqorHPK3meqHrfxXh2.png"
     }
   ]
 }
