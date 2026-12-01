@@ -21,6 +21,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/apwBZohKtcm8yrHVAdnZSBT40IG.png"
     },
     {
+      "id": "tt39201392",
+      "type": "movie",
+      "name": "All for Christmas",
+      "releaseInfo": "",
+      "description": "Podcaster Winona is forced to test love online by a holiday dating-app partnership, connecting with a mystery man who feels like everything she’s been missing. What she doesn’t know is that he’s Luke, the rugged renovator transforming her grandmother’s Christmas Eve venue — and the last guy she’d ever expect to fall for in real life.",
+      "poster": "https://image.tmdb.org/t/p/w500/h0IsIi6QxeFfsobZHABfyP3krHV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/umIrgCdfDgZXXlzMCkLk38CURs.jpg"
+    },
+    {
       "id": "tt51547822",
       "type": "movie",
       "name": "Chiara Ferragni: Front Facing",
@@ -79,6 +88,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/azArOQaVxKa3367XJv2l4ewjsdB.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/psTMZj8gvsfYVfvd7FZCHH4xL6P.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/rKJfXPDkWPsGRuk3axzTAdANZdn.png"
+    },
+    {
+      "id": "tt36823912",
+      "type": "movie",
+      "name": "The Child",
+      "releaseInfo": "",
+      "description": "After a gas explosion at a Basque school in the 1980s, a mother tries to rebuild her life while a grandfather lives in denial.",
+      "poster": "https://image.tmdb.org/t/p/w500/OnWBxkc0QVVhrFbIrfSQsZfuyr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kkierrbus8z4QpsexmSg8QSKqak.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bjlRwIuO6AxeYhboJ6sKqxgBYse.png"
     },
     {
       "id": "tt39313557",
@@ -253,7 +272,7 @@
     {
       "id": "tt30768979",
       "type": "movie",
-      "name": "Aadarsha Kutumbam House No: 47",
+      "name": "Aadarsha Kutumbam House No 47",
       "releaseInfo": "",
       "description": "A tight-knit family faces an unexpected crisis that threatens their bond, forcing them to re-evaluate their values and fight to stay united.",
       "poster": "https://image.tmdb.org/t/p/w500/uOo2T5pZmW4APO6o95yLycvTonU.jpg",
@@ -306,7 +325,7 @@
       "name": "418",
       "releaseInfo": "",
       "description": "Set in a medical college in a dread-stricken village, the film confronts the science behind superstitions, the superstitions in science, and an anomaly that neither can explain.",
-      "poster": "https://image.tmdb.org/t/p/w500/1UUwomcPXFMLW3JT9JNFjQAGkKk.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/oaZFZQtqQFQOdSoaZanDeNQZc25.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/nJjd0EHP5VPWTdGsere75SaSY4j.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6CeykE8UiFqF6KxtI8ub4juS6fs.png"
     },
@@ -525,7 +544,7 @@
       "name": "Dhoomakethu",
       "releaseInfo": "",
       "description": "On the morning of his wedding, 36-year-old Kuttan wakes from a disturbing dream about his own death. As the day unfolds, familiar moments begin to repeat, and reality becomes increasingly difficult to distinguish from memory. Realising that something is terribly wrong, Kuttan races to uncover the truth before the day repeats itself.",
-      "poster": "https://image.tmdb.org/t/p/w500/ma7nFrXqSiA8FxAxqhyk4zoP58x.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/bxUSscHMoCkPFRrF40Vtncmcpdw.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4YxZxGPt702wGaNqgXwN6Jaq390.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt38990864/img"
     },
@@ -972,7 +991,7 @@
       "name": "Hanuman Ansh",
       "releaseInfo": "",
       "description": "A grieving boy seeks God to meet his departed mother, and in finding the divine, learns to serve humanity with miracles of love, food and silent blessings, becoming Hanuman Ansh, Neem Karoli Baba.",
-      "poster": "https://image.tmdb.org/t/p/w500/x82ZO5X7hpBCn8ePGGl1b3jKDQ1.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/as2Y3zGUa2IUS3uAx2sh6Ano3es.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tKYOK8iMxkhJhug3LJ2yvC5QY8M.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/rYGC9fhc9z22cRlLc57BSVch3Zv.png"
     },
@@ -1969,16 +1988,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/kpIrnIzKE3DfSVEGGc71kWFiKx8.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/fO1pM3aCB0oAP7Hvlrrtwp54Xe4.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/nkxOo0Ws6UvW2EB8geeaKkphG1Y.png"
-    },
-    {
-      "id": "tt40660080",
-      "type": "movie",
-      "name": "Son-in-Law",
-      "releaseInfo": "",
-      "description": "José Sánchez has big ambitions, terrible instincts, and a mustache to match. After a string of bad deals, he accidentally bluffs his way into becoming El Serpiente, a political boss feared for all the wrong reasons. Now he must pull off one final deal to stay alive — a deal far beyond anything he can fake.",
-      "poster": "https://image.tmdb.org/t/p/w500/fRE3KlLo0tBBRtwxThqClvSgk0J.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hGgXH6s3klnWW3x2cbQYlrSVg0U.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ieCliP5nnIIgJi7ELr0zT7EX6IC.png"
     }
   ]
 }

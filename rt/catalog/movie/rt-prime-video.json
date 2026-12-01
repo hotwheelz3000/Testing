@@ -7,7 +7,7 @@
       "releaseInfo": "",
       "description": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected.",
       "poster": "https://image.tmdb.org/t/p/w500/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/x6kwEsxxqLIoqpIrZOXRV0LORqm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/59Pp7g2RCyIIM9nIK4doGQMnOCr.png"
     },
     {
@@ -1127,6 +1127,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/2JRh8uPqNGlZC72vJawAGHToOnk.png"
     },
     {
+      "id": "tt39390281",
+      "type": "movie",
+      "name": "New Worlds: Machine Uprising",
+      "releaseInfo": "",
+      "description": "A young woman and her decommissioned military droid struggle to escape a nuclear exclusion zone, an ex-military special operative decides to take matters into her own hands after her father is brutally murdered by outlaws, and a lone rescue robot in a strange galaxy must reach a surviving astronaut before she's consumed by a looming black hole.",
+      "poster": "https://image.tmdb.org/t/p/w500/m9eJE2RtGlkPlC9ghhyhp0eaZ3R.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3h7GOAH0KSDlNqFW2FdqqScvw6s.jpg"
+    },
+    {
       "id": "tt38627843",
       "type": "movie",
       "name": "Frankenstein's Bride",
@@ -1812,16 +1821,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/hiXmIKopb67hwmkbNgsaFBbebGD.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3xOCxyiMP3WUNKPYs6pkAuNfvgC.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt29732319/img"
-    },
-    {
-      "id": "tt36591419",
-      "type": "movie",
-      "name": "Man Finds Tape",
-      "releaseInfo": "",
-      "description": "Pulled in by a series of strange and unexplainable video clips, a brother and sister team up to investigate the events captured in the footage, only to discover a shocking secret that’s overtaking their small-town Texas community.",
-      "poster": "https://image.tmdb.org/t/p/w500/1WMaJEwwsw8ALCo1mRGjjTV5e8T.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kieO4beSjRrjROR21p7iFmoeQsJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zEQnIYWpx5R7DyLrPSuwvIaI9Un.png"
     },
     {
       "id": "tt32537226",

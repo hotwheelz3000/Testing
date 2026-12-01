@@ -1,6 +1,26 @@
 {
   "metas": [
     {
+      "id": "tt42643242",
+      "type": "movie",
+      "name": "The Influencer Project",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt42643242/img",
+      "background": "https://image.tmdb.org/t/p/w1280/q4WeLp7kmLAvHYpzQXEzlZWJMsn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/suf6tOUW8vF4KtWb9to0rjWl9mz.png",
+      "description": "Posted on r/movieleaks 2026-11-30"
+    },
+    {
+      "id": "tt28535715",
+      "type": "movie",
+      "name": "Whalefall",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt28535715/img",
+      "background": "https://image.tmdb.org/t/p/w1280/shW2jHkQLZVv4Fko2rJDqTGU0gx.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xOqGqHiv8USQMR94A8RjiLsQOTY.png",
+      "description": "Posted on r/movieleaks 2026-11-30"
+    },
+    {
       "id": "tt39126701",
       "type": "movie",
       "name": "Holiday Ever After: A Disney World Wish Come True",
@@ -37,7 +57,7 @@
       "releaseInfo": "2025",
       "poster": "https://images.metahub.space/poster/medium/tt33382323/img",
       "background": "https://image.tmdb.org/t/p/w1280/n7wHpEFThBgm15bUH7e07frPJvV.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt33382323/img",
+      "logo": "https://image.tmdb.org/t/p/w500/5Z8GMTvzMOIeDovXYKkIyVPCYx5.png",
       "description": "Posted on r/movieleaks 2026-11-28"
     },
     {
@@ -197,7 +217,7 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt37510326/img",
       "background": "https://image.tmdb.org/t/p/w1280/wXTaGcqX3jvdXSKCJAkl5jZyrKp.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cYJulf2GTqqzsnPE1Zy6TmirzOO.png",
+      "logo": "https://image.tmdb.org/t/p/w500/3zrIpJwuEGIAgl30HDzyl9RkVXq.png",
       "description": "Posted on r/movieleaks 2026-11-23"
     },
     {
@@ -206,7 +226,7 @@
       "name": "Clashing Through the Snow",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt39316936/img",
-      "background": "https://image.tmdb.org/t/p/w1280/x6kwEsxxqLIoqpIrZOXRV0LORqm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/59Pp7g2RCyIIM9nIK4doGQMnOCr.png",
       "description": "Posted on r/movieleaks 2026-11-23"
     },
@@ -1501,16 +1521,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/xrSKUFhwZ6eughI0fYtLUFjnOLc.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/8g4WMw2rqC8js8LfYlTYS2y7mUO.png",
       "description": "Posted on r/movieleaks 2026-10-02"
-    },
-    {
-      "id": "tt30834999",
-      "type": "movie",
-      "name": "Family",
-      "releaseInfo": "2024",
-      "poster": "https://images.metahub.space/poster/medium/tt30834999/img",
-      "background": "https://image.tmdb.org/t/p/w1280/zC6PVkXlTKDhThohbLl2qycCcjI.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wZs1Ww8wAPOETdvnTOveJxd32VG.png",
-      "description": "Posted on r/movieleaks 2026-10-01"
     }
   ]
 }

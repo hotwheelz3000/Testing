@@ -100,6 +100,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/dl6aDoFDDjTgNMI4Cui2GmKZUpR.png"
     },
     {
+      "id": "tt31183803",
+      "type": "movie",
+      "name": "A Prayer for the Dying",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt31183803/img",
+      "background": "https://image.tmdb.org/t/p/w1280/yMqBFMvAGPw5aM4azNN07kSjNM0.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/up74Ai49S2CSWtIBe0RVman7Q6d.png"
+    },
+    {
       "id": "tt29256561",
       "type": "movie",
       "name": "The Beast",
@@ -115,7 +124,7 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt37510326/img",
       "background": "https://image.tmdb.org/t/p/w1280/wXTaGcqX3jvdXSKCJAkl5jZyrKp.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cYJulf2GTqqzsnPE1Zy6TmirzOO.png"
+      "logo": "https://image.tmdb.org/t/p/w500/3zrIpJwuEGIAgl30HDzyl9RkVXq.png"
     },
     {
       "id": "tt32261958",
@@ -727,15 +736,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/8cswdtEI76pLtq6gGBmxCODgwev.png"
     },
     {
-      "id": "tt27681354",
-      "type": "movie",
-      "name": "In the Grey",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt27681354/img",
-      "background": "https://image.tmdb.org/t/p/w1280/qcIKxhqGMIj8uujsSoSMZWr8QqU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/g2Lf1ArfuUvBwNun5eFkEDEuCek.png"
-    },
-    {
       "id": "tt34915693",
       "type": "movie",
       "name": "Blue Film",
@@ -1177,15 +1177,6 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt30144738/img",
       "background": "https://image.tmdb.org/t/p/w1280/3ZBvUzuMD5qVOjgxb6VPZCJxKno.jpg"
-    },
-    {
-      "id": "tt37989803",
-      "type": "movie",
-      "name": "Vengeance",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt37989803/img",
-      "background": "https://image.tmdb.org/t/p/w1280/xyW8rJO3rwG2EGcTO6eaUEa8b9d.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wzr8hEGycdF2cL7ILQ3MUqJRPkF.png"
     }
   ]
 }

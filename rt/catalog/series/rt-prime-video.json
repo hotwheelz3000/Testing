@@ -3,7 +3,7 @@
     {
       "id": "tt48343927",
       "type": "series",
-      "name": "The Boy Who Stole Billions?",
+      "name": "The Boy Who Stole Billions",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//hyeUQX6kwouMca3BY6afqbFkTwr.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/lTmb4SoswIapYnNd4OsAU3lUtnw.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/gFY8oP0rb6mRGHWa3uaJNdDs9lb.png",
@@ -269,7 +269,7 @@
       "id": "tt37180305",
       "type": "series",
       "name": "Friends Sex and Games",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//zijeb3WqqTIYJm3mmp1sb0uNGUj.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//gpAdaAqJQraMQuER88u9qA333At.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/geSUajSeWBu14vLk0NyuR1OnrX7.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt37180305/img",
       "description": "A group of friends starts a daring game. Everyone throws their keys into a bowl—whoever picks one spends the night with the owner of that key.",
@@ -945,6 +945,138 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tt14321632",
+      "type": "series",
+      "name": "All the Queen's Men",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p20627927_b_v12_ae.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8cRV6nGfJGbqcqUwh1ZpTigqCzU.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt14321632/img",
+      "description": ""
+    },
+    {
+      "id": "tt7491982",
+      "type": "series",
+      "name": "FBI",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p15528073_b_v12_bf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/j9nU0GHNakbQhoFCDE61OrvMjTC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uGbXiqbgvxpz33n1jJn4AfctFgV.png",
+      "description": ""
+    },
+    {
+      "id": "tt35515227",
+      "type": "series",
+      "name": "CIA",
+      "poster": "https://resizing.flixster.com/cJ3ojqRz5ljsh5DfuHd8JiOTIj4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZWNiNjdhZTYtODFhNy00NGY1LWE2ODYtMmU2ZGJmMjIwZGJjLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/faxI8ewOUkQRy4z4vwP6kci8Ilk.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/enUFBYILCUcrvtEg6EJXu37V0vR.png",
+      "description": "Tomatometer 63%"
+    },
+    {
+      "id": "tt32125269",
+      "type": "series",
+      "name": "Beyond the Gates",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28339808_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
+      "description": "Tomatometer 100%"
+    },
+    {
+      "id": "tt2342499",
+      "type": "series",
+      "name": "Below Deck",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9194492_b_v12_ca.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yL3g0vf5938of5GHQrfClzuLC15.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qJNw1XKBOag3VHraa2SW304PMzJ.png",
+      "description": ""
+    },
+    {
+      "id": "tt45775175",
+      "type": "series",
+      "name": "Sweet Deceit",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34024775_b_v12_ad.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/160WLvcboP94lwnnOd2fN5T9Nrq.jpg",
+      "description": ""
+    },
+    {
+      "id": "tt1466074",
+      "type": "series",
+      "name": "Columbo",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184135_b_v12_af.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/d7cH4zt3xoqRQnLqYXMPOrUz5k3.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hagNwCmR70pvrNZ3vvPoMTyj3hv.png",
+      "description": ""
+    },
+    {
+      "id": "tt38111186",
+      "type": "series",
+      "name": "Love Cheats",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27200823_b_v12_ae.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aiU2Iznv02nmJibQpjejAkPwC4s.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fitDoUXb1TbWx1f7ArJjzYW5OTa.png",
+      "description": ""
+    },
+    {
+      "id": "tt0390700",
+      "type": "series",
+      "name": "Escape to the Country",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p379352_b_v11_bp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vzw3tHpCWkGUsVwLV0SvqMHZJqt.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kIzJRfta77wxKOlefyfkBE68kOe.png",
+      "description": ""
+    },
+    {
+      "id": "tt7316998",
+      "type": "series",
+      "name": "House of Games",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14488283_b_v8_ao.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cgmhJD4uq1ZlkcpDgPWCV0hu1Ry.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/g0FgoykxpopLTzZMrTyYDqJmjyf.png",
+      "description": ""
+    },
+    {
+      "id": "tt38581569",
+      "type": "series",
+      "name": "Phoebe & Jay",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31534063_b_v13_aa.jpg",
+      "background": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31534063_b_v13_aa.jpg",
+      "description": ""
+    },
+    {
+      "id": "tt12867810",
+      "type": "series",
+      "name": "Start Up",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10086190_b_v13_ac.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v9Ej3dWhR0nFcLPOtvdPFXC6DN9.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ufnG2iy1bJTemn9QML5S4TPEVzw.png",
+      "description": ""
+    },
+    {
+      "id": "tt5330088",
+      "type": "series",
+      "name": "The $100,000 Pyramid",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12504707_b_v12_ao.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eptaUIUYrbJEK7Nfwlw49RXclrd.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bI1eduL7nparzyM2z0i2hZkQ9eE.png",
+      "description": ""
+    },
+    {
+      "id": "tt14330440",
+      "type": "series",
+      "name": "Tuttle Twins",
+      "poster": "https://resizing.flixster.com/DmrZ-5zxn4HAxZ0xcTCBdEhS8n4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZDIyOTk2NmQtNjM1Yi00YzY5LTlmOTUtYjcyNDkzODE5ZDdiLnBuZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/4ndun7pyZyHuokSWj7SCkp3j8E6.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6fhzLlycYZNCfVDwVMdbHmUMR36.png",
+      "description": ""
+    },
+    {
+      "id": "tt5937362",
+      "type": "series",
+      "name": "Woodsmith Shop",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p531552_b_v12_ad.jpg",
+      "background": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p531552_b_v12_ad.jpg",
+      "description": ""
+    },
+    {
       "id": "tt4406178",
       "type": "series",
       "name": "The Gilded Age",
@@ -952,15 +1084,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/afUVsProh46h31w2EvL7qyHXrqj.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/aSeR1gVhhDQRPDpAu0tB44gXw79.png",
       "description": "Tomatometer 91%"
-    },
-    {
-      "id": "tt36849871",
-      "type": "series",
-      "name": "Marshals",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30177518_b_v12_af.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zQd9MXHkpm1ARY4WAvKkrjp1dRH.png",
-      "description": "Tomatometer 48%"
     },
     {
       "id": "tt5622316",
@@ -984,7 +1107,7 @@
       "id": "tt32374361",
       "type": "series",
       "name": "Harry Potter: Wizards of Baking",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28440858_b_v12_bd.jpg",
+      "poster": "https://resizing.flixster.com/QuaPGPabJ4T9Q1a_DazMF2ZfPE4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28440858_b_v12_bd.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9mDlwBdCu501924dXnzz2Gtc8XI.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6UyNPkN149yMyLANdSnYTvvIczI.png",
       "description": ""
@@ -993,7 +1116,7 @@
       "id": "tt5327970",
       "type": "series",
       "name": "The Real Housewives of Potomac",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12332017_b_v12_aq.jpg",
+      "poster": "https://resizing.flixster.com/0bTlEvr9utp_1RDA7IsJUKXFgUA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12332017_b_v12_aq.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8PkQKCE8rTFTUmGrP47FgaXLTNQ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ou0EEKgRjWjjkEgpUK5LNWXCH3o.png",
       "description": ""
@@ -1002,7 +1125,7 @@
       "id": "tt38866811",
       "type": "series",
       "name": "Tournament of Champions: All-Star Christmas",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31391291_b_v12_ac.jpg",
+      "poster": "https://resizing.flixster.com/eYMbsthsIemEcmRfZxNlxkyvT6s=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31391291_b_v12_ac.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zvcDNLArN1LUGg9ip7vH5WAwki5.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/bXF0Vjk9AZwQJOd4VjzXt4fRXa1.png",
       "description": ""
@@ -1011,7 +1134,7 @@
       "id": "tt27170468",
       "type": "series",
       "name": "Highland Cops",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p24407160_b_v11_ah.jpg",
+      "poster": "https://resizing.flixster.com/F0x_a86q3UTZ-ZwI_6xdk3GZCiQ=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p24407160_b_v11_ah.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/p2aOiK0uOCBUbVP0kCJIEnxMIoy.jpg",
       "description": ""
     },
@@ -1019,7 +1142,7 @@
       "id": "tt43396977",
       "type": "series",
       "name": "Late Night Law",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33060555_b_v12_ac.jpg",
+      "poster": "https://resizing.flixster.com/CLIUpxAFXkmzQaC5bUAbWMoZ2js=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33060555_b_v12_ac.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/nNZcmKcDtR3pexbFIc8jhqoAyHh.jpg",
       "description": ""
     },
@@ -1027,7 +1150,7 @@
       "id": "tt43475149",
       "type": "series",
       "name": "Worst Yard on the Block",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33368837_b_v12_aa.jpg",
+      "poster": "https://resizing.flixster.com/-7BP3ez1m01jf-Z26dQp3uVl78s=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33368837_b_v12_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4vKI7SCDBaHgn2vwzpH8rhzt652.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/xITwASIoLEW7Urd073lTKjCNInJ.png",
       "description": ""
@@ -1036,7 +1159,7 @@
       "id": "tt9165512",
       "type": "series",
       "name": "Love and Marriage: Huntsville",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p16294758_b_v12_ak.jpg",
+      "poster": "https://resizing.flixster.com/Ihu1E7WnQUwXWM2OqzD_IYi0MME=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p16294758_b_v12_ak.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gkIqlGCSSBfg1fJarvsuA7qvS5g.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/wBdenQQzc0wS2oUP5xSIFkCek7j.png",
       "description": ""
@@ -1045,7 +1168,7 @@
       "id": "tt6463374",
       "type": "series",
       "name": "Homicide for the Holidays",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p13490539_b_v12_au.jpg",
+      "poster": "https://resizing.flixster.com/m5llDnw3FMubSAZgeaHo_VyY3FQ=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p13490539_b_v12_au.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cVhuU1ZNzJAq4qsdjGaPWMiB0Dp.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/xXA4mwrWX26zS1F8WWBlLiJjvZ3.png",
       "description": ""
@@ -1148,15 +1271,6 @@
       "description": ""
     },
     {
-      "id": "tt7316998",
-      "type": "series",
-      "name": "House of Games",
-      "poster": "https://resizing.flixster.com/tKy6Raroqx8hHe6K8Ee1vFQjqXw=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14488283_b_v8_ao.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cgmhJD4uq1ZlkcpDgPWCV0hu1Ry.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/g0FgoykxpopLTzZMrTyYDqJmjyf.png",
-      "description": ""
-    },
-    {
       "id": "tt1771742",
       "type": "series",
       "name": "Restaurant: Impossible",
@@ -1253,102 +1367,6 @@
       "poster": "https://resizing.flixster.com/PiGytjxOBibQb0hYCmPX6kQvTy4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34523188_b_v12_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/j6DK0WDzRkUBMCUeWS4SEXAjKZy.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4lBRcu7DIMORWn2m7KoeI9Q1CnP.png",
-      "description": ""
-    },
-    {
-      "id": "tt11363282",
-      "type": "series",
-      "name": "The Real Housewives of Salt Lake City",
-      "poster": "https://resizing.flixster.com/MsUurFNVNVs7AwlxdAsPPkuq0O0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18737696_b_v12_ao.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/atyPW8lAPcahHbiaPVE5iPtNHkq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bMV2GpUlYJXQtjMHm2Z8IF7cK4N.png",
-      "description": ""
-    },
-    {
-      "id": "tt49909449",
-      "type": "series",
-      "name": "Small Town Trouble: Texas",
-      "poster": "https://resizing.flixster.com/Zu65FwS_TDx6zyTbDopcHmpF8ww=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33949506_b_v12_ac.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/54OIzxOag4gmFdhXz4GIerPfcuq.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt20978970",
-      "type": "series",
-      "name": "The Wingfeather Saga",
-      "poster": "https://resizing.flixster.com/72rxAxX_DafMh32q2H0-avwxR9Q=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p23592432_b_v12_aj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qe7sa1gl4CW4yJaDQ0qmwKUlxSn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bMPAPkNx7aTDyXBc7ryz2J3HBuQ.png",
-      "description": ""
-    },
-    {
-      "id": "tt4445396",
-      "type": "series",
-      "name": "Portrait Artist of the Year",
-      "poster": "https://resizing.flixster.com/DwAWgXIx3ZNWnjtVnbggCyonxCU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10257319_b_v11_al.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kowuqNLsxuNR1yjOq45BoKGK6g4.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/KlA499uPRcumZXbow9zNq2FM1W.png",
-      "description": ""
-    },
-    {
-      "id": "tt43028109",
-      "type": "series",
-      "name": "Southern Law",
-      "poster": "https://resizing.flixster.com/59FSrFFE_vsCrChM-xJckgSsSBA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32402578_b_v12_ac.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tdU51aEV7oJyNHpVyu9ouRJNV6e.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt1454824",
-      "type": "series",
-      "name": "Monsters Inside Me",
-      "poster": "https://resizing.flixster.com/errbogJWMKLk5A9tyuP9Sf5Ol3E=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p3542051_b_v12_ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zPwurtClWPxo5xlVOGnwzRsd4EI.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7kQlZCi1lecidc17ibHTHuBWQFK.png",
-      "description": ""
-    },
-    {
-      "id": "tt0083452",
-      "type": "series",
-      "name": "Nature",
-      "poster": "https://resizing.flixster.com/RuwrrDVjEgotSedgQgHmMfojVNU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185481_b_v8_ah.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cg5mTWpFagPzHMG887GPKe1kskM.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9ZGQSW7B4UBgSNnA3y3nQluYpPb.png",
-      "description": ""
-    },
-    {
-      "id": "tt13884052",
-      "type": "series",
-      "name": "The Detective Is Already Dead",
-      "poster": "https://resizing.flixster.com/vgcgwcptq674vfDaTlcXE5G0Ccw=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p21777061_b_v8_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aqETSDXdeYqcD1PPd2WBfeWtoct.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xW9w2SwltKRfMHEfbor60RUQabj.png",
-      "description": ""
-    },
-    {
-      "id": "tt27524116",
-      "type": "series",
-      "name": "Sasaki and Peeps",
-      "poster": "https://images.metahub.space/poster/medium/tt27524116/img",
-      "background": "https://image.tmdb.org/t/p/w1280/xljpEwFQF6Rl1rU1w7SEs1pk3YE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wtdVpvYlnwARmdJesDEk88IQh8M.png",
-      "description": ""
-    },
-    {
-      "id": "tt3297352",
-      "type": "series",
-      "name": "Meltdown",
-      "poster": "https://images.metahub.space/poster/medium/tt3297352/img",
-      "background": "https://image.tmdb.org/t/p/w1280/yhcScKMFYOfqhhdtV6JoS86BUrx.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt45602692",
-      "type": "series",
-      "name": "Secret Life of a Vegas Casino",
-      "poster": "https://resizing.flixster.com/W0bJcAjKEUpzG6h0JDi3z7FJ6_c=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34056519_b_v12_ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/h6g4QtrLIh7EcPdFObAdvYIYL3C.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/s4pOOjT3qKqnygfQZ2HPwZ0kvFu.png",
       "description": ""
     }
   ]
