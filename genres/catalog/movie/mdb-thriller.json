@@ -91,6 +91,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/At6dSS7TWU8qzxjqlupn10cegcF.png"
     },
     {
+      "id": "tt28535715",
+      "type": "movie",
+      "name": "Whalefall",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt28535715/img",
+      "background": "https://image.tmdb.org/t/p/w1280/shW2jHkQLZVv4Fko2rJDqTGU0gx.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xOqGqHiv8USQMR94A8RjiLsQOTY.png"
+    },
+    {
       "id": "tt31049299",
       "type": "movie",
       "name": "Animals",
@@ -276,7 +285,7 @@
       "name": "The Militia",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt34992230/img",
-      "background": "https://image.tmdb.org/t/p/w1280/twI5fNZrX4UnUVu8mAeO1P7VAUk.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/nII8WPE2hBZIoe3llRf1Kt0u91h.jpg"
     },
     {
       "id": "tt31349844",
@@ -1055,6 +1064,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/al0jSjK6p44ayWX8z4K3YS3dbjF.jpg"
     },
     {
+      "id": "tt34890499",
+      "type": "movie",
+      "name": "The Price to Pay",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt34890499/img",
+      "background": "https://image.tmdb.org/t/p/w1280/lyt86vxF8J8Nn37R2vi8ksCrUry.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt34890499/img"
+    },
+    {
       "id": "tt32358025",
       "type": "movie",
       "name": "Beast Race",
@@ -1169,14 +1187,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt28521744/img",
       "background": "https://image.tmdb.org/t/p/w1280/26jdW1jUZ4RBRqhDx53oqSpXfoR.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/t7ZvfiJM38mt22RGZudZhVYU2HA.png"
-    },
-    {
-      "id": "tt30144738",
-      "type": "movie",
-      "name": "Hair of the Bear",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt30144738/img",
-      "background": "https://image.tmdb.org/t/p/w1280/3ZBvUzuMD5qVOjgxb6VPZCJxKno.jpg"
     }
   ]
 }

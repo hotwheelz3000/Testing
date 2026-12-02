@@ -1,6 +1,36 @@
 {
   "metas": [
     {
+      "id": "tt14538056",
+      "type": "movie",
+      "name": "The Night Driver",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt14538056/img",
+      "background": "https://image.tmdb.org/t/p/w1280/xgZ2CZkHgUyN8wfZYjjmXogsg50.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6VMShaImqoLlBZKtLN2WjxmGwBi.png",
+      "description": "Posted on r/movieleaks 2026-12-01"
+    },
+    {
+      "id": "tt37304295",
+      "type": "movie",
+      "name": "Fatherland",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt37304295/img",
+      "background": "https://image.tmdb.org/t/p/w1280/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2TYbiCAHRsOEsqbERv6gGwjPdLg.png",
+      "description": "Posted on r/movieleaks 2026-12-01"
+    },
+    {
+      "id": "tt31456607",
+      "type": "movie",
+      "name": "Trust Me, I'm a Doctor",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt31456607/img",
+      "background": "https://image.tmdb.org/t/p/w1280/wmM1wH9BA6U5VO5GPdXjjHeQMO8.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/gRJoHbvAgxZLkuMMj7wXIqiq48U.png",
+      "description": "Posted on r/movieleaks 2026-12-01"
+    },
+    {
       "id": "tt42643242",
       "type": "movie",
       "name": "The Influencer Project",
@@ -186,7 +216,7 @@
       "name": "Wicker",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
-      "background": "https://image.tmdb.org/t/p/w1280/xVh1ypMoVkMf5IB7y3hnRplJ14c.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/edYXpYo4TgEirZuMeKTSkOkF96p.png",
       "description": "Posted on r/movieleaks 2026-11-24"
     },
@@ -196,7 +226,7 @@
       "name": "You Can See Everything",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
-      "background": "https://image.tmdb.org/t/p/w1280/rrbbzCyS45yooXpUGJatfptlHYI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/wz3JU2WtZMBeln4zpvR9RmVQ9gM.png",
       "description": "Posted on r/movieleaks 2026-11-24"
     },
@@ -1481,46 +1511,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/dGMb0iSnNp7UMAHkKX63Kh6AJvy.png",
       "description": "Posted on r/movieleaks 2026-10-05"
-    },
-    {
-      "id": "tt33038782",
-      "type": "movie",
-      "name": "Stranglehold",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt33038782/img",
-      "background": "https://image.tmdb.org/t/p/w1280/bDZYPBjWQWSGFKL64FvNLxnojTV.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bUsxndTP8zEbOzv5wyL1PFtqX1d.png",
-      "description": "Posted on r/movieleaks 2026-10-02"
-    },
-    {
-      "id": "tt37535100",
-      "type": "movie",
-      "name": "Bethlehem Kudumba Unit",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt37535100/img",
-      "background": "https://image.tmdb.org/t/p/w1280/zms3m4kVz7RXmobU1B0nhrvUEmP.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/iCsnh0rgqjtBMY1dPd2sBhdkXZ7.png",
-      "description": "Posted on r/movieleaks 2026-10-02"
-    },
-    {
-      "id": "tt35682658",
-      "type": "movie",
-      "name": "Infirmary",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt35682658/img",
-      "background": "https://image.tmdb.org/t/p/w1280/qkxk9URcK33HK54YSXFPQO8aqJH.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gcgDZAg1cQVXjhtZs9mZr3TkAMH.png",
-      "description": "Posted on r/movieleaks 2026-10-02"
-    },
-    {
-      "id": "tt36981462",
-      "type": "movie",
-      "name": "Union County",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36981462/img",
-      "background": "https://image.tmdb.org/t/p/w1280/xrSKUFhwZ6eughI0fYtLUFjnOLc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8g4WMw2rqC8js8LfYlTYS2y7mUO.png",
-      "description": "Posted on r/movieleaks 2026-10-02"
     }
   ]
 }

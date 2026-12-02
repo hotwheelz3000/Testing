@@ -19,6 +19,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/52pI8oyYHiFM2FaA5GITauIVeXQ.png"
     },
     {
+      "id": "tt43589736",
+      "type": "movie",
+      "name": "Mickey's Home Alone",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt43589736/img",
+      "background": "https://image.tmdb.org/t/p/w1280/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rX3Z8gReGSn4nrDqhbVBczpOm3o.png"
+    },
+    {
       "id": "tt32213169",
       "type": "movie",
       "name": "Way of the Warrior Kid",
@@ -34,6 +43,15 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt39201392/img",
       "background": "https://image.tmdb.org/t/p/w1280/umIrgCdfDgZXXlzMCkLk38CURs.jpg"
+    },
+    {
+      "id": "tt50828463",
+      "type": "movie",
+      "name": "Nate Bargatze: Good for Nathan",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt50828463/img",
+      "background": "https://image.tmdb.org/t/p/w1280/d7iRfSCWnJZpB05wLEvedMMNDzA.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xzYcD4sV9WSqK7qFJLDcnIABUPZ.png"
     },
     {
       "id": "tt39316936",
@@ -238,7 +256,7 @@
       "name": "Wicker",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
-      "background": "https://image.tmdb.org/t/p/w1280/xVh1ypMoVkMf5IB7y3hnRplJ14c.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/edYXpYo4TgEirZuMeKTSkOkF96p.png"
     },
     {
@@ -249,6 +267,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt48933405/img",
       "background": "https://image.tmdb.org/t/p/w1280/15VQXwZNuWgNION6MKZ4CZzUlga.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/MVcqKPWBkvcPSylTJ4QSJyvxoE.png"
+    },
+    {
+      "id": "tt49317723",
+      "type": "movie",
+      "name": "Hot Wheels Let's Race: Attack of the T-Rex",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt49317723/img",
+      "background": "https://image.tmdb.org/t/p/w1280/dK69ml1Y34MrEovK4ZyizRiWbEH.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/nqMFwyj6duePmukKry4fTMOurR9.png"
     },
     {
       "id": "tt43662087",
@@ -269,6 +296,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/At6dSS7TWU8qzxjqlupn10cegcF.png"
     },
     {
+      "id": "tt39309264",
+      "type": "movie",
+      "name": "Crazy Kalyanam",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt39309264/img",
+      "background": "https://image.tmdb.org/t/p/w1280/4E7AhaPeYQbJQtumREm9IDo16bm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cbfK0J0ecnW6iHlkfj0bdHvICOB.png"
+    },
+    {
       "id": "tt44822485",
       "type": "movie",
       "name": "Norm: The Tale of Norm Macdonald",
@@ -283,7 +319,7 @@
       "name": "You Can See Everything",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
-      "background": "https://image.tmdb.org/t/p/w1280/rrbbzCyS45yooXpUGJatfptlHYI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/wz3JU2WtZMBeln4zpvR9RmVQ9gM.png"
     },
     {
@@ -465,6 +501,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt45584335/img",
       "background": "https://image.tmdb.org/t/p/w1280/wUU2MY2wK9SNsSaFzitJvhXAZez.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4RncGF0il5UPc69JIAtElAy8Qw4.png"
+    },
+    {
+      "id": "tt36590599",
+      "type": "movie",
+      "name": "The Scout",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt36590599/img",
+      "background": "https://image.tmdb.org/t/p/w1280/ePQ5qND4Y2vfcOO7NN07GojnGCr.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wOfFr0i7smqwiDvitckleyqqEG4.png"
     },
     {
       "id": "tt39528902",
@@ -673,15 +718,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/izcGI7heG0TwU41nVaV4lbnfH9z.png"
     },
     {
-      "id": "tt36583977",
-      "type": "movie",
-      "name": "Forgotten Island",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36583977/img",
-      "background": "https://image.tmdb.org/t/p/w1280/2o9FzuBzCqrDTdlHRuEVnGD2d5h.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fOmlnljxFBuQ47kQhbPwZsNdskE.png"
-    },
-    {
       "id": "tt40188247",
       "type": "movie",
       "name": "El Club del Pie Izquierdo",
@@ -820,7 +856,8 @@
       "name": "Castration Movie Chapter iii. Junior Ghosts—Premorphic Drift; a fragmentary passage",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt40123429/img",
-      "background": "https://image.tmdb.org/t/p/w1280/3n1YILG3Dlz8RkwrpntCfHDvHwM.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/3n1YILG3Dlz8RkwrpntCfHDvHwM.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt40123429/img"
     },
     {
       "id": "tt29512008",
@@ -1598,41 +1635,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt33219707/img",
       "background": "https://image.tmdb.org/t/p/w1280/dgleeErFcEHEacYabCTDwr1zAl2.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/uU9Eipwra99WXreysMgYGIo9B4w.png"
-    },
-    {
-      "id": "tt36876775",
-      "type": "movie",
-      "name": "Husbands in Action",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36876775/img",
-      "background": "https://image.tmdb.org/t/p/w1280/doasZ6ROBhD0xIRsvAFdTeZsKhp.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/tVnZ8VMyXnROtNtYS1kZLKxmxeP.png"
-    },
-    {
-      "id": "tt35111865",
-      "type": "movie",
-      "name": "Dog Day Evening",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt35111865/img",
-      "background": "https://image.tmdb.org/t/p/w1280/eW7S7tCPWQW50Bt1YHF0FPI1m16.jpg"
-    },
-    {
-      "id": "tt36963493",
-      "type": "movie",
-      "name": "A Family of Bastards",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36963493/img",
-      "background": "https://image.tmdb.org/t/p/w1280/7ImZeJiXNcZYKruKEqMzyW3CwVL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/m7bdxTXc8bmfJmQ8dpM6cxFDcJv.svg"
-    },
-    {
-      "id": "tt36956284",
-      "type": "movie",
-      "name": "Still Sexy",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36956284/img",
-      "background": "https://image.tmdb.org/t/p/w1280/haTr0tVcpfuOKMCmmmoetbAFidM.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/sKX6pwzclofvAT0ITWGVuxXwA26.svg"
     }
   ]
 }

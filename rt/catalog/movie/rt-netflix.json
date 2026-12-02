@@ -6,7 +6,7 @@
       "name": "The Hunchback, Soul of Paris",
       "releaseInfo": "",
       "description": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
-      "poster": "https://image.tmdb.org/t/p/w500/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/ohAHJlZqmvoRBrJ3Cnfx66GSlZp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/fILFJb7okqkNdzAataH4CxywwZX.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/hYC6e1iagZeagj67E1cWGpvRpz2.png"
     },
@@ -477,16 +477,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/5nZVjsCk5tWyyhLGt5U2TxsR85w.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mqz5t8PgmqXGiWsVuQXAqDkNO2F.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/zMSLBsrkEnP2BbNSd2725MCaXvJ.png"
-    },
-    {
-      "id": "tt34792531",
-      "type": "movie",
-      "name": "Avaraachan & Sons",
-      "releaseInfo": "",
-      "description": "Follows Avarachan, his children and the various family and social relationships that shape their lives.",
-      "poster": "https://image.tmdb.org/t/p/w500/xFCMObAyeWE7iWFH30XNiOjcWsv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fvfXiUaexUqCitmOftGBXgNO6Of.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt34792531/img"
     },
     {
       "id": "tt43738050",
@@ -1021,7 +1011,7 @@
       "name": "The Last House",
       "releaseInfo": "",
       "description": "A family suddenly sealed inside their home must work together to survive against dwindling resources and the ominous threat keeping them trapped.",
-      "poster": "https://image.tmdb.org/t/p/w500/wVvLthGKtnBVq1Cov86h8iB1SeQ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/4EP1qTvFc4qoVNLKeXJn452XoqD.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1RhfevWmWCVHtEqxWBEjPOC5KG1.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/5XOOZnF6JtwNCn7RdZJcU5xPRXs.png"
     },
@@ -1641,6 +1631,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/lpsUpXieodUhN6DlK9ZDnjkysLk.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xsoKAonKy1zk5XoQoUG1dUXDCKH.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/bLTZQ0a6lEdLht1n0dplIZpV4eW.png"
+    },
+    {
+      "id": "tt32547691",
+      "type": "movie",
+      "name": "Pressure",
+      "releaseInfo": "",
+      "description": "In the tense 72 hours before D-Day, and the fate of the free world hanging in the balance, General Dwight D. Eisenhower and Captain James Stagg face an impossible choice—launch the largest and most dangerous seaborne invasion in history or risk losing the war altogether.",
+      "poster": "https://image.tmdb.org/t/p/w500/gFjEggtrejCN79r6SXRjM269OtG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/apfyLCPVFttB8oXcsLJ7q0NSFLx.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/A28r04yW2BQgEniLt5inopfryWE.png"
     },
     {
       "id": "tt35512499",

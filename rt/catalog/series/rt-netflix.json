@@ -1,6 +1,26 @@
 {
   "metas": [
     {
+      "id": "tt43728785",
+      "type": "series",
+      "name": "Collect & Praise",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//sv6XxYblK99shoVkPI3uMa3bA4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pezW0kNDntXW0kX6UPEG6wPNxIx.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vQTj6Ept6dgsKgXOmHGIyI1Bz1A.png",
+      "description": "Faith comes second to fortune as a money-hungry pastor and his unpredictable deacon scheme their way through scandal, chaos and controversy.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt37433759",
+      "type": "series",
+      "name": "Trinity",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/sPehxroMGCSpcaGJbMgZCe7uCrA.png",
+      "description": "A heroic female naval officer becomes involved with the outwardly charismatic Secretary of Defense, only to discover that he may be at the heart of a dangerous conspiracy.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:344186",
       "type": "series",
       "name": "Melbourne Mates",
@@ -43,7 +63,7 @@
       "id": "tt43613803",
       "type": "series",
       "name": "Fool Night",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/xHrVsKIm6s2fnE3Vl7j0763D3yY.png",
       "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
@@ -123,8 +143,8 @@
       "id": "tt41559886",
       "type": "series",
       "name": "Gordon",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//yLgl70D5Up0MlvBWP2MJTLAbFAF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o8wVY0c4v54KsFQ5IdU2uvOves1.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//xZc768ZmCQ4JBDmZzGgoz25Kz9p.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sSTv1oOdqCwS4txvPyqnx9M8qqY.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/3H0qNU2GN1OqE5zbn84fUvUqVhC.png",
       "description": "Aníbal Gordon rises from a small-time thief to a convicted murderer in Argentina during the '70s.",
       "releaseInfo": "2026"
@@ -929,14 +949,22 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt40003445",
+      "id": "tt0364845",
       "type": "series",
-      "name": "Dang!",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//wSDM4tIC5praLH9GxZisiIBIkz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xcjvlbVkVvGodPdfv3c6NzknMIB.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bRyUIj9iXzKiGUgmU2U7yd0QgWM.png",
-      "description": "After their sister Ruthie blows up her perfect life, Andrew and Eunice show her the fun in being flawed as she helps them adult.",
-      "releaseInfo": "2026"
+      "name": "NCIS",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184930_b_v12_ay.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bRUIbYZkAtGhDw2fWteAJkg7WjR.png",
+      "description": ""
+    },
+    {
+      "id": "tt11860336",
+      "type": "series",
+      "name": "Mighty Express",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18698287_b_v12_am.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f9MkS25FLS3Fty39HQVpWpfEYip.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/I6ZlQnKiGHYH79pMDVvUrflT3n.png",
+      "description": ""
     },
     {
       "id": "tt33047061",
@@ -954,6 +982,15 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p29596880_b_v8_ac.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/l1aCXD98hU9CrS19egLd6Sz8AyV.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt37362320/img",
+      "description": ""
+    },
+    {
+      "id": "tt32766897",
+      "type": "series",
+      "name": "Ranma 1/2",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28175579_b_v8_ab.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xvD9urN8lUtWw5fm4a87Rl3dCZn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ajJxeM5CIDV8fMQZU3sHSfTIVKb.png",
       "description": ""
     },
     {
@@ -990,7 +1027,7 @@
       "poster": "https://resizing.flixster.com/HFC3tGB1ElYpM9aHGWufgVMAmVw=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDJjOTcxMzUtYjE4YS00MDY2LWFmYWYtMTU2ODY1NWI1ODJlLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/rNTY34G4jfaT7YUiSRFw8vtSOjG.png",
-      "description": "Tomatometer 89%"
+      "description": "Tomatometer 91%"
     },
     {
       "id": "tt39906446",
@@ -1016,7 +1053,7 @@
       "poster": "https://resizing.flixster.com/E5eSKxLJ-muUftU3fBjHNtfrsss=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOWEwNzQ0MTctZjNjZC00ODA2LWJlZGUtMzEwYWYzMWQyZGMxLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/mAwM2mAc2JrnVVGbwsk3QPK1193.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/dT0HdklknEGQYkn1dNACIs4IeAt.png",
-      "description": "Tomatometer 83%"
+      "description": "Tomatometer 84%"
     },
     {
       "id": "tt32378211",
@@ -1034,13 +1071,13 @@
       "poster": "https://resizing.flixster.com/J08uSEoCQqhYCdMK8wnR9OQwgQA=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYWFiZWQ3ZjEtOGVkMS00NzY4LWE4MzEtZmJhOGNiYzIxMzg5LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/qdMRREpBz0nTx6IxEy3U4TiHF5y.png",
-      "description": "Tomatometer 88%"
+      "description": "Tomatometer 89%"
     },
     {
       "id": "tt39123061",
       "type": "series",
       "name": "The Ramparts of Ice",
-      "poster": "https://resizing.flixster.com/zrIumQUAXuYuW3WvM8vkBwPW5RM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTJjNTE5NmYtY2ViOC00NzNhLTg4MDUtYTFiNTg2MzljZDg2LmpwZw==",
+      "poster": "https://resizing.flixster.com/-0WwiXeCVXyM60ly_hjwKlkPJ1M=/164x246/v2/https://resizing.flixster.com/zrIumQUAXuYuW3WvM8vkBwPW5RM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTJjNTE5NmYtY2ViOC00NzNhLTg4MDUtYTFiNTg2MzljZDg2LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/a5okATkpmXxAClSnAjGP4ums77c.png",
       "description": ""
@@ -1049,7 +1086,7 @@
       "id": "tt20859904",
       "type": "series",
       "name": "Mike Judge's Beavis and Butt-Head",
-      "poster": "https://resizing.flixster.com/Xf_r_scnLoZlerfYkIsrv8DhTUc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzkyNDc4ZWUtZDk1NC00NTJkLThhNWUtODI0ODNiZDE3MGI1LmpwZw==",
+      "poster": "https://resizing.flixster.com/lbYJPhHFEosskhxresekx2KS6cY=/164x246/v2/https://resizing.flixster.com/Xf_r_scnLoZlerfYkIsrv8DhTUc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzkyNDc4ZWUtZDk1NC00NTJkLThhNWUtODI0ODNiZDE3MGI1LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/rAUxCUyroOvjbTYZDXaRLJRoVHr.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/caRCqMwsn7vJTvlo3u4FSv59KEl.png",
       "description": ""
@@ -1058,7 +1095,7 @@
       "id": "tt27494436",
       "type": "series",
       "name": "Stranded With My Mother-in-Law",
-      "poster": "https://resizing.flixster.com/eFw-6erNsP0IqDG-DvcTB_-VQSo=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNTk5MTE1YzktMTMwNi00MTQyLWE2ZDItMjhiZGNhMTgxMmQyLmpwZw==",
+      "poster": "https://resizing.flixster.com/PW0hZmsIR4XqiwCKiL0Yf7aFBPg=/164x246/v2/https://resizing.flixster.com/eFw-6erNsP0IqDG-DvcTB_-VQSo=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNTk5MTE1YzktMTMwNi00MTQyLWE2ZDItMjhiZGNhMTgxMmQyLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/dVo7ITxL3jrMXVsBlqnkJsmVTP8.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/hOp2V4oTCPmJ31zlzTFRUEvZu4m.png",
       "description": ""
@@ -1067,7 +1104,7 @@
       "id": "tt27995115",
       "type": "series",
       "name": "The Devil's Plan",
-      "poster": "https://resizing.flixster.com/WrGQDEACk3VSJ90_LGy1fsos2i4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzE1ZmEyNmUtNTg3Yi00OWZmLTkyMTQtNjEyZWYwNzg1MDE1LmpwZw==",
+      "poster": "https://resizing.flixster.com/G47BsemurDfY7GaPdHP5XbDNWYQ=/164x246/v2/https://resizing.flixster.com/WrGQDEACk3VSJ90_LGy1fsos2i4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzE1ZmEyNmUtNTg3Yi00OWZmLTkyMTQtNjEyZWYwNzg1MDE1LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/ofFMb0hf4Ve0UPMTzYyFtBRBHEF.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/10Tg57d8wtcn6crPWOi1ebx7qIz.png",
       "description": ""
@@ -1099,14 +1136,6 @@
       "description": ""
     },
     {
-      "id": "tt16161100",
-      "type": "series",
-      "name": "The Great British Baking Show: Holidays",
-      "poster": "https://resizing.flixster.com/V0scTSkR8LspLvKuy0jkeR2HR_g=/164x246/v2/https://resizing.flixster.com/Kb3y_6kX-yNupSXvYxBCerwmFe8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZTJlZGU2OTgtY2Q3Zi00YjZkLTgyODAtYWFhMjdjMGQxM2JmLmpwZw==",
-      "background": "https://resizing.flixster.com/V0scTSkR8LspLvKuy0jkeR2HR_g=/164x246/v2/https://resizing.flixster.com/Kb3y_6kX-yNupSXvYxBCerwmFe8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZTJlZGU2OTgtY2Q3Zi00YjZkLTgyODAtYWFhMjdjMGQxM2JmLmpwZw==",
-      "description": ""
-    },
-    {
       "id": "tt32639706",
       "type": "series",
       "name": "Blue Box",
@@ -1116,21 +1145,20 @@
       "description": ""
     },
     {
+      "id": "tt16161100",
+      "type": "series",
+      "name": "The Great British Baking Show: Holidays",
+      "poster": "https://resizing.flixster.com/V0scTSkR8LspLvKuy0jkeR2HR_g=/164x246/v2/https://resizing.flixster.com/Kb3y_6kX-yNupSXvYxBCerwmFe8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZTJlZGU2OTgtY2Q3Zi00YjZkLTgyODAtYWFhMjdjMGQxM2JmLmpwZw==",
+      "background": "https://resizing.flixster.com/V0scTSkR8LspLvKuy0jkeR2HR_g=/164x246/v2/https://resizing.flixster.com/Kb3y_6kX-yNupSXvYxBCerwmFe8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZTJlZGU2OTgtY2Q3Zi00YjZkLTgyODAtYWFhMjdjMGQxM2JmLmpwZw==",
+      "description": ""
+    },
+    {
       "id": "tt39053780",
       "type": "series",
       "name": "Mark Rober's CrunchLabs",
       "poster": "https://resizing.flixster.com/1EiBI4dPXZ5PufnOTnncfoQcLX0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31790655_b_v8_ae.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uqcUOKfJviztoNhiKxNXq7SBdUa.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/f5261k7TXm7TupLaXE3ufvnaPBH.png",
-      "description": ""
-    },
-    {
-      "id": "tt32766897",
-      "type": "series",
-      "name": "Ranma 1/2",
-      "poster": "https://resizing.flixster.com/PelKzcnZLDyYX7vSwsaNP2vNBOg=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28175579_b_v8_ab.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xvD9urN8lUtWw5fm4a87Rl3dCZn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ajJxeM5CIDV8fMQZU3sHSfTIVKb.png",
       "description": ""
     },
     {
@@ -1158,15 +1186,6 @@
       "poster": "https://resizing.flixster.com/5snUXKDuVfbUwkzztEAVYy3FRXI=/164x246/v2/https://resizing.flixster.com/Xdh3f_ZXA9oo_o-4qrqwd_aXXIY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYmIyZDU4NDgtMDFlNC00NjA1LTliNjEtZDc4MWI1Y2NlYzI2LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/lQ9Yun6lMNNcQWFM0r2iKReKQeO.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fBNWt5oFlZY3BSBsodGP7MOkpXn.png",
-      "description": ""
-    },
-    {
-      "id": "tt0364845",
-      "type": "series",
-      "name": "NCIS",
-      "poster": "https://resizing.flixster.com/6mHn0rwp5i_CcsZz-fa3fhnIaMU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184930_b_v12_ay.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bRUIbYZkAtGhDw2fWteAJkg7WjR.png",
       "description": ""
     },
     {
@@ -1563,21 +1582,21 @@
       "description": ""
     },
     {
-      "id": "tt1470837",
-      "type": "series",
-      "name": "The Garfield Show",
-      "poster": "https://resizing.flixster.com/IfZrPoePLban_slIV1ME0wFsND4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7889800_b_v12_ab.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fP8cKfxDbCBA8qGVlfGjk9j2S4H.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1Th45yF6T7HUF1OhWNTzRyew3XO.png",
-      "description": ""
-    },
-    {
       "id": "tt15527326",
       "type": "series",
       "name": "The Creature Cases",
       "poster": "https://resizing.flixster.com/WTHWcgoD2OuYxgCnTR0Q3UZxOO0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p21890924_b_v8_aw.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/nVvn89XVd5IRLbcra5BcYcWbH9I.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/heK7QpkDW4L0HCjLoG3428djDQw.png",
+      "description": ""
+    },
+    {
+      "id": "tt1470837",
+      "type": "series",
+      "name": "The Garfield Show",
+      "poster": "https://resizing.flixster.com/IfZrPoePLban_slIV1ME0wFsND4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7889800_b_v12_ab.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fP8cKfxDbCBA8qGVlfGjk9j2S4H.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1Th45yF6T7HUF1OhWNTzRyew3XO.png",
       "description": ""
     },
     {
@@ -1659,15 +1678,6 @@
       "poster": "https://resizing.flixster.com/ljps5KpxzPgdQQ9TqpTuABrEWLQ=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p23887116_b_v11_au.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pfzZzq6sB84plKDgqaVT8SOfp4c.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/xUIQdVa87DTdzIB7LWJaLXfEcCR.png",
-      "description": ""
-    },
-    {
-      "id": "tt43738071",
-      "type": "series",
-      "name": "Man of Virtue",
-      "poster": "https://resizing.flixster.com/7sFuP1Gw4S3n9rsLJul2BaThIm8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33650565_b_v8_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rcaoxXXxxxfpB8EyqIiJxRI6k7P.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/aQTCOVUwo8L3lJICP5jbAhwi2PE.png",
       "description": ""
     }
   ]

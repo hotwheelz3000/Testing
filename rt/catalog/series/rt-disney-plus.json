@@ -825,13 +825,22 @@
       "releaseInfo": "2025"
     },
     {
-      "id": "tt0784896",
+      "id": "tt9581768",
       "type": "series",
-      "name": "Mickey Mouse Clubhouse",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186176_b_v12_bv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/89BPrKS6BoktBPTfWcHMQrFNo8s.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/q5PfADWzuGMdWVKmAde7fKheC09.png",
+      "name": "The Circle",
+      "poster": "https://resizing.flixster.com/p8WzCsYY4kgY6Vc1JMElljfXb60=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZmQyY2Q0YWUtNWJmMi00YWRjLWE5OTYtOTU3OGU0ZGM2ZDE1LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/9RvOSdK6oHbTZmGswApOziC0zc8.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mgIcMlLLPJnhIOCBw9J32t3jdXk.svg",
       "description": ""
+    },
+    {
+      "id": "tt0852863",
+      "type": "series",
+      "name": "Phineas and Ferb",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186178_b_v8_bo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5MWFjQ3NuNtNeOE9FdrVLeNMNPs.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8dpyx3AKsmwZXCz4xrJKYcYPhuW.png",
+      "description": "Tomatometer 100%"
     },
     {
       "id": "tt3950192",
@@ -839,15 +848,6 @@
       "name": "Africa's Big Five",
       "poster": "https://images.metahub.space/poster/medium/tt3950192/img",
       "background": "https://images.metahub.space/poster/medium/tt3950192/img",
-      "description": ""
-    },
-    {
-      "id": "tt9581768",
-      "type": "series",
-      "name": "The Circle",
-      "poster": "https://resizing.flixster.com/R9VveV-QJzBL3qnII4PVXMa_ROk=/164x246/v2/https://resizing.flixster.com/p8WzCsYY4kgY6Vc1JMElljfXb60=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZmQyY2Q0YWUtNWJmMi00YWRjLWE5OTYtOTU3OGU0ZGM2ZDE1LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/9RvOSdK6oHbTZmGswApOziC0zc8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mgIcMlLLPJnhIOCBw9J32t3jdXk.svg",
       "description": ""
     },
     {
@@ -902,14 +902,6 @@
       "poster": "https://resizing.flixster.com/ITE8aS7LfDuXzAviEJrML1BjAjY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10022254_b_v8_av.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qeVvoP9ZggSD14zIIrNWxteNzYb.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/lmUMFTJP36WDS1y6HgxHKQN2h3E.png",
-      "description": ""
-    },
-    {
-      "id": "tt26241398",
-      "type": "series",
-      "name": "Gracie's Corner Shorts",
-      "poster": "https://resizing.flixster.com/Yvg3TSDT4A17w8DqU8GhplC7H2Y=/164x246/v2/https://resizing.flixster.com/YNjFUe2fllenNb1Tb1MoWvc9tYA=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvY2U5MGY2NDAtZDljNS00NmM5LWEzYWItMWUzOTFlYjM5MzJlLmpwZw==",
-      "background": "https://resizing.flixster.com/Yvg3TSDT4A17w8DqU8GhplC7H2Y=/164x246/v2/https://resizing.flixster.com/YNjFUe2fllenNb1Tb1MoWvc9tYA=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvY2U5MGY2NDAtZDljNS00NmM5LWEzYWItMWUzOTFlYjM5MzJlLmpwZw==",
       "description": ""
     }
   ]
