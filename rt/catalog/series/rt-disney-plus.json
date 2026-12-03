@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "tt39000685",
+      "type": "series",
+      "name": "Caldas: El último barco",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//vEwWCE6kuThzWLO4yQ8tduFGzMY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fbujjLUgnRRolcWeLS0o9T56SO2.jpg",
+      "description": "Inspector Leo Caldas and his new assistant, Estévez, are in charge of the investigation into the disappearance of Mónica Andrade, the daughter of a prominent surgeon from Vigo.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt36776224",
+      "type": "series",
+      "name": "Mejores Enemigas",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//7xiCt0NpBORiR4v6EGPXmJnjX53.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7dwkShihZBXR28JyqIRPNaALqJu.jpg",
+      "description": "Río and Olivia are aunt and niece, but they get along like cats and dogs. The two teenagers must learn to share their home, their school, and something else: together, they discover the world of urban dance and join a crew that dreams of competing in Free Five, a one-of-a-kind street dance event. At the same time, they team up to uncover a secret hidden by Miralagos School that is connected to their family.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tt0910586",
       "type": "series",
       "name": "About Us",
@@ -22,7 +40,7 @@
       "id": "tt39325975",
       "type": "series",
       "name": "The Remarried Empress",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//zn3IXZzGavH3qle3o3g1r32eXDy.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//3x6c9ybt0762idyzIifUZeTD5MZ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/cR7DBBRMFLAwQR4A1FOMcUEe5Hp.png",
       "description": "Beloved Empress Navier rules the Eastern Empire alongside Emperor Sovieshu. But when Sovieshu falls for a runaway slave and demands a divorce, Navier will agree on one condition: that she's given approval to remarry rival Prince Heinrey of the Western Kingdom.",
@@ -816,15 +834,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/zE1QfNth3VaaHA9agwyGYkOQJCA.png"
     },
     {
-      "id": "tmdb:256150",
-      "type": "series",
-      "name": "Mar afuera",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//ftkwk1iDB0deK0bKwitRLWaKouE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5ie07KRqUWV9FDBHVYJ8h3DL9in.jpg",
-      "description": "Follows Álvaro, a 17-year-old from a wealthy family, whose life takes a downward turn after an accident lands him in a juvenile detention centre. It portrays his experiences and struggles within the correctional facility.",
-      "releaseInfo": "2025"
-    },
-    {
       "id": "tt9581768",
       "type": "series",
       "name": "The Circle",
@@ -834,10 +843,19 @@
       "description": ""
     },
     {
+      "id": "tt0784896",
+      "type": "series",
+      "name": "Mickey Mouse Clubhouse+",
+      "poster": "https://resizing.flixster.com/PNEuwedDsuoZsaZ6KvS6QbI8ju0=/164x246/v2/https://resizing.flixster.com/kW8MteMEPcHC9HtSvTESJOX5pZU=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvM2VjOTU5OWItNDk5OS00ZDQ5LWI1ZmMtMThiMDk4ZjlhNDY1LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/89BPrKS6BoktBPTfWcHMQrFNo8s.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/q5PfADWzuGMdWVKmAde7fKheC09.png",
+      "description": ""
+    },
+    {
       "id": "tt0852863",
       "type": "series",
       "name": "Phineas and Ferb",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186178_b_v8_bo.jpg",
+      "poster": "https://resizing.flixster.com/SyetoDd-Tls3XqnJIbxpLal56Js=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186178_b_v8_bo.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5MWFjQ3NuNtNeOE9FdrVLeNMNPs.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/8dpyx3AKsmwZXCz4xrJKYcYPhuW.png",
       "description": "Tomatometer 100%"

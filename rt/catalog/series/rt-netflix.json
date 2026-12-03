@@ -1,10 +1,67 @@
 {
   "metas": [
     {
+      "id": "tt50558944",
+      "type": "series",
+      "name": "Our Blues",
+      "poster": "https://images.metahub.space/poster/medium/tt50558944/img",
+      "background": "https://image.tmdb.org/t/p/w1280/zKEQC3bOXkhwkOqODZKak63yMO4.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/p1yz8Iumi94zeduM5YfBdHHeTiD.png",
+      "description": "Twenty-five years after growing up together in Penghu, a group of classmates reunite, each carrying the scars of adulthood. Old feelings resurface, bitter rivalries are tested, and estranged families confront long-buried wounds. As new relationships emerge and hidden pasts come to light, the summer fireworks festival brings their unresolved conflicts to a head, forcing them to reckon with love, family, regret, and the possibility of moving forward.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt39749939",
+      "type": "series",
+      "name": "Empress of Flames",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//lGfdmmjT8HEVNhaXm1AvWLvdlii.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vIMrCzyKDMumrMPmOqMkVVW6XP3.png",
+      "description": "Born of royal blood, a fallen princess weaves through treachery and betrayal, trading her virtue for vengeance in a bid to reclaim her throne.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt36475261",
+      "type": "series",
+      "name": "Pride and Prejudice",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dM6yg0hDcbnfFIMea4OBQI7ZC2p.png",
+      "description": "Elizabeth Bennet is an unmarried woman and the second of five daughters of Mr and Mrs Bennet from Hertfordshire, near London. The Bennet home can only be inherited by males in the family, so the pressure is on for the daughters to marry well or risk losing everything. While out in society, Elizabeth interacts with single men like Mr Darcy, an outwardly, misunderstood curmudgeon.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt50986405",
+      "type": "series",
+      "name": "World War II: Behind Enemy Lines",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eVRhqeZmZwcauTfCKjjISp2ziKw.jpg",
+      "description": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt38811120",
+      "type": "series",
+      "name": "The Good Boss",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//81f5FIjw3pPHKwzdWyPQKElpPHb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cTaliKVjtLKCcGVRkKuSTKKLsYf.jpg",
+      "description": "In the Motor Valley, the stubborn manager of a steering-wheel factory struggles to maintain control of his family business—and his own life.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt51314202",
+      "type": "series",
+      "name": "Honey Trap",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//vhH8lY3BTCt8r4QhsfIZSmGIct2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hNmCT52oHSmNbgKdX6gmpMGClMK.jpg",
+      "description": "A group of friends simultaneously stage romantic 'honey traps' on people close to them while hidden cameras roll. In the studio, a panel of comedians reacts as the separate pranks collide.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tt43728785",
       "type": "series",
       "name": "Collect & Praise",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//sv6XxYblK99shoVkPI3uMa3bA4.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//xUoJkZ4zNYdMD8XrAAnSnTKYTv3.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pezW0kNDntXW0kX6UPEG6wPNxIx.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/vQTj6Ept6dgsKgXOmHGIyI1Bz1A.png",
       "description": "Faith comes second to fortune as a money-hungry pastor and his unpredictable deacon scheme their way through scandal, chaos and controversy.",
@@ -17,7 +74,7 @@
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/sPehxroMGCSpcaGJbMgZCe7uCrA.png",
-      "description": "A heroic female naval officer becomes involved with the outwardly charismatic Secretary of Defense, only to discover that he may be at the heart of a dangerous conspiracy.",
+      "description": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
       "releaseInfo": "2026"
     },
     {
@@ -143,7 +200,7 @@
       "id": "tt41559886",
       "type": "series",
       "name": "Gordon",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//xZc768ZmCQ4JBDmZzGgoz25Kz9p.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//dEykwTpRHnjr8pmIznShs2YIBTC.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/sSTv1oOdqCwS4txvPyqnx9M8qqY.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/3H0qNU2GN1OqE5zbn84fUvUqVhC.png",
       "description": "Aníbal Gordon rises from a small-time thief to a convicted murderer in Argentina during the '70s.",
@@ -891,70 +948,12 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt37694172",
+      "id": "tt20859904",
       "type": "series",
-      "name": "Physical 100: Italy",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//AtYUDT5nEoFDOtR464mFlZCfcB5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/li2io9zeJYJNWAf41J7fQIPtBR5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yi4jwctlDxzahIbVQ8gAX9FmQGx.png",
-      "description": "One hundred Italian athletes face brutal physical challenges, each battling to outlast the rest and claim the glory of becoming the one true champion.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt26597275",
-      "type": "series",
-      "name": "Mythical Kitchen",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//iWB6WVJZEDUpPsZkl1bo62qEZGs.jpg",
-      "background": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//iWB6WVJZEDUpPsZkl1bo62qEZGs.jpg",
-      "description": "Mythical Chef Josh and his team of Kitcheneers cook unexpected dishes, share meals with celebrity guests, tackle crazy culinary challenges and more.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt37439410",
-      "type": "series",
-      "name": "The Perfect Lie",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//a8qjbVX7lo1v7m5Awzhx7Ptk8gO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vYO9OkYHSNfYuqz6VMS4aCCfRb8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/r7EndLSH90kZYoDICixO89hEcpO.png",
-      "description": "When one of their own is killed in a house fire, four picture-perfect couples are forced to question everything they thought they knew about each other.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt39640519",
-      "type": "series",
-      "name": "Chumbak",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//r2TJ9s9uhfxTssar1gBAWcxIXx7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2N1kH7314XUfMw80iLZh1d2UoHY.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt39640519/img",
-      "description": "Five quirky families navigate life as neighbors in Chumbak Colony, where chaotic conflicts and hilarious antics turn each day into a new chapter.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt38218082",
-      "type": "series",
-      "name": "Crew Girl",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//jkPZW1iHNvlI6077NxSxwITa1tj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lmtTtOjsIBxwKD7LsAD5eeyhq1g.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yJIfdh0kwDhuoPQMI5gs5e96ReC.png",
-      "description": "After a family scandal, teen rower Teagan Tao moves to a small town and joins an elite prep school's all-boys crew, sparking rivalry and attraction.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:335124",
-      "type": "series",
-      "name": "Unveil &TEAM",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//lFFFSHSW52KWAcujmyHJG5DB2U1.jpg",
-      "background": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//lFFFSHSW52KWAcujmyHJG5DB2U1.jpg",
-      "description": "",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt0364845",
-      "type": "series",
-      "name": "NCIS",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184930_b_v12_ay.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bRUIbYZkAtGhDw2fWteAJkg7WjR.png",
+      "name": "Mike Judge's Beavis and Butt-Head",
+      "poster": "https://resizing.flixster.com/Xf_r_scnLoZlerfYkIsrv8DhTUc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzkyNDc4ZWUtZDk1NC00NTJkLThhNWUtODI0ODNiZDE3MGI1LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/rAUxCUyroOvjbTYZDXaRLJRoVHr.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/caRCqMwsn7vJTvlo3u4FSv59KEl.png",
       "description": ""
     },
     {
@@ -964,6 +963,15 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18698287_b_v12_am.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/f9MkS25FLS3Fty39HQVpWpfEYip.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/I6ZlQnKiGHYH79pMDVvUrflT3n.png",
+      "description": ""
+    },
+    {
+      "id": "tt0364845",
+      "type": "series",
+      "name": "NCIS",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184930_b_v12_ay.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bRUIbYZkAtGhDw2fWteAJkg7WjR.png",
       "description": ""
     },
     {
@@ -1000,6 +1008,15 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p23144248_b_v8_ai.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7Lc12Y43y834tehmCHUnFgrrlP5.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/5QNx29MPbM72XWbrgzJjPOx2CDp.png",
+      "description": ""
+    },
+    {
+      "id": "tt30003786",
+      "type": "series",
+      "name": "The Great Indian Kapil Show",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26973720_b_v8_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w8L2oVjsSRZdZ1Wcszot9cKZMRO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ulJpJulH2l9OKopOKZuWmZXKDhW.png",
       "description": ""
     },
     {
@@ -1053,7 +1070,7 @@
       "poster": "https://resizing.flixster.com/E5eSKxLJ-muUftU3fBjHNtfrsss=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOWEwNzQ0MTctZjNjZC00ODA2LWJlZGUtMzEwYWYzMWQyZGMxLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/mAwM2mAc2JrnVVGbwsk3QPK1193.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/dT0HdklknEGQYkn1dNACIs4IeAt.png",
-      "description": "Tomatometer 84%"
+      "description": "Tomatometer 85%"
     },
     {
       "id": "tt32378211",
@@ -1068,7 +1085,7 @@
       "id": "tt47021035",
       "type": "series",
       "name": "Cunk on Cinema",
-      "poster": "https://resizing.flixster.com/J08uSEoCQqhYCdMK8wnR9OQwgQA=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYWFiZWQ3ZjEtOGVkMS00NzY4LWE4MzEtZmJhOGNiYzIxMzg5LmpwZw==",
+      "poster": "https://resizing.flixster.com/zf1OgXMsp0p41mI3_B-TN0JlxOo=/164x246/v2/https://resizing.flixster.com/J08uSEoCQqhYCdMK8wnR9OQwgQA=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYWFiZWQ3ZjEtOGVkMS00NzY4LWE4MzEtZmJhOGNiYzIxMzg5LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/qdMRREpBz0nTx6IxEy3U4TiHF5y.png",
       "description": "Tomatometer 89%"
@@ -1080,15 +1097,6 @@
       "poster": "https://resizing.flixster.com/-0WwiXeCVXyM60ly_hjwKlkPJ1M=/164x246/v2/https://resizing.flixster.com/zrIumQUAXuYuW3WvM8vkBwPW5RM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTJjNTE5NmYtY2ViOC00NzNhLTg4MDUtYTFiNTg2MzljZDg2LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/a5okATkpmXxAClSnAjGP4ums77c.png",
-      "description": ""
-    },
-    {
-      "id": "tt20859904",
-      "type": "series",
-      "name": "Mike Judge's Beavis and Butt-Head",
-      "poster": "https://resizing.flixster.com/lbYJPhHFEosskhxresekx2KS6cY=/164x246/v2/https://resizing.flixster.com/Xf_r_scnLoZlerfYkIsrv8DhTUc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzkyNDc4ZWUtZDk1NC00NTJkLThhNWUtODI0ODNiZDE3MGI1LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/rAUxCUyroOvjbTYZDXaRLJRoVHr.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/caRCqMwsn7vJTvlo3u4FSv59KEl.png",
       "description": ""
     },
     {
@@ -1162,15 +1170,6 @@
       "description": ""
     },
     {
-      "id": "tt30003786",
-      "type": "series",
-      "name": "The Great Indian Kapil Show",
-      "poster": "https://resizing.flixster.com/2dup6x3S8MhwJA8kImAaT5uMpkI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26973720_b_v8_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w8L2oVjsSRZdZ1Wcszot9cKZMRO.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ulJpJulH2l9OKopOKZuWmZXKDhW.png",
-      "description": ""
-    },
-    {
       "id": "tt0131179",
       "type": "series",
       "name": "Detective Conan",
@@ -1186,15 +1185,6 @@
       "poster": "https://resizing.flixster.com/5snUXKDuVfbUwkzztEAVYy3FRXI=/164x246/v2/https://resizing.flixster.com/Xdh3f_ZXA9oo_o-4qrqwd_aXXIY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYmIyZDU4NDgtMDFlNC00NjA1LTliNjEtZDc4MWI1Y2NlYzI2LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/lQ9Yun6lMNNcQWFM0r2iKReKQeO.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fBNWt5oFlZY3BSBsodGP7MOkpXn.png",
-      "description": ""
-    },
-    {
-      "id": "tt1871731",
-      "type": "series",
-      "name": "LEGO Ninjago: Masters of Spinjitzu",
-      "poster": "https://resizing.flixster.com/Jx0BHqoRUikWRFbrPOaHcSHTHYs=/164x246/v2/https://resizing.flixster.com/QoZvwvtqy0gWl84YbZDZFgxynug=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjU0NDMzLndlYnA=",
-      "background": "https://image.tmdb.org/t/p/w1280/ptEtIr3rVuAJpmbwaLJJqND6HVq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7MSskBZ9qhIthuhqCBiBLpIyo7h.png",
       "description": ""
     },
     {
@@ -1252,21 +1242,21 @@
       "description": ""
     },
     {
-      "id": "tt18246842",
-      "type": "series",
-      "name": "Last One Standing",
-      "poster": "https://resizing.flixster.com/6eqBGlsZ5MkQScr45nRR_KeGT54=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p21638320_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/crA00CIs9jFpn2BkhrBTtjF1afG.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/956r8zX3wC0hxo9cK8hfqBOD5Za.png",
-      "description": ""
-    },
-    {
       "id": "tt0437700",
       "type": "series",
       "name": "America's Test Kitchen",
       "poster": "https://resizing.flixster.com/tJG7fV2HyftZx-37jfm0sGqYjds=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p329265_b_v8_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/dXSZzDVE6bQ6Y8fwDRijYYaOrob.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fXaDdaR5t2idrHRlFZXk8C9yAIJ.png",
+      "description": ""
+    },
+    {
+      "id": "tt18246842",
+      "type": "series",
+      "name": "Last One Standing",
+      "poster": "https://resizing.flixster.com/6eqBGlsZ5MkQScr45nRR_KeGT54=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p21638320_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/crA00CIs9jFpn2BkhrBTtjF1afG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/956r8zX3wC0hxo9cK8hfqBOD5Za.png",
       "description": ""
     },
     {
@@ -1455,6 +1445,24 @@
       "background": "https://image.tmdb.org/t/p/w1280/mL5qHLgVWqeoH5bbj6Q1gdyldhM.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/uUwB0QUS206JD0RUwmDlsFWscv4.png",
       "description": "Tomatometer 83%"
+    },
+    {
+      "id": "tt37694172",
+      "type": "series",
+      "name": "Physical 100: Italy",
+      "poster": "https://resizing.flixster.com/TMHGp0PDoQH_3PxlT7yj_EKy-m0=/164x246/v2/https://resizing.flixster.com/w34sWeZFNdsFjNYLMZr82sd129M=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMTEwOWIzZjItOWY2ZS00NTM4LTliYjUtYTYwYzEyYzhlNjcwLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/li2io9zeJYJNWAf41J7fQIPtBR5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yi4jwctlDxzahIbVQ8gAX9FmQGx.png",
+      "description": ""
+    },
+    {
+      "id": "tt39640519",
+      "type": "series",
+      "name": "Chumbak",
+      "poster": "https://resizing.flixster.com/5fXv2go65YqxeCkKc3UqAJAyuI4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33867342_b_v8_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2N1kH7314XUfMw80iLZh1d2UoHY.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt39640519/img",
+      "description": "Tomatometer 100%"
     },
     {
       "id": "tt35836959",
@@ -1654,6 +1662,15 @@
       "description": ""
     },
     {
+      "id": "tt38218082",
+      "type": "series",
+      "name": "Crew Girl",
+      "poster": "https://resizing.flixster.com/xevM90IKJbZuChaxnqT2MJLlyUc=/164x246/v2/https://resizing.flixster.com/yTh5Y-V0NJ2jqo9ewwJr8QA6rNQ=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTVlNTI0ZTctN2U2OS00NmRjLWEzNDgtMzkzYmY5MjA0YmVlLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/lmtTtOjsIBxwKD7LsAD5eeyhq1g.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yJIfdh0kwDhuoPQMI5gs5e96ReC.png",
+      "description": "Tomatometer 75%"
+    },
+    {
       "id": "tt4565380",
       "type": "series",
       "name": "Fauda",
@@ -1669,15 +1686,6 @@
       "poster": "https://resizing.flixster.com/RPnSqq4CrVpjHigdpQqxOdm4GnQ=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11768118_b_v12_cl.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wcX3J5juFUMXhivZ9rHB7NgwLYa.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/wVozIxUpQgImmRSVN6zfRcRi6r2.png",
-      "description": ""
-    },
-    {
-      "id": "tt27371519",
-      "type": "series",
-      "name": "Alone Australia",
-      "poster": "https://resizing.flixster.com/ljps5KpxzPgdQQ9TqpTuABrEWLQ=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p23887116_b_v11_au.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pfzZzq6sB84plKDgqaVT8SOfp4c.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xUIQdVa87DTdzIB7LWJaLXfEcCR.png",
       "description": ""
     }
   ]

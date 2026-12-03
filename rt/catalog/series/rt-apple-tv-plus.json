@@ -563,7 +563,7 @@
       "id": "tt15203646",
       "type": "series",
       "name": "Bad Monkey",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//lUGG3lxIF3f2N796t4aHmxDhLK5.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//sDbpr5VoxlcQvzvWFECr7bXCAwg.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yj8g84iczcJVg3zCxVGpfdEMMxg.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/gfYZz3dQKkuzXw254Ncim46OsC4.png",
       "description": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
@@ -1057,7 +1057,7 @@
       "id": "tt7772588",
       "type": "series",
       "name": "For All Mankind",
-      "poster": "https://resizing.flixster.com/_RXalpxUD4PtqoN78t7JHzZNSN4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvN2Q4ZThlMjItOGY0OC00MGMyLTllYWYtOTQ1N2M0ZTk3ZDU3LnBuZw==",
+      "poster": "https://resizing.flixster.com/GR9Pd7c_OHGmhHviMAjXxzzQcLg=/164x246/v2/https://resizing.flixster.com/_RXalpxUD4PtqoN78t7JHzZNSN4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvN2Q4ZThlMjItOGY0OC00MGMyLTllYWYtOTQ1N2M0ZTk3ZDU3LnBuZw==",
       "background": "https://image.tmdb.org/t/p/w1280/9OQ5BIITkJwRJo9JA6AlCfJIGBQ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/w9yzvEfe3Sy9W0PZgBRLAsktOol.png",
       "description": "Tomatometer 91%"
@@ -1699,21 +1699,21 @@
       "description": ""
     },
     {
-      "id": "tt15389898",
-      "type": "series",
-      "name": "Get Rolling With Otis",
-      "poster": "https://resizing.flixster.com/vc-E1I06A9Lr8i6FLgO-mvi341E=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p20671670_b_v12_av.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/x4HZMlvpZ42KOtSermLB74giBU7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3zhSO5oqTkGYsMoRwkI3jW4kDyF.png",
-      "description": ""
-    },
-    {
       "id": "tt15389676",
       "type": "series",
       "name": "Wolfboy and the Everything Factory",
       "poster": "https://resizing.flixster.com/B9I8sfinpQduyTL-_izBoLdu0Tg=/164x246/v2/https://resizing.flixster.com/aCviQ4_yj6CpKUfIbHGnhf6AwO4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZTZlYTNkMjUtNTIxZC00MzEyLThjODUtMGZhYjc2NTUxZTBjLnBuZw==",
       "background": "https://image.tmdb.org/t/p/w1280/89HzWpdefkRaX7gtgQEGJ9ri3Ks.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/pBei1aMczhOWI1tlJIxNkDiX24f.png",
+      "description": ""
+    },
+    {
+      "id": "tt15389898",
+      "type": "series",
+      "name": "Get Rolling With Otis",
+      "poster": "https://resizing.flixster.com/vc-E1I06A9Lr8i6FLgO-mvi341E=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p20671670_b_v12_av.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/x4HZMlvpZ42KOtSermLB74giBU7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3zhSO5oqTkGYsMoRwkI3jW4kDyF.png",
       "description": ""
     },
     {
@@ -1842,15 +1842,6 @@
       "description": "Tomatometer 65%"
     },
     {
-      "id": "tt14588348",
-      "type": "series",
-      "name": "The Long Game: Bigger Than Basketball",
-      "poster": "https://resizing.flixster.com/ULT-EmQQWEMBFfco9J2KI-Wu5Lk=/164x246/v2/https://resizing.flixster.com/2NLuO2dKw7_ymSp_Ztn1zq0k2Zk=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMjJjMjUyYTQtYjEyYS00YjQ4LWE4Y2YtMWZhMzYzYTIyNTRlLnBuZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/zeU4euz4wYAXoUZVlxhyLxWaSf8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/csyEZsQFiKOwngsV9EldHFO9Ql0.png",
-      "description": ""
-    },
-    {
       "id": "tt17736322",
       "type": "series",
       "name": "They Call Me Magic",
@@ -1858,6 +1849,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/yc6eAxADgKiVLZeHve9t4ElegXT.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/i0o3vsLU5ecmcaI588qmBEGP0hC.png",
       "description": "Tomatometer 69%"
+    },
+    {
+      "id": "tt14588348",
+      "type": "series",
+      "name": "The Long Game: Bigger Than Basketball",
+      "poster": "https://resizing.flixster.com/ULT-EmQQWEMBFfco9J2KI-Wu5Lk=/164x246/v2/https://resizing.flixster.com/2NLuO2dKw7_ymSp_Ztn1zq0k2Zk=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMjJjMjUyYTQtYjEyYS00YjQ4LWE4Y2YtMWZhMzYzYTIyNTRlLnBuZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/zeU4euz4wYAXoUZVlxhyLxWaSf8.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/csyEZsQFiKOwngsV9EldHFO9Ql0.png",
+      "description": ""
     },
     {
       "id": "tt9174600",

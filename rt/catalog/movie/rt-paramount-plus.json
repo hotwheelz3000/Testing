@@ -11,6 +11,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/s39ox9ETxKTnA8Zgt6lzmqOmA9f.png"
     },
     {
+      "id": "tt29494959",
+      "type": "movie",
+      "name": "The Deputy",
+      "releaseInfo": "",
+      "description": "A young sheriff's deputy finds himself in the crosshairs of dangerous criminals when the dead body he is assigned to keep an eye on disappears from a crime scene.",
+      "poster": "https://image.tmdb.org/t/p/w500/qL654LNOfBu49e12jnnQIv6mny.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3WBGquZOd4iNl288BmWzkp0Fbdy.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bCmgLJxpjsKsu4eEkWhGkuSAkw2.png"
+    },
+    {
       "id": "tt37752275",
       "type": "movie",
       "name": "Clash of the Thundermans",
@@ -478,6 +488,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/hE1lPkGbpl3ZLqT56zsOKHTvPdK.png"
     },
     {
+      "id": "tt18069420",
+      "type": "movie",
+      "name": "Smurfs",
+      "releaseInfo": "",
+      "description": "When Papa Smurf is mysteriously taken by evil wizards, Razamel and Gargamel, Smurfette leads the Smurfs on a mission into the real world to save him. With the help of new friends, the Smurfs must discover what defines their destiny to save the universe.",
+      "poster": "https://image.tmdb.org/t/p/w500/8o6lkhL32xQJeB52IIG1us5BVey.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9whEVuKte4Qi0LI4TzPf7glinJW.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rwX0f9qHxNODw5o1xQQxSRCAU8u.png"
+    },
+    {
       "id": "tmdb:1589799",
       "type": "movie",
       "name": "SpongeBob and Patrick's Timeline Twist-Up",
@@ -817,6 +837,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/r7IhnGAUrLpY04xxnUjyOSH2ifV.png"
     },
     {
+      "id": "tt10171472",
+      "type": "movie",
+      "name": "Goodrich",
+      "releaseInfo": "",
+      "description": "Andy Goodrich's life is upended when his wife enters a rehab program, leaving him on his own with their young kids. Goodrich leans on his daughter from his first marriage, Grace, as he ultimately evolves into the father Grace never had.",
+      "poster": "https://image.tmdb.org/t/p/w500/silxnsoelZ0qXp4Bm2spBY949iP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1jXebnKdnb580YOzGuyhuujSGbc.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hHMfpA3tTaHjP71s1B2AFL5jCnU.png"
+    },
+    {
       "id": "tt29268110",
       "type": "movie",
       "name": "Smile 2",
@@ -884,16 +914,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/A80B9mX3mDtHray9DraXteQAqgU.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zQKBXCU3FMxkUDXzFYy1cqXL1wM.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/8EJT4iILgJVfivc0seSZGWQTutA.png"
-    },
-    {
-      "id": "tt22375054",
-      "type": "movie",
-      "name": "Strange Darling",
-      "releaseInfo": "",
-      "description": "Nothing is what it seems when a twisted one-night stand spirals into a serial killer’s vicious murder spree.",
-      "poster": "https://image.tmdb.org/t/p/w500/kWNCRgt3ocv19bYO0sk7TRuZuFY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/I4ofwq3XfmwXAETUs5pjubcMJ0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/tYDgD88xcY0qe1k5f2Gb7uXFhVb.png"
     },
     {
       "id": "tt14858658",
@@ -1086,6 +1106,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/eUIXBjEbyibFHpyxenEVxB7OqqL.png"
     },
     {
+      "id": "tt15000156",
+      "type": "movie",
+      "name": "Firebrand",
+      "releaseInfo": "",
+      "description": "Katherine Parr, the sixth wife of King Henry VIII, is named regent while the tyrant battles abroad. When the king returns, increasingly ill and paranoid, Katherine finds herself fighting for her own survival.",
+      "poster": "https://image.tmdb.org/t/p/w500/kXAc1LaxL64udWr9SOAHQwOBEG0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fGJ3XKgnmA8xvl1VUjYAUWNhTRv.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/aSi332rilWcBbcpJCmioUp0Shdg.png"
+    },
+    {
       "id": "tt8542964",
       "type": "movie",
       "name": "Sleeping Dogs",
@@ -1271,6 +1301,16 @@
       "description": "The film follows criminal justice reform advocate Kemba Smith, a woman charged as a co-conspirator to her college boyfriend's drug-trafficking crimes and sentenced to 24.5 years in federal prison with no opportunity for parole.",
       "poster": "https://image.tmdb.org/t/p/w500/J9VFTRc1YJW43UZSdQEpACax2T.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/49MYyNRMP9Q6PRqQKkSSxyDw3v8.jpg"
+    },
+    {
+      "id": "tt17351924",
+      "type": "movie",
+      "name": "Saltburn",
+      "releaseInfo": "",
+      "description": "Struggling to find his place at Oxford University, student Oliver Quick finds himself drawn into the world of the charming and aristocratic Felix Catton, who invites him to Saltburn, his eccentric family's sprawling estate, for a summer never to be forgotten.",
+      "poster": "https://image.tmdb.org/t/p/w500/zGTfMwG112BC66mpaveVxoWPOaB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bAtFhmRHp0f6aHqj1UGTZoPcmQo.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/oQcZLQzGjbCXPzfCYyv7iedjn0U.png"
     },
     {
       "id": "tt29702876",
@@ -1941,36 +1981,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/bSqpOGzaKBdGkBLmcm1JJIVryYy.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/68t9YraLbv4BHikPmjcw7SOPJi3.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/3oP8w4JXciY2Sy4TUF3xUfqVLEP.png"
-    },
-    {
-      "id": "tt10196368",
-      "type": "movie",
-      "name": "Nothing Compares",
-      "releaseInfo": "",
-      "description": "Since the beginning of her career, Sinéad O’Connor has used her powerful voice to challenge the narratives she was surrounded by while growing up in predominantly Roman Catholic Ireland. Despite her agency, depth and perspective, O’Connor’s unflinching refusal to conform means that she has often been patronized and unfairly dismissed as an attention-seeking pop star.",
-      "poster": "https://image.tmdb.org/t/p/w500/2GndW8LtfOonZsqmV3XKgxvmNeY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qbpsf5UcelWhslcw8sk0UIKJ1Oh.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt10196368/img"
-    },
-    {
-      "id": "tt15474916",
-      "type": "movie",
-      "name": "Smile",
-      "releaseInfo": "",
-      "description": "After witnessing a bizarre, traumatic incident involving a patient, Dr. Rose Cotter starts experiencing frightening occurrences that she can't explain.",
-      "poster": "https://image.tmdb.org/t/p/w500/aPqcQwu4VGEewPhagWNncDbJ9Xp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kMZIMqEXO5MFd5Y1Ha2jZZF4pvF.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pCDfOpEvsXfDktrnY2h28tAJaHg.png"
-    },
-    {
-      "id": "tt21220612",
-      "type": "movie",
-      "name": "Hello",
-      "releaseInfo": "",
-      "description": "An emotionally unavailable flight attendant meets a potential love interest and later finds out that her \"perfect guy\" has ulterior motives. As the clock ticks down on New Year's Eve, she must fight to keep her murdered ex-boyfriend's secrets or find herself dead.",
-      "poster": "https://image.tmdb.org/t/p/w500/ra2UvHNvZ1oaneSa96I48G4sQ9N.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lKsHyNJFr47Pgz3uxnnMqDU1bx0.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt21220612/img"
     }
   ]
 }

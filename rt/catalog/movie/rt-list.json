@@ -335,7 +335,7 @@
       "name": "Hokum",
       "releaseInfo": "",
       "description": "When novelist Ohm Bauman retreats to a remote inn to scatter his parents' ashes, he is consumed by tales of a witch haunting the honeymoon suite. Disturbing visions and a shocking disappearance forces him to confront dark corners of his past.",
-      "poster": "https://image.tmdb.org/t/p/w500/x6rHcQFiYcczLQPrmxXPAicm54E.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/idEGlREYvuCHaw7ZcWSzMO0KIc9.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/arNKUmatyuAjDsO8y3BNfu7jJZc.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/m89yXT10swej5s96E7kgEhvb39q.png"
     },
@@ -1222,6 +1222,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/wFLxPCw3B06AgHhrONb7NzEjg87.png"
     },
     {
+      "id": "tt32387554",
+      "type": "movie",
+      "name": "American Sweatshop",
+      "releaseInfo": "",
+      "description": "A content moderator is tasked with purging offensive media from the internet. When she witnesses a crime in a video, she is lured away from the safety of her keyboard as she obsessively seeks to hold someone accountable.",
+      "poster": "https://image.tmdb.org/t/p/w500/38OuhBN7yga2nJSP16VPSOJ2Mwz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y8vFE8zsOJkUud6ea0uVaOVPo6y.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/A4gNXw3ncy8WdBpvguMg7Wo4XUO.png"
+    },
+    {
       "id": "tt38066514",
       "type": "movie",
       "name": "Dolphins Up Close with Bertie Gregory",
@@ -1688,16 +1698,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/b10qy1KwrfmH0MGS2rBUJ0BxgYB.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3Gjo73aMqNWxNdBa7PeEj7AXJ3E.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/8cNbCIG2Vt64VFdxcLAplMZjLbL.png"
-    },
-    {
-      "id": "tt18069420",
-      "type": "movie",
-      "name": "Smurfs",
-      "releaseInfo": "",
-      "description": "When Papa Smurf is mysteriously taken by evil wizards, Razamel and Gargamel, Smurfette leads the Smurfs on a mission into the real world to save him. With the help of new friends, the Smurfs must discover what defines their destiny to save the universe.",
-      "poster": "https://image.tmdb.org/t/p/w500/8o6lkhL32xQJeB52IIG1us5BVey.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9whEVuKte4Qi0LI4TzPf7glinJW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rwX0f9qHxNODw5o1xQQxSRCAU8u.png"
     },
     {
       "id": "tt35520290",

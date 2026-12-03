@@ -19,6 +19,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/52pI8oyYHiFM2FaA5GITauIVeXQ.png"
     },
     {
+      "id": "tt39126701",
+      "type": "movie",
+      "name": "Holiday Ever After: A Disney World Wish Come True",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt39126701/img",
+      "background": "https://image.tmdb.org/t/p/w1280/vp62d2pIFGMZ8NUXFD6meufC3pU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xIPvTGk5NjgyYP2myFvQPdPik4p.png"
+    },
+    {
       "id": "tt43589736",
       "type": "movie",
       "name": "Mickey's Home Alone",
@@ -33,8 +42,8 @@
       "name": "Way of the Warrior Kid",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt32213169/img",
-      "background": "https://image.tmdb.org/t/p/w1280/1JL6mDxYRauwv81bLupSZczC39M.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qMKndM5f6ObJUtbYQPAR0Qq2Xr1.png"
+      "background": "https://image.tmdb.org/t/p/w1280/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mCfaqYhkDzWKqijmIGWFwtSyllY.png"
     },
     {
       "id": "tt39201392",
@@ -52,15 +61,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt50828463/img",
       "background": "https://image.tmdb.org/t/p/w1280/d7iRfSCWnJZpB05wLEvedMMNDzA.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/xzYcD4sV9WSqK7qFJLDcnIABUPZ.png"
-    },
-    {
-      "id": "tt39316936",
-      "type": "movie",
-      "name": "Clashing Through the Snow",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt39316936/img",
-      "background": "https://image.tmdb.org/t/p/w1280/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/59Pp7g2RCyIIM9nIK4doGQMnOCr.png"
     },
     {
       "id": "tt14413964",
@@ -124,6 +124,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt39313557/img",
       "background": "https://image.tmdb.org/t/p/w1280/tNoB9ptCmp8bzdanndxswxrOfG6.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/znOrr5xogCgGTAZ86hEGptTYL8v.png"
+    },
+    {
+      "id": "tt39316936",
+      "type": "movie",
+      "name": "Clashing Through the Snow",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt39316936/img",
+      "background": "https://image.tmdb.org/t/p/w1280/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/59Pp7g2RCyIIM9nIK4doGQMnOCr.png"
     },
     {
       "id": "tt49625485",
@@ -1626,15 +1635,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt43140112/img",
       "background": "https://image.tmdb.org/t/p/w1280/4bW2662ZiJhJmK4IseCReVzgZ3C.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/9BceebGe0ewhChD82CjZap0ccVh.png"
-    },
-    {
-      "id": "tt33219707",
-      "type": "movie",
-      "name": "40 Dates and 40 Nights",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt33219707/img",
-      "background": "https://image.tmdb.org/t/p/w1280/dgleeErFcEHEacYabCTDwr1zAl2.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uU9Eipwra99WXreysMgYGIo9B4w.png"
     }
   ]
 }

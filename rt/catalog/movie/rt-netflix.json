@@ -296,8 +296,8 @@
       "releaseInfo": "",
       "description": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
       "poster": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/k2djfMwL3LhpvZMfPN7IFX4DG5N.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dgzKCgjJECvZpclowYlRDgPKFPN.png"
+      "background": "https://image.tmdb.org/t/p/w1280/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rIAGtabQ6B9RaQ5yqUDYZp5W9aa.png"
     },
     {
       "id": "tt37961714",
@@ -616,6 +616,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/cLA83DD1qMEBwbRIYXf29RKjMja.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kgZFECKytirVvmIbWF6slEoWZng.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/nQnZU5Zc5MaOSxq5bKRssLmjKxL.png"
+    },
+    {
+      "id": "tt32634611",
+      "type": "movie",
+      "name": "Daayra",
+      "releaseInfo": "",
+      "description": "Raman, who has had a shady record with staged encounters and police brutality, finds himself cornered as Ajooni challenges him on every step.",
+      "poster": "https://image.tmdb.org/t/p/w500/eAsR8oCZGCOqaxDVt0c0WrRFjrn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rbwmf04kpX1o3zbbOS6Y7woF2Ku.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt32634611/img"
     },
     {
       "id": "tt41007422",
@@ -1978,16 +1988,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/6K0qTMozHAzzYVsWQrXxmqCC5wY.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6KMv3pPMkPlHoDdy461x3qep6GX.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/t0A4CH2wfrwuSELWVFW94APorOC.png"
-    },
-    {
-      "id": "tt41973417",
-      "type": "movie",
-      "name": "KillTonyMania",
-      "releaseInfo": "",
-      "description": "Kill Tony tag teams with WrestleMania 42, as Tony Hinchcliffe, WWE icons and comedy heavyweights put upstart stand-ups to the test in Las Vegas.",
-      "poster": "https://image.tmdb.org/t/p/w500/kpIrnIzKE3DfSVEGGc71kWFiKx8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fO1pM3aCB0oAP7Hvlrrtwp54Xe4.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nkxOo0Ws6UvW2EB8geeaKkphG1Y.png"
     }
   ]
 }

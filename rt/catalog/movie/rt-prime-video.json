@@ -86,7 +86,7 @@
       "name": "Jailer 2",
       "releaseInfo": "",
       "description": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
-      "poster": "https://image.tmdb.org/t/p/w500/1f0FXDSqINFNIxJFSQd6HNvrd5d.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uxGoKyTnXylK5M4z1hyyaWbmBV7.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/u8hrzttxVgcoCbO8kNZDi0t21ZA.png"
     },
@@ -109,6 +109,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/i9qka7Zx7QUvmhhEeR945k4H4iV.png"
+    },
+    {
+      "id": "tt35995947",
+      "type": "movie",
+      "name": "Double Trouble",
+      "releaseInfo": "",
+      "description": "Two witty sisters in Vegas get tangled in a holiday heist and join forces with an ex-MI6 guard to outmaneuver a master thief and recover a diamond gauntlet before Christmas.",
+      "poster": "https://image.tmdb.org/t/p/w500/2ecp59fHPF5Uq6vRQ6CJtyx4iAp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/Aar97k3eDCtrzWWx9RJJQqegWUi.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/m5jYBcfLtUBG6ovRQZwKR4IylKV.png"
     },
     {
       "id": "tt34384900",
@@ -414,6 +424,16 @@
       "description": "Eight strangers gather for an unknown experiment at the University for a quick payday. However, things rapidly get out of control as reality itself begins to turn on them.",
       "poster": "https://image.tmdb.org/t/p/w500/AdPO5XYc43ImZHeEBCSR0NHkspJ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tTV0Qd7uCzlh39rD8a7pwlSfBAV.jpg"
+    },
+    {
+      "id": "tt32166005",
+      "type": "movie",
+      "name": "Chapter 51",
+      "releaseInfo": "",
+      "description": "An elusive serial killer known as the Hollywood Killer turns a high-profile film production into a grisly crime scene, murdering three actresses and casting a dark shadow over the troubled project. As fear, speculation, and chaos spread behind the cameras, the production becomes forever linked to a case that shocks Hollywood and remains unresolved. Years later, former FBI agent Thomas Scott reopens the cold case, revisiting the events surrounding the murders and uncovering secrets that refuse to stay buried.",
+      "poster": "https://image.tmdb.org/t/p/w500/4EDvc5HG5f3PvRQp5DEnNAmsD5S.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pZnl9VSYnsYLc0jg0Mk7d0LQG1E.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mSwvZPZ1PnS4sjQVmVmOWuJsSFS.png"
     },
     {
       "id": "tt42941113",
@@ -1928,26 +1948,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/sAg254rEBdzBXqLysWTZkkcfGZV.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uI0sReHcg0RcmmKrjsJu3IeLnH3.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/2KPPLo2soYOHWTc5Jr6dnz8XIKC.png"
-    },
-    {
-      "id": "tt39050792",
-      "type": "movie",
-      "name": "Afterlight",
-      "releaseInfo": "",
-      "description": "In a future shaped by war, AI, and fractured timelines, five sci-fi stories explore humanity’s fight for connection, survival, and meaning across time and space.",
-      "poster": "https://image.tmdb.org/t/p/w500/7bzMCW1E1sOWEbjVuQ8iRGrdpcw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cAaLaaOa6n6sH932IUIVZtKtOef.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6UBm87GICujD8cVbuDElhF1rtU8.png"
-    },
-    {
-      "id": "tt37343166",
-      "type": "movie",
-      "name": "A Chuck E. Cheese Christmas",
-      "releaseInfo": "",
-      "description": "When Chuck E. Cheese and Friends learn that Santa Claus has never experienced a Christmas party, because he is always exhausted from working on Christmas Eve, they set out to throw a surprise Christmas celebration for Santa as a 'thank you' for all the joy he brings to the world! The party also winds up doubling as a way to save their town from the meddling of a holiday-hating evildoer.",
-      "poster": "https://image.tmdb.org/t/p/w500/osuxNst45U4d7CT02uYHBI1B9nK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/h0bffxi9OL8XN7CEdCZW1pV5OzA.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zKUwT0dkYDod2vwLQ49yHSlaKFo.png"
     }
   ]
 }
