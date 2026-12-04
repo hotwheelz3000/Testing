@@ -1,6 +1,16 @@
 {
   "metas": [
     {
+      "id": "tt16995302",
+      "type": "movie",
+      "name": "The Man with the Bag",
+      "releaseInfo": "",
+      "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+      "poster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cxNapqIxbpCRssRJckLb9YnQ4LA.png"
+    },
+    {
       "id": "tt18351090",
       "type": "movie",
       "name": "Perfect Liars",
@@ -228,6 +238,15 @@
       "description": "Desperate to save their possessed son, a fractured couple turns to a cursed Pagan device—unleashing a greater evil that threatens their sanity, their marriage, and their souls.",
       "poster": "https://image.tmdb.org/t/p/w500/o9Z70gka9glwReeiXZqQDvlUY7R.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/lvdrYUOF6GHzQAg5GxrLVTHaCVq.jpg"
+    },
+    {
+      "id": "tt32500181",
+      "type": "movie",
+      "name": "Come with Me",
+      "releaseInfo": "",
+      "description": "Working-class Simon Ward's life unravels after a traumatic home invasion, mounting problems at work and the loss of his best friend. Falling under the influence of rhetoric-spewing radio host Dalton Kirby, Simon spirals into a violent attempt to correct the injustice he believes surrounds him.",
+      "poster": "https://image.tmdb.org/t/p/w500/pJmDaRNtiyuUZvfQpcSgcPlFCZB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8DmJ62mXjnlL16Fj9jrKJnqRA2c.jpg"
     },
     {
       "id": "tt34564059",
@@ -907,7 +926,8 @@
       "releaseInfo": "",
       "description": "Struggling actress Rose finds her life upended by unexpected news. Things spiral further when her casual boyfriend, Travis, brings his overbearing mother into the fold, pushing Rose to the brink. She flees to The Crown Inn—a crumbling motel at the edge of nowhere—where time fractures and reality bends.",
       "poster": "https://image.tmdb.org/t/p/w500/viyYF1ZymhTsnUDHj4v2z2ekYmj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eG4DBdOzkaXMhfq3jLRnCE1FMlt.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/eG4DBdOzkaXMhfq3jLRnCE1FMlt.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/tzdeTfmeApAOnTguc6GPwnPRbu4.png"
     },
     {
       "id": "tt21045208",
@@ -1928,26 +1948,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/iPbMpXGTUhk39asHVye7VkBIdOz.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ofp2O5yUNGjBGXGA5SXdRCFOS74.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ssUaw3cMNzZjaVWuxvOdxVcOea6.png"
-    },
-    {
-      "id": "tt31308201",
-      "type": "movie",
-      "name": "Tinsel Town",
-      "releaseInfo": "",
-      "description": "A washed-up Hollywood action hero is tricked into starring in a small English town’s chaotic Christmas pantomime, where a straight-talking dance instructor and his estranged daughter just might help him rediscover the magic of the season.",
-      "poster": "https://image.tmdb.org/t/p/w500/9YxpBl5CRAaBiQhQG7uZ86Jw2Hv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/psAGX272PFGdpKmSJI4x8sGPciZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pd6mBr5YES1mRBG8QRo1HS5XLzM.png"
-    },
-    {
-      "id": "tt33113422",
-      "type": "movie",
-      "name": "Stone Creek Killer",
-      "releaseInfo": "",
-      "description": "A small-town police chief pursues a serial killer, helped by a psychic's visions, while fighting to prove his own innocence.",
-      "poster": "https://image.tmdb.org/t/p/w500/sAg254rEBdzBXqLysWTZkkcfGZV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uI0sReHcg0RcmmKrjsJu3IeLnH3.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2KPPLo2soYOHWTc5Jr6dnz8XIKC.png"
     }
   ]
 }

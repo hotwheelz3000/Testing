@@ -1,10 +1,49 @@
 {
   "metas": [
     {
+      "id": "tmdb:340516",
+      "type": "series",
+      "name": "The December Breeze",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//tczZnjpluajsheBCBdRNkk4akk2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l7KG8m41ykzUsdQawemmptBRtBw.jpg",
+      "description": "This is a love story: the love between friends. Four women from Colombian high society defy norms and discover that to desire is to shape their destiny.",
+      "releaseInfo": "2026",
+      "logo": "https://image.tmdb.org/t/p/w500/9OkgNdtMV11aSXe5h5J9iP3A0Y9.png"
+    },
+    {
+      "id": "tt51383874",
+      "type": "series",
+      "name": "Love Is Blind: South Africa",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+      "background": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+      "description": "Is love blind in Mzansi? Dineo and Solo Langa host this love experiment where South African singles date and connect sight unseen, hoping to find forever.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt35933285",
+      "type": "series",
+      "name": "O Saathi Re",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//eX2DKTgy9BFD0YWqUShhJsDf14P.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iiaiTcXraRQ8QfOgMLSHciZxlXn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6bXv7YapIuR3woFadjnzBdKgjRz.png",
+      "description": "When Karan finds out his wife Roshni is having an affair, he devotes himself to helping her thrive — even as it destroys him.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt28756872",
+      "type": "series",
+      "name": "All the Love Our Hearts Carry",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tuReoldLccPYNMtG2vI9v0JKmhl.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8BaJ3OVeH8F57eucc3EVdmee0w9.png",
+      "description": "Across three generations and three countries, six couples discover how love, and the wounds it leaves behind, pass from one generation to the next.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tt50558944",
       "type": "series",
       "name": "Our Blues",
-      "poster": "https://images.metahub.space/poster/medium/tt50558944/img",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//nwyAslOZFTrrvHyEYcJljGwmNkB.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zKEQC3bOXkhwkOqODZKak63yMO4.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/p1yz8Iumi94zeduM5YfBdHHeTiD.png",
       "description": "Twenty-five years after growing up together in Penghu, a group of classmates reunite, each carrying the scars of adulthood. Old feelings resurface, bitter rivalries are tested, and estranged families confront long-buried wounds. As new relationships emerge and hidden pasts come to light, the summer fireworks festival brings their unresolved conflicts to a head, forcing them to reckon with love, family, regret, and the possibility of moving forward.",
@@ -14,7 +53,7 @@
       "id": "tt39749939",
       "type": "series",
       "name": "Empress of Flames",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//lGfdmmjT8HEVNhaXm1AvWLvdlii.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/vIMrCzyKDMumrMPmOqMkVVW6XP3.png",
       "description": "Born of royal blood, a fallen princess weaves through treachery and betrayal, trading her virtue for vengeance in a bid to reclaim her throne.",
@@ -27,7 +66,7 @@
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/dM6yg0hDcbnfFIMea4OBQI7ZC2p.png",
-      "description": "Elizabeth Bennet is an unmarried woman and the second of five daughters of Mr and Mrs Bennet from Hertfordshire, near London. The Bennet home can only be inherited by males in the family, so the pressure is on for the daughters to marry well or risk losing everything. While out in society, Elizabeth interacts with single men like Mr Darcy, an outwardly, misunderstood curmudgeon.",
+      "description": "When wealthy bachelors arrive in their neighborhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr. Bingley, while Elizabeth clashes with Bingley's proud friend Mr. Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
       "releaseInfo": "2026"
     },
     {
@@ -35,7 +74,7 @@
       "type": "series",
       "name": "World War II: Behind Enemy Lines",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eVRhqeZmZwcauTfCKjjISp2ziKw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg",
       "description": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage.",
       "releaseInfo": "2026"
     },
@@ -43,8 +82,9 @@
       "id": "tt38811120",
       "type": "series",
       "name": "The Good Boss",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//81f5FIjw3pPHKwzdWyPQKElpPHb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cTaliKVjtLKCcGVRkKuSTKKLsYf.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//1DS9nmLoAslzvUdHeQ3sMoKEqCt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qlyA5Iz8CZSukXrvROCytX3sbL6.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uXlU4HghQH6JgkkJ8KSQggLRIP2.png",
       "description": "In the Motor Valley, the stubborn manager of a steering-wheel factory struggles to maintain control of his family business—and his own life.",
       "releaseInfo": "2026"
     },
@@ -122,7 +162,7 @@
       "name": "Fool Night",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xHrVsKIm6s2fnE3Vl7j0763D3yY.png",
+      "logo": "https://image.tmdb.org/t/p/w500/w8LXR83apLBS8YodzovrgpbRkA8.png",
       "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
       "releaseInfo": "2026"
     },
@@ -279,7 +319,7 @@
       "name": "Miracles of the ER",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//AaeU5NdIyoRl3qXy1z2sT5hDyio.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wZ0EW0svlRLRBNaUpIYjSSOM9Rt.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/m6YOxmB9l5f1pZbKAv3P26qV3Pp.png",
+      "logo": "https://images.metahub.space/logo/medium/tt39494650/img",
       "description": "A bold decision brings an average med student to an elite ER team, where he encounters medical crises, ethical dilemmas, and personal growth.",
       "releaseInfo": "2026"
     },
@@ -397,7 +437,7 @@
       "name": "Obsess",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//evZ32lniPdFD2US6McKn0Rj5dG8.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zs166WTY4CE2Rr35PANP0Od90iu.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mE0tBQnn65ddJkHwftKBlH6Pu5v.png",
+      "logo": "https://images.metahub.space/logo/medium/tt36838527/img",
       "description": "After returning home, Talal is pulled into a dark psychological journey where the lines between guilt, desire and his own disturbing impulses begin to blur. As buried feelings connected to a past love resurface, the darkness inside him grows stronger. Talal is forced to confront a terrifying question: can he free himself from his past, or will it consume him completely?",
       "releaseInfo": "2026"
     },
@@ -909,51 +949,30 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt37578538",
+      "id": "tt32378211",
       "type": "series",
-      "name": "The Doll",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//zJSceCJMF7C6AtdRycZjNjavCT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lRDqXZ4LCFl7Rd8fVQ43AhKhtI5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/v61zyREQIx8BUBcXxgzvLqQHyz.png",
-      "description": "When Stanisław falls in love with the aristocratic Izabela, he dedicates his entire life to winning her over.",
-      "releaseInfo": "2026"
+      "name": "Mistletoe Murders",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28243292_b_v12_ak.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9nOTLXRPFcjI8fpCebRTfy6TPJZ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6pw3u1e9LNN6iLp9YzG6ehyb0B9.png",
+      "description": ""
     },
     {
-      "id": "tmdb:337412",
+      "id": "tt39123061",
       "type": "series",
-      "name": "Istri Satu-Satunya",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//4Thm72yetd2xyzJs1kn0iNQ1nyV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sgzUeu7ZxcCbeFqZ8hJolQq8mFV.jpg",
-      "description": "The story follows Soraya (Clara Bernadeth), a young woman living a simple life with her mother, Nina (Unique Priscilla). Everything changes on Nina’s birthday when a wealthy, powerful businessman named Pierre (Adipura) unexpectedly resurfaces. Pierre was long presumed dead by Soraya, but he suddenly appears claiming to be Nina's husband. Shocked by his return, Nina collapses and suffers medical trauma, losing parts of her memory.",
-      "releaseInfo": "2026"
+      "name": "The Ramparts of Ice",
+      "poster": "https://resizing.flixster.com/zrIumQUAXuYuW3WvM8vkBwPW5RM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTJjNTE5NmYtY2ViOC00NzNhLTg4MDUtYTFiNTg2MzljZDg2LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/a5okATkpmXxAClSnAjGP4ums77c.png",
+      "description": ""
     },
     {
-      "id": "tt35052365",
+      "id": "tt36596607",
       "type": "series",
-      "name": "Kudrat 1968: High Council",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//lUWkBvO3X4AhQhHQEsfZJX5xigo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lO7pjQxp65V0zRaWDPTVlg9mkmc.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt35052365/img",
-      "description": "Abbas enrolls at KUDRAT, an institution bearing his estranged father's name, where a troubling history forces him to confront a legacy he never wanted.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt45403168",
-      "type": "series",
-      "name": "Stolen Heartbeats",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//rmoGrMzPRCKGMGccNxda3eyCq48.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/Aoz8YOuq0POpE7rDcYzpLdNMv70.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uDvDfrUCJBmt9nVzFv6VIO2g1MK.png",
-      "description": "After an attack leaves a woman named Anabel comatose, she and Rafael—a nurse who has the unique ability to hear the dead—must work together to keep her alive while hiding from her enemies.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt20859904",
-      "type": "series",
-      "name": "Mike Judge's Beavis and Butt-Head",
-      "poster": "https://resizing.flixster.com/Xf_r_scnLoZlerfYkIsrv8DhTUc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzkyNDc4ZWUtZDk1NC00NTJkLThhNWUtODI0ODNiZDE3MGI1LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/rAUxCUyroOvjbTYZDXaRLJRoVHr.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/caRCqMwsn7vJTvlo3u4FSv59KEl.png",
+      "name": "The Melody of Love",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34756902_b_v8_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yxVl7WdUNvAFbesjEqQxhT1lGGA.png",
       "description": ""
     },
     {
@@ -963,6 +982,24 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18698287_b_v12_am.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/f9MkS25FLS3Fty39HQVpWpfEYip.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/I6ZlQnKiGHYH79pMDVvUrflT3n.png",
+      "description": ""
+    },
+    {
+      "id": "tt20859904",
+      "type": "series",
+      "name": "Mike Judge's Beavis and Butt-Head",
+      "poster": "https://resizing.flixster.com/Xf_r_scnLoZlerfYkIsrv8DhTUc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzkyNDc4ZWUtZDk1NC00NTJkLThhNWUtODI0ODNiZDE3MGI1LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/j9K1F7lWLHk0BsdDYRgP9V68HUm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/caRCqMwsn7vJTvlo3u4FSv59KEl.png",
+      "description": ""
+    },
+    {
+      "id": "tt27494436",
+      "type": "series",
+      "name": "Stranded With My Mother-in-Law",
+      "poster": "https://resizing.flixster.com/eFw-6erNsP0IqDG-DvcTB_-VQSo=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNTk5MTE1YzktMTMwNi00MTQyLWE2ZDItMjhiZGNhMTgxMmQyLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/dVo7ITxL3jrMXVsBlqnkJsmVTP8.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hOp2V4oTCPmJ31zlzTFRUEvZu4m.png",
       "description": ""
     },
     {
@@ -1032,7 +1069,7 @@
       "id": "tt39044730",
       "type": "series",
       "name": "Oxytoxin",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34580379_b_v8_aa.jpg",
+      "poster": "https://resizing.flixster.com/lmT8rqjNalLwwiFMZd08ZY8nxDE=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34580379_b_v8_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yXkRoVxzXRl23nZcLABWfiAlTye.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/uOvxgYUV63Ow4ntdXiUhEVS2l2q.png",
       "description": ""
@@ -1041,7 +1078,7 @@
       "id": "tt11041332",
       "type": "series",
       "name": "Yellowjackets",
-      "poster": "https://resizing.flixster.com/HFC3tGB1ElYpM9aHGWufgVMAmVw=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDJjOTcxMzUtYjE4YS00MDY2LWFmYWYtMTU2ODY1NWI1ODJlLmpwZw==",
+      "poster": "https://resizing.flixster.com/bmC-QrpOpXxxgtF7Vze0YC-zd3w=/164x246/v2/https://resizing.flixster.com/HFC3tGB1ElYpM9aHGWufgVMAmVw=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDJjOTcxMzUtYjE4YS00MDY2LWFmYWYtMTU2ODY1NWI1ODJlLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/rNTY34G4jfaT7YUiSRFw8vtSOjG.png",
       "description": "Tomatometer 91%"
@@ -1050,15 +1087,15 @@
       "id": "tt39906446",
       "type": "series",
       "name": "Miraculous: Tales of Ladybug and Cat Noir",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12274735_b_v12_aq.jpg",
-      "background": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12274735_b_v12_aq.jpg",
+      "poster": "https://resizing.flixster.com/GhFMkMbmfS6RUaQgZTmpZhUPL2M=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12274735_b_v12_aq.jpg",
+      "background": "https://resizing.flixster.com/GhFMkMbmfS6RUaQgZTmpZhUPL2M=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12274735_b_v12_aq.jpg",
       "description": ""
     },
     {
       "id": "tt13292830",
       "type": "series",
       "name": "Batwheels",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22854028_b_v12_as.jpg",
+      "poster": "https://resizing.flixster.com/FP6AHpCqvEiZM2eNNv--DxXisGk=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22854028_b_v12_as.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tRo9pMhE2OOrePz4Pw3eirPBnxr.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/aBZ5mKd2q76V2jK30epONCFvE16.png",
       "description": ""
@@ -1067,19 +1104,10 @@
       "id": "tt31038430",
       "type": "series",
       "name": "The Hunting Wives",
-      "poster": "https://resizing.flixster.com/E5eSKxLJ-muUftU3fBjHNtfrsss=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOWEwNzQ0MTctZjNjZC00ODA2LWJlZGUtMzEwYWYzMWQyZGMxLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/mAwM2mAc2JrnVVGbwsk3QPK1193.jpg",
+      "poster": "https://resizing.flixster.com/OijyAhBjGqbcZETT1WRE0yPT_1I=/164x246/v2/https://resizing.flixster.com/E5eSKxLJ-muUftU3fBjHNtfrsss=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOWEwNzQ0MTctZjNjZC00ODA2LWJlZGUtMzEwYWYzMWQyZGMxLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/dT0HdklknEGQYkn1dNACIs4IeAt.png",
       "description": "Tomatometer 85%"
-    },
-    {
-      "id": "tt32378211",
-      "type": "series",
-      "name": "Mistletoe Murders",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28243292_b_v12_ak.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9nOTLXRPFcjI8fpCebRTfy6TPJZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6pw3u1e9LNN6iLp9YzG6ehyb0B9.png",
-      "description": ""
     },
     {
       "id": "tt47021035",
@@ -1088,32 +1116,14 @@
       "poster": "https://resizing.flixster.com/zf1OgXMsp0p41mI3_B-TN0JlxOo=/164x246/v2/https://resizing.flixster.com/J08uSEoCQqhYCdMK8wnR9OQwgQA=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYWFiZWQ3ZjEtOGVkMS00NzY4LWE4MzEtZmJhOGNiYzIxMzg5LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/qdMRREpBz0nTx6IxEy3U4TiHF5y.png",
-      "description": "Tomatometer 89%"
-    },
-    {
-      "id": "tt39123061",
-      "type": "series",
-      "name": "The Ramparts of Ice",
-      "poster": "https://resizing.flixster.com/-0WwiXeCVXyM60ly_hjwKlkPJ1M=/164x246/v2/https://resizing.flixster.com/zrIumQUAXuYuW3WvM8vkBwPW5RM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTJjNTE5NmYtY2ViOC00NzNhLTg4MDUtYTFiNTg2MzljZDg2LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/a5okATkpmXxAClSnAjGP4ums77c.png",
-      "description": ""
-    },
-    {
-      "id": "tt27494436",
-      "type": "series",
-      "name": "Stranded With My Mother-in-Law",
-      "poster": "https://resizing.flixster.com/PW0hZmsIR4XqiwCKiL0Yf7aFBPg=/164x246/v2/https://resizing.flixster.com/eFw-6erNsP0IqDG-DvcTB_-VQSo=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNTk5MTE1YzktMTMwNi00MTQyLWE2ZDItMjhiZGNhMTgxMmQyLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/dVo7ITxL3jrMXVsBlqnkJsmVTP8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hOp2V4oTCPmJ31zlzTFRUEvZu4m.png",
-      "description": ""
+      "description": "Tomatometer 90%"
     },
     {
       "id": "tt27995115",
       "type": "series",
       "name": "The Devil's Plan",
       "poster": "https://resizing.flixster.com/G47BsemurDfY7GaPdHP5XbDNWYQ=/164x246/v2/https://resizing.flixster.com/WrGQDEACk3VSJ90_LGy1fsos2i4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzE1ZmEyNmUtNTg3Yi00OWZmLTkyMTQtNjEyZWYwNzg1MDE1LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/ofFMb0hf4Ve0UPMTzYyFtBRBHEF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ehG00PY1FMEpA9yHJMeT53qXGCI.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/10Tg57d8wtcn6crPWOi1ebx7qIz.png",
       "description": ""
     },
@@ -1135,21 +1145,21 @@
       "description": ""
     },
     {
-      "id": "tt0063951",
-      "type": "series",
-      "name": "Sesame Street",
-      "poster": "https://resizing.flixster.com/YhP9G7L3wRYoYmKfhkz6zNmk4UE=/164x246/v2/https://resizing.flixster.com/3q7dO1hzzA8Ly5_nAIZr6UGKTN0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNGIxODIwNjktZjYxOS00N2YzLTk1YmItYzA0ZmY1ZDBhZTM5LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/tNi2aJPdCKfielGYzIi3IKxStz9.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/b4ZhunEpCI8NsPP4UeUs3spN6U.svg",
-      "description": ""
-    },
-    {
       "id": "tt32639706",
       "type": "series",
       "name": "Blue Box",
       "poster": "https://resizing.flixster.com/pgUwTR_5wY0VhmIiPnk2lPZE19A=/164x246/v2/https://resizing.flixster.com/NN9iiRQDCMcY9OtIWwdJBGNrjWk=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZmJmMzQxNTctN2RhNi00MTY4LTk5NzQtODIxMjdmZjMzNjk2LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/eFKYUsGePMFLrwmvnnLfh96Yjdc.png",
+      "description": ""
+    },
+    {
+      "id": "tt0063951",
+      "type": "series",
+      "name": "Sesame Street",
+      "poster": "https://resizing.flixster.com/YhP9G7L3wRYoYmKfhkz6zNmk4UE=/164x246/v2/https://resizing.flixster.com/3q7dO1hzzA8Ly5_nAIZr6UGKTN0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNGIxODIwNjktZjYxOS00N2YzLTk1YmItYzA0ZmY1ZDBhZTM5LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/tNi2aJPdCKfielGYzIi3IKxStz9.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/b4ZhunEpCI8NsPP4UeUs3spN6U.svg",
       "description": ""
     },
     {
@@ -1336,7 +1346,7 @@
       "name": "Lupin",
       "poster": "https://resizing.flixster.com/aYDOQZf6pvZS-VlR91xgbzob-oU=/164x246/v2/https://resizing.flixster.com/xlxOZvR-mq8qMvrgipKhEUEp06Y=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTJkZTY2NTUtZGUzYi00NzBhLWFlOWMtMGNmYmQ1N2I2ZjI5LndlYnA=",
       "background": "https://image.tmdb.org/t/p/w1280/jgAZYiuRV37pCxmhx8NTdhE36RL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/o01qTKBWHyYmXDaszRoDoKyA4Is.png",
+      "logo": "https://images.metahub.space/logo/medium/tt2531336/img",
       "description": "Tomatometer 98%"
     },
     {
@@ -1371,7 +1381,7 @@
       "type": "series",
       "name": "One Piece",
       "poster": "https://resizing.flixster.com/SBB3HP7pLemoXP8BAoHb9huNsTw=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186423_b_v8_ae.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2rmK7mnchw9Xr3XdiTFSxTTLXqv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v38qp4bySLTXYu3MF8r5GD51FN3.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/9F7daAmibx8ZHTE17CdM5FAwiHE.png",
       "description": ""
     },
@@ -1590,6 +1600,15 @@
       "description": ""
     },
     {
+      "id": "tt1470837",
+      "type": "series",
+      "name": "The Garfield Show",
+      "poster": "https://resizing.flixster.com/IfZrPoePLban_slIV1ME0wFsND4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7889800_b_v12_ab.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fP8cKfxDbCBA8qGVlfGjk9j2S4H.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1Th45yF6T7HUF1OhWNTzRyew3XO.png",
+      "description": ""
+    },
+    {
       "id": "tt15527326",
       "type": "series",
       "name": "The Creature Cases",
@@ -1599,12 +1618,12 @@
       "description": ""
     },
     {
-      "id": "tt1470837",
+      "id": "tt45403168",
       "type": "series",
-      "name": "The Garfield Show",
-      "poster": "https://resizing.flixster.com/IfZrPoePLban_slIV1ME0wFsND4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7889800_b_v12_ab.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fP8cKfxDbCBA8qGVlfGjk9j2S4H.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1Th45yF6T7HUF1OhWNTzRyew3XO.png",
+      "name": "Stolen Heartbeats",
+      "poster": "https://resizing.flixster.com/9-OzITTZ7M2MFUqqJhxY54d6NG4=/164x246/v2/https://resizing.flixster.com/8gA6slw0orRH3cBZphneGo3gN1M=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZmZjMmFmZGQtOGYyNy00YTA4LThhNDUtMmMwMGEyZmJjMzVkLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/Aoz8YOuq0POpE7rDcYzpLdNMv70.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uDvDfrUCJBmt9nVzFv6VIO2g1MK.png",
       "description": ""
     },
     {
@@ -1626,12 +1645,12 @@
       "description": "Tomatometer 54%"
     },
     {
-      "id": "tt9165438",
+      "id": "tt37578538",
       "type": "series",
-      "name": "Gabby's Dollhouse",
-      "poster": "https://resizing.flixster.com/-SxdijCrNp_uQbp1Yq0gj86YbkE=/164x246/v2/https://resizing.flixster.com/_Nb5Njbh6yF_5Itx5x0q8ADP7X0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNTg3OWQ4NWQtMWY4OC00OTlmLWE0ODMtYjk0N2JkZjE4NmZhLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/lxy9FmBY7u2V7DE6alBF6GWp0py.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/aJ5Qw6xGZZY8YXk8iEY3OFOvCaA.png",
+      "name": "The Doll",
+      "poster": "https://resizing.flixster.com/O3xwRdogMuDkRfPZLyQXrwl2sOw=/164x246/v2/https://resizing.flixster.com/L4cJ4jK22HWhjNI48oPSF3cSXb8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYmNlNzg0Y2EtMjAyYi00MjYyLWI3NDctNGExNmM4ODk0NzliLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/lRDqXZ4LCFl7Rd8fVQ43AhKhtI5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/v61zyREQIx8BUBcXxgzvLqQHyz.png",
       "description": ""
     },
     {
@@ -1644,6 +1663,15 @@
       "description": ""
     },
     {
+      "id": "tt9165438",
+      "type": "series",
+      "name": "Gabby's Dollhouse",
+      "poster": "https://resizing.flixster.com/-SxdijCrNp_uQbp1Yq0gj86YbkE=/164x246/v2/https://resizing.flixster.com/_Nb5Njbh6yF_5Itx5x0q8ADP7X0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNTg3OWQ4NWQtMWY4OC00OTlmLWE0ODMtYjk0N2JkZjE4NmZhLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/lxy9FmBY7u2V7DE6alBF6GWp0py.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/aJ5Qw6xGZZY8YXk8iEY3OFOvCaA.png",
+      "description": ""
+    },
+    {
       "id": "tt18546730",
       "type": "series",
       "name": "The Walking Dead: Dead City",
@@ -1651,42 +1679,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/vV5LKWmuysEe5wsuZJGbdiL5XJ2.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ybJWS5ax2iJjfJ22SwYEYXDXWrB.png",
       "description": "Tomatometer 78%"
-    },
-    {
-      "id": "tt7978538",
-      "type": "series",
-      "name": "Numberblocks",
-      "poster": "https://resizing.flixster.com/RVn55sx3PCYOIhlgVO3C1S2CT48=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p13716932_b_v12_ag.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/u9H3GJHNxlQwVeyJDxGGD7Uu9iH.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7tB7FcSjyWFsw4zSaus7aryZPrG.png",
-      "description": ""
-    },
-    {
-      "id": "tt38218082",
-      "type": "series",
-      "name": "Crew Girl",
-      "poster": "https://resizing.flixster.com/xevM90IKJbZuChaxnqT2MJLlyUc=/164x246/v2/https://resizing.flixster.com/yTh5Y-V0NJ2jqo9ewwJr8QA6rNQ=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTVlNTI0ZTctN2U2OS00NmRjLWEzNDgtMzkzYmY5MjA0YmVlLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/lmtTtOjsIBxwKD7LsAD5eeyhq1g.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yJIfdh0kwDhuoPQMI5gs5e96ReC.png",
-      "description": "Tomatometer 75%"
-    },
-    {
-      "id": "tt4565380",
-      "type": "series",
-      "name": "Fauda",
-      "poster": "https://resizing.flixster.com/cY5tHtr7LxniFNWHp1divthCdMs=/164x246/v2/https://resizing.flixster.com/quWS2OKobkFLYxIRU5RQ0HT7_V8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjMwMDg5Ni53ZWJw",
-      "background": "https://image.tmdb.org/t/p/w1280/l7BDJsD2zRYHvu3G7qV1v7q5hoF.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8tsp3Rme4fwlTTS9sdJXYPPZDNm.png",
-      "description": "Tomatometer 100%"
-    },
-    {
-      "id": "tt4803766",
-      "type": "series",
-      "name": "Alone",
-      "poster": "https://resizing.flixster.com/RPnSqq4CrVpjHigdpQqxOdm4GnQ=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11768118_b_v12_cl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wcX3J5juFUMXhivZ9rHB7NgwLYa.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wVozIxUpQgImmRSVN6zfRcRi6r2.png",
-      "description": ""
     }
   ]
 }

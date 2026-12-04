@@ -78,7 +78,7 @@
       "description": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
       "poster": "https://image.tmdb.org/t/p/w500/vJk2TW1QZAmBiD7oj9ZF9EPTYY1.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pAnbApoi6DHwXzoKBfQU4M5Wr8t.png"
+      "logo": "https://image.tmdb.org/t/p/w500/ejW2cyJRy7S39ybQ9mLiPMeFbWB.png"
     },
     {
       "id": "tt43961446",
@@ -337,7 +337,7 @@
       "description": "When novelist Ohm Bauman retreats to a remote inn to scatter his parents' ashes, he is consumed by tales of a witch haunting the honeymoon suite. Disturbing visions and a shocking disappearance forces him to confront dark corners of his past.",
       "poster": "https://image.tmdb.org/t/p/w500/idEGlREYvuCHaw7ZcWSzMO0KIc9.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/arNKUmatyuAjDsO8y3BNfu7jJZc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/m89yXT10swej5s96E7kgEhvb39q.png"
+      "logo": "https://image.tmdb.org/t/p/w500/934NVayLo0QjetEKfd8O9kRx8Po.svg"
     },
     {
       "id": "tt33612209",
@@ -1487,7 +1487,7 @@
       "name": "Sentimental Value",
       "releaseInfo": "",
       "description": "Sisters Nora and Agnes reunite with their estranged father, the charismatic Gustav, a once-renowned director who offers stage actress Nora a role in what he hopes will be his comeback film. When Nora turns it down, she soon discovers he has given her part to an eager young Hollywood star.",
-      "poster": "https://image.tmdb.org/t/p/w500/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/o6c4TQsnZilCFuQExQuRkF2letr.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fjYXCZDQRyRYPDYfHn20ZbxSYky.png"
     },
@@ -1520,6 +1520,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/fYe0FNJNy0EIb8q4JUMLbbSmCth.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/nV9s4bs2ec0ELUpr9TNhyxPDoUN.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/lyy5oVAMTmsTj5jGwjaU3ksdHnc.svg"
+    },
+    {
+      "id": "tt36421934",
+      "type": "movie",
+      "name": "Ralph Barbosa: Planet Bosa",
+      "releaseInfo": "",
+      "description": "Ralph Barbosa shares his adventures in dating, controlling his temper, working on cars, and his views on current events.",
+      "poster": "https://image.tmdb.org/t/p/w500/pba4mTD4WyYtaSe2WI8aB04xHIa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xZ7j5jeCHKIjQ9PqIwTVa7RVjl3.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rZbDmo6X4GQsQ0hgzqfyHklxREs.png"
     },
     {
       "id": "tt32212611",
@@ -1669,6 +1679,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/jOIVpbVuzjygywKMP4MtisoCfph.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/b0yK9BHyTNHGS6fBFLXBFtLC9AW.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/771aUVAYoslnNXcOfydk24GKBlW.png"
+    },
+    {
+      "id": "tt36931506",
+      "type": "movie",
+      "name": "Parandhu Po",
+      "releaseInfo": "",
+      "description": "Gokul’s financial reach far exceeds his reality, but juggling unpayable loans and dodging debt collectors, he tries his best to provide for his pampered son, Anbu. With his mother away on business, Anbu persuades his father to go on a motorcycle trip through the countryside – a welcome break from everyday hustle, that helps Gokul realise that his son’s tantrums have a far deeper root than he thought.",
+      "poster": "https://image.tmdb.org/t/p/w500/jrkiG3xdfyRDd2OLJ6zQ5cOIZZ5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zgurzPJyeXN6AGi8ss2RPWLKSw8.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt36931506/img"
     },
     {
       "id": "tt27235882",
@@ -1965,26 +1985,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/5JGlPGpphbc1wh4FQAub4kvum9U.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/dMFoqxGjVj5jI5nGAKwj2wBhvl5.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/sxCMA4pNrpwJFD0gmFhWxhF8eEn.png"
-    },
-    {
-      "id": "tt1714918",
-      "type": "movie",
-      "name": "Neighborhood Watch",
-      "releaseInfo": "",
-      "description": "When a mentally ill young man thinks he witnesses an abduction and the police refuse to believe him, he reluctantly turns to his next door neighbor – a bitter, retired security guard – to help him find the missing woman.",
-      "poster": "https://image.tmdb.org/t/p/w500/n1KcNdCrz5s3ruij9eiT5IARter.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xyPgFaUrPX5m5xiHRbMgr9PfPxh.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yUXyXw93oguJeAasKiJcViQm6DI.png"
-    },
-    {
-      "id": "tt31969600",
-      "type": "movie",
-      "name": "Thudarum",
-      "releaseInfo": "",
-      "description": "A taxi driver finds himself embroiled in a dangerous conspiracy after his car is confiscated by a corrupt police officer.",
-      "poster": "https://image.tmdb.org/t/p/w500/uOTDBabtxHA6szYKQNQe9Y7rFlv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/q6tHgBlYpesjUL9NumNoGpePaGT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/oqOu4C8VPY008U5MsekNa78Ufpw.png"
     }
   ]
 }

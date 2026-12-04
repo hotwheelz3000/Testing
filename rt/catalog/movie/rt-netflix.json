@@ -1,14 +1,34 @@
 {
   "metas": [
     {
+      "id": "tt34691287",
+      "type": "movie",
+      "name": "In a Holidaze",
+      "releaseInfo": "",
+      "description": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
+      "poster": "https://image.tmdb.org/t/p/w500/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6nke72JVhKGChsXWyBJIBN0V5G9.png"
+    },
+    {
       "id": "tt37267166",
       "type": "movie",
       "name": "The Hunchback, Soul of Paris",
       "releaseInfo": "",
       "description": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
-      "poster": "https://image.tmdb.org/t/p/w500/ohAHJlZqmvoRBrJ3Cnfx66GSlZp.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/fILFJb7okqkNdzAataH4CxywwZX.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/hYC6e1iagZeagj67E1cWGpvRpz2.png"
+    },
+    {
+      "id": "tt50828463",
+      "type": "movie",
+      "name": "Nate Bargatze: Good for Nathan",
+      "releaseInfo": "",
+      "description": "Nate Bargatze brings his dry wit and deadpan charm to overzealous parking sensors, the walking politics of marriage and an unhinged family group chat.",
+      "poster": "https://image.tmdb.org/t/p/w500/aqm45GsPV9G2tKJJivOaNOPYxIi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/d7iRfSCWnJZpB05wLEvedMMNDzA.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xzYcD4sV9WSqK7qFJLDcnIABUPZ.png"
     },
     {
       "id": "tt47597255",
@@ -66,7 +86,7 @@
       "releaseInfo": "",
       "description": "Chronicles the 1980s golden age of Christian broadcasting, detailing how three of America's most prominent televangelists shifted evangelical Christianity into a massive political force.",
       "poster": "https://image.tmdb.org/t/p/w500/pnMVyfJevpBCpElzKglYb8pD3hf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gwrGO8A61CtuxxurWjo3OAl1wcO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kWuGqljCzwqRm36qDXU85Yh6VhM.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/rJ8Kaed58FCDte68xkcTFQd8oMq.png"
     },
     {
@@ -106,7 +126,7 @@
       "releaseInfo": "",
       "description": "Craving a change of pace, work-hard-play-hard city girl Freddie swaps lives with her homebody sister Mattie at Christmas time, only to unwrap a whole new kind of mess.",
       "poster": "https://image.tmdb.org/t/p/w500/9kHrUoPF2rl5Hj0QMquAy3xznXT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tNoB9ptCmp8bzdanndxswxrOfG6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tiwSeVdbQSEb1FgjQbZvIGrYvLo.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/znOrr5xogCgGTAZ86hEGptTYL8v.png"
     },
     {
@@ -126,7 +146,7 @@
       "releaseInfo": "",
       "description": "Decades of questions and a crime that shook Brazil. Suzane von Richthofen, convicted for the murder of her parents, tells the whole story in her own words.",
       "poster": "https://image.tmdb.org/t/p/w500/rlgUsa37CtX3zHuwXtfGOnHoRkj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bjdgmMhTKcxqFO7RdXYhTlGzffB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4gPxmumqXNcNXTLxbGqqPWR3aCC.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/kbXLUZF4kt01tex8oKIZyMVrYHQ.png"
     },
     {
@@ -136,7 +156,7 @@
       "releaseInfo": "",
       "description": "When a deadly gang descends on his remote home, a guilt-ridden veteran and the estranged grandchildren he barely knows must unite to survive.",
       "poster": "https://image.tmdb.org/t/p/w500/hKROmLddpzpjkxKKVFYFRAOXX1b.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bjt53Hjqwl9VrtJkDv39GwmE1QN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/u1mJlxIpce2Bc2wVOlenGfwOEYt.png"
     },
     {
@@ -377,7 +397,7 @@
       "description": "Set in 19th-century British India, a fierce leader rises from a drought-stricken land to fight colonial oppression and atrocities.",
       "poster": "https://image.tmdb.org/t/p/w500/cXaCyYYbafVyMrs8rwKmxezBYPJ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xpImgnsxuqb3VOp0QRtXTS5uBRi.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/txncnENTxlo8W8Ujn4Br0UV9i2k.png"
+      "logo": "https://image.tmdb.org/t/p/w500/Tye5YzSoN0kZhH5bgRh8SgGUhm.png"
     },
     {
       "id": "tt47658621",
@@ -555,8 +575,18 @@
       "releaseInfo": "",
       "description": "Follow Ted Kaczynski's transformation from Harvard prodigy into the infamous Unabomber. Subjected to controversial psychological experiments by Professor Henry Murray, Kaczynski's troubled past resurfaces decades later when his manhunt, led by FBI agent Joanne Miller, brings to light the chilling consequences of ambition and isolation.",
       "poster": "https://image.tmdb.org/t/p/w500/39aMkR8Y5vhCG9dTkjiqRl8AVqp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/XohTvvPXiGhUKhiQSvmoMTnj2z.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/58D9nalUYW5L5K0guw7hcpsEJBH.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/uzfKF1RAAbKEgQXaSl0x14zAfIN.png"
+    },
+    {
+      "id": "tt35511966",
+      "type": "movie",
+      "name": "LA BOLA NEGRA",
+      "releaseInfo": "",
+      "description": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+      "poster": "https://image.tmdb.org/t/p/w500/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6MCU6m6kgtbSoh5UuUD069fRVn4.png"
     },
     {
       "id": "tt37803364",
@@ -1231,7 +1261,7 @@
       "releaseInfo": "",
       "description": "After her fiance sleeps with his celebrity crush, Kansas hairdresser Gail heads to Hollywood to even the score with her own famous fantasy — Jon Hamm.",
       "poster": "https://image.tmdb.org/t/p/w500/98T4bnMjJs71WOVZoeY8edZhfgZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bXbGmoSlfLRi7IIlmxMpqy89tsL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7Mmzdcq0NDPlIt79WwtUMYa1zjI.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/l8v0vBTZ6hLp0W94Gtio7GSJcon.png"
     },
     {
@@ -1331,8 +1361,8 @@
       "releaseInfo": "",
       "description": "Adventure follows detective Enola Holmes to Malta, where her plans to tie the knot unravel when Sherlock's disappearance plunges her into a perilous case.",
       "poster": "https://image.tmdb.org/t/p/w500/7kRYHH9H9PjBFwz1FprbHB2AAjI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jLuGZc84MvPYCQomQg9DI72mstt.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nOpNbY1onMAJsbu35S6BjDbo3v9.png"
+      "background": "https://image.tmdb.org/t/p/w1280/AsaeoBF2xIXnSwQ1oT4rbhthozv.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pVeJDWwmgXID7Bs8u0d21pr55Oj.png"
     },
     {
       "id": "tt39182439",
@@ -1959,35 +1989,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/eTp7gSPkSF3Aw79mNx1NkBP1PZT.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9nzfyiYbmTUXWC4B2kwjl4NAlqO.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/1diKauHoRM74VNPLXFcGN1Bn1HS.png"
-    },
-    {
-      "id": "tt43475091",
-      "type": "movie",
-      "name": "Daddy's in Trouble",
-      "releaseInfo": "",
-      "description": "Roberta is tired of taking care of the house and the kids all by herself, so she decides to take a vacation, leaving her husband to look after the children. The result is that the house is turned upside down as Fred tries to balance family demands with his work responsibilities. Amid laughter and chaos, the film shows how a family can overcome challenges when they stick together.",
-      "poster": "https://image.tmdb.org/t/p/w500/s99RBLQXE0GaqrlprP1HwV5HOQO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pt9wLsvNywyPT3485P30CPRICU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/s2oSCQIYVigwL7cZKUwc846kzHl.png"
-    },
-    {
-      "id": "tt39444813",
-      "type": "movie",
-      "name": "Lainey Wilson: Keepin' Country Cool",
-      "releaseInfo": "",
-      "description": "Lainey Wilson redefines what it means to be a modern country star while exploring her struggles and triumphs at a pivotal career moment.",
-      "poster": "https://image.tmdb.org/t/p/w500/axIiOZ0yVD258CTpbw7mTF9h6Ph.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/u2ooGTDAKlbLgwBSsBdTvAXSEgk.jpg"
-    },
-    {
-      "id": "tt40224422",
-      "type": "movie",
-      "name": "Untold: The Shooting at Hawthorne Hill",
-      "releaseInfo": "",
-      "description": "A retired Olympic equestrian takes on a new dressage student at his idyllic farm in New Jersey. Over time, tensions mount between the two, leading to 911 calls, cryptic social media posts, and accusations of spying. The feud culminates in a shocking act of violence and a trial that rocked the prestigious and sophisticated world of dressage.",
-      "poster": "https://image.tmdb.org/t/p/w500/6K0qTMozHAzzYVsWQrXxmqCC5wY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6KMv3pPMkPlHoDdy461x3qep6GX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/t0A4CH2wfrwuSELWVFW94APorOC.png"
     }
   ]
 }

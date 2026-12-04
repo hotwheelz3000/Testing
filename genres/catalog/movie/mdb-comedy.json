@@ -19,6 +19,24 @@
       "logo": "https://image.tmdb.org/t/p/w500/52pI8oyYHiFM2FaA5GITauIVeXQ.png"
     },
     {
+      "id": "tt34382912",
+      "type": "movie",
+      "name": "The Gallerist",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt34382912/img",
+      "background": "https://image.tmdb.org/t/p/w1280/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vkdQvTWf5VYYIhAz6nHLBaGWI87.png"
+    },
+    {
+      "id": "tt34691287",
+      "type": "movie",
+      "name": "In a Holidaze",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt34691287/img",
+      "background": "https://image.tmdb.org/t/p/w1280/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6nke72JVhKGChsXWyBJIBN0V5G9.png"
+    },
+    {
       "id": "tt39126701",
       "type": "movie",
       "name": "Holiday Ever After: A Disney World Wish Come True",
@@ -122,7 +140,7 @@
       "name": "The Christmas Switch",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt39313557/img",
-      "background": "https://image.tmdb.org/t/p/w1280/tNoB9ptCmp8bzdanndxswxrOfG6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tiwSeVdbQSEb1FgjQbZvIGrYvLo.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/znOrr5xogCgGTAZ86hEGptTYL8v.png"
     },
     {
@@ -142,6 +160,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt49625485/img",
       "background": "https://image.tmdb.org/t/p/w1280/okmLf17lLDfAjJdFjizyblCphrj.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/cRS07KNESng8vQKP3eHOZkOPnwW.png"
+    },
+    {
+      "id": "tt38192494",
+      "type": "movie",
+      "name": "Scene",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt38192494/img",
+      "background": "https://image.tmdb.org/t/p/w1280/vSZYVmxI810mMdDMCfksI0ZRNVN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1163bJ32ptjPVyZo7hgnvAQQhBP.png"
     },
     {
       "id": "tt39400541",
@@ -589,7 +616,7 @@
       "name": "Primetime",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt34206385/img",
-      "background": "https://image.tmdb.org/t/p/w1280/sEsMwSDUWGIx9EfNxzM6KzVSsSQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4cE5EHq7ifeBmsINDtvdwCKecNv.png"
     },
     {
@@ -669,7 +696,7 @@
       "name": "Shaun the Sheep: The Beast of Mossy Bottom",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt36841161/img",
-      "background": "https://image.tmdb.org/t/p/w1280/mG8tVv1RPAKnARWxKTND5dRgMpw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v5iz2XlNDAy6Skhe4xRZcapuA1X.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/95vrh8aJrRLo2991GgkZQeDYMr3.png"
     },
     {
@@ -777,7 +804,7 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt31349844/img",
       "background": "https://image.tmdb.org/t/p/w1280/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pAnbApoi6DHwXzoKBfQU4M5Wr8t.png"
+      "logo": "https://image.tmdb.org/t/p/w500/ejW2cyJRy7S39ybQ9mLiPMeFbWB.png"
     },
     {
       "id": "tt43134711",
@@ -847,7 +874,7 @@
       "name": "Hi :)",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt33029123/img",
-      "background": "https://image.tmdb.org/t/p/w1280/30pNvXUYKA0nLBStE7QcR6cuVJl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rGj0Td5ncKiTRCAw5OSDGV3kz1D.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/l9y893f08QQQg5xlzEgWzaWgAt3.png"
     },
     {
@@ -1356,7 +1383,7 @@
       "name": "Gail Daughtry and the Celebrity Sex Pass",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt36834010/img",
-      "background": "https://image.tmdb.org/t/p/w1280/bXbGmoSlfLRi7IIlmxMpqy89tsL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7Mmzdcq0NDPlIt79WwtUMYa1zjI.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/l8v0vBTZ6hLp0W94Gtio7GSJcon.png"
     },
     {
@@ -1455,8 +1482,8 @@
       "name": "Enola Holmes 3",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt32278481/img",
-      "background": "https://image.tmdb.org/t/p/w1280/jLuGZc84MvPYCQomQg9DI72mstt.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nOpNbY1onMAJsbu35S6BjDbo3v9.png"
+      "background": "https://image.tmdb.org/t/p/w1280/AsaeoBF2xIXnSwQ1oT4rbhthozv.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pVeJDWwmgXID7Bs8u0d21pr55Oj.png"
     },
     {
       "id": "tt41376508",
@@ -1599,42 +1626,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt40572470/img",
       "background": "https://image.tmdb.org/t/p/w1280/mJbEcp6qEqE7OcfecjzUPKBzL9R.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/z1kYqZm61XZjS6o9WJGVe9JadVL.png"
-    },
-    {
-      "id": "tt34888871",
-      "type": "movie",
-      "name": "Little Brother",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt34888871/img",
-      "background": "https://image.tmdb.org/t/p/w1280/bdwv8Hsu4Bnz8aRbH5MQ9clQ0DG.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/eGiQsT2mcdhmPWOmD2yPy7O5mhG.png"
-    },
-    {
-      "id": "tt40001699",
-      "type": "movie",
-      "name": "Here the Whole Time",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt40001699/img",
-      "background": "https://image.tmdb.org/t/p/w1280/bwsGEeiEnKqsZ9vm3G82as8xUu7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3dDM4ljvtidqt6JPYaI17NkOinr.png"
-    },
-    {
-      "id": "tt29355505",
-      "type": "movie",
-      "name": "Toy Story 5",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt29355505/img",
-      "background": "https://image.tmdb.org/t/p/w1280/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dpQ5yGNLRjEPh0mpX5iEYjqGEIJ.png"
-    },
-    {
-      "id": "tt43140112",
-      "type": "movie",
-      "name": "Extreme Makeover: Homer Edition",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt43140112/img",
-      "background": "https://image.tmdb.org/t/p/w1280/4bW2662ZiJhJmK4IseCReVzgZ3C.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9BceebGe0ewhChD82CjZap0ccVh.png"
     }
   ]
 }

@@ -856,7 +856,7 @@
       "type": "series",
       "name": "Tulsa King",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mNHRGO1gFpR2CYZdANe72kcKq7G.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/xz9iVJuRbNsdD7KZhr9dfi8F7Gs.png",
       "description": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
       "releaseInfo": "2022"
@@ -915,7 +915,7 @@
       "type": "series",
       "name": "Mike Judge's Beavis and Butt-Head",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//75am8jsmRHHcpIPkm4RyrMn851A.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rAUxCUyroOvjbTYZDXaRLJRoVHr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/j9K1F7lWLHk0BsdDYRgP9V68HUm.jpg",
       "description": "Two teenage heavy-metal music fans occasionally do idiotic things because they're bored. For them, everything is \"cool\" or \"sucks.\"",
       "releaseInfo": "2022",
       "logo": "https://image.tmdb.org/t/p/w500/caRCqMwsn7vJTvlo3u4FSv59KEl.png"
@@ -977,6 +977,42 @@
       "logo": "https://image.tmdb.org/t/p/w500/vflUicB7fkpBYvA70uD6oUrgvBZ.png",
       "description": "Docuseries told from the point of view of those left behind after a loved one vanishes without a trace.",
       "releaseInfo": "2022"
+    },
+    {
+      "id": "tt26591110",
+      "type": "series",
+      "name": "Elsbeth",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p24723426_b_v12_ai.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5PqkJBZdzkZnfg0LCuKcrHlspco.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cAG0bwJVYBbJwl0zyVZGI4M3Zcj.png",
+      "description": ""
+    },
+    {
+      "id": "tt33078239",
+      "type": "series",
+      "name": "Eternally Yours",
+      "poster": "https://resizing.flixster.com/hpN3nVIV4rxa3Y4VUqREGO7TgVM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzZmOWJjYWQtMDg2Ni00NmFlLWE2NjEtZWZlMmY0ZGVjMmNmLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/s5osBcZC9XgCDQCghdaf37UEvbO.png",
+      "description": "Tomatometer 75%"
+    },
+    {
+      "id": "tt30292502",
+      "type": "series",
+      "name": "Aussie Shore",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28407528_b_v8_ad.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8gB9SRbr0XXxGUUbSD8VzTKsrxw.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uozRNiPMkcN04MOtXX4RELP6ja7.png",
+      "description": ""
+    },
+    {
+      "id": "tt31589662",
+      "type": "series",
+      "name": "Georgie & Mandy's First Marriage",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27322987_b_v12_am.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/h927CLfeAjiy0MNKRxWZgEq7bHR.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xGuV6OX9CZgMZ4Qzu9uT3rrd4pK.png",
+      "description": ""
     },
     {
       "id": "tt32125269",
@@ -1125,7 +1161,7 @@
       "id": "tt0123338",
       "type": "series",
       "name": "60 Minutes",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184224_b_v12_ar.jpg",
+      "poster": "https://resizing.flixster.com/yytcLqa-UJY9-p8PuFMx0CFlSfI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184224_b_v12_ar.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/s4jP2FlmBlFn3BgQJ0tWACl4bZN.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/oymXh0PRTAHhi7utBQzCgqBHqBn.png",
       "description": ""
@@ -1134,7 +1170,7 @@
       "id": "tt33043892",
       "type": "series",
       "name": "Dexter: Resurrection",
-      "poster": "https://resizing.flixster.com/V3LduWMbAlkjqAUGqT_WXXcRNgY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTk3ODYyOWEtZDZiNi00NGIxLWE2YWEtZDdhM2JhMDliZjE1LmpwZw==",
+      "poster": "https://resizing.flixster.com/IXQYxYQthurjfL8Cd4OSMw6UdVo=/164x246/v2/https://resizing.flixster.com/V3LduWMbAlkjqAUGqT_WXXcRNgY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTk3ODYyOWEtZDZiNi00NGIxLWE2YWEtZDdhM2JhMDliZjE1LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/zmSrXguBz56KTnCR7Tvi5vLjjI1.png",
       "description": "Tomatometer 90%"
@@ -1183,15 +1219,6 @@
       "description": ""
     },
     {
-      "id": "tt30292502",
-      "type": "series",
-      "name": "Aussie Shore",
-      "poster": "https://resizing.flixster.com/z5cB1rGEVVTkjcTqV21kcqVIygo=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28407528_b_v8_ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8gB9SRbr0XXxGUUbSD8VzTKsrxw.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uozRNiPMkcN04MOtXX4RELP6ja7.png",
-      "description": ""
-    },
-    {
       "id": "tt0131613",
       "type": "series",
       "name": "Teenage Mutant Ninja Turtles",
@@ -1224,42 +1251,6 @@
       "name": "Ice Airport Alaska",
       "poster": "https://resizing.flixster.com/Eg3RZ7eNqkg2xcNvefvQWmULq5Q=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18864180_b_v11_ad.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1h7eJs3UweHGQUGLKn6CixrAlEn.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt33270224",
-      "type": "series",
-      "name": "Cupertino",
-      "poster": "https://resizing.flixster.com/OzXmv6IvGlONxPSeoEtk1c26seQ=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32898304_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rWpDBJIePBvmMD2GQk0BHRw8xgr.png",
-      "description": "Tomatometer 100%"
-    },
-    {
-      "id": "tt26591110",
-      "type": "series",
-      "name": "Elsbeth",
-      "poster": "https://resizing.flixster.com/mgrLqr2Yr9XnYrVSUphmQmT2rUI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p24723426_b_v12_ai.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5PqkJBZdzkZnfg0LCuKcrHlspco.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cAG0bwJVYBbJwl0zyVZGI4M3Zcj.png",
-      "description": ""
-    },
-    {
-      "id": "tt33078239",
-      "type": "series",
-      "name": "Eternally Yours",
-      "poster": "https://resizing.flixster.com/_Vksxk-VTE81PHvL8h0jh1Za-Tc=/164x246/v2/https://resizing.flixster.com/hpN3nVIV4rxa3Y4VUqREGO7TgVM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzZmOWJjYWQtMDg2Ni00NmFlLWE2NjEtZWZlMmY0ZGVjMmNmLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/s5osBcZC9XgCDQCghdaf37UEvbO.png",
-      "description": "Tomatometer 75%"
-    },
-    {
-      "id": "tt31589662",
-      "type": "series",
-      "name": "Georgie & Mandy's First Marriage",
-      "poster": "https://resizing.flixster.com/sIw2xMtkR87kfyGk2RaFK031wjw=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27322987_b_v12_am.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/h927CLfeAjiy0MNKRxWZgEq7bHR.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xGuV6OX9CZgMZ4Qzu9uT3rrd4pK.png",
       "description": ""
     },
     {
@@ -1693,7 +1684,7 @@
       "name": "RuPaul's Drag Race",
       "poster": "https://resizing.flixster.com/jtTI_ms7jEc7ZcjJKL0ck2VG0lE=/164x246/v2/https://resizing.flixster.com/IZk_Vm_gWUOJ4mF2fjU5b7HSwLA=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZWU0MjdkMDctYTkzNi00MTA1LTkxY2UtMzZlOGU0MDk3YzJmLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/jNV9cnBRukyzUdBb1kw1UXY2l9R.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9sSyE71HAlNLwaReiLIey6L7tYc.png",
+      "logo": "https://image.tmdb.org/t/p/w500/dgBfmt8BL2BOzEazQII9HwKvRJk.png",
       "description": "Tomatometer 83%"
     },
     {
@@ -1701,7 +1692,7 @@
       "type": "series",
       "name": "Wylde Pak",
       "poster": "https://resizing.flixster.com/bb-re03gfWtwB9P8pkyil38s8s0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p29926095_b_v12_ab.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dfB0hPku5IRvwAoTKQef1zs1JHZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/asUoYapHJK4ndaH1Znj8ifzqt8X.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fGp6OPZgrlt7juITYEbF6uZpzwc.png",
       "description": ""
     },

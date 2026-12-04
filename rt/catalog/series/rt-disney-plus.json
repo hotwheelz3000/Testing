@@ -87,7 +87,7 @@
       "id": "tt23112594",
       "type": "series",
       "name": "VisionQuest",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/1SEW33fQb4RfXQ6hWeuo7j2d5sR.png",
       "description": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
@@ -393,7 +393,7 @@
       "name": "Star Wars: Maul - Shadow Lord",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//fTfLd3s9yBNOzbFHD2aXvwEs93H.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cvvj1RXGmmAZ1FZr6CrUu8LgQm5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vSKCqoE5q1wXiLvacVaoChKdshs.png",
+      "logo": "https://image.tmdb.org/t/p/w500/5c4FhFF92oVmzkdNsFxQnHwVdCO.png",
       "description": "After the Clone Wars, Maul plots to rebuild his criminal syndicate on a planet untouched by the Empire.",
       "releaseInfo": "2026"
     },
@@ -843,6 +843,15 @@
       "description": ""
     },
     {
+      "id": "tt19868830",
+      "type": "series",
+      "name": "Pupstruction",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p24696928_b_v12_ba.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f9iKdNLMbL2VFKtMlIz3pkzjKcT.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eaOKv0AV9rEHLSTF2s9tsXaNZJs.png",
+      "description": ""
+    },
+    {
       "id": "tt0784896",
       "type": "series",
       "name": "Mickey Mouse Clubhouse+",
@@ -887,15 +896,6 @@
       "description": ""
     },
     {
-      "id": "tt19868830",
-      "type": "series",
-      "name": "Pupstruction",
-      "poster": "https://resizing.flixster.com/n4uK0kACoJyUM1yBXngZtgwG2Q8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p24696928_b_v12_ba.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f9iKdNLMbL2VFKtMlIz3pkzjKcT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/eaOKv0AV9rEHLSTF2s9tsXaNZJs.png",
-      "description": ""
-    },
-    {
       "id": "tt14040910",
       "type": "series",
       "name": "Queens",
@@ -903,24 +903,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/vutXU0IFbKLNhdNUshcR7dz8msE.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/mXXSTzhKYiaBNOro9Y0NbSctJRS.png",
       "description": "Tomatometer 80%"
-    },
-    {
-      "id": "tt21204640",
-      "type": "series",
-      "name": "Chibi Tiny Tales",
-      "poster": "https://resizing.flixster.com/fkSHjYqx3cItyn9S8FfgK7-gbIk=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18896487_b_v12_ae.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yLsM5zTbhNrElQHvunRAm7ZNWHX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dC41DafET3iXw2sJH6rFe9CY19D.png",
-      "description": ""
-    },
-    {
-      "id": "tt2794380",
-      "type": "series",
-      "name": "Liv and Maddie",
-      "poster": "https://resizing.flixster.com/ITE8aS7LfDuXzAviEJrML1BjAjY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10022254_b_v8_av.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qeVvoP9ZggSD14zIIrNWxteNzYb.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/lmUMFTJP36WDS1y6HgxHKQN2h3E.png",
-      "description": ""
     }
   ]
 }
