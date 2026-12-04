@@ -31,6 +31,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/nd35sdHSOqicfq1BmD74ONHEogO.png"
     },
     {
+      "id": "tt34379051",
+      "type": "movie",
+      "name": "By Any Means",
+      "releaseInfo": "",
+      "description": "In 1960s Mississippi, a young Black FBI agent is forced to partner with a notorious mafia hitman to investigate a wave of brutal civil rights murders.",
+      "poster": "https://image.tmdb.org/t/p/w500/85CvGoeXAcSSWy6So2DRD8ItJAN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1jANqIbqrWJZb8GM5Kb3L6U8iHi.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ojaPgOho748TTZJWMMid28fjhkx.png"
+    },
+    {
       "id": "tt18259538",
       "type": "movie",
       "name": "Avatar Aang: The Last Airbender",
@@ -1939,7 +1949,7 @@
       "name": "Cursed Friends",
       "releaseInfo": "",
       "description": "Four friends wake on Halloween and realize the predict-your-future game they played in 2002 is coming true in disturbing ways. They must band together to help each other escape the wild fates that have turned their lives upside down.",
-      "poster": "https://image.tmdb.org/t/p/w500/zKxK1rZ0y3k6SQfRotq0jLMzz2Q.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/f6AweNoG3q4tlVIHYUGzpM47mHf.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qSfeV3QAvBEuB4CnxhLaeblfaio.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/nnSquMqDBWANBFGaYjvDHjJWUuw.png"
     },
@@ -1971,16 +1981,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/768OBP28OA4mjavOUAIRlVo14Xu.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gK9kQNHmq271E7Gx5FAet9CQHLI.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/bKCTKnpWwSKv9aiUNgnC3ViydVS.png"
-    },
-    {
-      "id": "tt15275256",
-      "type": "movie",
-      "name": "The Infernal Machine",
-      "releaseInfo": "",
-      "description": "Reclusive and controversial author Bruce Cogburn is drawn out of hiding by an obsessive fan, forcing the novelist to confront a past that he thought he could escape, and to account for events set in motion by his bestseller decades earlier. Cogburn's search for who is behind the manipulation and mental torment he encounters leads to an emotional roller-coaster ride full of fear and danger, where things are not always as clear as they seem to be, and where past deeds can have dire consequences.",
-      "poster": "https://image.tmdb.org/t/p/w500/bSqpOGzaKBdGkBLmcm1JJIVryYy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/68t9YraLbv4BHikPmjcw7SOPJi3.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3oP8w4JXciY2Sy4TUF3xUfqVLEP.png"
     }
   ]
 }

@@ -1,12 +1,42 @@
 {
   "metas": [
     {
+      "id": "tt34890576",
+      "type": "movie",
+      "name": "Clayface",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt34890576/img",
+      "background": "https://image.tmdb.org/t/p/w1280/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/z2BW35kSA4QZrqs2LO5UpADoUWM.png",
+      "description": "Posted on r/movieleaks 2026-12-04"
+    },
+    {
+      "id": "tt48503221",
+      "type": "movie",
+      "name": "Diary of a Wimpy Kid Christmas: The Getaway",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt48503221/img",
+      "background": "https://image.tmdb.org/t/p/w1280/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/o35SspEF04m7CkiKaQlyEfxYtxZ.png",
+      "description": "Posted on r/movieleaks 2026-12-04"
+    },
+    {
+      "id": "tt23130254",
+      "type": "movie",
+      "name": "Long Day's Journey Into Night",
+      "releaseInfo": "2025",
+      "poster": "https://images.metahub.space/poster/medium/tt23130254/img",
+      "background": "https://image.tmdb.org/t/p/w1280/mVfJ7jiw2HD8nOGvF045ldkjrXQ.jpg",
+      "description": "Posted on r/movieleaks 2026-12-04"
+    },
+    {
       "id": "tt27808561",
       "type": "movie",
       "name": "The Designer",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt27808561/img",
-      "background": "https://images.metahub.space/poster/medium/tt27808561/img",
+      "background": "https://image.tmdb.org/t/p/w1280/jWL6Rf3t8DaXbgwZ7W0NLct8F6B.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/sBIxXPNclkLKLeDuyJWco0JJ7TR.png",
       "description": "Posted on r/movieleaks 2026-12-04"
     },
     {
@@ -16,6 +46,7 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt27733119/img",
       "background": "https://image.tmdb.org/t/p/w1280/Nri5jNAwzerZl4q5A5XCtnQxkC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/e7IGO567qe9BaeXaQFo1iFHKzle.png",
       "description": "Posted on r/movieleaks 2026-12-04"
     },
     {
@@ -136,16 +167,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt14119302/img",
       "background": "https://image.tmdb.org/t/p/w1280/mATo9RWAc7IWGVbetpmmKJqWDiJ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/nLqBtLc0KXeXkDb84NNowQFka7U.png",
-      "description": "Posted on r/movieleaks 2026-11-28"
-    },
-    {
-      "id": "tt34890576",
-      "type": "movie",
-      "name": "Clayface",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt34890576/img",
-      "background": "https://image.tmdb.org/t/p/w1280/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/z2BW35kSA4QZrqs2LO5UpADoUWM.png",
       "description": "Posted on r/movieleaks 2026-11-28"
     },
     {
@@ -1559,16 +1580,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/nGau0KBOaRILSK5MqFcuTfv7GMl.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/zh2WOCt6cXbBuSFrmdUT1vvM9K1.png",
       "description": "Posted on r/movieleaks 2026-10-06"
-    },
-    {
-      "id": "tt22084616",
-      "type": "movie",
-      "name": "Spider-Man: Brand New Day",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt22084616/img",
-      "background": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dGMb0iSnNp7UMAHkKX63Kh6AJvy.png",
-      "description": "Posted on r/movieleaks 2026-10-05"
     }
   ]
 }

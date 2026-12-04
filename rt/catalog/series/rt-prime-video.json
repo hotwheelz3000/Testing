@@ -1,12 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt47596904",
+      "type": "series",
+      "name": "Quiz from God",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//2AOFnbXFzqOFhf9Hi8WPSEeRgym.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/whz3C5UA6spIVoZTDGCKAvL2VAa.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/O5swN1y3e2B0Gab2EN2Ybp7WVy.png",
+      "description": "Having left surgery behind for deeply personal reasons, genius forensic pathologist and former neurosurgeon Haruto Hatsushima has dedicated himself to reading the silent cries of the dead, taking a position at the National Forensic Autopsy Center. Each day, the center receives the bodies of those who have met mysterious deaths, behind which lies a rare disease undetectable by conventional means - a riddle concealed within death itself, a \"Quiz from God\" that Haruto is determined to solve.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:344493",
       "type": "series",
       "name": "Comedy Advent Calendar",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//4dtZhAqxJ0cOUfoef7N3pf4Qn45.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kTHQaeKpXCnqw96q90BfKnfNB5B.jpg",
-      "description": "",
+      "description": "The highlight of the pre-Christmas season: the Comedy Advent Calendar! 24 little doors, each featuring one of Germany’s funniest minds—and every single one of them has a huge Christmas surprise in store. Riding on their sleigh, Michelle Hunziker and Hazel Brugger travel from one door to the next.",
       "releaseInfo": "2026"
     },
     {
@@ -337,7 +347,7 @@
       "type": "series",
       "name": "Tintoria Prime",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//AwF8H72ZbW2QizFYUprHDHiD0l7.jpg",
-      "background": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//AwF8H72ZbW2QizFYUprHDHiD0l7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mDFG6pWGINWWF7BHKheSZ2kMne2.jpg",
       "description": "",
       "releaseInfo": "2026"
     },
@@ -724,25 +734,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:322571",
-      "type": "series",
-      "name": "The Criminal",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//hgAzI2A11YDTrsC7FkorYA0t8R2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dTHFG1EOnZNv7EqwcuAUCJ5LoNG.jpg",
-      "description": "A random mass stabbing, major food company Titus Foods, and a mysterious infant disease. These three things have as much in common as Detective Soma, hack writer Yarimizu, and the stabbing's lone survivor, Shuji. Yet, these men are now embroiled in a risky quest for the truth. What they find, though, is more heinous than they imagined, making them question just who is the real criminal?",
-      "releaseInfo": "2026",
-      "logo": "https://image.tmdb.org/t/p/w500/qAl7tsBRKxL1btxtogyE8LQaijJ.png"
-    },
-    {
-      "id": "tmdb:328997",
-      "type": "series",
-      "name": "Qesma w Naseeb: Al-Aroos w Al-Hamat",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//iigxfTv80RDApF3pozha19uA4kz.jpg",
-      "background": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//iigxfTv80RDApF3pozha19uA4kz.jpg",
-      "description": "",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tt43660074",
       "type": "series",
       "name": "POTENTIAL \"Tadayoshi Ohkura\"",
@@ -935,23 +926,85 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt44871098",
+      "id": "tt33043892",
       "type": "series",
-      "name": "7 vs. Wild: Wildcard Competition",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//fEUPkDKEAPMXUv9MmaFG7rcj3BW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ljPwmcohnPhn0VOEeI41J4jrw2b.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt44871098/img",
-      "description": "",
-      "releaseInfo": "2026"
+      "name": "Dexter: Resurrection",
+      "poster": "https://resizing.flixster.com/V3LduWMbAlkjqAUGqT_WXXcRNgY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTk3ODYyOWEtZDZiNi00NGIxLWE2YWEtZDdhM2JhMDliZjE1LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zmSrXguBz56KTnCR7Tvi5vLjjI1.png",
+      "description": "Tomatometer 90%"
     },
     {
-      "id": "tt33270224",
+      "id": "tt9340526",
       "type": "series",
-      "name": "Cupertino",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32898304_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rWpDBJIePBvmMD2GQk0BHRw8xgr.png",
-      "description": "Tomatometer 100%"
+      "name": "P-Valley",
+      "poster": "https://resizing.flixster.com/F9Qit-woKmho_OsEZ5FcIbpTtf8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzRhNzkwNWQtYWZlOS00YTFlLTlmZDMtNjViNjIxM2ExOTExLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/qaBwj91q7bx21y4xFAAYHR7wrDL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hG8MiKrDOxH2iBgeIAEGe59RPNz.png",
+      "description": "Tomatometer 95%"
+    },
+    {
+      "id": "tt6151526",
+      "type": "series",
+      "name": "The Rainmaker",
+      "poster": "https://resizing.flixster.com/UdOh6vSqafVyq0uk0vlFx7iXmSI=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzJhZTIzYzEtNjZiZC00Y2NmLWIyMmMtYjUxOTUwMDViMWM1LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/8ZJYKoCmRCdaMDArewEwg3Uy8Bg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/avur9Jx0zfV4X6aKBmmZQSLiQ6i.png",
+      "description": "Tomatometer 55%"
+    },
+    {
+      "id": "tt14379784",
+      "type": "series",
+      "name": "The Devil's Hour",
+      "poster": "https://resizing.flixster.com/JGirM4BcLVac7R8clPe0O0_1sV8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYjU3ZjEzZjQtMmM4MS00NTNlLWFiZTItYmY5ZTZiOWEwMWU4LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/8rBrzG1JbZPmuolA26Og3k8pPQA.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6lpHkRGwOjCSyK3P7RvT1djtOhI.png",
+      "description": ""
+    },
+    {
+      "id": "tt1800864",
+      "type": "series",
+      "name": "Gold Rush",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8825082_b_v12_bb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7phPrvswZeLQDc0n381q6xmgJGw.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dhoW3tgHqolJ862K0xHpaylgGYm.png",
+      "description": ""
+    },
+    {
+      "id": "tt33745056",
+      "type": "series",
+      "name": "It's Florida, Man",
+      "poster": "https://resizing.flixster.com/E7ajOn3sJ7NvdFEgAoTg3IGN8G0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNWVjNGIwYzctZjI5OC00NjdkLThhMDEtMGRlZGU3M2YxNGUwLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/hbWqmgF9NYU2ATBWqvhLnOCeW2V.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6mddSQ09Intb2KXv9JXiejmD5tN.png",
+      "description": ""
+    },
+    {
+      "id": "tt1286677",
+      "type": "series",
+      "name": "Forbidden Love",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27707587_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zcEKO2vdfXAJoAnlgARyhGthLvK.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt1286677/img",
+      "description": ""
+    },
+    {
+      "id": "tt0924651",
+      "type": "series",
+      "name": "The Graham Norton Show",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186449_b_v11_an.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5UNcEz7Lc3OGilpPn1Tb9cd1xsc.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xZkWYamzlT6nFu9MI2Rr6NkjedX.png",
+      "description": ""
+    },
+    {
+      "id": "tt7316998",
+      "type": "series",
+      "name": "House of Games",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14488283_b_v8_ao.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cgmhJD4uq1ZlkcpDgPWCV0hu1Ry.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/g0FgoykxpopLTzZMrTyYDqJmjyf.png",
+      "description": ""
     },
     {
       "id": "tt15499118",
@@ -984,7 +1037,7 @@
       "id": "tt2815522",
       "type": "series",
       "name": "Southern Charm",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9897386_b_v12_am.jpg",
+      "poster": "https://resizing.flixster.com/JACpnz9_bbyF-_e28MW1QkdJma0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9897386_b_v12_am.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/m0uNha1CSBDxJmqvcNWm7fMgppe.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/b3UHjwZrTOjeJD03Etw4Ec4PcU8.png",
       "description": ""
@@ -993,25 +1046,16 @@
       "id": "tt27954448",
       "type": "series",
       "name": "Law & Order Toronto: Criminal Intent",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26603650_b_v12_am.jpg",
+      "poster": "https://resizing.flixster.com/_vfhoBzPf5py6ZYxsFU7qDKX6aE=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26603650_b_v12_am.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zR5heBBqrKcx4TO2LwLD5Pg2H4c.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/zxMi43DtThzaQhPb4qn9nXSC0GA.png",
-      "description": ""
-    },
-    {
-      "id": "tt1286677",
-      "type": "series",
-      "name": "Forbidden Love",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27707587_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zcEKO2vdfXAJoAnlgARyhGthLvK.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt1286677/img",
       "description": ""
     },
     {
       "id": "tt2401919",
       "type": "series",
       "name": "Mayday",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p203985_b_v12_ds.jpg",
+      "poster": "https://resizing.flixster.com/I5pqwWvWxQ_dUBPzx1wxkBHsg9E=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p203985_b_v12_ds.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/aMBXvl2hJZneB1XKygjXhEyDLLP.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt2401919/img",
       "description": ""
@@ -1020,18 +1064,9 @@
       "id": "tt0795129",
       "type": "series",
       "name": "House Hunters International",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185817_b_v12_db.jpg",
+      "poster": "https://resizing.flixster.com/7fnwVmYx1uQWdRK_IXY7sn7G11Y=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185817_b_v12_db.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/q0zY5AbqOhCghYWWwzpfT7dhcfb.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/3ClRDwDNP8OOID7MCbZOvcyYKpv.png",
-      "description": ""
-    },
-    {
-      "id": "tt7316998",
-      "type": "series",
-      "name": "House of Games",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14488283_b_v8_ao.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cgmhJD4uq1ZlkcpDgPWCV0hu1Ry.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/g0FgoykxpopLTzZMrTyYDqJmjyf.png",
       "description": ""
     },
     {
@@ -1275,85 +1310,6 @@
       "poster": "https://resizing.flixster.com/fdBNfzHSfbMu6ulkRLyptNTcWC0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12504707_b_v12_ao.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/eptaUIUYrbJEK7Nfwlw49RXclrd.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/bI1eduL7nparzyM2z0i2hZkQ9eE.png",
-      "description": ""
-    },
-    {
-      "id": "tt36694933",
-      "type": "series",
-      "name": "90 Day: Hunt for Love",
-      "poster": "https://resizing.flixster.com/W_5CruvjrxChLarJ3FGy98B9Tfk=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30136796_b_v12_ah.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/u33XkP4bARiOCW72AvrQU2MT6ls.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/aANislJBozR7nM7Y7yQlzlpODNK.png",
-      "description": ""
-    },
-    {
-      "id": "tt2342499",
-      "type": "series",
-      "name": "Below Deck",
-      "poster": "https://resizing.flixster.com/gn2bIywlIengWlAYfjlECfCsIJI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9194492_b_v12_ca.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yL3g0vf5938of5GHQrfClzuLC15.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qJNw1XKBOag3VHraa2SW304PMzJ.png",
-      "description": ""
-    },
-    {
-      "id": "tt45775175",
-      "type": "series",
-      "name": "Sweet Deceit",
-      "poster": "https://resizing.flixster.com/Xkwi3v-4W9XY0WgAzRm87y-qwP8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34024775_b_v12_ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/160WLvcboP94lwnnOd2fN5T9Nrq.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt1466074",
-      "type": "series",
-      "name": "Columbo",
-      "poster": "https://resizing.flixster.com/dkEdojCowMVqw6Mv7rPl_rfVRfA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184135_b_v12_af.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/d7cH4zt3xoqRQnLqYXMPOrUz5k3.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hagNwCmR70pvrNZ3vvPoMTyj3hv.png",
-      "description": ""
-    },
-    {
-      "id": "tt38111186",
-      "type": "series",
-      "name": "Love Cheats",
-      "poster": "https://resizing.flixster.com/RZG4FB-gPmRTA4UYe_9CGfk_kY4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27200823_b_v12_ae.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aiU2Iznv02nmJibQpjejAkPwC4s.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fitDoUXb1TbWx1f7ArJjzYW5OTa.png",
-      "description": ""
-    },
-    {
-      "id": "tt0390700",
-      "type": "series",
-      "name": "Escape to the Country",
-      "poster": "https://resizing.flixster.com/pqq9iN8kFQBBaue1VkZqu-wQag0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p379352_b_v11_bp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vzw3tHpCWkGUsVwLV0SvqMHZJqt.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kIzJRfta77wxKOlefyfkBE68kOe.png",
-      "description": ""
-    },
-    {
-      "id": "tt12867810",
-      "type": "series",
-      "name": "Start Up",
-      "poster": "https://resizing.flixster.com/NvqCjbdfbwkq3AazPIBBFcAcjIw=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10086190_b_v13_ac.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/v9Ej3dWhR0nFcLPOtvdPFXC6DN9.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ufnG2iy1bJTemn9QML5S4TPEVzw.png",
-      "description": ""
-    },
-    {
-      "id": "tt14330440",
-      "type": "series",
-      "name": "Tuttle Twins",
-      "poster": "https://resizing.flixster.com/FgczuMEDYN-7NQJXhKQiggPTDDA=/164x246/v2/https://resizing.flixster.com/DmrZ-5zxn4HAxZ0xcTCBdEhS8n4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZDIyOTk2NmQtNjM1Yi00YzY5LTlmOTUtYjcyNDkzODE5ZDdiLnBuZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/4ndun7pyZyHuokSWj7SCkp3j8E6.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6fhzLlycYZNCfVDwVMdbHmUMR36.png",
-      "description": ""
-    },
-    {
-      "id": "tt5937362",
-      "type": "series",
-      "name": "Woodsmith Shop",
-      "poster": "https://resizing.flixster.com/woVtotxlbJEQvZ2TAkou5EY4ovE=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p531552_b_v12_ad.jpg",
-      "background": "https://resizing.flixster.com/woVtotxlbJEQvZ2TAkou5EY4ovE=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p531552_b_v12_ad.jpg",
       "description": ""
     }
   ]

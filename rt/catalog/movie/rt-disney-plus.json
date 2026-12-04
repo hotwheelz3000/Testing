@@ -500,6 +500,26 @@
       "logo": "https://image.tmdb.org/t/p/w500/majLMXfIqGaoQS3K66aKrNld0Vg.png"
     },
     {
+      "id": "tt35699057",
+      "type": "movie",
+      "name": "Jessica Kirson: I'm the Man",
+      "releaseInfo": "",
+      "description": "Jessica Kirson shares her searing perspective on everything from TikTok girls to her bizarre time at a trauma center.",
+      "poster": "https://image.tmdb.org/t/p/w500/w4cBtYKz8oQy7zGvW571qDIol6b.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/96DgXdnKfCQHO5P6bd4qmzaILBX.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bBGTm9DrZcT0elZd6L6Yqnnv2Vc.png"
+    },
+    {
+      "id": "tt34429053",
+      "type": "movie",
+      "name": "Flintoff",
+      "releaseInfo": "",
+      "description": "Looks back at Andrew 'Freddie' Flintoff’s incredible life and cricketing career that saw him win two Ashes series with England and become a national sporting hero, whilst charting his life today and return to cricket following his life-altering car crash in 2022.",
+      "poster": "https://image.tmdb.org/t/p/w500/5JGlPGpphbc1wh4FQAub4kvum9U.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dMFoqxGjVj5jI5nGAKwj2wBhvl5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/sxCMA4pNrpwJFD0gmFhWxhF8eEn.png"
+    },
+    {
       "id": "tt36372021",
       "type": "movie",
       "name": "Guardians of the Galapagos",
@@ -1175,16 +1195,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/eLHAQWHQYViEslW4JAdV1eRFSlB.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/s8Uph48OjSrZqHoIZaY4L4jPNs3.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt33317283/img"
-    },
-    {
-      "id": "tt27836519",
-      "type": "movie",
-      "name": "Quite Like Paradise",
-      "releaseInfo": "",
-      "description": "Ugo Conti, charismatic Italian aristocrat and influencer, arrives in Mexico where he seduces the Mexican high society. When he meets Frida Becker again, the love of his past, he will end up in the center of a struggle for political power.",
-      "poster": "https://image.tmdb.org/t/p/w500/A8VZVAMGPKl4Tm4XHAvrtAb5pKd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lZKDDeX6oY57A2yWewUo89A4Yai.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/iTjyv8hz0rYLJrEcnfU5UW3xIkb.png"
     }
   ]
 }

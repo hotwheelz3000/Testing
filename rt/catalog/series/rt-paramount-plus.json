@@ -979,6 +979,33 @@
       "releaseInfo": "2022"
     },
     {
+      "id": "tt10827252",
+      "type": "series",
+      "name": "The Drew Barrymore Show",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18629596_b_v12_af.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zv0KJTB36V59qBfVPd4c5FADQOk.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fwch6KV8DBlIZkFK3RRlZjfroTr.svg",
+      "description": ""
+    },
+    {
+      "id": "tt0069658",
+      "type": "series",
+      "name": "The Young and the Restless",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183904_b_v12_ai.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/24plaX4WSNEbqx74MzZBLPwlpBE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7kDWTV2oeNucKzSjyURtuoq7iFh.png",
+      "description": ""
+    },
+    {
+      "id": "tt33270224",
+      "type": "series",
+      "name": "Cupertino",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32898304_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rWpDBJIePBvmMD2GQk0BHRw8xgr.png",
+      "description": "Tomatometer 100%"
+    },
+    {
       "id": "tt26591110",
       "type": "series",
       "name": "Elsbeth",
@@ -1033,30 +1060,12 @@
       "description": ""
     },
     {
-      "id": "tt10827252",
-      "type": "series",
-      "name": "The Drew Barrymore Show",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18629596_b_v12_af.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zv0KJTB36V59qBfVPd4c5FADQOk.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fwch6KV8DBlIZkFK3RRlZjfroTr.svg",
-      "description": ""
-    },
-    {
       "id": "tt0115147",
       "type": "series",
       "name": "The Daily Show",
       "poster": "https://resizing.flixster.com/49lTpKcaHWpx6B_BKooAcGifciA=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZDI0ODgwMjItNmIyMi00MDA4LTkxYjItNzM2NGJhZjE1NDMwLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/qLMfcvdCcCGD2BNLH8b6ZCBuO7D.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/9eInNwjZGU0ZNQM0QYgJwFpZ7ka.png",
-      "description": ""
-    },
-    {
-      "id": "tt0069658",
-      "type": "series",
-      "name": "The Young and the Restless",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183904_b_v12_ai.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/24plaX4WSNEbqx74MzZBLPwlpBE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7kDWTV2oeNucKzSjyURtuoq7iFh.png",
       "description": ""
     },
     {
@@ -1135,7 +1144,7 @@
       "id": "tt36852013",
       "type": "series",
       "name": "Harlan Coben's Final Twist",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30177542_b_v12_aa.jpg",
+      "poster": "https://resizing.flixster.com/iZiwVXP7wbXYz2Y741C8oXuq9iA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30177542_b_v12_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cWpmxJNlQWOVF2wPH4TjzIozRZ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/32rj9BlkFpMSLwpbbwHQulXzEiW.png",
       "description": ""
@@ -1144,15 +1153,15 @@
       "id": "tt31922535",
       "type": "series",
       "name": "How Did They Fix That?",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25005731_b_v8_ab.jpg",
-      "background": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25005731_b_v8_ab.jpg",
+      "poster": "https://resizing.flixster.com/DQAhSnLsOoEiwRPHCSiEky5YbX8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25005731_b_v8_ab.jpg",
+      "background": "https://resizing.flixster.com/DQAhSnLsOoEiwRPHCSiEky5YbX8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25005731_b_v8_ab.jpg",
       "description": ""
     },
     {
       "id": "tt36849871",
       "type": "series",
       "name": "Marshals",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30177518_b_v12_af.jpg",
+      "poster": "https://resizing.flixster.com/4LX6ksns_HvUb2p9TRiRAUyYkKY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30177518_b_v12_af.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/zQd9MXHkpm1ARY4WAvKkrjp1dRH.png",
       "description": "Tomatometer 48%"
@@ -1165,15 +1174,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/s4jP2FlmBlFn3BgQJ0tWACl4bZN.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/oymXh0PRTAHhi7utBQzCgqBHqBn.png",
       "description": ""
-    },
-    {
-      "id": "tt33043892",
-      "type": "series",
-      "name": "Dexter: Resurrection",
-      "poster": "https://resizing.flixster.com/IXQYxYQthurjfL8Cd4OSMw6UdVo=/164x246/v2/https://resizing.flixster.com/V3LduWMbAlkjqAUGqT_WXXcRNgY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTk3ODYyOWEtZDZiNi00NGIxLWE2YWEtZDdhM2JhMDliZjE1LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zmSrXguBz56KTnCR7Tvi5vLjjI1.png",
-      "description": "Tomatometer 90%"
     },
     {
       "id": "tt0206512",
@@ -1320,15 +1320,6 @@
       "poster": "https://resizing.flixster.com/veWHhaiAIdHZQ17bv_2WTD-_MdI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34366372_b_v11_ab.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9TTm3QTyku7TDlo5pJhKKke9asD.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/r0oi6zToPlR2dooc7EPB2hTFENu.png",
-      "description": ""
-    },
-    {
-      "id": "tt3121722",
-      "type": "series",
-      "name": "PAW Patrol",
-      "poster": "https://resizing.flixster.com/iHos2xsU2_fWo6J_61LDzvGzk7k=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10077400_b_v12_db.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fJqJEoKWozJIgPKiOCwcOFqwAIj.png",
       "description": ""
     },
     {

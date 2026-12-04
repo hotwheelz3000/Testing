@@ -441,6 +441,14 @@
       "logo": "https://image.tmdb.org/t/p/w500/jTJ8vWFYbHYCZobgjJEs44MOZN7.svg"
     },
     {
+      "id": "tt37041335",
+      "type": "movie",
+      "name": "Nando Between Two Worlds - A Sintonia Film",
+      "releaseInfo": "2026",
+      "poster": "https://image.tmdb.org/t/p/w500/lP558W6RgDYaQvs9GKNGPUhVOLU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pWvYluV8GNWQJRC4IdrZuJPLwzO.jpg"
+    },
+    {
       "id": "tt32332915",
       "type": "movie",
       "name": "I Want Your Sex",
@@ -1178,15 +1186,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt24326462/img",
       "background": "https://image.tmdb.org/t/p/w1280/jxQIjkJBTyZSxN3yyilpR0ns6HA.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/P1PrWgEarWXvb3KsiDplpqcnUX.png"
-    },
-    {
-      "id": "tt28521744",
-      "type": "movie",
-      "name": "Crocodile Tears",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt28521744/img",
-      "background": "https://image.tmdb.org/t/p/w1280/26jdW1jUZ4RBRqhDx53oqSpXfoR.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/t7ZvfiJM38mt22RGZudZhVYU2HA.png"
     }
   ]
 }

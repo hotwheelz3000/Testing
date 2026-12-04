@@ -15,7 +15,8 @@
       "type": "series",
       "name": "Love Is Blind: South Africa",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
-      "background": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/aeliT8bttaAknTYbSYCE5F6FVDN.png",
       "description": "Is love blind in Mzansi? Dineo and Solo Langa host this love experiment where South African singles date and connect sight unseen, hoping to find forever.",
       "releaseInfo": "2026"
     },
@@ -66,7 +67,7 @@
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/dM6yg0hDcbnfFIMea4OBQI7ZC2p.png",
-      "description": "When wealthy bachelors arrive in their neighborhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr. Bingley, while Elizabeth clashes with Bingley's proud friend Mr. Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
+      "description": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
       "releaseInfo": "2026"
     },
     {
@@ -91,7 +92,7 @@
     {
       "id": "tt51314202",
       "type": "series",
-      "name": "Honey Trap",
+      "name": "HONEY TRAP",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//vhH8lY3BTCt8r4QhsfIZSmGIct2.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hNmCT52oHSmNbgKdX6gmpMGClMK.jpg",
       "description": "A group of friends simultaneously stage romantic 'honey traps' on people close to them while hidden cameras roll. In the studio, a panel of comedians reacts as the separate pranks collide.",
@@ -118,14 +119,14 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:344186",
+      "id": "tt52800690",
       "type": "series",
       "name": "Melbourne Mates",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//nk6rU7Nn0UjEsioAV8zh2O5MGgY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3lRnx2U4pQM7aC1VBw24rExucGn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A19f7lmCRkBc7SNxXUoAhXQTsnu.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/otPQyPetsQoFWH8AucmjaXmYEFb.png",
       "description": "When two couples become housemates in Melbourne, their personalities clash as they navigate the ups and downs of relationships, money and their dreams.",
-      "releaseInfo": "2026",
-      "logo": "https://image.tmdb.org/t/p/w500/otPQyPetsQoFWH8AucmjaXmYEFb.png"
+      "releaseInfo": "2026"
     },
     {
       "id": "tt50366235",
@@ -949,6 +950,51 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tt11041332",
+      "type": "series",
+      "name": "Yellowjackets",
+      "poster": "https://resizing.flixster.com/HFC3tGB1ElYpM9aHGWufgVMAmVw=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDJjOTcxMzUtYjE4YS00MDY2LWFmYWYtMTU2ODY1NWI1ODJlLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rNTY34G4jfaT7YUiSRFw8vtSOjG.png",
+      "description": "Tomatometer 91%"
+    },
+    {
+      "id": "tt31106862",
+      "type": "series",
+      "name": "Happy's Place",
+      "poster": "https://resizing.flixster.com/Xdh3f_ZXA9oo_o-4qrqwd_aXXIY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYmIyZDU4NDgtMDFlNC00NjA1LTliNjEtZDc4MWI1Y2NlYzI2LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/lQ9Yun6lMNNcQWFM0r2iKReKQeO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fBNWt5oFlZY3BSBsodGP7MOkpXn.png",
+      "description": ""
+    },
+    {
+      "id": "tt0426769",
+      "type": "series",
+      "name": "Peppa Pig",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p274928_b_v8_br.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r9QAxAW2KGQaVnEOxXKJuZ6RSJe.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4ROhs4WEFyLn68mjrF9TkFrGzyH.png",
+      "description": ""
+    },
+    {
+      "id": "tt3121722",
+      "type": "series",
+      "name": "PAW Patrol",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10077400_b_v12_db.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fJqJEoKWozJIgPKiOCwcOFqwAIj.png",
+      "description": ""
+    },
+    {
+      "id": "tt9817298",
+      "type": "series",
+      "name": "Selling Sunset",
+      "poster": "https://resizing.flixster.com/jyXcY6yVp44KBTslVwn1iE-qK78=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZjc2YmU2MjctZmIzNS00YzYxLThmMmUtY2E0NWI5ZWZhNTk5LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/zzAPTDTHi7wrP99iD6x940wLjPy.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zSVUoPlO8FQOks8WrkF56xhNgTQ.png",
+      "description": ""
+    },
+    {
       "id": "tt32378211",
       "type": "series",
       "name": "Mistletoe Murders",
@@ -1051,7 +1097,7 @@
       "id": "tt30003786",
       "type": "series",
       "name": "The Great Indian Kapil Show",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26973720_b_v8_aa.jpg",
+      "poster": "https://resizing.flixster.com/2dup6x3S8MhwJA8kImAaT5uMpkI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26973720_b_v8_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/w8L2oVjsSRZdZ1Wcszot9cKZMRO.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ulJpJulH2l9OKopOKZuWmZXKDhW.png",
       "description": ""
@@ -1060,7 +1106,7 @@
       "id": "tt32344704",
       "type": "series",
       "name": "Tougen Anki",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30289253_b_v11_ad.jpg",
+      "poster": "https://resizing.flixster.com/tnWtO30zGQIs9kjBRdjdzOolT2s=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30289253_b_v11_ad.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/k7h9p81H6X6TGV70TgOp4TmjXco.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/5KJjTVvl4ZDFJNHT5NV6etyBHCy.png",
       "description": ""
@@ -1073,15 +1119,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/yXkRoVxzXRl23nZcLABWfiAlTye.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/uOvxgYUV63Ow4ntdXiUhEVS2l2q.png",
       "description": ""
-    },
-    {
-      "id": "tt11041332",
-      "type": "series",
-      "name": "Yellowjackets",
-      "poster": "https://resizing.flixster.com/bmC-QrpOpXxxgtF7Vze0YC-zd3w=/164x246/v2/https://resizing.flixster.com/HFC3tGB1ElYpM9aHGWufgVMAmVw=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDJjOTcxMzUtYjE4YS00MDY2LWFmYWYtMTU2ODY1NWI1ODJlLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rNTY34G4jfaT7YUiSRFw8vtSOjG.png",
-      "description": "Tomatometer 91%"
     },
     {
       "id": "tt39906446",
@@ -1189,30 +1226,12 @@
       "description": ""
     },
     {
-      "id": "tt31106862",
-      "type": "series",
-      "name": "Happy's Place",
-      "poster": "https://resizing.flixster.com/5snUXKDuVfbUwkzztEAVYy3FRXI=/164x246/v2/https://resizing.flixster.com/Xdh3f_ZXA9oo_o-4qrqwd_aXXIY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYmIyZDU4NDgtMDFlNC00NjA1LTliNjEtZDc4MWI1Y2NlYzI2LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/lQ9Yun6lMNNcQWFM0r2iKReKQeO.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fBNWt5oFlZY3BSBsodGP7MOkpXn.png",
-      "description": ""
-    },
-    {
       "id": "tt16098700",
       "type": "series",
       "name": "Fire Country",
       "poster": "https://resizing.flixster.com/Cdnzd39Lz0m82wM31EXhwhorLfM=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22213607_b_v12_an.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/r6jUY6q3ObYOeFFWxM7jemS7IWE.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/p3ERm7hTttnkOSb57Yq5xOZRlA3.png",
-      "description": ""
-    },
-    {
-      "id": "tt0426769",
-      "type": "series",
-      "name": "Peppa Pig",
-      "poster": "https://resizing.flixster.com/KPbyBT16_dTcfT5oJarpI2kRw34=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p274928_b_v8_br.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r9QAxAW2KGQaVnEOxXKJuZ6RSJe.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4ROhs4WEFyLn68mjrF9TkFrGzyH.png",
       "description": ""
     },
     {
@@ -1670,15 +1689,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/lxy9FmBY7u2V7DE6alBF6GWp0py.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/aJ5Qw6xGZZY8YXk8iEY3OFOvCaA.png",
       "description": ""
-    },
-    {
-      "id": "tt18546730",
-      "type": "series",
-      "name": "The Walking Dead: Dead City",
-      "poster": "https://resizing.flixster.com/ewjQPejSiU3JGprjStzzXvCQguA=/164x246/v2/https://resizing.flixster.com/EQ2XuXl1SJERf9W2E_gGlGCOo2U=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYmQ3ZjUwNzYtMDI2Yy00ZTlmLWI2NTQtNmU4OGJmNjQyM2Q1LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/vV5LKWmuysEe5wsuZJGbdiL5XJ2.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ybJWS5ax2iJjfJ22SwYEYXDXWrB.png",
-      "description": "Tomatometer 78%"
     }
   ]
 }

@@ -28,6 +28,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/vkdQvTWf5VYYIhAz6nHLBaGWI87.png"
     },
     {
+      "id": "tt16995302",
+      "type": "movie",
+      "name": "The Man with the Bag",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt16995302/img",
+      "background": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cxNapqIxbpCRssRJckLb9YnQ4LA.png"
+    },
+    {
       "id": "tt34691287",
       "type": "movie",
       "name": "In a Holidaze",
@@ -1136,6 +1145,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/oD2AyS0B8JcemPHbsMvKffdhTXE.png"
     },
     {
+      "id": "tt11866682",
+      "type": "movie",
+      "name": "Love is Love",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt11866682/img",
+      "background": "https://image.tmdb.org/t/p/w1280/8fN4YSYUOAlYmUcqzGCuztaXms6.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7pw4fy56nHzWo86MIBrEimImasZ.png"
+    },
+    {
       "id": "tt32298494",
       "type": "movie",
       "name": "Late Fame",
@@ -1608,24 +1626,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt35064672/img",
       "background": "https://image.tmdb.org/t/p/w1280/7CJQvCO8aNKEewAFw90qvQ7fr1T.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/gSW7GIQcAa7Pbhp8N8mSGAWP5ln.png"
-    },
-    {
-      "id": "tt37675037",
-      "type": "movie",
-      "name": "Maddie's Secret",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt37675037/img",
-      "background": "https://image.tmdb.org/t/p/w1280/39RIvioR4KJWMnzjjZGUWOoQxzv.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5gAkimGDnvnBnFrqCZQt2Zdtd6y.png"
-    },
-    {
-      "id": "tt40572470",
-      "type": "movie",
-      "name": "Deewana",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt40572470/img",
-      "background": "https://image.tmdb.org/t/p/w1280/mJbEcp6qEqE7OcfecjzUPKBzL9R.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/z1kYqZm61XZjS6o9WJGVe9JadVL.png"
     }
   ]
 }

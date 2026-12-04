@@ -4,7 +4,7 @@
       "id": "tt39000685",
       "type": "series",
       "name": "Caldas: El último barco",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//vEwWCE6kuThzWLO4yQ8tduFGzMY.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//vwLbBGwSaSOCBrQPJesd4gocn3i.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/fbujjLUgnRRolcWeLS0o9T56SO2.jpg",
       "description": "Inspector Leo Caldas and his new assistant, Estévez, are in charge of the investigation into the disappearance of Mónica Andrade, the daughter of a prominent surgeon from Vigo.",
       "releaseInfo": "2026"
@@ -894,15 +894,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/kZ7cgiYIqUVYl8Z81cLXhRY9Ofr.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/thjmZJ1gIGi5v5emyxGFjWZvtoZ.png",
       "description": ""
-    },
-    {
-      "id": "tt14040910",
-      "type": "series",
-      "name": "Queens",
-      "poster": "https://resizing.flixster.com/fG6Tgpws_0zyhXF-Z2PPuSxaLfo=/164x246/v2/https://resizing.flixster.com/FgX_XWAhr2yo36RzfVHLmTIOEgA=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYTQ1NzA4NDktMWU4MS00YzFjLTkwODMtMGE0ZjEzN2FiN2Y0LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/vutXU0IFbKLNhdNUshcR7dz8msE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mXXSTzhKYiaBNOro9Y0NbSctJRS.png",
-      "description": "Tomatometer 80%"
     }
   ]
 }

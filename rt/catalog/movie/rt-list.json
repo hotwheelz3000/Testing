@@ -11,6 +11,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/xIPvTGk5NjgyYP2myFvQPdPik4p.png"
     },
     {
+      "id": "tt39367834",
+      "type": "movie",
+      "name": "Bobby Lee: Finally",
+      "releaseInfo": "",
+      "description": "Comedian Bobby Lee is releasing his first-ever hour-long stand-up comedy special, Bobby Lee: Finally, after more than 30 years in comedy.",
+      "poster": "https://image.tmdb.org/t/p/w500/ahQKkfWgg4mJv9hIZIdC4cXObSA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/z9xWewzdJmH2ewuFcBkLywzAGyL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/lcjKpmViuUj16xwOghzFgrfoFsg.png"
+    },
+    {
       "id": "tt49241977",
       "type": "movie",
       "name": "Wolves Up Close with Bertie Gregory",
@@ -98,6 +108,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/vQ69OZWDZ90ktHcW2Ku01ht4eis.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1lN0J2L4j0U2gtwZtfjET5tYbtc.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/uNNULjSeqGU5Jb18GaSku6xpCSY.png"
+    },
+    {
+      "id": "tt21285562",
+      "type": "movie",
+      "name": "The Dog Stars",
+      "releaseInfo": "",
+      "description": "After the world's population has been ravaged by a pandemic, a man lives a lonesome existence in a Colorado airplane hangar with his dog and a dour gunman he has befriended. When a mysterious transmission comes through on the radio while he’s flying his old Cessna, it sparks a hunt for the provenance of the sound.",
+      "poster": "https://image.tmdb.org/t/p/w500/5O616X9vmRzQdB68PHzBewPittd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mk9IHaDuNrhF9hf5LNYFLsyrfUb.png"
     },
     {
       "id": "tt43657324",
@@ -1965,26 +1985,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/6ep6gw90TJ8bYvJC6hEDo8SxjoJ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gIwG9UWJLsiSBfaG5GJWGj9ghXD.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/clqBi9clFgz7YS58yDiC3rd7MQf.svg"
-    },
-    {
-      "id": "tt35699057",
-      "type": "movie",
-      "name": "Jessica Kirson: I'm the Man",
-      "releaseInfo": "",
-      "description": "Jessica Kirson shares her searing perspective on everything from TikTok girls to her bizarre time at a trauma center.",
-      "poster": "https://image.tmdb.org/t/p/w500/w4cBtYKz8oQy7zGvW571qDIol6b.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/96DgXdnKfCQHO5P6bd4qmzaILBX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bBGTm9DrZcT0elZd6L6Yqnnv2Vc.png"
-    },
-    {
-      "id": "tt34429053",
-      "type": "movie",
-      "name": "Flintoff",
-      "releaseInfo": "",
-      "description": "Looks back at Andrew 'Freddie' Flintoff’s incredible life and cricketing career that saw him win two Ashes series with England and become a national sporting hero, whilst charting his life today and return to cricket following his life-altering car crash in 2022.",
-      "poster": "https://image.tmdb.org/t/p/w500/5JGlPGpphbc1wh4FQAub4kvum9U.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dMFoqxGjVj5jI5nGAKwj2wBhvl5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/sxCMA4pNrpwJFD0gmFhWxhF8eEn.png"
     }
   ]
 }

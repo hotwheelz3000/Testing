@@ -94,7 +94,8 @@
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//rBL04exdInHWTlcoqCVIrXcCm2a.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rU4lK4aFt3aDuODpxP4gIMTzqyi.jpg",
       "description": "Scrubs stars and longtime friends Zach Braff and Donald Faison revisit the beloved hospital comedy episode by episode, sharing behind-the-scenes stories, memories from the set and conversations with cast members and fans.",
-      "releaseInfo": "2026"
+      "releaseInfo": "2026",
+      "logo": "https://image.tmdb.org/t/p/w500/5jSsBupNxkiVqTUKaOt6PvpPnxr.png"
     },
     {
       "id": "tmdb:334707",
@@ -140,6 +141,7 @@
       "name": "The UnBelievable:  Encounters with Dan Aykroyd",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//8NF55AAaXUMEj8pQxffyHopoXWW.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/aPU7lQExZXxKxg5OdVEqGUoCbt3.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3wKvtJT3DfeR9VrNrknYVDuXkSz.png",
       "description": "What happens when an ordinary day takes a truly extraordinary turn? Dan Aykroyd dives into history's strangest brushes with the unexplained—from alleged alien abductions and cryptid sightings to haunted houses, ghostly visitors, and demonic possessions. Whether you call them impossible, paranormal, or just plain weird, these are the encounters that left witnesses rattled, investigators scratching their heads, and skeptics wondering if there might be more out there than we can explain.",
       "releaseInfo": "2026"
     },
@@ -278,9 +280,10 @@
       "type": "series",
       "name": "Hey Jonas!",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//cQy7WtYl0Oj1OdefrUj7h1ITpTy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fCaNcSkkabndgDUur4OdiTl0OTr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/q35MfdNJDh1C2LTw67gt2eMXb2k.jpg",
       "description": "It's the Jonas Brothers you know... music, music, music, yes, brothers. Now, it is a fact that we have been given another form of distraction, it is disrespectful, and the thing is, we are not bothered by it. Continue at the pace at which the Jonas Brothers were conducting in-depth conversations for a while, like they are doing now.",
-      "releaseInfo": "2026"
+      "releaseInfo": "2026",
+      "logo": "https://image.tmdb.org/t/p/w500/9hNqgByqoqGPGfIdSXloB3eDvfm.png"
     },
     {
       "id": "tt42670541",
@@ -981,6 +984,59 @@
       "description": ""
     },
     {
+      "id": "tt0123366",
+      "type": "series",
+      "name": "The View",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184466_b_v12_ah.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tHZsAFdtNsKNxE58jopl9Eh4f7a.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hGpt0llXFh5T3qDKxzeMNNh4TOB.png",
+      "description": ""
+    },
+    {
+      "id": "tt0369117",
+      "type": "series",
+      "name": "House Hunters",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185405_b_v12_dg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ao8nyHyawWnuwRXdAnGUXBsjHRm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ZhBMa4VggywIhCawgozzrVrvPP.png",
+      "description": ""
+    },
+    {
+      "id": "tt27053309",
+      "type": "series",
+      "name": "The UnBelievable With Dan Aykroyd",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26008905_b_v12_aw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AfIZmPmhqO1AX1ZopEDoCaNAVGO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mQAnpFQeQMpWWqkjXVzf2THUlrY.png",
+      "description": ""
+    },
+    {
+      "id": "tt0159881",
+      "type": "series",
+      "name": "Jeopardy!",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184056_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/55tcKzl0gZ0lR1q7TrVJm0h9lkT.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hXubFnO5leCpSielP3s6yt4x3t5.png",
+      "description": ""
+    },
+    {
+      "id": "tt6459472",
+      "type": "series",
+      "name": "Cold Case Files",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p13748348_b_v12_af.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yElRqLB6Iw1qAPTGdVT33Qym4rm.jpg",
+      "description": ""
+    },
+    {
+      "id": "tt1020913",
+      "type": "series",
+      "name": "Diners, Drive-Ins and Dives",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185941_b_v12_cx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tKtxE1KzqKDg3HIXNnlr7VpuWzd.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4pvA2GF9ZZwlBLtrKcq9GUFmybP.png",
+      "description": ""
+    },
+    {
       "id": "tt8467296",
       "type": "series",
       "name": "Love Island Australia",
@@ -1044,15 +1100,6 @@
       "description": ""
     },
     {
-      "id": "tt0123366",
-      "type": "series",
-      "name": "The View",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184466_b_v12_ah.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tHZsAFdtNsKNxE58jopl9Eh4f7a.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hGpt0llXFh5T3qDKxzeMNNh4TOB.png",
-      "description": ""
-    },
-    {
       "id": "tt0320037",
       "type": "series",
       "name": "Jimmy Kimmel Live!",
@@ -1070,28 +1117,11 @@
       "description": ""
     },
     {
-      "id": "tt0159881",
-      "type": "series",
-      "name": "Jeopardy!",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184056_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/55tcKzl0gZ0lR1q7TrVJm0h9lkT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hXubFnO5leCpSielP3s6yt4x3t5.png",
-      "description": ""
-    },
-    {
       "id": "tt39230248",
       "type": "series",
       "name": "That Thrifting Show with Lara Spencer",
       "poster": "https://resizing.flixster.com/Z_s6pRCslh6LRupP8l4-KyLVW5Q=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvY2YxMTM0NjMtNGM1NS00ZGQxLWE0YWMtYjc5NjA5YjQ1ZDU3LmpwZw==",
       "background": "https://resizing.flixster.com/Z_s6pRCslh6LRupP8l4-KyLVW5Q=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvY2YxMTM0NjMtNGM1NS00ZGQxLWE0YWMtYjc5NjA5YjQ1ZDU3LmpwZw==",
-      "description": ""
-    },
-    {
-      "id": "tt6459472",
-      "type": "series",
-      "name": "Cold Case Files",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p13748348_b_v12_af.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yElRqLB6Iw1qAPTGdVT33Qym4rm.jpg",
       "description": ""
     },
     {
@@ -1168,7 +1198,7 @@
       "id": "tt36933520",
       "type": "series",
       "name": "99 to Beat",
-      "poster": "https://resizing.flixster.com/KrYjo82x2dmWLbdwVOKNrBxCqS8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZDk4Nzk3YmItYzBiOS00YjE5LWExODgtYjkzMjdlYTFlMDIwLmpwZw==",
+      "poster": "https://resizing.flixster.com/o4Sqp4_qMv0VhEEUBYp7zBxQKhs=/164x246/v2/https://resizing.flixster.com/KrYjo82x2dmWLbdwVOKNrBxCqS8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZDk4Nzk3YmItYzBiOS00YjE5LWExODgtYjkzMjdlYTFlMDIwLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/3zpScPAgn0Z9ddfxKwvkRasKyf0.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/kgkqH3f0wH47fD2PWfWE8YHoZfp.png",
       "description": ""
@@ -1177,7 +1207,7 @@
       "id": "tt2202488",
       "type": "series",
       "name": "Mountain Men",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9199091_b_v12_bz.jpg",
+      "poster": "https://resizing.flixster.com/l_5V9a1P4XgJoDdgX9yg7dAJn4g=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9199091_b_v12_bz.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gG1gpdr3Kc0MKgJGp3RQ1O6mofg.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/xUT14DwEaM48U8K1hN53AskP1QC.png",
       "description": ""
@@ -1186,7 +1216,7 @@
       "id": "tt10862280",
       "type": "series",
       "name": "Marvel's Spidey and His Amazing Friends",
-      "poster": "https://resizing.flixster.com/KlUdhnDFyolHV1_Xlm1MWRuH9OE=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYThmMThjNjEtN2QxNy00OGIwLWJlZDctMzk3ZjZlMTY1MTQ0LmpwZw==",
+      "poster": "https://resizing.flixster.com/RNX5esAxrJ5f-LxA9dWYLIWVMHE=/164x246/v2/https://resizing.flixster.com/KlUdhnDFyolHV1_Xlm1MWRuH9OE=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYThmMThjNjEtN2QxNy00OGIwLWJlZDctMzk3ZjZlMTY1MTQ0LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/7CvmnHAVxhDbYE7jPp0PbKunqqs.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4cQRRcQJuAtCyFJJXzrea4QyEQ3.png",
       "description": ""
@@ -1430,15 +1460,6 @@
       "description": ""
     },
     {
-      "id": "tt0369117",
-      "type": "series",
-      "name": "House Hunters",
-      "poster": "https://resizing.flixster.com/MI1_zcHz8ZFVuYDSmC46xZLwktA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185405_b_v12_dg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ao8nyHyawWnuwRXdAnGUXBsjHRm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ZhBMa4VggywIhCawgozzrVrvPP.png",
-      "description": ""
-    },
-    {
       "id": "tt23469464",
       "type": "series",
       "name": "Universal Basic Guys",
@@ -1588,15 +1609,6 @@
       "poster": "https://resizing.flixster.com/lFiPDfsQKcBh6jsj5aTg7Jtgxqs=/164x246/v2/https://resizing.flixster.com/bhl3m6q2wU1eyB-oEDTsXIIbCRs=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNGI5NTBjMjYtYTFmYS00NmFhLTk2YjAtZGM0NjhhMTBkZTI2LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/vVGmv5mle6lCrgnx8lNv5Q1vZPw.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fsGE7grme60evEKuyYgJftSpMVH.png",
-      "description": ""
-    },
-    {
-      "id": "tt27053309",
-      "type": "series",
-      "name": "The UnBelievable With Dan Aykroyd",
-      "poster": "https://resizing.flixster.com/KN--VSYk-l0aFl9Nv_HaPg-InYQ=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26008905_b_v12_aw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AfIZmPmhqO1AX1ZopEDoCaNAVGO.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mQAnpFQeQMpWWqkjXVzf2THUlrY.png",
       "description": ""
     },
     {
@@ -1775,15 +1787,6 @@
       "name": "Restaurant Impossible: Last Call",
       "poster": "https://resizing.flixster.com/VkKX61zSmADuYm4RHj8Onne7QpM=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33314868_b_v12_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6Hpag6wAwCR15viqnJVGIwfnOGL.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt1020913",
-      "type": "series",
-      "name": "Diners, Drive-Ins and Dives",
-      "poster": "https://resizing.flixster.com/TmwmzEAzNBY53lVoHowYJD7IJq0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185941_b_v12_cx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tKtxE1KzqKDg3HIXNnlr7VpuWzd.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4pvA2GF9ZZwlBLtrKcq9GUFmybP.png",
       "description": ""
     },
     {
