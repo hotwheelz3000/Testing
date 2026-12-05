@@ -270,6 +270,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/tUznXAqyr0qRzi89kfI5J6WaYaX.png"
     },
     {
+      "id": "tt39308444",
+      "type": "movie",
+      "name": "Hannah Berner: None of My Business",
+      "releaseInfo": "",
+      "description": "Follows Hannah Berner as she questions her future, exposes her unorthodox career path, dishes dating secrets and admits she's \"part-time hot.\"",
+      "poster": "https://image.tmdb.org/t/p/w500/s06sbzsQd7WDxDUJC1ZVSWqGhml.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lEf2iA8635KtQsQHMMtuXKbXTFy.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rCCJ7Aw42uIF62qs9GqVFSVt41L.png"
+    },
+    {
       "id": "tt21109170",
       "type": "movie",
       "name": "Signal One",
@@ -945,6 +955,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/vipn5ZZ4QLWwCOjYiBaKFKKFCoK.png"
     },
     {
+      "id": "tt9362736",
+      "type": "movie",
+      "name": "Die My Love",
+      "releaseInfo": "",
+      "description": "After inheriting a remote Montana house, Jackson moves there from New York with his partner Grace, and the couple soon welcome a child. As Jackson becomes increasingly absent and rural isolation sets in, Grace struggles with loneliness, creative frustration, and unresolved emotional wounds. What begins as an attempt at renewal gradually turns into an intense psychological descent, placing strain on their relationship and exposing the fragile balance between love, identity, and motherhood.",
+      "poster": "https://image.tmdb.org/t/p/w500/kajpShbFhOdpl6yCrLezMrr9tB4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dEkFlZzj2cb5F7SShvqkL54E4lr.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/sa79M5TiTLIt4OC45v7FHXAONqc.png"
+    },
+    {
       "id": "tt38785668",
       "type": "movie",
       "name": "Joy to the World",
@@ -1121,15 +1141,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/bKHjKhxBuybPPOUVnbHRQLX9L6z.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yo1DleICj1CLlUjXymo5pNMJDFd.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/qrw30uSZBgoslPA3A4ixrgZHDDn.png"
-    },
-    {
-      "id": "tt38605827",
-      "type": "movie",
-      "name": "Surviving My Father: The Rachel Jeffs Story",
-      "releaseInfo": "",
-      "description": "Warren Jeffs becomes the notorious leader of a polygamous sect known as the FLDS Church. Subjected to her father's abuse and manipulation, Rachel Jeffs plans a daring escape from the heavily guarded community, then returns to rescue her children.",
-      "poster": "https://image.tmdb.org/t/p/w500/1TPloiGjelsKwDAgtTUOQyKq19F.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xH31sQ0K0G27pCOvO5I47oVywOE.jpg"
     },
     {
       "id": "tt35715953",
@@ -1935,16 +1946,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/oAKzcqUCP3EK7rgAx9Jj8Futv8O.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2hthvh4L1pHYZ5alepSqIAFYrRv.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/cNzDV7MIBy1v9yurtGIg3tCvW01.png"
-    },
-    {
-      "id": "tt32919734",
-      "type": "movie",
-      "name": "Padakkalam",
-      "releaseInfo": "",
-      "description": "Four nerdy comic book enthusiasts find themselves in an unexpected adventure when their school's charming new professor turns their academic world upside down with supernatural events.",
-      "poster": "https://image.tmdb.org/t/p/w500/t9uMsqyaaSO71FzUBFEZjc4BlBX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c8hXBIgdTwPtF3PhiJayD6YHqAk.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rF37T7nG0D4RNcqoofF4Gp0n83Q.png"
     },
     {
       "id": "tt25147850",

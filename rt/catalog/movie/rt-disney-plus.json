@@ -360,6 +360,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/7ZUfeMOiFrtBaI7D5hYWnI39nfg.png"
     },
     {
+      "id": "tt38605827",
+      "type": "movie",
+      "name": "Surviving My Father: The Rachel Jeffs Story",
+      "releaseInfo": "",
+      "description": "Warren Jeffs becomes the notorious leader of a polygamous sect known as the FLDS Church. Subjected to her father's abuse and manipulation, Rachel Jeffs plans a daring escape from the heavily guarded community, then returns to rescue her children.",
+      "poster": "https://image.tmdb.org/t/p/w500/1TPloiGjelsKwDAgtTUOQyKq19F.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xH31sQ0K0G27pCOvO5I47oVywOE.jpg"
+    },
+    {
       "id": "tt8503618",
       "type": "movie",
       "name": "Hamilton",
@@ -1185,16 +1194,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/qonoT25IHa7v2j82IkYQwyxZUb6.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yjLbhu654CZkrusJ3VMuzrGNZp8.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/3DWYEOopFNn9cUevDTU2U6oL6WJ.png"
-    },
-    {
-      "id": "tt33317283",
-      "type": "movie",
-      "name": "Kaizen",
-      "releaseInfo": "",
-      "description": "Becoming a mountaineer and climbing Everest in exactly one year? That’s the dream of Inoxtag, a 21-year-old very rich YouTuber who doesn’t do any sports. By following him for a year, we will discover in this documentary all the changes in his life to achieve this dream.",
-      "poster": "https://image.tmdb.org/t/p/w500/eLHAQWHQYViEslW4JAdV1eRFSlB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/s8Uph48OjSrZqHoIZaY4L4jPNs3.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt33317283/img"
     }
   ]
 }

@@ -1,6 +1,16 @@
 {
   "metas": [
     {
+      "id": "tt46076014",
+      "type": "movie",
+      "name": "The JLO Show",
+      "releaseInfo": "",
+      "description": "Tracing her journey from the Bronx to global icon, Jennifer Lopez delivers a production that is as intimate as it is spectacular, backed by a full orchestra, vocal ensemble, and 16 dancers. The show blends her most iconic hits with personal storytelling, featuring the artists and songs that influenced her. The result is a show that feels modern, nostalgic, and timeless.",
+      "poster": "https://image.tmdb.org/t/p/w500/6uc4X6ytnytrZ9cWP9NI6mihqdb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qBSWU70e99BH6t06DsNjzQovyyK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uNzHY5cOSGEAhJFbNLQHNz5EBZr.png"
+    },
+    {
       "id": "tt37405791",
       "type": "movie",
       "name": "Hanging by a Wire",
@@ -1971,16 +1981,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/liGvBdUsyOfiTJjNCD55JJfISzb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/dR78i8aMsa8wIuBiHGfU8K5gNL7.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/oFvb9X3ETvWBY0R2FKKerGyRYLA.png"
-    },
-    {
-      "id": "tt1447981",
-      "type": "movie",
-      "name": "Monster High: The Movie",
-      "releaseInfo": "",
-      "description": "Clawdeen Wolf, half human and half werewolf, has recently started attending Monster High, a school for monsters in all forms. After quickly befriending her classmates Frankie Stein and Draculaura, Clawdeen feels like she has finally found a place where she can truly be herself, or so she thinks. Soon, a devious plan to destroy Monster High threatens to reveal her real identity and Clawdeen must learn to embrace her true monster heart before it's too late.",
-      "poster": "https://image.tmdb.org/t/p/w500/768OBP28OA4mjavOUAIRlVo14Xu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gK9kQNHmq271E7Gx5FAet9CQHLI.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bKCTKnpWwSKv9aiUNgnC3ViydVS.png"
     }
   ]
 }

@@ -977,6 +977,24 @@
       "releaseInfo": "2024"
     },
     {
+      "id": "tt1785123",
+      "type": "series",
+      "name": "Storage Wars",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8354064_b_v12_ay.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wVuVvxpp1ljzlhBrFW22xktyaFL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7BQ9jDHrCmtRfeDYUQ98Ol1LTmF.png",
+      "description": ""
+    },
+    {
+      "id": "tt0271894",
+      "type": "series",
+      "name": "48 Hours",
+      "poster": "https://resizing.flixster.com/D9_1pnMOVOcmeQAjUibl_YuPR2o=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNmRlMzJhYmMtNzU3NC00MDE5LWEzNGItYzY3NjE1OTdjMDdkLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/dsf201EcCENveE99OHK6vwYgekn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zr0wxKDkqtBviBTFTDAdHjYWHD8.png",
+      "description": ""
+    },
+    {
       "id": "tt12324366",
       "type": "series",
       "name": "Percy Jackson and the Olympians",
@@ -1182,7 +1200,7 @@
       "id": "tt10752770",
       "type": "series",
       "name": "Tyler Perry's Sistas",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p17380108_b_v13_an.jpg",
+      "poster": "https://resizing.flixster.com/oRAdoJhfxc8yC6BlWI-R_nuYdC8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p17380108_b_v13_an.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ehLvLgBKq5mK5qYBNMmhLtg8dO9.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/xe0j1IJNdsIP3qusjTNEETR6NB9.png",
       "description": ""
@@ -1191,7 +1209,7 @@
       "id": "tt40197357",
       "type": "series",
       "name": "Scrubs",
-      "poster": "https://resizing.flixster.com/FhB6P-mo17KEYhvr2ovJ1H8vwYg=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvN2VmNTA0NmQtYjliYS00NzBjLWJkZWYtNzcxZTViZjI0MWY0LmpwZw==",
+      "poster": "https://resizing.flixster.com/fYV2gPUo76RfvmYPRyuZvGQE0aU=/164x246/v2/https://resizing.flixster.com/FhB6P-mo17KEYhvr2ovJ1H8vwYg=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvN2VmNTA0NmQtYjliYS00NzBjLWJkZWYtNzcxZTViZjI0MWY0LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/qkxgja3V0eSjQYX8oLKidRVJ2Md.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6GsNbcjl08rIqGlAIJ7sMhdNRfA.png",
       "description": "Tomatometer 95%"
@@ -1587,15 +1605,6 @@
       "description": ""
     },
     {
-      "id": "tt0271894",
-      "type": "series",
-      "name": "48 Hours",
-      "poster": "https://resizing.flixster.com/Wx5Lt6SAnLCc2VgkIIdEvlJIg4s=/164x246/v2/https://resizing.flixster.com/D9_1pnMOVOcmeQAjUibl_YuPR2o=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNmRlMzJhYmMtNzU3NC00MDE5LWEzNGItYzY3NjE1OTdjMDdkLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/dsf201EcCENveE99OHK6vwYgekn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zr0wxKDkqtBviBTFTDAdHjYWHD8.png",
-      "description": ""
-    },
-    {
       "id": "tt7441658",
       "type": "series",
       "name": "Black Clover",
@@ -1798,15 +1807,6 @@
       "poster": "https://resizing.flixster.com/yifibBgImh1x_NsNI2MuqmgB3bE=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22962634_b_v12_ao.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yviKDevRL5hmKA4MhKFGFyr0cW9.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4DCKsr3C8meAWNvp7PaC9svgREZ.png",
-      "description": ""
-    },
-    {
-      "id": "tt1785123",
-      "type": "series",
-      "name": "Storage Wars",
-      "poster": "https://resizing.flixster.com/9n9jda94HuVHagqZabKNKwySgYo=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8354064_b_v12_ay.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wVuVvxpp1ljzlhBrFW22xktyaFL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7BQ9jDHrCmtRfeDYUQ98Ol1LTmF.png",
       "description": ""
     },
     {

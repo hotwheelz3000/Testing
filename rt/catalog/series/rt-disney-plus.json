@@ -1,6 +1,16 @@
 {
   "metas": [
     {
+      "id": "tt43693711",
+      "type": "series",
+      "name": "Ozzy Fox",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//q7xP1R89fH00YcjhCSAXvJtdTHq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6x84jxg17BVn0VeQxWXObHlojbB.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fZkOAuBQrhahJQj91k7xi18t68W.png",
+      "description": "Ozzy, a 5-year-old fox with big feelings, an even bigger imagination, and his own ideas about how things should go. He'd always rather keep playing than stop to do the things he has to do. But with the help of Mama and Papa Fox, everyday moments like brushing teeth, getting dressed or tidying up become playful missions filled with original music, imagination and family fun.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tt39000685",
       "type": "series",
       "name": "Caldas: El último barco",
@@ -823,16 +833,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/exyrUEUANQAMgZQgL8UvBoTYDm0.jpg",
       "description": "“Konuşanlar” brings Hasan Can Kaya's humor and sharp wit to the stage with his comical stories.",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:289411",
-      "type": "series",
-      "name": "LEGO Star Wars: Rebuild the Galaxy - Pieces of the Past",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//ld6K4sIuTAlgAsIPYwW2yAvSz2m.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gl5cdEsTrVqZOKcIAO9FKfyIFPM.jpg",
-      "description": "A new threat rises in the galaxy, and Sig Greebling and Darth Dev must combine their powers of Force Building and Sith Breaking to stop it. Alongside Jedi Bob, Yesi Scala and Servo, they will journey into the deepest corners of Lego Star Wars lore, uncovering pieces of all the galaxies that have come before.",
-      "releaseInfo": "2025",
-      "logo": "https://image.tmdb.org/t/p/w500/zE1QfNth3VaaHA9agwyGYkOQJCA.png"
     },
     {
       "id": "tt9581768",

@@ -1,14 +1,34 @@
 {
   "metas": [
     {
+      "id": "tt39107065",
+      "type": "movie",
+      "name": "My Crazy Feminist Girlfriend",
+      "releaseInfo": "",
+      "description": "A man's beloved ex becomes an unapologetic feminist, clashing head-on with him over love and rights.",
+      "poster": "https://image.tmdb.org/t/p/w500/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pdMyjet825NClkQFC5b6GSp3og5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kJvUfPzSIa0gbMYjljFfSdo5vvD.png"
+    },
+    {
       "id": "tt34691287",
       "type": "movie",
       "name": "In a Holidaze",
       "releaseInfo": "",
       "description": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
-      "poster": "https://image.tmdb.org/t/p/w500/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/7B4pJ0sZNJgIdFn4q5SiRnOIflZ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6nke72JVhKGChsXWyBJIBN0V5G9.png"
+    },
+    {
+      "id": "tt39370903",
+      "type": "movie",
+      "name": "Secrets",
+      "releaseInfo": "",
+      "description": "A single mother’s carefully rebuilt life with her daughter is threatened when her dark, violent past resurfaces, forcing her to confront old wounds and hidden truths that could unravel everything she has fought for.",
+      "poster": "https://image.tmdb.org/t/p/w500/pyfRUmKa0m74Te86Cem5tJk1GM6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kIRulLmC9Q4UlQXqs5om4LxS40Y.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/w26BQLvz96ZeNd8zThJ5KRPp6BJ.png"
     },
     {
       "id": "tt37267166",
@@ -117,7 +137,7 @@
       "description": "After a gas explosion at a Basque school in the 1980s, a mother tries to rebuild her life while a grandfather lives in denial.",
       "poster": "https://image.tmdb.org/t/p/w500/OnWBxkc0QVVhrFbIrfSQsZfuyr.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kkierrbus8z4QpsexmSg8QSKqak.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bjlRwIuO6AxeYhboJ6sKqxgBYse.png"
+      "logo": "https://image.tmdb.org/t/p/w500/qgBi1aOFfwHyVCbnuYISUUjF2T6.png"
     },
     {
       "id": "tt39313557",
@@ -576,7 +596,7 @@
       "description": "In rural Tamil Nadu, two inseparable childhood friends navigate a world shaped by caste, violence and toxic masculinity, until a compassionate woman enters their lives and quietly challenges the social order around them.",
       "poster": "https://image.tmdb.org/t/p/w500/o3r5DmWhOKdFmeIUoRJj4CvCqOP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wlJmF47IHYwzVpG1qA6aYA0UHj.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xRyRQN8kQURylDOlqrXdrMrUjZz.png"
+      "logo": "https://image.tmdb.org/t/p/w500/fUIT0zkyFq2FNWZ3AwpqCGnwMkn.png"
     },
     {
       "id": "tt6933238",
@@ -604,7 +624,7 @@
       "name": "Possible Love",
       "releaseInfo": "",
       "description": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
-      "poster": "https://image.tmdb.org/t/p/w500/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/pkDKSTElSxp1lDksHElwlrnRQcf.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9RKhjTv0DQJ1UtmDS7GkDYoKQHH.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/5jdF6iuVDkZaRObczlKvR5KVd4n.png"
     },
@@ -1969,26 +1989,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/wh8Az2CLoBq1jDarvHNedX0CpEc.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/r9XPwN4o9uZOEmw46fg6d9OIJQ5.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt38873792/img"
-    },
-    {
-      "id": "tt37458112",
-      "type": "movie",
-      "name": "Kara",
-      "releaseInfo": "",
-      "description": "A thief tries to go straight, but when predatory banks trap his father in debt, he returns to crime — with a determined cop closing in on his trail.",
-      "poster": "https://image.tmdb.org/t/p/w500/uIrFdMWlJFdc1jPBP9bxeaISCDj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/e5IdZ1OEWMYxTeu51tI67gXvfpn.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt37458112/img"
-    },
-    {
-      "id": "tt31828554",
-      "type": "movie",
-      "name": "Je m'appelle Agneta",
-      "releaseInfo": "",
-      "description": "Craving a fresh start, recently unemployed Agneta accepts an au pair gig in Provence that turns into an indulgent escape — and an unexpected awakening.",
-      "poster": "https://image.tmdb.org/t/p/w500/nrwtoBNGgbFz3iiCx43TLHoBBPq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/A3XP3vGg4DGDhEH75GnyyjsDDm1.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt31828554/img"
     }
   ]
 }

@@ -568,16 +568,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/4hk8Ahuu7WH04YFwbN9JFIjUlfu.png"
     },
     {
-      "id": "tt26909806",
-      "type": "series",
-      "name": "Scrublands",
-      "releaseInfo": "2023",
-      "description": "In a small town, a priest opens fire on his congregation, killing five parishioners. One year later, a journalist arrives to investigate the tragedy, and after digging beneath the surface finds himself in a life-and-death race to uncover the truth.",
-      "poster": "https://image.tmdb.org/t/p/w500/iFRUtxh7OHLqoER6oflO6DWNaQJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/66REbPMYhTZNnEqM9btmXJcCOqZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/q9m6153IuwPUAXHSCIq0puyPitl.png"
-    },
-    {
       "id": "tt29611613",
       "type": "series",
       "name": "Northern Lights",
@@ -1294,6 +1284,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/iHgqEFdgXJHxKAvilP5FkXpfp10.png"
     },
     {
+      "id": "tt15499118",
+      "type": "series",
+      "name": "The Madame Blanc Mysteries",
+      "releaseInfo": "2021",
+      "description": "Jean White is an antiques dealer who runs a successful business with her husband, Rory. But when he suddenly dies and leaves her nearly penniless, Jean relocates to their one remaining asset - a cottage in French antiques hub Saint Victoire - and begins investigating Rory's mysterious death.",
+      "poster": "https://image.tmdb.org/t/p/w500/xq5fDpCoxvKs5kIfuvUZRYj8Ycs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/t61baGC7qYl7OYa0YkccaZ7KU7t.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/iTPljXH2chOJ3HHnOtSM3JERJvE.svg"
+    },
+    {
       "id": "tt13678304",
       "type": "series",
       "name": "The Larkins",
@@ -1888,7 +1888,7 @@
       "type": "series",
       "name": "Vanity Fair",
       "releaseInfo": "2018",
-      "description": "In a world where everyone is striving for what is not worth having, no one is more determined to climb to the heights of English society than Becky Sharp.",
+      "description": "In early 19th-century England, ambitious and ruthless orphan Rebecca Sharp advances from the position of governess to the heights of British society.",
       "poster": "https://image.tmdb.org/t/p/w500/tGOkEO5hVKPHa9Lmqa6zIc4hPm7.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/prv29tGcsgbfKDnXjGBNaiRqpCF.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/w4c6h94pc12xGAHJMRsTfn8EtPN.png"
@@ -1971,6 +1971,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/g5xoKhFdaOQQXbiYxPGavsZ6R1S.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rV8fIFosqalud6AlYLz9slgAeEJ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/a4nGTFmFdeleV0FFnravCx2FYcf.png"
+    },
+    {
+      "id": "tt6118426",
+      "type": "series",
+      "name": "Ordeal by Innocence",
+      "releaseInfo": "2018",
+      "description": "The black sheep of the Argyll family, Jack Argyll, was accused of murdering their matriarch a year ago, but now a man shows up on their doorstep claiming Jack’s innocence. The family must come to terms with this news and the fact that the real killer might still be among them.",
+      "poster": "https://image.tmdb.org/t/p/w500/fCNgaOIViqrFyo9duHUd76h50BZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pbiH13zw34FPkZm396zFliiqiBU.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt6118426/img"
     }
   ]
 }

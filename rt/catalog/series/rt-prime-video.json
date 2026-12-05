@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:344681",
+      "type": "series",
+      "name": "In the Eyes of Those Who Remain",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//r3ewpnTjpv5Dyrhq97ZyxzZBx3H.jpg",
+      "background": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//r3ewpnTjpv5Dyrhq97ZyxzZBx3H.jpg",
+      "description": "Forty years after the closure of the Eternit factory, the Italian town of Casale Monferrato confronts the devastating legacy of asbestos. Across four episodes, the documentary explores the fight for justice, advances in mesothelioma research, and a community’s journey from tragedy to resilience and hope.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tt47596904",
       "type": "series",
       "name": "Quiz from God",
@@ -926,13 +935,22 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt42761339",
+      "id": "tt0072562",
       "type": "series",
-      "name": "Ticket to the Tribes",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//bnyAgpU8pMEZGdgjl3x9it1C0KS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/OVKZ4qybNytbwZVO6SGOYccqKn.jpg",
-      "description": "In the new reality show, 12 Dutch and Flemish celebrities live together with the Himba community in Namibia. This means that the participants must live without modern amenities and adapt to the tribe's way of life. The participants are judged on their commitment and respect for the culture. The celebrities who adapt the least are eliminated. Ultimately, one participant remains. This person is appointed an honorary member by the community.",
-      "releaseInfo": "2026"
+      "name": "Saturday Night Live",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183890_b_v12_ax.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sSAX59Kf01lBRkBW4UcIL4kIoIm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4KQ5l62J6hgOXYGFd0hrWDh4TBb.png",
+      "description": ""
+    },
+    {
+      "id": "tt2169245",
+      "type": "series",
+      "name": "MeatEater",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9008313_b_v13_ac.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ejxWnm30XZh7Kq4xmoZR6i4ZelU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/lMNvGLOvDcp4ODbNhHDNKyfTKyB.png",
+      "description": ""
     },
     {
       "id": "tt33043892",
@@ -957,7 +975,7 @@
       "type": "series",
       "name": "The Rainmaker",
       "poster": "https://resizing.flixster.com/UdOh6vSqafVyq0uk0vlFx7iXmSI=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzJhZTIzYzEtNjZiZC00Y2NmLWIyMmMtYjUxOTUwMDViMWM1LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/8ZJYKoCmRCdaMDArewEwg3Uy8Bg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hDJbcLaY3YU7BaJDVE70gMyOdV6.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/avur9Jx0zfV4X6aKBmmZQSLiQ6i.png",
       "description": "Tomatometer 55%"
     },
@@ -1027,7 +1045,7 @@
       "id": "tt0244912",
       "type": "series",
       "name": "MotorWeek",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186093_b_v10_ac.jpg",
+      "poster": "https://resizing.flixster.com/hivHgHCIp6qsFrT2cW5n1DH211g=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186093_b_v10_ac.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/t0t0TrDohzJt87BJipfgOsUKsYK.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/o5Cbo2gpS25D6f1vCRvL59DMO1w.png",
       "description": ""
@@ -1036,7 +1054,7 @@
       "id": "tt7426142",
       "type": "series",
       "name": "Christopher Kimball's Milk Street Television",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14396903_b_v13_ab.jpg",
+      "poster": "https://resizing.flixster.com/fRJh_BOE11haJeWX6KtTwXt5k-c=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14396903_b_v13_ab.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/um9TdBKpzZ2Ficcev22ZUuRKfrq.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/woH9izquIMnHWThf6rtiVd7fRxU.png",
       "description": ""
@@ -1056,15 +1074,6 @@
       "name": "Adventure Agents",
       "poster": "https://resizing.flixster.com/0QhFSwDrHd4wkxwESqS_NFyC-gY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32155420_b_v7_ab.jpg",
       "background": "https://resizing.flixster.com/0QhFSwDrHd4wkxwESqS_NFyC-gY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32155420_b_v7_ab.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt15499118",
-      "type": "series",
-      "name": "The Madame Blanc Mysteries",
-      "poster": "https://resizing.flixster.com/XEWWgzc-A5LBEfGq0cz8gSI7hPo=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p20809761_b_v12_am.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/t61baGC7qYl7OYa0YkccaZ7KU7t.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/iTPljXH2chOJ3HHnOtSM3JERJvE.svg",
       "description": ""
     },
     {
@@ -1283,33 +1292,6 @@
       "name": "History's Mystery Files",
       "poster": "https://resizing.flixster.com/lnv599KcAxDP-QMEf2hdsT1yE30=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34353658_b_v12_ab.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ENeKQmWa1qrVlsLfrAM8s9kRnA.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt49047699",
-      "type": "series",
-      "name": "Big Bargain Holiday Showdown",
-      "poster": "https://resizing.flixster.com/leVUWVRXp4tH_UV8wMIRr35z6Po=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34352434_b_v12_ab.jpg",
-      "background": "https://resizing.flixster.com/leVUWVRXp4tH_UV8wMIRr35z6Po=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34352434_b_v12_ab.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vvIf9NXZ8eNFcuMSwrT7ESib4ab.png",
-      "description": ""
-    },
-    {
-      "id": "tt23334036",
-      "type": "series",
-      "name": "World War II: Secrets From Above",
-      "poster": "https://resizing.flixster.com/bhO75-E1K3uHAYOCJmihcMk5lAg=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p23124686_b_v11_as.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vwP8lTgiscnRzbaTucRRzXHpy4G.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9H1GqDFzmobtoq4msg2lkEsoarT.png",
-      "description": ""
-    },
-    {
-      "id": "tt35769369",
-      "type": "series",
-      "name": "Chitose Is in the Ramune Bottle",
-      "poster": "https://resizing.flixster.com/X1diCRnVV34EshufbYiIZgoifKI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30888135_b_v8_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4BE1aoCu5mCG3ZJ7alNDQkB3oK4.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ukWiOIWceHNGiS81CurwkfOSwWc.png",
       "description": ""
     }
   ]
