@@ -24,7 +24,7 @@
       "id": "tt35933285",
       "type": "series",
       "name": "O Saathi Re",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//eX2DKTgy9BFD0YWqUShhJsDf14P.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/iiaiTcXraRQ8QfOgMLSHciZxlXn.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6bXv7YapIuR3woFadjnzBdKgjRz.png",
       "description": "When Karan finds out his wife Roshni is having an affair, he devotes himself to helping her thrive — even as it destroys him.",
@@ -959,12 +959,12 @@
       "description": "Tomatometer 91%"
     },
     {
-      "id": "tt31106862",
+      "id": "tt9817298",
       "type": "series",
-      "name": "Happy's Place",
-      "poster": "https://resizing.flixster.com/Xdh3f_ZXA9oo_o-4qrqwd_aXXIY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYmIyZDU4NDgtMDFlNC00NjA1LTliNjEtZDc4MWI1Y2NlYzI2LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/lQ9Yun6lMNNcQWFM0r2iKReKQeO.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fBNWt5oFlZY3BSBsodGP7MOkpXn.png",
+      "name": "Selling Sunset",
+      "poster": "https://resizing.flixster.com/jyXcY6yVp44KBTslVwn1iE-qK78=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZjc2YmU2MjctZmIzNS00YzYxLThmMmUtY2E0NWI5ZWZhNTk5LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/zzAPTDTHi7wrP99iD6x940wLjPy.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zSVUoPlO8FQOks8WrkF56xhNgTQ.png",
       "description": ""
     },
     {
@@ -977,6 +977,15 @@
       "description": ""
     },
     {
+      "id": "tt31106862",
+      "type": "series",
+      "name": "Happy's Place",
+      "poster": "https://resizing.flixster.com/Xdh3f_ZXA9oo_o-4qrqwd_aXXIY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYmIyZDU4NDgtMDFlNC00NjA1LTliNjEtZDc4MWI1Y2NlYzI2LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/lQ9Yun6lMNNcQWFM0r2iKReKQeO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fBNWt5oFlZY3BSBsodGP7MOkpXn.png",
+      "description": ""
+    },
+    {
       "id": "tt3121722",
       "type": "series",
       "name": "PAW Patrol",
@@ -986,12 +995,30 @@
       "description": ""
     },
     {
-      "id": "tt9817298",
+      "id": "tt1871731",
       "type": "series",
-      "name": "Selling Sunset",
-      "poster": "https://resizing.flixster.com/jyXcY6yVp44KBTslVwn1iE-qK78=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZjc2YmU2MjctZmIzNS00YzYxLThmMmUtY2E0NWI5ZWZhNTk5LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/zzAPTDTHi7wrP99iD6x940wLjPy.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zSVUoPlO8FQOks8WrkF56xhNgTQ.png",
+      "name": "LEGO Ninjago: Masters of Spinjitzu",
+      "poster": "https://resizing.flixster.com/QoZvwvtqy0gWl84YbZDZFgxynug=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjU0NDMzLndlYnA=",
+      "background": "https://image.tmdb.org/t/p/w1280/ptEtIr3rVuAJpmbwaLJJqND6HVq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7MSskBZ9qhIthuhqCBiBLpIyo7h.png",
+      "description": ""
+    },
+    {
+      "id": "tt36596607",
+      "type": "series",
+      "name": "The Melody of Love",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34756902_b_v8_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yxVl7WdUNvAFbesjEqQxhT1lGGA.png",
+      "description": ""
+    },
+    {
+      "id": "tt37362320",
+      "type": "series",
+      "name": "Screwballs",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p29596880_b_v8_ac.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l1aCXD98hU9CrS19egLd6Sz8AyV.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt37362320/img",
       "description": ""
     },
     {
@@ -1010,15 +1037,6 @@
       "poster": "https://resizing.flixster.com/zrIumQUAXuYuW3WvM8vkBwPW5RM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTJjNTE5NmYtY2ViOC00NzNhLTg4MDUtYTFiNTg2MzljZDg2LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/a5okATkpmXxAClSnAjGP4ums77c.png",
-      "description": ""
-    },
-    {
-      "id": "tt36596607",
-      "type": "series",
-      "name": "The Melody of Love",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34756902_b_v8_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yxVl7WdUNvAFbesjEqQxhT1lGGA.png",
       "description": ""
     },
     {
@@ -1067,19 +1085,10 @@
       "description": ""
     },
     {
-      "id": "tt37362320",
-      "type": "series",
-      "name": "Screwballs",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p29596880_b_v8_ac.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/l1aCXD98hU9CrS19egLd6Sz8AyV.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt37362320/img",
-      "description": ""
-    },
-    {
       "id": "tt32766897",
       "type": "series",
       "name": "Ranma 1/2",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28175579_b_v8_ab.jpg",
+      "poster": "https://resizing.flixster.com/PelKzcnZLDyYX7vSwsaNP2vNBOg=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28175579_b_v8_ab.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xvD9urN8lUtWw5fm4a87Rl3dCZn.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ajJxeM5CIDV8fMQZU3sHSfTIVKb.png",
       "description": ""
@@ -1088,7 +1097,7 @@
       "id": "tt31624609",
       "type": "series",
       "name": "Little Angel",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p23144248_b_v8_ai.jpg",
+      "poster": "https://resizing.flixster.com/uMeAL6stuiqOSmJSOha5whGNjqU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p23144248_b_v8_ai.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7Lc12Y43y834tehmCHUnFgrrlP5.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/5QNx29MPbM72XWbrgzJjPOx2CDp.png",
       "description": ""
@@ -1679,15 +1688,6 @@
       "poster": "https://resizing.flixster.com/G12Ok6xGlUJ-J0Hm7xaHI4QVg2E=/164x246/v2/https://resizing.flixster.com/S7UKssv4TFMtnF3I1evx8H4Nank=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNmUxZWJlMzYtZmMxNy00OTViLWE5NzYtYzY4NWZiMmJhNDg4LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/gQB1HiIyJXVRQ57ln1icbzuTJIQ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/hQeHdNLRuxYuJuulcyUI3y0qNql.png",
-      "description": ""
-    },
-    {
-      "id": "tt9165438",
-      "type": "series",
-      "name": "Gabby's Dollhouse",
-      "poster": "https://resizing.flixster.com/-SxdijCrNp_uQbp1Yq0gj86YbkE=/164x246/v2/https://resizing.flixster.com/_Nb5Njbh6yF_5Itx5x0q8ADP7X0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNTg3OWQ4NWQtMWY4OC00OTlmLWE0ODMtYjk0N2JkZjE4NmZhLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/lxy9FmBY7u2V7DE6alBF6GWp0py.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/aJ5Qw6xGZZY8YXk8iEY3OFOvCaA.png",
       "description": ""
     }
   ]

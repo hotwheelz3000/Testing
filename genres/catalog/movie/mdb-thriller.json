@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tt34382912",
+      "type": "movie",
+      "name": "The Gallerist",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt34382912/img",
+      "background": "https://image.tmdb.org/t/p/w1280/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vkdQvTWf5VYYIhAz6nHLBaGWI87.png"
+    },
+    {
       "id": "tt18351090",
       "type": "movie",
       "name": "Perfect Liars",
@@ -446,7 +455,8 @@
       "name": "Nando Between Two Worlds - A Sintonia Film",
       "releaseInfo": "2026",
       "poster": "https://image.tmdb.org/t/p/w500/lP558W6RgDYaQvs9GKNGPUhVOLU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pWvYluV8GNWQJRC4IdrZuJPLwzO.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/pWvYluV8GNWQJRC4IdrZuJPLwzO.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt37041335/img"
     },
     {
       "id": "tt32332915",
@@ -1177,15 +1187,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt5095076/img",
       "background": "https://image.tmdb.org/t/p/w1280/cVhvKbZS8H0oqKDGzoKvgG9dS1B.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/hDx2SflNTzCOYguikz6pEfQC37K.png"
-    },
-    {
-      "id": "tt24326462",
-      "type": "movie",
-      "name": "One Mile: Chapter Two",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt24326462/img",
-      "background": "https://image.tmdb.org/t/p/w1280/jxQIjkJBTyZSxN3yyilpR0ns6HA.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/P1PrWgEarWXvb3KsiDplpqcnUX.png"
     }
   ]
 }
