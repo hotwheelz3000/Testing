@@ -315,6 +315,14 @@
       "logo": "https://image.tmdb.org/t/p/w500/1e7UIZNhoZ30YAWfVuO8LF3gEFD.png"
     },
     {
+      "id": "tt32500181",
+      "type": "movie",
+      "name": "Come with Me",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt32500181/img",
+      "background": "https://image.tmdb.org/t/p/w1280/8DmJ62mXjnlL16Fj9jrKJnqRA2c.jpg"
+    },
+    {
       "id": "tt34564059",
       "type": "movie",
       "name": "The Runner",
@@ -454,7 +462,7 @@
       "type": "movie",
       "name": "Nando Between Two Worlds - A Sintonia Film",
       "releaseInfo": "2026",
-      "poster": "https://image.tmdb.org/t/p/w500/lP558W6RgDYaQvs9GKNGPUhVOLU.jpg",
+      "poster": "https://images.metahub.space/poster/medium/tt37041335/img",
       "background": "https://image.tmdb.org/t/p/w1280/pWvYluV8GNWQJRC4IdrZuJPLwzO.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt37041335/img"
     },
@@ -1178,15 +1186,6 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt36589709/img",
       "background": "https://image.tmdb.org/t/p/w1280/5lOl5DuXQF6vI7wySoIDcv3JgHC.jpg"
-    },
-    {
-      "id": "tt38681775",
-      "type": "movie",
-      "name": "Sisa",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt38681775/img",
-      "background": "https://image.tmdb.org/t/p/w1280/5l2Y6TYUz7Km334KTuyYtDnvrM1.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4LEGe3M1tuyc5D0PPkmn0rMBIH0.png"
     }
   ]
 }

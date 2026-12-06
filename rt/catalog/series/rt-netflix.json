@@ -4,7 +4,7 @@
       "id": "tmdb:340516",
       "type": "series",
       "name": "The December Breeze",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//tczZnjpluajsheBCBdRNkk4akk2.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//zQja6C0VzMnzJdjgKCVBMe0PAuK.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/l7KG8m41ykzUsdQawemmptBRtBw.jpg",
       "description": "This is a love story: the love between friends. Four women from Colombian high society defy norms and discover that to desire is to shape their destiny.",
       "releaseInfo": "2026",
@@ -34,7 +34,7 @@
       "id": "tt28756872",
       "type": "series",
       "name": "All the Love Our Hearts Carry",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//i48guVmXv43Ki3c4bIRwhomBWZm.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tuReoldLccPYNMtG2vI9v0JKmhl.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/8BaJ3OVeH8F57eucc3EVdmee0w9.png",
       "description": "Across three generations and three countries, six couples discover how love, and the wounds it leaves behind, pass from one generation to the next.",
@@ -950,6 +950,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tt39044730",
+      "type": "series",
+      "name": "Oxytoxin",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34580379_b_v8_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yXkRoVxzXRl23nZcLABWfiAlTye.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uOvxgYUV63Ow4ntdXiUhEVS2l2q.png",
+      "description": ""
+    },
+    {
       "id": "tt11041332",
       "type": "series",
       "name": "Yellowjackets",
@@ -983,15 +992,6 @@
       "poster": "https://resizing.flixster.com/Xdh3f_ZXA9oo_o-4qrqwd_aXXIY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYmIyZDU4NDgtMDFlNC00NjA1LTliNjEtZDc4MWI1Y2NlYzI2LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/lQ9Yun6lMNNcQWFM0r2iKReKQeO.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fBNWt5oFlZY3BSBsodGP7MOkpXn.png",
-      "description": ""
-    },
-    {
-      "id": "tt3121722",
-      "type": "series",
-      "name": "PAW Patrol",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10077400_b_v12_db.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fJqJEoKWozJIgPKiOCwcOFqwAIj.png",
       "description": ""
     },
     {
@@ -1118,15 +1118,6 @@
       "poster": "https://resizing.flixster.com/tnWtO30zGQIs9kjBRdjdzOolT2s=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30289253_b_v11_ad.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/k7h9p81H6X6TGV70TgOp4TmjXco.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/5KJjTVvl4ZDFJNHT5NV6etyBHCy.png",
-      "description": ""
-    },
-    {
-      "id": "tt39044730",
-      "type": "series",
-      "name": "Oxytoxin",
-      "poster": "https://resizing.flixster.com/lmT8rqjNalLwwiFMZd08ZY8nxDE=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34580379_b_v8_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yXkRoVxzXRl23nZcLABWfiAlTye.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uOvxgYUV63Ow4ntdXiUhEVS2l2q.png",
       "description": ""
     },
     {

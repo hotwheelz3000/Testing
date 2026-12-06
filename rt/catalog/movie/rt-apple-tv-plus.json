@@ -1486,15 +1486,6 @@
       "description": "Tomatometer 86%"
     },
     {
-      "id": "tt0879870",
-      "type": "movie",
-      "name": "Eat Pray Love",
-      "poster": "https://resizing.flixster.com/B_X22OBaLl_RTC7XSPv2txQSj_E=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8045209_p_v13_an.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/elzrIY3nfzWz4AXh0lxxBsXLCGI.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/sylK6WSAc8jRqFnJGJpHsXIttp8.svg",
-      "description": "Tomatometer 35%"
-    },
-    {
       "id": "tt0415306",
       "type": "movie",
       "name": "Talladega Nights: The Ballad of Ricky Bobby",
@@ -1502,6 +1493,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/qTVgXx0pgBmsGqc8wJsfbd71ppa.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/p4M5mshgvEmIhpXRQgi1qBREFCK.png",
       "description": "Tomatometer 72%"
+    },
+    {
+      "id": "tt0879870",
+      "type": "movie",
+      "name": "Eat Pray Love",
+      "poster": "https://resizing.flixster.com/B_X22OBaLl_RTC7XSPv2txQSj_E=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8045209_p_v13_an.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/elzrIY3nfzWz4AXh0lxxBsXLCGI.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/sylK6WSAc8jRqFnJGJpHsXIttp8.svg",
+      "description": "Tomatometer 35%"
     },
     {
       "id": "tt1135503",

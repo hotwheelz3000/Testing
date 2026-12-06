@@ -979,6 +979,15 @@
       "releaseInfo": "2022"
     },
     {
+      "id": "tt33043892",
+      "type": "series",
+      "name": "Dexter: Resurrection",
+      "poster": "https://resizing.flixster.com/V3LduWMbAlkjqAUGqT_WXXcRNgY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTk3ODYyOWEtZDZiNi00NGIxLWE2YWEtZDdhM2JhMDliZjE1LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zmSrXguBz56KTnCR7Tvi5vLjjI1.png",
+      "description": "Tomatometer 90%"
+    },
+    {
       "id": "tt32125269",
       "type": "series",
       "name": "Beyond the Gates",
@@ -986,6 +995,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
       "description": "Tomatometer 100%"
+    },
+    {
+      "id": "tt3121722",
+      "type": "series",
+      "name": "PAW Patrol",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10077400_b_v12_db.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fJqJEoKWozJIgPKiOCwcOFqwAIj.png",
+      "description": ""
     },
     {
       "id": "tt0068120",
@@ -1060,21 +1078,21 @@
       "description": "Tomatometer 75%"
     },
     {
-      "id": "tt30292502",
-      "type": "series",
-      "name": "Aussie Shore",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28407528_b_v8_ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8gB9SRbr0XXxGUUbSD8VzTKsrxw.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uozRNiPMkcN04MOtXX4RELP6ja7.png",
-      "description": ""
-    },
-    {
       "id": "tt31589662",
       "type": "series",
       "name": "Georgie & Mandy's First Marriage",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27322987_b_v12_am.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/h927CLfeAjiy0MNKRxWZgEq7bHR.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/xGuV6OX9CZgMZ4Qzu9uT3rrd4pK.png",
+      "description": ""
+    },
+    {
+      "id": "tt30292502",
+      "type": "series",
+      "name": "Aussie Shore",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28407528_b_v8_ad.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8gB9SRbr0XXxGUUbSD8VzTKsrxw.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uozRNiPMkcN04MOtXX4RELP6ja7.png",
       "description": ""
     },
     {
@@ -1132,15 +1150,6 @@
       "description": ""
     },
     {
-      "id": "tt14321632",
-      "type": "series",
-      "name": "All the Queen's Men",
-      "poster": "https://resizing.flixster.com/CBR_UNf6hrUidxARthPGb6sVqYo=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p20627927_b_v12_ae.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8cRV6nGfJGbqcqUwh1ZpTigqCzU.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt14321632/img",
-      "description": ""
-    },
-    {
       "id": "tt35515227",
       "type": "series",
       "name": "CIA",
@@ -1148,6 +1157,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/faxI8ewOUkQRy4z4vwP6kci8Ilk.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/enUFBYILCUcrvtEg6EJXu37V0vR.png",
       "description": "Tomatometer 63%"
+    },
+    {
+      "id": "tt14321632",
+      "type": "series",
+      "name": "All the Queen's Men",
+      "poster": "https://resizing.flixster.com/CBR_UNf6hrUidxARthPGb6sVqYo=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p20627927_b_v12_ae.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8cRV6nGfJGbqcqUwh1ZpTigqCzU.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt14321632/img",
+      "description": ""
     },
     {
       "id": "tt36852013",

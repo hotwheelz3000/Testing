@@ -1,6 +1,16 @@
 {
   "metas": [
     {
+      "id": "tt10219322",
+      "type": "series",
+      "name": "A perfect plan",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//7P6VlEL9h8VOZGEQFmR453CDmE3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vLmR4e0XP2ecCTFBzauNwQt40Bp.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2Y4RNwkJ8Cq6Z2WNG4c0DnnGFyP.png",
+      "description": "It’s Christmas. The Ibáñez family—completely dysfunctional and on the verge of eviction—discover an unfinished tunnel leading to the bank across the street. With the help of Rufus, an elderly, retired safecracker, they attempt to pull off an impossible heist. Amidst betrayals and disasters, they come to realize that the true prize isn’t the money, but the chance to reclaim their own family.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:344681",
       "type": "series",
       "name": "In the Eyes of Those Who Remain",
@@ -13,10 +23,19 @@
       "id": "tt47596904",
       "type": "series",
       "name": "Quiz from God",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//2vvp9mha6tdzI80QHEvsPcOoJsv.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//2AOFnbXFzqOFhf9Hi8WPSEeRgym.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/whz3C5UA6spIVoZTDGCKAvL2VAa.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/O5swN1y3e2B0Gab2EN2Ybp7WVy.png",
-      "description": "Haruto Hatsushima, a genius forensic pathologist and former neurosurgeon, works at Tokyo’s National Forensic Autopsy Center, solving mysterious deaths caused by rare, undetectable diseases. Hailed as “a genius chosen by God,” he treats each case as a “Quiz from God,” uncovering hidden truths behind society’s darkest tragedies. Yet Haruto harbors secrets of his own: a mysterious illness slowly consuming him and a hidden truth buried in his past.",
+      "description": "Having left surgery behind for deeply personal reasons, genius forensic pathologist and former neurosurgeon Haruto Hatsushima has dedicated himself to reading the silent cries of the dead, taking a position at the National Forensic Autopsy Center. Each day, the center receives the bodies of those who have met mysterious deaths, behind which lies a rare disease undetectable by conventional means - a riddle concealed within death itself, a \"Quiz from God\" that Haruto is determined to solve.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt50827374",
+      "type": "series",
+      "name": "Rust to Gold: Secret Supercar Vaults",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//iTZRI9BBFPVCXYI2KmhnK79HCDi.jpg",
+      "background": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//iTZRI9BBFPVCXYI2KmhnK79HCDi.jpg",
+      "description": "The first season begins with damaged luxury vehicles and the salvage yard trade in Dubai and extends to Sun Valley in California. Then, the covers are lifted from hypercars in a private garage. In Florida, unusual Mercedes conversions and collector's cars from different eras are examined. The six episodes bring together the treasures hidden in the junkyards of the automotive world.",
       "releaseInfo": "2026"
     },
     {
@@ -926,13 +945,22 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt3722230",
+      "id": "tt9165512",
       "type": "series",
-      "name": "The Ultimate Rider",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//tG8QDzwOwnxlHHrpZrjoqzswoVd.jpg",
-      "background": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//tG8QDzwOwnxlHHrpZrjoqzswoVd.jpg",
-      "description": "The Ultimate Rider is a high-performance reality series built to find the next professional motocross athlete. Sixteen riders. Two weeks. No outside contact. No second chances. Through relentless training, competition, and pressure, riders are pushed to their limits—physically, mentally, and emotionally. There are no eliminations. Only performance. Only progression. At the end, one rider earns a contract—and a future in professional motocross.",
-      "releaseInfo": "2026"
+      "name": "Love and Marriage: Huntsville",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p16294758_b_v12_ak.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gkIqlGCSSBfg1fJarvsuA7qvS5g.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wBdenQQzc0wS2oUP5xSIFkCek7j.png",
+      "description": ""
+    },
+    {
+      "id": "tt6463374",
+      "type": "series",
+      "name": "Homicide for the Holidays",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p13490539_b_v12_au.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cVhuU1ZNzJAq4qsdjGaPWMiB0Dp.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xXA4mwrWX26zS1F8WWBlLiJjvZ3.png",
+      "description": ""
     },
     {
       "id": "tt0072562",
@@ -941,6 +969,15 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183890_b_v12_ax.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/sSAX59Kf01lBRkBW4UcIL4kIoIm.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4KQ5l62J6hgOXYGFd0hrWDh4TBb.png",
+      "description": ""
+    },
+    {
+      "id": "tt1190931",
+      "type": "series",
+      "name": "American Greed",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185958_b_v12_am.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AqrHCKseQYMcdrMxFtCMYj56wUD.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wtNDQ8RlApxBDefa7r7Fzn8mHlw.png",
       "description": ""
     },
     {
@@ -953,13 +990,22 @@
       "description": ""
     },
     {
-      "id": "tt33043892",
+      "id": "tt29721305",
       "type": "series",
-      "name": "Dexter: Resurrection",
-      "poster": "https://resizing.flixster.com/V3LduWMbAlkjqAUGqT_WXXcRNgY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTk3ODYyOWEtZDZiNi00NGIxLWE2YWEtZDdhM2JhMDliZjE1LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zmSrXguBz56KTnCR7Tvi5vLjjI1.png",
-      "description": "Tomatometer 90%"
+      "name": "Prosecuting Evil With Kelly Siegler",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25707765_b_v12_ac.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eo9OwD0QOmVV94qiwM5cyCZ3ODr.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/gqZfeeoNcohRNAbbG5PM0tCpjHT.png",
+      "description": ""
+    },
+    {
+      "id": "tt13303478",
+      "type": "series",
+      "name": "We Baby Bears",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p21056863_b_v12_ac.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A1g8X7atNe7sjIEDJIyGbmaDfJn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/sUGgacX6YMrqn21Xu0eWnNJns5d.png",
+      "description": ""
     },
     {
       "id": "tt9340526",
@@ -1019,7 +1065,7 @@
       "id": "tt1286677",
       "type": "series",
       "name": "Forbidden Love",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27707587_b_v12_aa.jpg",
+      "poster": "https://resizing.flixster.com/IJLZ0PIoOctKCkr2OziJuAL1ojY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27707587_b_v12_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zcEKO2vdfXAJoAnlgARyhGthLvK.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt1286677/img",
       "description": ""
@@ -1028,7 +1074,7 @@
       "id": "tt32625029",
       "type": "series",
       "name": "LOL: Last One Laughing Philippines",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27777391_b_v8_aa.jpg",
+      "poster": "https://resizing.flixster.com/-dLEGmKcNb7gAlaS_K6CuKk0Rx0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27777391_b_v8_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zyUpRvjs1OPyGkWHqoTws1GFy35.jpg",
       "description": ""
     },
@@ -1036,27 +1082,9 @@
       "id": "tt0924651",
       "type": "series",
       "name": "The Graham Norton Show",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186449_b_v11_an.jpg",
+      "poster": "https://resizing.flixster.com/GYKN0cgqs9oOXVFbA4dp9HrUpY0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186449_b_v11_an.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5UNcEz7Lc3OGilpPn1Tb9cd1xsc.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/xZkWYamzlT6nFu9MI2Rr6NkjedX.png",
-      "description": ""
-    },
-    {
-      "id": "tt0244912",
-      "type": "series",
-      "name": "MotorWeek",
-      "poster": "https://resizing.flixster.com/hivHgHCIp6qsFrT2cW5n1DH211g=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186093_b_v10_ac.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/t0t0TrDohzJt87BJipfgOsUKsYK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/o5Cbo2gpS25D6f1vCRvL59DMO1w.png",
-      "description": ""
-    },
-    {
-      "id": "tt7426142",
-      "type": "series",
-      "name": "Christopher Kimball's Milk Street Television",
-      "poster": "https://resizing.flixster.com/fRJh_BOE11haJeWX6KtTwXt5k-c=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14396903_b_v13_ab.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/um9TdBKpzZ2Ficcev22ZUuRKfrq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/woH9izquIMnHWThf6rtiVd7fRxU.png",
       "description": ""
     },
     {
@@ -1069,11 +1097,29 @@
       "description": ""
     },
     {
+      "id": "tt0244912",
+      "type": "series",
+      "name": "MotorWeek",
+      "poster": "https://resizing.flixster.com/hivHgHCIp6qsFrT2cW5n1DH211g=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186093_b_v10_ac.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/t0t0TrDohzJt87BJipfgOsUKsYK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/o5Cbo2gpS25D6f1vCRvL59DMO1w.png",
+      "description": ""
+    },
+    {
       "id": "tt12987382",
       "type": "series",
       "name": "Adventure Agents",
       "poster": "https://resizing.flixster.com/0QhFSwDrHd4wkxwESqS_NFyC-gY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32155420_b_v7_ab.jpg",
       "background": "https://resizing.flixster.com/0QhFSwDrHd4wkxwESqS_NFyC-gY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32155420_b_v7_ab.jpg",
+      "description": ""
+    },
+    {
+      "id": "tt7426142",
+      "type": "series",
+      "name": "Christopher Kimball's Milk Street Television",
+      "poster": "https://resizing.flixster.com/fRJh_BOE11haJeWX6KtTwXt5k-c=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14396903_b_v13_ab.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/um9TdBKpzZ2Ficcev22ZUuRKfrq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/woH9izquIMnHWThf6rtiVd7fRxU.png",
       "description": ""
     },
     {
@@ -1166,15 +1212,6 @@
       "description": ""
     },
     {
-      "id": "tt20978970",
-      "type": "series",
-      "name": "The Wingfeather Saga",
-      "poster": "https://resizing.flixster.com/72rxAxX_DafMh32q2H0-avwxR9Q=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p23592432_b_v12_aj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qe7sa1gl4CW4yJaDQ0qmwKUlxSn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bMPAPkNx7aTDyXBc7ryz2J3HBuQ.png",
-      "description": ""
-    },
-    {
       "id": "tt4445396",
       "type": "series",
       "name": "Portrait Artist of the Year",
@@ -1184,20 +1221,21 @@
       "description": ""
     },
     {
+      "id": "tt20978970",
+      "type": "series",
+      "name": "The Wingfeather Saga",
+      "poster": "https://resizing.flixster.com/72rxAxX_DafMh32q2H0-avwxR9Q=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p23592432_b_v12_aj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qe7sa1gl4CW4yJaDQ0qmwKUlxSn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bMPAPkNx7aTDyXBc7ryz2J3HBuQ.png",
+      "description": ""
+    },
+    {
       "id": "tt5491994",
       "type": "series",
       "name": "Planet Earth II",
       "poster": "https://resizing.flixster.com/6E8eNSaCkzRoXU8gHj2Ko6F1R7I=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p13442133_b_v12_as.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1DYpBOVdb7Mzc9DgMCdIBTN1JEC.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6KdshSYx3Ml4V01nJwJerq93VnO.png",
-      "description": ""
-    },
-    {
-      "id": "tt43028109",
-      "type": "series",
-      "name": "Southern Law",
-      "poster": "https://resizing.flixster.com/59FSrFFE_vsCrChM-xJckgSsSBA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32402578_b_v12_ac.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tdU51aEV7oJyNHpVyu9ouRJNV6e.jpg",
       "description": ""
     },
     {
@@ -1218,6 +1256,14 @@
       "description": ""
     },
     {
+      "id": "tt43028109",
+      "type": "series",
+      "name": "Southern Law",
+      "poster": "https://resizing.flixster.com/59FSrFFE_vsCrChM-xJckgSsSBA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32402578_b_v12_ac.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tdU51aEV7oJyNHpVyu9ouRJNV6e.jpg",
+      "description": ""
+    },
+    {
       "id": "tt4263818",
       "type": "series",
       "name": "Body Bizarre",
@@ -1235,29 +1281,11 @@
       "description": ""
     },
     {
-      "id": "tt4276618",
-      "type": "series",
-      "name": "C.B. Strike",
-      "poster": "https://resizing.flixster.com/FAfzbcLZbKCJL6E0C-nvagC97XA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14465985_b_v12_af.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/x9yqsGeZjqmlCh5qVfhmFPp2kcH.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9ONcNmurvxOVLPijrxfWaacYIZQ.png",
-      "description": ""
-    },
-    {
       "id": "tt33883905",
       "type": "series",
       "name": "Beat Bobby Flay: Holiday Throwdown",
       "poster": "https://resizing.flixster.com/lkUiQ4YjS0fj3QufJgfXnzpmM80=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28440776_b_v12_ao.jpg",
       "background": "https://resizing.flixster.com/lkUiQ4YjS0fj3QufJgfXnzpmM80=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28440776_b_v12_ao.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt1877005",
-      "type": "series",
-      "name": "Moonshiners",
-      "poster": "https://resizing.flixster.com/3AWJPaydYUuMwfnRIHXUSIYNCqA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8938792_b_v12_by.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jH8BWwd1kIfY3N614o9idhW8rOJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bmVWu2sZ56uLW1DHbg5TcsuVzJF.png",
       "description": ""
     },
     {
@@ -1270,28 +1298,12 @@
       "description": ""
     },
     {
-      "id": "tt51991551",
+      "id": "tt1877005",
       "type": "series",
-      "name": "Deadly Women 2.0",
-      "poster": "https://resizing.flixster.com/Rz6XGEUUnMENsZLyJh0sI6I54zE=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34539872_b_v12_ab.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rjnc9guLqVYrTf3BDyoiO8JjrUe.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt6289132",
-      "type": "series",
-      "name": "The Boulet Brothers' Dragula",
-      "poster": "https://resizing.flixster.com/B0YefldnrcT8Hd46Bt3Q6R8Nvg8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14519968_b_v12_ag.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o5HFD1RbugnCc1TTAWI3TJrp4ix.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ou6IuSAcQxr5qIdZfv7jqfVJZEo.png",
-      "description": ""
-    },
-    {
-      "id": "tt49996033",
-      "type": "series",
-      "name": "History's Mystery Files",
-      "poster": "https://resizing.flixster.com/lnv599KcAxDP-QMEf2hdsT1yE30=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34353658_b_v12_ab.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ENeKQmWa1qrVlsLfrAM8s9kRnA.jpg",
+      "name": "Moonshiners",
+      "poster": "https://resizing.flixster.com/3AWJPaydYUuMwfnRIHXUSIYNCqA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8938792_b_v12_by.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jH8BWwd1kIfY3N614o9idhW8rOJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bmVWu2sZ56uLW1DHbg5TcsuVzJF.png",
       "description": ""
     }
   ]
