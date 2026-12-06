@@ -977,12 +977,39 @@
       "releaseInfo": "2024"
     },
     {
-      "id": "tt1785123",
+      "id": "tt1094229",
       "type": "series",
-      "name": "Storage Wars",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8354064_b_v12_ay.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wVuVvxpp1ljzlhBrFW22xktyaFL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7BQ9jDHrCmtRfeDYUQ98Ol1LTmF.png",
+      "name": "Heartland",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185880_b_v12_bj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/11nGiX6hLdexBD4TVUAAVzSIAQy.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1bVQuM21SMsCAIkSe61HvBdKlfi.png",
+      "description": ""
+    },
+    {
+      "id": "tt13875494",
+      "type": "series",
+      "name": "Tracker",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p23665385_b_v12_al.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/RgoTGiL5ElOWDLuXEiD1Qph5Io.png",
+      "description": ""
+    },
+    {
+      "id": "tt0096697",
+      "type": "series",
+      "name": "The Simpsons",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183872_b_v12_ap.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/heDwFJx51IiBSJtjA1JYcWOXy7M.png",
+      "description": ""
+    },
+    {
+      "id": "tt38652227",
+      "type": "series",
+      "name": "The Terrors of Jordan Mendoza",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33833546_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fSZ0LIiRiM74cypogZrh2HqVPge.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pNjTQuGkxQYkuYZajXbjyrmJAkn.png",
       "description": ""
     },
     {
@@ -992,6 +1019,24 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185405_b_v12_dg.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ao8nyHyawWnuwRXdAnGUXBsjHRm.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ZhBMa4VggywIhCawgozzrVrvPP.png",
+      "description": ""
+    },
+    {
+      "id": "tt23469464",
+      "type": "series",
+      "name": "Universal Basic Guys",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27386872_b_v12_ah.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6RPSHN0AGd0fMPS3YxJUjQh3TqI.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/c6Fw8ixtDwPPfk13WSv1nYAbsYs.png",
+      "description": ""
+    },
+    {
+      "id": "tt1785123",
+      "type": "series",
+      "name": "Storage Wars",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8354064_b_v12_ay.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wVuVvxpp1ljzlhBrFW22xktyaFL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7BQ9jDHrCmtRfeDYUQ98Ol1LTmF.png",
       "description": ""
     },
     {
@@ -1035,6 +1080,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/j5OaQGyQti1cUSFBo0d4tWFiCQa.png",
       "description": "Tomatometer 97%"
+    },
+    {
+      "id": "tt7441658",
+      "type": "series",
+      "name": "Black Clover",
+      "poster": "https://resizing.flixster.com/d0NUZz3qnkubb26E32olH85jkzw=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjQzNTg4OS53ZWJw",
+      "background": "https://image.tmdb.org/t/p/w1280/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/j9ZZ7WV5pwLLXbbebyGdMUxbqrc.png",
+      "description": ""
     },
     {
       "id": "tt0056758",
@@ -1165,7 +1219,7 @@
       "id": "tt0320037",
       "type": "series",
       "name": "Jimmy Kimmel Live!",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184869_b_v12_af.jpg",
+      "poster": "https://resizing.flixster.com/QiZkraVW1blT9TFQ72bm5XkDo14=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184869_b_v12_af.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/taqVKvEmMlI2hs2g364fXWzv0ia.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/xiYj5NlGEYglNfG2Wytbd6hvZtB.png",
       "description": ""
@@ -1174,15 +1228,15 @@
       "id": "tt39230248",
       "type": "series",
       "name": "That Thrifting Show with Lara Spencer",
-      "poster": "https://resizing.flixster.com/Z_s6pRCslh6LRupP8l4-KyLVW5Q=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvY2YxMTM0NjMtNGM1NS00ZGQxLWE0YWMtYjc5NjA5YjQ1ZDU3LmpwZw==",
-      "background": "https://resizing.flixster.com/Z_s6pRCslh6LRupP8l4-KyLVW5Q=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvY2YxMTM0NjMtNGM1NS00ZGQxLWE0YWMtYjc5NjA5YjQ1ZDU3LmpwZw==",
+      "poster": "https://resizing.flixster.com/-W5_i45c94UsupsPlpsQPJHePWc=/164x246/v2/https://resizing.flixster.com/Z_s6pRCslh6LRupP8l4-KyLVW5Q=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvY2YxMTM0NjMtNGM1NS00ZGQxLWE0YWMtYjc5NjA5YjQ1ZDU3LmpwZw==",
+      "background": "https://resizing.flixster.com/-W5_i45c94UsupsPlpsQPJHePWc=/164x246/v2/https://resizing.flixster.com/Z_s6pRCslh6LRupP8l4-KyLVW5Q=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvY2YxMTM0NjMtNGM1NS00ZGQxLWE0YWMtYjc5NjA5YjQ1ZDU3LmpwZw==",
       "description": ""
     },
     {
       "id": "tt1996507",
       "type": "series",
       "name": "After the First 48",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7837306_b_v12_bj.jpg",
+      "poster": "https://resizing.flixster.com/hY69Q7ktSPzPFsUjq7GEnYolsSY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7837306_b_v12_bj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pi2ILxOuBxKmLoyYoQtHdpFYANY.jpg",
       "description": ""
     },
@@ -1190,7 +1244,7 @@
       "id": "tt43677373",
       "type": "series",
       "name": "Killer Investigations",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30247259_b_v12_al.jpg",
+      "poster": "https://resizing.flixster.com/76MLbj9Sr3TxVeRs3uj7oca8VkU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30247259_b_v12_al.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cGjMEAyrXM3LXxFSMgW95d4CiYB.jpg",
       "description": ""
     },
@@ -1198,7 +1252,7 @@
       "id": "tt1249208",
       "type": "series",
       "name": "Celebrity Family Feud",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11680734_b_v12_ah.jpg",
+      "poster": "https://resizing.flixster.com/4-rqVGFQ7OEQt1RQhSW43ujT6f4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11680734_b_v12_ah.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/imfgWZx05br5hRhRL5OAakpA5e5.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt1249208/img",
       "description": ""
@@ -1469,57 +1523,12 @@
       "description": ""
     },
     {
-      "id": "tt1094229",
-      "type": "series",
-      "name": "Heartland",
-      "poster": "https://resizing.flixster.com/GvpmTTWAYcm7jgJYQImzykeMTN0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185880_b_v12_bj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/11nGiX6hLdexBD4TVUAAVzSIAQy.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1bVQuM21SMsCAIkSe61HvBdKlfi.png",
-      "description": ""
-    },
-    {
-      "id": "tt13875494",
-      "type": "series",
-      "name": "Tracker",
-      "poster": "https://resizing.flixster.com/fZpzTPZeYMfGdTcMV14ZXVjrPRw=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p23665385_b_v12_al.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/RgoTGiL5ElOWDLuXEiD1Qph5Io.png",
-      "description": ""
-    },
-    {
       "id": "tt21376524",
       "type": "series",
       "name": "Animal Control",
       "poster": "https://resizing.flixster.com/FFKj6KNq887A7-x5ZpMbHDsSl3g=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p23199865_b_v12_ak.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xpUndYidC1kECwQ2JJZR3bdL2Et.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/uGO1xGZNiNhBWMAIAwMAcijg3zJ.png",
-      "description": ""
-    },
-    {
-      "id": "tt0096697",
-      "type": "series",
-      "name": "The Simpsons",
-      "poster": "https://resizing.flixster.com/JWsWt2j7bVHpG-mVJLEctVQ56YU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183872_b_v12_ap.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/heDwFJx51IiBSJtjA1JYcWOXy7M.png",
-      "description": ""
-    },
-    {
-      "id": "tt38652227",
-      "type": "series",
-      "name": "The Terrors of Jordan Mendoza",
-      "poster": "https://resizing.flixster.com/x5A-Ik-R00iKSRQVXLEQNnRBxXk=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33833546_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fSZ0LIiRiM74cypogZrh2HqVPge.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pNjTQuGkxQYkuYZajXbjyrmJAkn.png",
-      "description": ""
-    },
-    {
-      "id": "tt23469464",
-      "type": "series",
-      "name": "Universal Basic Guys",
-      "poster": "https://resizing.flixster.com/1KMRao268QMK1G3hs5v9G4feRZU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27386872_b_v12_ah.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6RPSHN0AGd0fMPS3YxJUjQh3TqI.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/c6Fw8ixtDwPPfk13WSv1nYAbsYs.png",
       "description": ""
     },
     {
@@ -1618,15 +1627,6 @@
       "poster": "https://resizing.flixster.com/NNs-TphB8KqNaRMAicmAJdjUcUI=/164x246/v2/https://resizing.flixster.com/KJjQysqxDNXmGIcEGROx4DgK-J4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjI3OTYwOC53ZWJw",
       "background": "https://image.tmdb.org/t/p/w1280/bIHCUqaapZdRjd2kzSDiwzYyrpC.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/wNzEpJMqiV4sJeAo3iQb6IAKyyb.png",
-      "description": ""
-    },
-    {
-      "id": "tt7441658",
-      "type": "series",
-      "name": "Black Clover",
-      "poster": "https://resizing.flixster.com/URs7C_QZKTYrLncxIeZ_H77XcDM=/164x246/v2/https://resizing.flixster.com/d0NUZz3qnkubb26E32olH85jkzw=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjQzNTg4OS53ZWJw",
-      "background": "https://image.tmdb.org/t/p/w1280/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/j9ZZ7WV5pwLLXbbebyGdMUxbqrc.png",
       "description": ""
     },
     {

@@ -16,6 +16,7 @@
       "name": "Caldas: El último barco",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//vwLbBGwSaSOCBrQPJesd4gocn3i.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/fbujjLUgnRRolcWeLS0o9T56SO2.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt39000685/img",
       "description": "Inspector Leo Caldas and his new assistant, Estévez, are in charge of the investigation into the disappearance of Mónica Andrade, the daughter of a prominent surgeon from Vigo.",
       "releaseInfo": "2026"
     },
@@ -835,6 +836,15 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "tt2794380",
+      "type": "series",
+      "name": "Liv and Maddie",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10022254_b_v8_av.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qeVvoP9ZggSD14zIIrNWxteNzYb.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/lmUMFTJP36WDS1y6HgxHKQN2h3E.png",
+      "description": ""
+    },
+    {
       "id": "tt9581768",
       "type": "series",
       "name": "The Circle",
@@ -847,7 +857,7 @@
       "id": "tt19868830",
       "type": "series",
       "name": "Pupstruction",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p24696928_b_v12_ba.jpg",
+      "poster": "https://resizing.flixster.com/n4uK0kACoJyUM1yBXngZtgwG2Q8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p24696928_b_v12_ba.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/f9iKdNLMbL2VFKtMlIz3pkzjKcT.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/eaOKv0AV9rEHLSTF2s9tsXaNZJs.png",
       "description": ""

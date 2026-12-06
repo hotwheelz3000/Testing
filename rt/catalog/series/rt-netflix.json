@@ -995,6 +995,15 @@
       "description": ""
     },
     {
+      "id": "tt3121722",
+      "type": "series",
+      "name": "PAW Patrol",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10077400_b_v12_db.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fJqJEoKWozJIgPKiOCwcOFqwAIj.png",
+      "description": ""
+    },
+    {
       "id": "tt1871731",
       "type": "series",
       "name": "LEGO Ninjago: Masters of Spinjitzu",
@@ -1010,6 +1019,15 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34756902_b_v8_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/yxVl7WdUNvAFbesjEqQxhT1lGGA.png",
+      "description": ""
+    },
+    {
+      "id": "tt0131179",
+      "type": "series",
+      "name": "Detective Conan",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p613567_b_v8_af.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/z67lpMtm8YGykJO4p89meuNMvj8.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vX0VEwZViadujTUGcL0EU5orV8p.png",
       "description": ""
     },
     {
@@ -1079,7 +1097,7 @@
       "id": "tt33047061",
       "type": "series",
       "name": "Kian's Bizarre B&B",
-      "poster": "https://resizing.flixster.com/gr3QSK3rCpHZqEYQGU0XTF_Qy_w=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYjhiNmViNTMtMWNjMy00YmIwLTlkOTYtZmEzNWYyYmQwZjI2LmpwZw==",
+      "poster": "https://resizing.flixster.com/itg7sl5CCkKr33icTU7gy_XbgJY=/164x246/v2/https://resizing.flixster.com/gr3QSK3rCpHZqEYQGU0XTF_Qy_w=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYjhiNmViNTMtMWNjMy00YmIwLTlkOTYtZmEzNWYyYmQwZjI2LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/iPiacwH8UK9Jnt9U27lhwdpU2cE.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/mMxpNyLlpEcE5HaiZMRoRo8SNCF.png",
       "description": ""
@@ -1214,15 +1232,6 @@
       "poster": "https://resizing.flixster.com/1EiBI4dPXZ5PufnOTnncfoQcLX0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31790655_b_v8_ae.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uqcUOKfJviztoNhiKxNXq7SBdUa.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/f5261k7TXm7TupLaXE3ufvnaPBH.png",
-      "description": ""
-    },
-    {
-      "id": "tt0131179",
-      "type": "series",
-      "name": "Detective Conan",
-      "poster": "https://resizing.flixster.com/ndzulE4JKoCorGnt_WxhxhpaG0k=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p613567_b_v8_af.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/z67lpMtm8YGykJO4p89meuNMvj8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vX0VEwZViadujTUGcL0EU5orV8p.png",
       "description": ""
     },
     {

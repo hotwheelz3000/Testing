@@ -31,6 +31,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/w26BQLvz96ZeNd8zThJ5KRPp6BJ.png"
     },
     {
+      "id": "tt43682722",
+      "type": "movie",
+      "name": "14TH",
+      "releaseInfo": "",
+      "description": "Revolves around the equal protection and citizenship-focused 14th amendment, which was ratified in 1868 in the turbulent era of Reconstruction and has been a contentious part of the American body politic ever since.",
+      "poster": "https://image.tmdb.org/t/p/w500/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jd7mhAT811iCpipXZNgq6sLRPgJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3oniwbh4g05GVv5xs01pjzI5JFk.png"
+    },
+    {
       "id": "tt37267166",
       "type": "movie",
       "name": "The Hunchback, Soul of Paris",
@@ -278,6 +288,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/zvsNAohDHRWcGvbPSD7r3WojpKb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ldi3LYSHGJINmIKaATfuuKYZfdH.png"
+    },
+    {
+      "id": "tt46068179",
+      "type": "movie",
+      "name": "Mike Tyson: Return of the Mike",
+      "releaseInfo": "",
+      "description": "The former heavyweight champion returns to the stage for a raw one-man show, turning his wildest life stories into comedy gold at Seminole Hard Rock Hotel and Casino.",
+      "poster": "https://image.tmdb.org/t/p/w500/uaeL5BLgmGhIZXfViBsLSnvYB4i.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/um7sdTFaPlvbWdefAHsio4PmQ3L.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5BsB3LjAw1a1taevPNN1Bqo4Z6c.png"
     },
     {
       "id": "tt45922240",
@@ -529,6 +549,26 @@
       "logo": "https://image.tmdb.org/t/p/w500/zMSLBsrkEnP2BbNSd2725MCaXvJ.png"
     },
     {
+      "id": "tt34792531",
+      "type": "movie",
+      "name": "Avaraachan & Sons",
+      "releaseInfo": "",
+      "description": "Follows Avarachan, his children and the various family and social relationships that shape their lives.",
+      "poster": "https://image.tmdb.org/t/p/w500/xFCMObAyeWE7iWFH30XNiOjcWsv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fvfXiUaexUqCitmOftGBXgNO6Of.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt34792531/img"
+    },
+    {
+      "id": "tt31841170",
+      "type": "movie",
+      "name": "Don't Trouble the Trouble",
+      "releaseInfo": "",
+      "description": "Suri, a magician, accidentally makes a young girl vanish with a spell. The girl, revealed to be a genie who grants wishes, explores the city and unleashes her powers when angered.",
+      "poster": "https://image.tmdb.org/t/p/w500/lxgQu74WalgmhWnSEqweyYj8fnc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iWVgNbAB4fCqzOPJXNLOZP4zfbK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/60qZoB27ByNcKPihhjMCiC4Ws5l.png"
+    },
+    {
       "id": "tt43738050",
       "type": "movie",
       "name": "Crazy Rich, Incredibly Broke",
@@ -624,7 +664,7 @@
       "name": "Possible Love",
       "releaseInfo": "",
       "description": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
-      "poster": "https://image.tmdb.org/t/p/w500/pkDKSTElSxp1lDksHElwlrnRQcf.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9RKhjTv0DQJ1UtmDS7GkDYoKQHH.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/5jdF6iuVDkZaRObczlKvR5KVd4n.png"
     },
@@ -876,6 +916,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/5FC5vUHFz0fbJOd0bhyzJpCSLrc.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ziOpmyZufqM7IusfThzBr1E9wqa.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/iGOMhMPLJUEXiewep48JVTKb1d.png"
+    },
+    {
+      "id": "tt34268352",
+      "type": "movie",
+      "name": "Duch i broń",
+      "releaseInfo": "",
+      "description": "In 1948 Malaya, WWII vets Iz and Abe face vengeful ex-ally Chin Liu, who betrayed them during the war and now leads terrorists to their village. Haunted by past trauma, Iz must confront both his demons and Chin Liu's deadly advance.",
+      "poster": "https://image.tmdb.org/t/p/w500/z8ibQURkeHIO0KZN8GeKvxN7d0v.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/noDuq333yXzB9TbgIi1Fi7U64nF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eqiGhPScTIF9cODh4fDw6OGBXUJ.png"
     },
     {
       "id": "tt11561116",
@@ -1220,7 +1270,7 @@
       "name": "Heartstopper Forever",
       "releaseInfo": "",
       "description": "It's a new school year for the Truham-Higgs gang. As Nick and Charlie's relationship deepens, their thoughts turn to life after the last bell rings.",
-      "poster": "https://image.tmdb.org/t/p/w500/msN87xAXVdHjIcL2aijzY08rOqO.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/r4lVJVO1BeBb11cBcXBdbHc9e9k.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wG6yUcgv4xaj64KX7SSPEwBGXW0.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/oWOyUOqH3FwePHhFTx6KDS59b9u.png"
     },
@@ -1930,65 +1980,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/9HcEqn3D4J6b2Z0jK54id9nA0fr.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/bVGHSe47W6oCQL1Q88pvRAet51A.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/9yhvM7mpxH8smgRAdLJwy4JE5R2.png"
-    },
-    {
-      "id": "tt39749979",
-      "type": "movie",
-      "name": "My Dearest Assassin",
-      "releaseInfo": "",
-      "description": "Hunted for her rare blood type, a caged woman vows to fight alongside the assassin she loves to protect their future when an old enemy resurfaces.",
-      "poster": "https://image.tmdb.org/t/p/w500/ul4dQcA68mtSx8J56N5gEcaCCtP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xA6AM5MvEkieZKlv1Tn3sN23I7i.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5RT3gWqna1GqmUHigoG3sjg7gwB.png"
-    },
-    {
-      "id": "tt41559880",
-      "type": "movie",
-      "name": "Emi Martínez: The Kid Who Stops Time",
-      "releaseInfo": "",
-      "description": "Mixing animation and interviews, this film follows Emi Martínez's journey to becoming a legendary goalkeeper, from small-town Argentina to world glory.",
-      "poster": "https://image.tmdb.org/t/p/w500/xjBwm6dIt3TMRPK0CFDrMVmt5TG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rAqFDIezocktFUtNCRqZ2wTKjUq.jpg"
-    },
-    {
-      "id": "tt34984613",
-      "type": "movie",
-      "name": "You, Always",
-      "releaseInfo": "",
-      "description": "Ethan is a devoted best friend who soon realises he has long been in love with Dr Jen Bell. However, Jen’s world is turned upside down by the arrival of a charismatic author named Patrick.",
-      "poster": "https://image.tmdb.org/t/p/w500/qpnJSPZxdr307Dn7dvKdEYMjbRG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iX0p4Kc6ZQ3YlXD9XPbKq99a8XQ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/eSvJd4V0K0o6gP8iq3exrOoTKoX.png"
-    },
-    {
-      "id": "tt31390893",
-      "type": "movie",
-      "name": "Raja Shivaji",
-      "releaseInfo": "",
-      "description": "Chronicles the rise of young Shivaji Bhonsale, who challenged the might of established empires to found the Maratha kingdom and lay the groundwork for 'Swarajya' (self-rule) during a turbulent period of Indian history.",
-      "poster": "https://image.tmdb.org/t/p/w500/hljQF3Ly6PzQe7iaNs9fmFuBYWj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gGKJfvLGPxL6Y9rDfh3lkU13H25.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt31390893/img"
-    },
-    {
-      "id": "tt29552248",
-      "type": "movie",
-      "name": "Swapped",
-      "releaseInfo": "",
-      "description": "A small woodland creature and a majestic bird, two natural sworn enemies of the Valley, magically trade places and set off on an adventure of a lifetime to switch back. Their journey soon uncovers a greater threat—one that could endanger not only their species, but the entire valley they call home.",
-      "poster": "https://image.tmdb.org/t/p/w500/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zMwhWailP1WY7sb6AoE6b8ugoy.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7fS6L7LRbiLZolZN8OShyJaI2mc.png"
-    },
-    {
-      "id": "tt38873792",
-      "type": "movie",
-      "name": "Dilan 1997",
-      "releaseInfo": "",
-      "description": "Dilan is an ITB student who returned from Cuba in March 1997. In the midst of the heated political situation leading up to the Reformation.",
-      "poster": "https://image.tmdb.org/t/p/w500/wh8Az2CLoBq1jDarvHNedX0CpEc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r9XPwN4o9uZOEmw46fg6d9OIJQ5.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt38873792/img"
     }
   ]
 }

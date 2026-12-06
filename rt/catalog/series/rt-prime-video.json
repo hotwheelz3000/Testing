@@ -945,6 +945,67 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tt4406178",
+      "type": "series",
+      "name": "The Gilded Age",
+      "poster": "https://resizing.flixster.com/kiAZTxL9DjpaBLi6TqD09AxNhI4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZjlmOWY5NDEtNTQxZS00ZTBkLThiZDgtZmY4MDNjY2UwMzc2LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/afUVsProh46h31w2EvL7qyHXrqj.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/aSeR1gVhhDQRPDpAu0tB44gXw79.png",
+      "description": "Tomatometer 91%"
+    },
+    {
+      "id": "tt36849871",
+      "type": "series",
+      "name": "Marshals",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30177518_b_v12_af.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zQd9MXHkpm1ARY4WAvKkrjp1dRH.png",
+      "description": "Tomatometer 48%"
+    },
+    {
+      "id": "tt5622316",
+      "type": "series",
+      "name": "The Chosen",
+      "poster": "https://resizing.flixster.com/ilzfC36k_ix5RuRvLwDd9mt2CnI=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTQ0MTcxMjAtOTcyNi00MzM5LWIwYTQtODIwMjQxM2E2M2JlLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8oywdWTaWK7CZN9NsZWrQkTZTWw.png",
+      "description": ""
+    },
+    {
+      "id": "tt4276618",
+      "type": "series",
+      "name": "C.B. Strike",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14465985_b_v12_af.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/x9yqsGeZjqmlCh5qVfhmFPp2kcH.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9ONcNmurvxOVLPijrxfWaacYIZQ.png",
+      "description": ""
+    },
+    {
+      "id": "tt5327970",
+      "type": "series",
+      "name": "The Real Housewives of Potomac",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12332017_b_v12_aq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8PkQKCE8rTFTUmGrP47FgaXLTNQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ou0EEKgRjWjjkEgpUK5LNWXCH3o.png",
+      "description": ""
+    },
+    {
+      "id": "tt43396977",
+      "type": "series",
+      "name": "Late Night Law",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33060555_b_v12_ac.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nNZcmKcDtR3pexbFIc8jhqoAyHh.jpg",
+      "description": ""
+    },
+    {
+      "id": "tt44861829",
+      "type": "series",
+      "name": "Aerial Thailand",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34403653_b_v12_ab.jpg",
+      "background": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34403653_b_v12_ab.jpg",
+      "description": ""
+    },
+    {
       "id": "tt9165512",
       "type": "series",
       "name": "Love and Marriage: Huntsville",
@@ -1008,10 +1069,19 @@
       "description": ""
     },
     {
+      "id": "tt33258199",
+      "type": "series",
+      "name": "A Wild Last Boss Appeared!",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31056308_b_v12_ab.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gNYmU3RUlCb6dVqkiPCT7vglMfg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cklffgw8EqqWLiobCuXI1jBa2fU.png",
+      "description": ""
+    },
+    {
       "id": "tt9340526",
       "type": "series",
       "name": "P-Valley",
-      "poster": "https://resizing.flixster.com/F9Qit-woKmho_OsEZ5FcIbpTtf8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzRhNzkwNWQtYWZlOS00YTFlLTlmZDMtNjViNjIxM2ExOTExLmpwZw==",
+      "poster": "https://resizing.flixster.com/ugdh9DkAdlKnp8Gm6GbwFXDqwNU=/164x246/v2/https://resizing.flixster.com/F9Qit-woKmho_OsEZ5FcIbpTtf8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzRhNzkwNWQtYWZlOS00YTFlLTlmZDMtNjViNjIxM2ExOTExLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/qaBwj91q7bx21y4xFAAYHR7wrDL.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/hG8MiKrDOxH2iBgeIAEGe59RPNz.png",
       "description": "Tomatometer 95%"
@@ -1020,7 +1090,7 @@
       "id": "tt6151526",
       "type": "series",
       "name": "The Rainmaker",
-      "poster": "https://resizing.flixster.com/UdOh6vSqafVyq0uk0vlFx7iXmSI=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzJhZTIzYzEtNjZiZC00Y2NmLWIyMmMtYjUxOTUwMDViMWM1LmpwZw==",
+      "poster": "https://resizing.flixster.com/Qm54VYObmoR5xbogYzh9sS7GkpY=/164x246/v2/https://resizing.flixster.com/UdOh6vSqafVyq0uk0vlFx7iXmSI=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzJhZTIzYzEtNjZiZC00Y2NmLWIyMmMtYjUxOTUwMDViMWM1LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/hDJbcLaY3YU7BaJDVE70gMyOdV6.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/avur9Jx0zfV4X6aKBmmZQSLiQ6i.png",
       "description": "Tomatometer 55%"
@@ -1029,7 +1099,7 @@
       "id": "tt14379784",
       "type": "series",
       "name": "The Devil's Hour",
-      "poster": "https://resizing.flixster.com/JGirM4BcLVac7R8clPe0O0_1sV8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYjU3ZjEzZjQtMmM4MS00NTNlLWFiZTItYmY5ZTZiOWEwMWU4LmpwZw==",
+      "poster": "https://resizing.flixster.com/Nvbpk2KRkYpSEsQAP20AX7tlb4w=/164x246/v2/https://resizing.flixster.com/JGirM4BcLVac7R8clPe0O0_1sV8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYjU3ZjEzZjQtMmM4MS00NTNlLWFiZTItYmY5ZTZiOWEwMWU4LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/8rBrzG1JbZPmuolA26Og3k8pPQA.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6lpHkRGwOjCSyK3P7RvT1djtOhI.png",
       "description": ""
@@ -1038,7 +1108,7 @@
       "id": "tt39469996",
       "type": "series",
       "name": "Newlyweds",
-      "poster": "https://resizing.flixster.com/OfGI7GD4yYLtR9wK3UYkoFBbcJM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTM4YWYzYjUtZmU1NC00OTE4LWE4OTgtODRjYzYxMTE5MjY2LmpwZw==",
+      "poster": "https://resizing.flixster.com/eDRwTDDwtpprhgyl2MoZZdl2vLg=/164x246/v2/https://resizing.flixster.com/OfGI7GD4yYLtR9wK3UYkoFBbcJM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTM4YWYzYjUtZmU1NC00OTE4LWE4OTgtODRjYzYxMTE5MjY2LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/n0RJ41WxoROYkKOdJP0NU1hEktJ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/hwMZ5PR4PLnm2pjpQs5SZLKs0fJ.png",
       "description": "Tomatometer 80%"
@@ -1047,7 +1117,7 @@
       "id": "tt33745056",
       "type": "series",
       "name": "It's Florida, Man",
-      "poster": "https://resizing.flixster.com/E7ajOn3sJ7NvdFEgAoTg3IGN8G0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNWVjNGIwYzctZjI5OC00NjdkLThhMDEtMGRlZGU3M2YxNGUwLmpwZw==",
+      "poster": "https://resizing.flixster.com/9cYvqJsghkaqNPuNYftGbd4vro8=/164x246/v2/https://resizing.flixster.com/E7ajOn3sJ7NvdFEgAoTg3IGN8G0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNWVjNGIwYzctZjI5OC00NjdkLThhMDEtMGRlZGU3M2YxNGUwLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/hbWqmgF9NYU2ATBWqvhLnOCeW2V.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6mddSQ09Intb2KXv9JXiejmD5tN.png",
       "description": ""
@@ -1056,7 +1126,7 @@
       "id": "tt1800864",
       "type": "series",
       "name": "Gold Rush",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8825082_b_v12_bb.jpg",
+      "poster": "https://resizing.flixster.com/PpqPwnWfaC9RkjqA4T_Wm-QHH7w=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8825082_b_v12_bb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7phPrvswZeLQDc0n381q6xmgJGw.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/dhoW3tgHqolJ862K0xHpaylgGYm.png",
       "description": ""
@@ -1068,6 +1138,24 @@
       "poster": "https://resizing.flixster.com/IJLZ0PIoOctKCkr2OziJuAL1ojY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27707587_b_v12_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zcEKO2vdfXAJoAnlgARyhGthLvK.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt1286677/img",
+      "description": ""
+    },
+    {
+      "id": "tt39394153",
+      "type": "series",
+      "name": "Firefly Wedding",
+      "poster": "https://resizing.flixster.com/bhsX6Fetc8fZ6BRZKF7toP_s7Tg=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33803147_i_v8_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jF0Y73x1pWq6noava9Cp900i8Tm.png",
+      "description": ""
+    },
+    {
+      "id": "tt25531288",
+      "type": "series",
+      "name": "The Iceblade Sorcerer Shall Rule the World",
+      "poster": "https://resizing.flixster.com/oXFOk7KuTiBitQQT0Ql1yrugJ14=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p23791873_i_v11_ab.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oL459mgvcnc3jL90K7zkfvXQu0.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8OsfCGXIj6dc65ln2Cr567zh2sj.png",
       "description": ""
     },
     {
@@ -1120,6 +1208,15 @@
       "poster": "https://resizing.flixster.com/fRJh_BOE11haJeWX6KtTwXt5k-c=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14396903_b_v13_ab.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/um9TdBKpzZ2Ficcev22ZUuRKfrq.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/woH9izquIMnHWThf6rtiVd7fRxU.png",
+      "description": ""
+    },
+    {
+      "id": "tt42727894",
+      "type": "series",
+      "name": "Romelia War Chronicle",
+      "poster": "https://images.metahub.space/poster/medium/tt42727894/img",
+      "background": "https://image.tmdb.org/t/p/w1280/6LeBjYSPULKwSv5R6sX6Iovwoad.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hXWCx0n6cYBMcjngZ8M2iZXLwmZ.png",
       "description": ""
     },
     {
@@ -1253,57 +1350,6 @@
       "poster": "https://resizing.flixster.com/errbogJWMKLk5A9tyuP9Sf5Ol3E=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p3542051_b_v12_ad.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zPwurtClWPxo5xlVOGnwzRsd4EI.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/7kQlZCi1lecidc17ibHTHuBWQFK.png",
-      "description": ""
-    },
-    {
-      "id": "tt43028109",
-      "type": "series",
-      "name": "Southern Law",
-      "poster": "https://resizing.flixster.com/59FSrFFE_vsCrChM-xJckgSsSBA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32402578_b_v12_ac.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tdU51aEV7oJyNHpVyu9ouRJNV6e.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt4263818",
-      "type": "series",
-      "name": "Body Bizarre",
-      "poster": "https://resizing.flixster.com/CmN0j563v7zhoNlrvBOVywcBVWs=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9868667_b_v12_ah.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gHDYWInV4Rd7HkHqyWRtH8qOtlV.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cni83zaSUYHUuTXyuEhsxko8Q0z.png",
-      "description": ""
-    },
-    {
-      "id": "tt8099388",
-      "type": "series",
-      "name": "Make48",
-      "poster": "https://resizing.flixster.com/OOQ398nnbgj2mhUIZ7aiWFH5c1k=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14405363_b_v13_ab.jpg",
-      "background": "https://resizing.flixster.com/OOQ398nnbgj2mhUIZ7aiWFH5c1k=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14405363_b_v13_ab.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt33883905",
-      "type": "series",
-      "name": "Beat Bobby Flay: Holiday Throwdown",
-      "poster": "https://resizing.flixster.com/lkUiQ4YjS0fj3QufJgfXnzpmM80=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28440776_b_v12_ao.jpg",
-      "background": "https://resizing.flixster.com/lkUiQ4YjS0fj3QufJgfXnzpmM80=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28440776_b_v12_ao.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt1191056",
-      "type": "series",
-      "name": "The Real Housewives of New York City",
-      "poster": "https://resizing.flixster.com/gfgKTrLlY3W32ataJJM6Y47rssU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186003_b_v12_ag.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kQ7i9d8c7egG0natUkycngBV6hJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/i04lsaW0a2qXWTtWFTCyzFfXbLT.png",
-      "description": ""
-    },
-    {
-      "id": "tt1877005",
-      "type": "series",
-      "name": "Moonshiners",
-      "poster": "https://resizing.flixster.com/3AWJPaydYUuMwfnRIHXUSIYNCqA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8938792_b_v12_by.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jH8BWwd1kIfY3N614o9idhW8rOJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bmVWu2sZ56uLW1DHbg5TcsuVzJF.png",
       "description": ""
     }
   ]

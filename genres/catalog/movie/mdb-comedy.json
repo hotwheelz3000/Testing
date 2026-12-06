@@ -772,6 +772,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/izcGI7heG0TwU41nVaV4lbnfH9z.png"
     },
     {
+      "id": "tt36583977",
+      "type": "movie",
+      "name": "Forgotten Island",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt36583977/img",
+      "background": "https://image.tmdb.org/t/p/w1280/2o9FzuBzCqrDTdlHRuEVnGD2d5h.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fOmlnljxFBuQ47kQhbPwZsNdskE.png"
+    },
+    {
       "id": "tt40188247",
       "type": "movie",
       "name": "El Club del Pie Izquierdo",
@@ -874,7 +883,7 @@
       "type": "movie",
       "name": "Saving Cherry",
       "releaseInfo": "2026",
-      "poster": "https://image.tmdb.org/t/p/w500/k4aWME5kKV3jwUBVj53Zi01zfLs.jpg",
+      "poster": "https://images.metahub.space/poster/medium/tt43714255/img",
       "background": "https://image.tmdb.org/t/p/w1280/vNwGYqYqI7GKO218QL9yqQpqTKG.jpg"
     },
     {
@@ -1615,15 +1624,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt32890033/img",
       "background": "https://image.tmdb.org/t/p/w1280/kkcwhgSFd81QDlXo8ytrpHPQjhy.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/kjXRhQRrfoDTXKOwGWRYP2RqefK.svg"
-    },
-    {
-      "id": "tt32166005",
-      "type": "movie",
-      "name": "Chapter 51",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt32166005/img",
-      "background": "https://image.tmdb.org/t/p/w1280/pZnl9VSYnsYLc0jg0Mk7d0LQG1E.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mSwvZPZ1PnS4sjQVmVmOWuJsSFS.png"
     }
   ]
 }

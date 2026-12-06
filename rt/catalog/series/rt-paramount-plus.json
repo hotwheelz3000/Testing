@@ -979,6 +979,15 @@
       "releaseInfo": "2022"
     },
     {
+      "id": "tt0123338",
+      "type": "series",
+      "name": "60 Minutes",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184224_b_v12_ar.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/s4jP2FlmBlFn3BgQJ0tWACl4bZN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/oymXh0PRTAHhi7utBQzCgqBHqBn.png",
+      "description": ""
+    },
+    {
       "id": "tt33043892",
       "type": "series",
       "name": "Dexter: Resurrection",
@@ -995,15 +1004,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
       "description": "Tomatometer 100%"
-    },
-    {
-      "id": "tt3121722",
-      "type": "series",
-      "name": "PAW Patrol",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10077400_b_v12_db.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fJqJEoKWozJIgPKiOCwcOFqwAIj.png",
-      "description": ""
     },
     {
       "id": "tt0068120",
@@ -1135,7 +1135,7 @@
       "id": "tt8273006",
       "type": "series",
       "name": "Disasters at Sea",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p15930957_b_v12_at.jpg",
+      "poster": "https://resizing.flixster.com/nRhHf3SjCLA7YBkRC6mMGtjOHX8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p15930957_b_v12_at.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mNQlC1BfJtJTQy2IZXS7zCaefBb.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/smoDuHSKiQE41zoueFyzW9CNqKN.png",
       "description": ""
@@ -1144,7 +1144,7 @@
       "id": "tt7491982",
       "type": "series",
       "name": "FBI",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p15528073_b_v12_bf.jpg",
+      "poster": "https://resizing.flixster.com/mlXk0-JZAUETnHQWFya3gfxRxSw=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p15528073_b_v12_bf.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/j9nU0GHNakbQhoFCDE61OrvMjTC.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/uGbXiqbgvxpz33n1jJn4AfctFgV.png",
       "description": ""
@@ -1182,24 +1182,6 @@
       "name": "How Did They Fix That?",
       "poster": "https://resizing.flixster.com/DQAhSnLsOoEiwRPHCSiEky5YbX8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25005731_b_v8_ab.jpg",
       "background": "https://resizing.flixster.com/DQAhSnLsOoEiwRPHCSiEky5YbX8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25005731_b_v8_ab.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt36849871",
-      "type": "series",
-      "name": "Marshals",
-      "poster": "https://resizing.flixster.com/4LX6ksns_HvUb2p9TRiRAUyYkKY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30177518_b_v12_af.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zQd9MXHkpm1ARY4WAvKkrjp1dRH.png",
-      "description": "Tomatometer 48%"
-    },
-    {
-      "id": "tt0123338",
-      "type": "series",
-      "name": "60 Minutes",
-      "poster": "https://resizing.flixster.com/yytcLqa-UJY9-p8PuFMx0CFlSfI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184224_b_v12_ar.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/s4jP2FlmBlFn3BgQJ0tWACl4bZN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/oymXh0PRTAHhi7utBQzCgqBHqBn.png",
       "description": ""
     },
     {
