@@ -82,6 +82,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/kvLuZbJiJWta9YvEf6ow7f3R3Lx.png"
     },
     {
+      "id": "tt44766123",
+      "type": "movie",
+      "name": "NAZA",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt44766123/img",
+      "background": "https://image.tmdb.org/t/p/w1280/5Dh4KSTZ0kz5cSyxrJT3YgOrEAf.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zHX6bjRHLksTdNlEODj1pyISJQD.png"
+    },
+    {
       "id": "tt39150234",
       "type": "movie",
       "name": "The History of Concrete",
@@ -1778,15 +1787,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt30023697/img",
       "background": "https://image.tmdb.org/t/p/w1280/fQj7RF2qc72PVRxuyXtpUMV4ME7.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/mCkvDCbD3fKrHRDrQrRqQwm2Nip.png"
-    },
-    {
-      "id": "tt9573150",
-      "type": "movie",
-      "name": "Occupied City",
-      "releaseInfo": "2023",
-      "poster": "https://images.metahub.space/poster/medium/tt9573150/img",
-      "background": "https://image.tmdb.org/t/p/w1280/dpaRhhMQe1l1mpTSw3OTUuIObG4.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gQHWt7psRuueZo4VbJalUEoBM0C.svg"
     }
   ]
 }

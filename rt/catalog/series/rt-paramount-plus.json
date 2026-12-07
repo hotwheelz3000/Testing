@@ -1015,15 +1015,6 @@
       "description": ""
     },
     {
-      "id": "tt10521222",
-      "type": "series",
-      "name": "The Last Cowboy",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p17012883_b_v12_ah.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tLLKdlawWsTeWoQNYLxETrJigVA.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7dG9DCWNbSmn9mrsfIqT688OC6j.png",
-      "description": ""
-    },
-    {
       "id": "tt0069658",
       "type": "series",
       "name": "The Young and the Restless",
@@ -1039,6 +1030,15 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18629596_b_v12_af.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zv0KJTB36V59qBfVPd4c5FADQOk.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fwch6KV8DBlIZkFK3RRlZjfroTr.svg",
+      "description": ""
+    },
+    {
+      "id": "tt10521222",
+      "type": "series",
+      "name": "The Last Cowboy",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p17012883_b_v12_ah.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tLLKdlawWsTeWoQNYLxETrJigVA.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7dG9DCWNbSmn9mrsfIqT688OC6j.png",
       "description": ""
     },
     {

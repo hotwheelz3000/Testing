@@ -15,7 +15,7 @@
       "type": "series",
       "name": "In the Eyes of Those Who Remain",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//r3ewpnTjpv5Dyrhq97ZyxzZBx3H.jpg",
-      "background": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//r3ewpnTjpv5Dyrhq97ZyxzZBx3H.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7FYq8ic61SG9B7KuPQolEn5eE0k.jpg",
       "description": "Forty years after the closure of the Eternit factory, the Italian town of Casale Monferrato confronts the devastating legacy of asbestos. Across four episodes, the documentary explores the fight for justice, advances in mesothelioma research, and a community’s journey from tragedy to resilience and hope.",
       "releaseInfo": "2026"
     },
@@ -935,16 +935,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt33055254",
-      "type": "series",
-      "name": "Every Year After",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//nZGf0jnSJNXLf8o7iSzzX8qxHX9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/to5eI3AWbT4spz1K58mIK5HQRbD.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fGAYIk2korXRooUzha3oKN1jMJ.png",
-      "description": "Six summers to fall in love. One moment to fall apart. A week to get it right. A fun, sweeping, romantic story that asks the question, what if your first love actually was your soulmate?",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tt4406178",
       "type": "series",
       "name": "The Gilded Age",
@@ -952,6 +942,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/afUVsProh46h31w2EvL7qyHXrqj.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/aSeR1gVhhDQRPDpAu0tB44gXw79.png",
       "description": "Tomatometer 91%"
+    },
+    {
+      "id": "tt4276618",
+      "type": "series",
+      "name": "C.B. Strike",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14465985_b_v12_af.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/x9yqsGeZjqmlCh5qVfhmFPp2kcH.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9ONcNmurvxOVLPijrxfWaacYIZQ.png",
+      "description": ""
     },
     {
       "id": "tt36849871",
@@ -972,21 +971,21 @@
       "description": ""
     },
     {
-      "id": "tt4276618",
-      "type": "series",
-      "name": "C.B. Strike",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14465985_b_v12_af.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/x9yqsGeZjqmlCh5qVfhmFPp2kcH.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9ONcNmurvxOVLPijrxfWaacYIZQ.png",
-      "description": ""
-    },
-    {
       "id": "tt5327970",
       "type": "series",
       "name": "The Real Housewives of Potomac",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12332017_b_v12_aq.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8PkQKCE8rTFTUmGrP47FgaXLTNQ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ou0EEKgRjWjjkEgpUK5LNWXCH3o.png",
+      "description": ""
+    },
+    {
+      "id": "tt38866811",
+      "type": "series",
+      "name": "Tournament of Champions: All-Star Christmas",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31391291_b_v12_ac.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zvcDNLArN1LUGg9ip7vH5WAwki5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bXF0Vjk9AZwQJOd4VjzXt4fRXa1.png",
       "description": ""
     },
     {
@@ -1015,21 +1014,21 @@
       "description": ""
     },
     {
-      "id": "tt6463374",
-      "type": "series",
-      "name": "Homicide for the Holidays",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p13490539_b_v12_au.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cVhuU1ZNzJAq4qsdjGaPWMiB0Dp.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xXA4mwrWX26zS1F8WWBlLiJjvZ3.png",
-      "description": ""
-    },
-    {
       "id": "tt0072562",
       "type": "series",
       "name": "Saturday Night Live",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183890_b_v12_ax.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/sSAX59Kf01lBRkBW4UcIL4kIoIm.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4KQ5l62J6hgOXYGFd0hrWDh4TBb.png",
+      "description": ""
+    },
+    {
+      "id": "tt6463374",
+      "type": "series",
+      "name": "Homicide for the Holidays",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p13490539_b_v12_au.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cVhuU1ZNzJAq4qsdjGaPWMiB0Dp.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xXA4mwrWX26zS1F8WWBlLiJjvZ3.png",
       "description": ""
     },
     {
@@ -1054,27 +1053,27 @@
       "id": "tt29721305",
       "type": "series",
       "name": "Prosecuting Evil With Kelly Siegler",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25707765_b_v12_ac.jpg",
+      "poster": "https://resizing.flixster.com/q5BmSYWPtCYvHfrXfe08N0rdWk0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25707765_b_v12_ac.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/eo9OwD0QOmVV94qiwM5cyCZ3ODr.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/gqZfeeoNcohRNAbbG5PM0tCpjHT.png",
-      "description": ""
-    },
-    {
-      "id": "tt13303478",
-      "type": "series",
-      "name": "We Baby Bears",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p21056863_b_v12_ac.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/A1g8X7atNe7sjIEDJIyGbmaDfJn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/sUGgacX6YMrqn21Xu0eWnNJns5d.png",
       "description": ""
     },
     {
       "id": "tt33258199",
       "type": "series",
       "name": "A Wild Last Boss Appeared!",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31056308_b_v12_ab.jpg",
+      "poster": "https://resizing.flixster.com/KFfULxR4L66NYnuPHCGnpnYlCXs=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31056308_b_v12_ab.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gNYmU3RUlCb6dVqkiPCT7vglMfg.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/cklffgw8EqqWLiobCuXI1jBa2fU.png",
+      "description": ""
+    },
+    {
+      "id": "tt13303478",
+      "type": "series",
+      "name": "We Baby Bears",
+      "poster": "https://resizing.flixster.com/D6J4hU1g9-zFKIg54VQPJXe8wMI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p21056863_b_v12_ac.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A1g8X7atNe7sjIEDJIyGbmaDfJn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/sUGgacX6YMrqn21Xu0eWnNJns5d.png",
       "description": ""
     },
     {
@@ -1087,15 +1086,6 @@
       "description": "Tomatometer 95%"
     },
     {
-      "id": "tt6151526",
-      "type": "series",
-      "name": "The Rainmaker",
-      "poster": "https://resizing.flixster.com/Qm54VYObmoR5xbogYzh9sS7GkpY=/164x246/v2/https://resizing.flixster.com/UdOh6vSqafVyq0uk0vlFx7iXmSI=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzJhZTIzYzEtNjZiZC00Y2NmLWIyMmMtYjUxOTUwMDViMWM1LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/hDJbcLaY3YU7BaJDVE70gMyOdV6.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/avur9Jx0zfV4X6aKBmmZQSLiQ6i.png",
-      "description": "Tomatometer 55%"
-    },
-    {
       "id": "tt14379784",
       "type": "series",
       "name": "The Devil's Hour",
@@ -1103,6 +1093,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/8rBrzG1JbZPmuolA26Og3k8pPQA.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6lpHkRGwOjCSyK3P7RvT1djtOhI.png",
       "description": ""
+    },
+    {
+      "id": "tt6151526",
+      "type": "series",
+      "name": "The Rainmaker",
+      "poster": "https://resizing.flixster.com/Qm54VYObmoR5xbogYzh9sS7GkpY=/164x246/v2/https://resizing.flixster.com/UdOh6vSqafVyq0uk0vlFx7iXmSI=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzJhZTIzYzEtNjZiZC00Y2NmLWIyMmMtYjUxOTUwMDViMWM1LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/hDJbcLaY3YU7BaJDVE70gMyOdV6.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/avur9Jx0zfV4X6aKBmmZQSLiQ6i.png",
+      "description": "Tomatometer 55%"
     },
     {
       "id": "tt39469996",
@@ -1132,21 +1131,21 @@
       "description": ""
     },
     {
-      "id": "tt1286677",
-      "type": "series",
-      "name": "Forbidden Love",
-      "poster": "https://resizing.flixster.com/IJLZ0PIoOctKCkr2OziJuAL1ojY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27707587_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zcEKO2vdfXAJoAnlgARyhGthLvK.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt1286677/img",
-      "description": ""
-    },
-    {
       "id": "tt39394153",
       "type": "series",
       "name": "Firefly Wedding",
       "poster": "https://resizing.flixster.com/bhsX6Fetc8fZ6BRZKF7toP_s7Tg=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33803147_i_v8_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/jF0Y73x1pWq6noava9Cp900i8Tm.png",
+      "description": ""
+    },
+    {
+      "id": "tt1286677",
+      "type": "series",
+      "name": "Forbidden Love",
+      "poster": "https://resizing.flixster.com/IJLZ0PIoOctKCkr2OziJuAL1ojY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27707587_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zcEKO2vdfXAJoAnlgARyhGthLvK.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt1286677/img",
       "description": ""
     },
     {
@@ -1256,21 +1255,21 @@
       "description": ""
     },
     {
-      "id": "tt2401919",
-      "type": "series",
-      "name": "Mayday",
-      "poster": "https://resizing.flixster.com/I5pqwWvWxQ_dUBPzx1wxkBHsg9E=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p203985_b_v12_ds.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aMBXvl2hJZneB1XKygjXhEyDLLP.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt2401919/img",
-      "description": ""
-    },
-    {
       "id": "tt0795129",
       "type": "series",
       "name": "House Hunters International",
       "poster": "https://resizing.flixster.com/7fnwVmYx1uQWdRK_IXY7sn7G11Y=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185817_b_v12_db.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/q0zY5AbqOhCghYWWwzpfT7dhcfb.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/3ClRDwDNP8OOID7MCbZOvcyYKpv.png",
+      "description": ""
+    },
+    {
+      "id": "tt2401919",
+      "type": "series",
+      "name": "Mayday",
+      "poster": "https://resizing.flixster.com/I5pqwWvWxQ_dUBPzx1wxkBHsg9E=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p203985_b_v12_ds.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aMBXvl2hJZneB1XKygjXhEyDLLP.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt2401919/img",
       "description": ""
     },
     {
@@ -1301,14 +1300,6 @@
       "description": ""
     },
     {
-      "id": "tt49909449",
-      "type": "series",
-      "name": "Small Town Trouble: Texas",
-      "poster": "https://resizing.flixster.com/Zu65FwS_TDx6zyTbDopcHmpF8ww=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33949506_b_v12_ac.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/54OIzxOag4gmFdhXz4GIerPfcuq.jpg",
-      "description": ""
-    },
-    {
       "id": "tt4445396",
       "type": "series",
       "name": "Portrait Artist of the Year",
@@ -1318,38 +1309,20 @@
       "description": ""
     },
     {
+      "id": "tt49909449",
+      "type": "series",
+      "name": "Small Town Trouble: Texas",
+      "poster": "https://resizing.flixster.com/Zu65FwS_TDx6zyTbDopcHmpF8ww=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33949506_b_v12_ac.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/54OIzxOag4gmFdhXz4GIerPfcuq.jpg",
+      "description": ""
+    },
+    {
       "id": "tt20978970",
       "type": "series",
       "name": "The Wingfeather Saga",
       "poster": "https://resizing.flixster.com/72rxAxX_DafMh32q2H0-avwxR9Q=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p23592432_b_v12_aj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qe7sa1gl4CW4yJaDQ0qmwKUlxSn.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/bMPAPkNx7aTDyXBc7ryz2J3HBuQ.png",
-      "description": ""
-    },
-    {
-      "id": "tt5491994",
-      "type": "series",
-      "name": "Planet Earth II",
-      "poster": "https://resizing.flixster.com/6E8eNSaCkzRoXU8gHj2Ko6F1R7I=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p13442133_b_v12_as.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1DYpBOVdb7Mzc9DgMCdIBTN1JEC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6KdshSYx3Ml4V01nJwJerq93VnO.png",
-      "description": ""
-    },
-    {
-      "id": "tt38581569",
-      "type": "series",
-      "name": "Phoebe & Jay",
-      "poster": "https://resizing.flixster.com/9rvnaGtlS5jMcR_f8LXVX4s6R7M=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31534063_b_v13_aa.jpg",
-      "background": "https://resizing.flixster.com/9rvnaGtlS5jMcR_f8LXVX4s6R7M=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31534063_b_v13_aa.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt1454824",
-      "type": "series",
-      "name": "Monsters Inside Me",
-      "poster": "https://resizing.flixster.com/errbogJWMKLk5A9tyuP9Sf5Ol3E=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p3542051_b_v12_ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zPwurtClWPxo5xlVOGnwzRsd4EI.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7kQlZCi1lecidc17ibHTHuBWQFK.png",
       "description": ""
     }
   ]

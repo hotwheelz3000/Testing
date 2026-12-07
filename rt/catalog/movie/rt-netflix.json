@@ -1,6 +1,16 @@
 {
   "metas": [
     {
+      "id": "tt50819963",
+      "type": "movie",
+      "name": "Who Killed the Banker's Widow?",
+      "releaseInfo": "",
+      "description": "When a prominent banker dies, his wife inherits the powerful golden share, granting her control over key decisions within the family business empire. Five years later, the widow is found murdered, shot twice in the head, while collecting her Porsche from the dealership run by her son-in-law.  The crime exposes deep-rooted rivalries within the company’s leadership, a family divided into two opposing camps, and one unanswered question: Who killed the banker’s wife?",
+      "poster": "https://image.tmdb.org/t/p/w500/ifKH8CBPkJpu891rCx15ZRxK1fP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iTlVguXADSNReHMrvHuYPXI03Pb.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3eLdlbmOsICgnik50gPzHdstp5V.png"
+    },
+    {
       "id": "tt39107065",
       "type": "movie",
       "name": "My Crazy Feminist Girlfriend",
@@ -29,6 +39,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/pyfRUmKa0m74Te86Cem5tJk1GM6.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kIRulLmC9Q4UlQXqs5om4LxS40Y.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/w26BQLvz96ZeNd8zThJ5KRPp6BJ.png"
+    },
+    {
+      "id": "tt50986427",
+      "type": "movie",
+      "name": "Marcos: Another World Is Possible",
+      "releaseInfo": "",
+      "description": "For centuries, Indigenous peoples were sidelined. When the Zapatistas rose up for justice and democracy, they stunned the world and changed Mexico.",
+      "poster": "https://image.tmdb.org/t/p/w500/s0hU0nhbCKbTYZDDrhwzfbcrg1M.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3uQMXjqWI9ErEC60PIITHBlcKXF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/iBxNN1Wpbf7CM4pizvlCiiTYOUT.png"
     },
     {
       "id": "tt43682722",
@@ -396,7 +416,7 @@
       "releaseInfo": "",
       "description": "Set in a medical college in a dread-stricken village, the film confronts the science behind superstitions, the superstitions in science, and an anomaly that neither can explain.",
       "poster": "https://image.tmdb.org/t/p/w500/oaZFZQtqQFQOdSoaZanDeNQZc25.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nJjd0EHP5VPWTdGsere75SaSY4j.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7frUB3WI7VgaYvHIRnJTfhB2FzX.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6CeykE8UiFqF6KxtI8ub4juS6fs.png"
     },
     {
@@ -1970,16 +1990,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/kzOZRlUhFCXe0eAA8HE1KocdHJ8.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cUJBkpXlxjO5ydkyJRo2FGOJEP7.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/1GLeu4cSTB8J5BsLIIhotfDad4m.png"
-    },
-    {
-      "id": "tt33100314",
-      "type": "movie",
-      "name": "Remarkably Bright Creatures",
-      "releaseInfo": "",
-      "description": "Through unlikely bonds formed during night shifts at a local aquarium, Tova, an elderly widow, learns of a life-changing discovery that may bring her joy and wonder once again.",
-      "poster": "https://image.tmdb.org/t/p/w500/9HcEqn3D4J6b2Z0jK54id9nA0fr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bVGHSe47W6oCQL1Q88pvRAet51A.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9yhvM7mpxH8smgRAdLJwy4JE5R2.png"
     }
   ]
 }
