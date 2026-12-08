@@ -741,6 +741,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/uUOYsKiaP9ipctf2SO4NulKfGdq.png"
     },
     {
+      "id": "tt32612507",
+      "type": "movie",
+      "name": "Lee Cronin's The Mummy",
+      "releaseInfo": "",
+      "description": "The young daughter of a journalist disappears into the desert without a trace—eight years later, the broken family is shocked when she is returned to them, as what should be a joyful reunion turns into a living nightmare.",
+      "poster": "https://image.tmdb.org/t/p/w500/lTQoEczVEnkuxHFEGgWYfJB98tL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wr8k3DsJvqlFeR3xE1xfIsasNUb.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/lglhZc4eC8HAt9WM0mVa9B2uDTP.png"
+    },
+    {
       "id": "tt26735622",
       "type": "movie",
       "name": "Balls Up",
@@ -1431,6 +1441,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/g3aoIjktK4S27FMiV4uDvdIStsM.png"
     },
     {
+      "id": "tt32357218",
+      "type": "movie",
+      "name": "Shelter",
+      "releaseInfo": "",
+      "description": "A man living in self-imposed exile on a remote island rescues a young girl from a violent storm, setting off a chain of events that forces him out of seclusion to protect her from enemies tied to his past.",
+      "poster": "https://image.tmdb.org/t/p/w500/cv7DeQQ7TOozPoTCBdNJIvWKhU1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nHxWyy18SvAZ8jJeemtS8k1UNjM.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zchqDgpHNOVe1sZmfRPuBxBnJKd.png"
+    },
+    {
       "id": "tt33046197",
       "type": "movie",
       "name": "The Wrecking Crew",
@@ -1918,36 +1938,6 @@
       "description": "A rural fireman discovers that a secret particle collider has opened a portal to hell.",
       "poster": "https://image.tmdb.org/t/p/w500/iB73OJ3smvKdPDSy1ieTW1BVaJo.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/Q8m7qKrvlLRqbpnIqMzgBv4v7g.jpg"
-    },
-    {
-      "id": "tt31998881",
-      "type": "movie",
-      "name": "Oh. What. Fun.",
-      "releaseInfo": "",
-      "description": "Claire Clauster is the glue that holds her chaotic, lovable family together at the holidays. But this year, after planning a special outing for them, they make a crucial mistake and leave her home alone. Fed up and feeling under appreciated, she sets off on an impromptu adventure of her own. As her family scrambles to find her, Claire discovers the unexpected magic of a Christmas gone off-script.",
-      "poster": "https://image.tmdb.org/t/p/w500/qynCyBKCJUUcj4wo4PE2aQVvote.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/haAekI7zBtffqILr90DkviTe9fk.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cwyZSnV28MlnNTd6ZghSXnfmrim.png"
-    },
-    {
-      "id": "tt37983291",
-      "type": "movie",
-      "name": "The Christmas Mixer",
-      "releaseInfo": "",
-      "description": "When a laid-off TV host and her cameraman launch a live stream holiday baking challenge, they whip up viral success, community spirit, and an unexpected romance",
-      "poster": "https://image.tmdb.org/t/p/w500/nFQUFMl9IoKeGE0AR3I8s04LYKY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/y2uOmWQ3BKJ3rynwisfulfI25JD.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dpfssxFeFRmjSMRMN8VMe9TY4YL.svg"
-    },
-    {
-      "id": "tt36618789",
-      "type": "movie",
-      "name": "The Christmas Spark",
-      "releaseInfo": "",
-      "description": "At Christmastime, a passed-over corporate lawyer joins his small town's fire department, where he competes with a fallen hero's son - and finds unexpected sparks with his widowed mom.",
-      "poster": "https://image.tmdb.org/t/p/w500/e0U601dhfUodjI9YbSzIjJD6PZw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hzSomJSHrRKat7ZTKaw2OAxHeYU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yb43L94HsMUhywHtVZOoo04cGpu.png"
     }
   ]
 }

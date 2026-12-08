@@ -64,6 +64,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/u1mJlxIpce2Bc2wVOlenGfwOEYt.png"
     },
     {
+      "id": "tt35866986",
+      "type": "movie",
+      "name": "How to Rob a Bank",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt35866986/img",
+      "background": "https://image.tmdb.org/t/p/w1280/u38hNQbxvIicUdfrHpqa9puBnA9.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kRnActYNrZlSHWFmd7Su0eNDZ3y.png"
+    },
+    {
       "id": "tt38793125",
       "type": "movie",
       "name": "Collision Course",
@@ -1169,24 +1178,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt13594688/img",
       "background": "https://image.tmdb.org/t/p/w1280/k1eyz74wXgoQa8H7lwKwYHZH9e7.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/bQrnMp5y3hR8xw8TtPp0txuTwyZ.png"
-    },
-    {
-      "id": "tt39368489",
-      "type": "movie",
-      "name": "#SKYKING",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt39368489/img",
-      "background": "https://image.tmdb.org/t/p/w1280/nBO0TV1N3BbY25BWLRUqLrefxe8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/z4EwC3LZo6QYFeHhxZUw9USrlE1.png"
-    },
-    {
-      "id": "tt31988779",
-      "type": "movie",
-      "name": "Sweetness",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt31988779/img",
-      "background": "https://image.tmdb.org/t/p/w1280/fkI2TdmYHiiYwV1q0Ly5MdrxglX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pjEQqxdTWVObA08du6G0DYVzo1s.png"
     }
   ]
 }

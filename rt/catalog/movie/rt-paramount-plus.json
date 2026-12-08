@@ -757,6 +757,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/jeKTbHQ5Ij09f5rArUm4H9KIjSj.png"
     },
     {
+      "id": "tt28337987",
+      "type": "movie",
+      "name": "Freediver",
+      "releaseInfo": "",
+      "description": "After geopolitics forced him into exile, Alexey Molchanov spent 2023 on a journey to reclaim his athletic glory and honor his iconic mother’s towering legacy by attempting the most dominant season in the history of the deadly sport of freediving.",
+      "poster": "https://image.tmdb.org/t/p/w500/emII3Y5V6ZlHQ0kgNXU97v5Z0ra.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/glJcgJNrHe5qdHYy1LlHNJJf8cv.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wMEcnMQGOHLBOHZoCwlXdOGRJlf.png"
+    },
+    {
       "id": "tt11891850",
       "type": "movie",
       "name": "Hard Truths",
@@ -1972,15 +1982,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/f6AweNoG3q4tlVIHYUGzpM47mHf.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qSfeV3QAvBEuB4CnxhLaeblfaio.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/nnSquMqDBWANBFGaYjvDHjJWUuw.png"
-    },
-    {
-      "id": "tt16377430",
-      "type": "movie",
-      "name": "Last Flight Home",
-      "releaseInfo": "",
-      "description": "Eli Timoner, a dedicated husband, father, and entrepreneur who founded the airline Air Florida in the 1970s, decides to medically terminate his life. During the 15-day waiting period, the bedridden but sharp-witted Eli says goodbye to those closest to him and helps them prepare for his departure. While his loved ones look back on Eli's successes and devastating blows, they struggle to reconcile his choice.",
-      "poster": "https://image.tmdb.org/t/p/w500/o1bzdEvMF8qUTrUEn9KrqCGZAv6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/guTg8NYMNb7oDWyn3p3tgvWppVB.jpg"
     }
   ]
 }

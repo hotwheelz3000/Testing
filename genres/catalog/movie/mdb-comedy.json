@@ -422,6 +422,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/lM5vwVDmI135kYSxmgAIfJSOke.png"
     },
     {
+      "id": "tt31456607",
+      "type": "movie",
+      "name": "Trust Me, I'm a Doctor",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt31456607/img",
+      "background": "https://image.tmdb.org/t/p/w1280/wmM1wH9BA6U5VO5GPdXjjHeQMO8.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/gRJoHbvAgxZLkuMMj7wXIqiq48U.png"
+    },
+    {
       "id": "tt38672588",
       "type": "movie",
       "name": "Masterplan",
@@ -697,7 +706,7 @@
       "name": "Artus – Le Show XXL",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt45726477/img",
-      "background": "https://image.tmdb.org/t/p/w1280/pk8A8bTrK68odyKCOaHKyG3N9Nn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kkyTkVc8xsnLIx97bszhfP9XVke.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt45726477/img"
     },
     {
@@ -1617,15 +1626,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt32278481/img",
       "background": "https://image.tmdb.org/t/p/w1280/AsaeoBF2xIXnSwQ1oT4rbhthozv.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/pVeJDWwmgXID7Bs8u0d21pr55Oj.png"
-    },
-    {
-      "id": "tt41376508",
-      "type": "movie",
-      "name": "Louis C.K.: Ridiculous",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt41376508/img",
-      "background": "https://image.tmdb.org/t/p/w1280/ohQTIteoHPNeLd3WRlVXbCBeaN6.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nPoFKTxADOWuE5hn0iLXcM5XNxi.png"
     }
   ]
 }
