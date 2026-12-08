@@ -977,6 +977,94 @@
       "releaseInfo": "2024"
     },
     {
+      "id": "tt0056758",
+      "type": "series",
+      "name": "General Hospital",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183893_b_v8_ao.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ljS3auI8tPDYyLw6CnNpLcr2kjT.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wIldHi49Sm5sj8W8BqasYTqcyWj.png",
+      "description": ""
+    },
+    {
+      "id": "tt8467296",
+      "type": "series",
+      "name": "Love Island Australia",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p15519836_b_v8_ba.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/e4HxxfDlSmlOzXaNoSuNZLX9IA7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wyTPfFEheq8LW0HteY3iBUuUCUt.png",
+      "description": ""
+    },
+    {
+      "id": "tt0072584",
+      "type": "series",
+      "name": "Wheel of Fortune",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184057_b_v12_aj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A6Sp44grqCnvKs5Plhy3oQncUrq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5DK56vvQumUDylf4YHrQA3szIQe.png",
+      "description": ""
+    },
+    {
+      "id": "tt4226226",
+      "type": "series",
+      "name": "Holiday Baking Championship",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11107346_b_v12_be.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/elqlGbwpRCNTw4rhyOwMU4JWhS.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8Mp3TFbwD2h3ywBLEQcceZILUS6.png",
+      "description": ""
+    },
+    {
+      "id": "tt13491734",
+      "type": "series",
+      "name": "Name That Tune",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p19115550_b_v12_an.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7uly9uOevv0Lbm91J13Z7jK9lXw.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/latU2IkVmRHEbFAnJSvAMEuwSF7.png",
+      "description": ""
+    },
+    {
+      "id": "tt40124166",
+      "type": "series",
+      "name": "Live PD: Greatest Shifts",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31189202_b_v12_aa.jpg",
+      "background": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31189202_b_v12_aa.jpg",
+      "description": ""
+    },
+    {
+      "id": "tt0123366",
+      "type": "series",
+      "name": "The View",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184466_b_v12_ah.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tHZsAFdtNsKNxE58jopl9Eh4f7a.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hGpt0llXFh5T3qDKxzeMNNh4TOB.png",
+      "description": ""
+    },
+    {
+      "id": "tt0320037",
+      "type": "series",
+      "name": "Jimmy Kimmel Live!",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184869_b_v12_af.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/taqVKvEmMlI2hs2g364fXWzv0ia.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xiYj5NlGEYglNfG2Wytbd6hvZtB.png",
+      "description": ""
+    },
+    {
+      "id": "tt6459472",
+      "type": "series",
+      "name": "Cold Case Files",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p13748348_b_v12_af.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yElRqLB6Iw1qAPTGdVT33Qym4rm.jpg",
+      "description": ""
+    },
+    {
+      "id": "tt0159881",
+      "type": "series",
+      "name": "Jeopardy!",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184056_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/55tcKzl0gZ0lR1q7TrVJm0h9lkT.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hXubFnO5leCpSielP3s6yt4x3t5.png",
+      "description": ""
+    },
+    {
       "id": "tt1094229",
       "type": "series",
       "name": "Heartland",
@@ -1058,14 +1146,6 @@
       "description": ""
     },
     {
-      "id": "tt6459472",
-      "type": "series",
-      "name": "Cold Case Files",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p13748348_b_v12_af.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yElRqLB6Iw1qAPTGdVT33Qym4rm.jpg",
-      "description": ""
-    },
-    {
       "id": "tt15791752",
       "type": "series",
       "name": "Grimsburg",
@@ -1081,6 +1161,15 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p16849332_b_v12_cc.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9jmxvWOt5xTjrJ03FNmViZCuZ5f.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/hL4QYq289eNRwMgRhNmkjhJrEmY.png",
+      "description": ""
+    },
+    {
+      "id": "tt31131310",
+      "type": "series",
+      "name": "Mission: Yozakura Family",
+      "poster": "https://resizing.flixster.com/rqDyf1GW59FyiXnmZlB4371KBYM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNjZmYjQ0MWQtZDY1NC00Y2JiLThhM2ItMjkyZDZkZDZmNjcwLnBuZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/r8mTtuEErutYLiyj7Cj9arOdNGD.png",
       "description": ""
     },
     {
@@ -1138,7 +1227,7 @@
       "id": "tt12324366",
       "type": "series",
       "name": "Percy Jackson and the Olympians",
-      "poster": "https://resizing.flixster.com/oWwlqDkdwBdh9j24XDy2l53TILo=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZDMzMGQ3ODgtM2UxYi00YWMxLTk2NDgtNWI5NWE2NmQzYWRlLmpwZw==",
+      "poster": "https://resizing.flixster.com/6DeKBzYc7UwKQXd0PY4jTaa_ViU=/164x246/v2/https://resizing.flixster.com/oWwlqDkdwBdh9j24XDy2l53TILo=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZDMzMGQ3ODgtM2UxYi00YWMxLTk2NDgtNWI5NWE2NmQzYWRlLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/j5OaQGyQti1cUSFBo0d4tWFiCQa.png",
       "description": "Tomatometer 97%"
@@ -1147,81 +1236,45 @@
       "id": "tt7441658",
       "type": "series",
       "name": "Black Clover",
-      "poster": "https://resizing.flixster.com/d0NUZz3qnkubb26E32olH85jkzw=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjQzNTg4OS53ZWJw",
+      "poster": "https://resizing.flixster.com/URs7C_QZKTYrLncxIeZ_H77XcDM=/164x246/v2/https://resizing.flixster.com/d0NUZz3qnkubb26E32olH85jkzw=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjQzNTg4OS53ZWJw",
       "background": "https://image.tmdb.org/t/p/w1280/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/j9ZZ7WV5pwLLXbbebyGdMUxbqrc.png",
       "description": ""
     },
     {
-      "id": "tt0056758",
+      "id": "tt2359704",
       "type": "series",
-      "name": "General Hospital",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183893_b_v8_ao.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ljS3auI8tPDYyLw6CnNpLcr2kjT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wIldHi49Sm5sj8W8BqasYTqcyWj.png",
+      "name": "JoJo's Bizarre Adventure",
+      "poster": "https://resizing.flixster.com/GZzCnZDz1OdnZoOqbV8E9ZYI0LI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p13351521_b_v8_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bfcHax3WxaoqiRXzCkKjmd2myR8.png",
       "description": ""
     },
     {
       "id": "tt26743760",
       "type": "series",
       "name": "The Apothecary Diaries",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25535878_b_v8_ad.jpg",
+      "poster": "https://resizing.flixster.com/dho0sld55YiT7Va6xjBQNTUbRJE=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25535878_b_v8_ad.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6JpmIe9cJcbG6hecyN6ml8AG6RC.png",
-      "description": ""
-    },
-    {
-      "id": "tt0072584",
-      "type": "series",
-      "name": "Wheel of Fortune",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184057_b_v12_aj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/A6Sp44grqCnvKs5Plhy3oQncUrq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5DK56vvQumUDylf4YHrQA3szIQe.png",
-      "description": ""
-    },
-    {
-      "id": "tt0123366",
-      "type": "series",
-      "name": "The View",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184466_b_v12_ah.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tHZsAFdtNsKNxE58jopl9Eh4f7a.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hGpt0llXFh5T3qDKxzeMNNh4TOB.png",
       "description": ""
     },
     {
       "id": "tt27053309",
       "type": "series",
       "name": "The UnBelievable With Dan Aykroyd",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26008905_b_v12_aw.jpg",
+      "poster": "https://resizing.flixster.com/KN--VSYk-l0aFl9Nv_HaPg-InYQ=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26008905_b_v12_aw.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/AfIZmPmhqO1AX1ZopEDoCaNAVGO.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/mQAnpFQeQMpWWqkjXVzf2THUlrY.png",
-      "description": ""
-    },
-    {
-      "id": "tt0159881",
-      "type": "series",
-      "name": "Jeopardy!",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184056_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/55tcKzl0gZ0lR1q7TrVJm0h9lkT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hXubFnO5leCpSielP3s6yt4x3t5.png",
       "description": ""
     },
     {
       "id": "tt1020913",
       "type": "series",
       "name": "Diners, Drive-Ins and Dives",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185941_b_v12_cx.jpg",
+      "poster": "https://resizing.flixster.com/TmwmzEAzNBY53lVoHowYJD7IJq0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185941_b_v12_cx.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tKtxE1KzqKDg3HIXNnlr7VpuWzd.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4pvA2GF9ZZwlBLtrKcq9GUFmybP.png",
-      "description": ""
-    },
-    {
-      "id": "tt8467296",
-      "type": "series",
-      "name": "Love Island Australia",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p15519836_b_v8_ba.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/e4HxxfDlSmlOzXaNoSuNZLX9IA7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wyTPfFEheq8LW0HteY3iBUuUCUt.png",
       "description": ""
     },
     {
@@ -1275,15 +1328,6 @@
       "poster": "https://resizing.flixster.com/WLzy-Cu_arp9Z8NDRTid6pPqVdg=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p29607199_b_v12_ac.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zssSmaV1VF0l7GHiVCsRctMK50v.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt38642046/img",
-      "description": ""
-    },
-    {
-      "id": "tt0320037",
-      "type": "series",
-      "name": "Jimmy Kimmel Live!",
-      "poster": "https://resizing.flixster.com/QiZkraVW1blT9TFQ72bm5XkDo14=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184869_b_v12_af.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/taqVKvEmMlI2hs2g364fXWzv0ia.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xiYj5NlGEYglNfG2Wytbd6hvZtB.png",
       "description": ""
     },
     {
@@ -1541,32 +1585,6 @@
       "description": ""
     },
     {
-      "id": "tt4226226",
-      "type": "series",
-      "name": "Holiday Baking Championship",
-      "poster": "https://resizing.flixster.com/3vuLHEHsjZna66XrmQgmzEv14ME=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11107346_b_v12_be.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/elqlGbwpRCNTw4rhyOwMU4JWhS.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8Mp3TFbwD2h3ywBLEQcceZILUS6.png",
-      "description": ""
-    },
-    {
-      "id": "tt13491734",
-      "type": "series",
-      "name": "Name That Tune",
-      "poster": "https://resizing.flixster.com/zobYRh0EZ5VxMWIOy0q8aY48oh8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p19115550_b_v12_an.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7uly9uOevv0Lbm91J13Z7jK9lXw.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/latU2IkVmRHEbFAnJSvAMEuwSF7.png",
-      "description": ""
-    },
-    {
-      "id": "tt40124166",
-      "type": "series",
-      "name": "Live PD: Greatest Shifts",
-      "poster": "https://resizing.flixster.com/drHKz2PwaQ4yfzL5LSkkynqtmyU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31189202_b_v12_aa.jpg",
-      "background": "https://resizing.flixster.com/drHKz2PwaQ4yfzL5LSkkynqtmyU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31189202_b_v12_aa.jpg",
-      "description": ""
-    },
-    {
       "id": "tt36933506",
       "type": "series",
       "name": "Celebrity Weakest Link",
@@ -1585,15 +1603,6 @@
       "description": ""
     },
     {
-      "id": "tt31131310",
-      "type": "series",
-      "name": "Mission: Yozakura Family",
-      "poster": "https://resizing.flixster.com/EUsrCOTGJFh50GjfGCJWsOWL3xM=/164x246/v2/https://resizing.flixster.com/rqDyf1GW59FyiXnmZlB4371KBYM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNjZmYjQ0MWQtZDY1NC00Y2JiLThhM2ItMjkyZDZkZDZmNjcwLnBuZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/r8mTtuEErutYLiyj7Cj9arOdNGD.png",
-      "description": ""
-    },
-    {
       "id": "tt50707598",
       "type": "series",
       "name": "Megastorm",
@@ -1609,15 +1618,6 @@
       "poster": "https://resizing.flixster.com/soRehPmRLcf2W53NkrYnlZ3ZO3s=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p24550623_b_v12_al.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/msUH7oSU1DPLT0ZI1ebDlnvgGsw.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/bixJuK29o7CobSwvtX6tNIVDEU.png",
-      "description": ""
-    },
-    {
-      "id": "tt2359704",
-      "type": "series",
-      "name": "JoJo's Bizarre Adventure",
-      "poster": "https://resizing.flixster.com/GZzCnZDz1OdnZoOqbV8E9ZYI0LI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p13351521_b_v8_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bfcHax3WxaoqiRXzCkKjmd2myR8.png",
       "description": ""
     },
     {

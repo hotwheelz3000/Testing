@@ -1,6 +1,45 @@
 {
   "metas": [
     {
+      "id": "tt36870674",
+      "type": "movie",
+      "name": "A Simple Soldier",
+      "releaseInfo": "2025",
+      "poster": "https://images.metahub.space/poster/medium/tt36870674/img",
+      "background": "https://image.tmdb.org/t/p/w1280/reCsxkdvEXSyeF0jYbiD7vTUS0x.jpg",
+      "description": "Posted on r/movieleaks 2026-12-07"
+    },
+    {
+      "id": "tt14371256",
+      "type": "movie",
+      "name": "Klara and the Sun",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt14371256/img",
+      "background": "https://image.tmdb.org/t/p/w1280/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2vl6hfDiqPS4Lsi3bMKiO210WnA.png",
+      "description": "Posted on r/movieleaks 2026-12-07"
+    },
+    {
+      "id": "tt35340614",
+      "type": "movie",
+      "name": "The Blue Trail",
+      "releaseInfo": "2025",
+      "poster": "https://images.metahub.space/poster/medium/tt35340614/img",
+      "background": "https://image.tmdb.org/t/p/w1280/Am2T4CauyiYXyGGFiOccMm7rcVr.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/gPsMYw460TQbgPGQaeIbjQkWKmn.png",
+      "description": "Posted on r/movieleaks 2026-12-07"
+    },
+    {
+      "id": "tt2056785",
+      "type": "movie",
+      "name": "Wildwood",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt2056785/img",
+      "background": "https://image.tmdb.org/t/p/w1280/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/v0o7BNqhNzOLFnvuWstrnrCTug8.png",
+      "description": "Posted on r/movieleaks 2026-12-07"
+    },
+    {
       "id": "tt19499670",
       "type": "movie",
       "name": "Merry Christmas Aubrey Flint",
@@ -166,7 +205,7 @@
       "name": "Whalefall",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt28535715/img",
-      "background": "https://image.tmdb.org/t/p/w1280/shW2jHkQLZVv4Fko2rJDqTGU0gx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/xOqGqHiv8USQMR94A8RjiLsQOTY.png",
       "description": "Posted on r/movieleaks 2026-11-30"
     },
@@ -356,8 +395,8 @@
       "name": "The Social Reckoning",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt37510326/img",
-      "background": "https://image.tmdb.org/t/p/w1280/wXTaGcqX3jvdXSKCJAkl5jZyrKp.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3zrIpJwuEGIAgl30HDzyl9RkVXq.png",
+      "background": "https://image.tmdb.org/t/p/w1280/ycqTwRV7jUxjMospXxKTVS74nft.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cYJulf2GTqqzsnPE1Zy6TmirzOO.png",
       "description": "Posted on r/movieleaks 2026-11-23"
     },
     {
@@ -1561,16 +1600,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/jdJsnhHfkIi3J7jwfiCFT4gXNx5.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/m68Dkn7fNnhgsvV9VhzxfLFbQMe.png",
       "description": "Posted on r/movieleaks 2026-10-09"
-    },
-    {
-      "id": "tt28553375",
-      "type": "movie",
-      "name": "De Gaulle: Résistance",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt28553375/img",
-      "background": "https://image.tmdb.org/t/p/w1280/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dwUzYvKHEYsw8dOfv0M5mQf27hU.png",
-      "description": "Posted on r/movieleaks 2026-10-08"
     }
   ]
 }

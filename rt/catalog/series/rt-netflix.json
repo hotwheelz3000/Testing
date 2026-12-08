@@ -37,7 +37,7 @@
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tuReoldLccPYNMtG2vI9v0JKmhl.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/8BaJ3OVeH8F57eucc3EVdmee0w9.png",
-      "description": "Across three generations and three countries, six couples discover how love, and the wounds it leaves behind, pass from one generation to the next.",
+      "description": "Story follows a group of interconnected people whose lives are shaped by love, friendship, family ties, and past wounds. As their stories come together, they face emotional struggles, difficult choices, and unexpected challenges—without revealing what lies ahead.",
       "releaseInfo": "2026"
     },
     {
@@ -76,6 +76,7 @@
       "name": "World War II: Behind Enemy Lines",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/d49oZfol0Jf5SIihPRXPvZrMgWz.png",
       "description": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage.",
       "releaseInfo": "2026"
     },
@@ -950,6 +951,33 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tt21433690",
+      "type": "series",
+      "name": "St. Denis Medical",
+      "poster": "https://resizing.flixster.com/PB4NqlSz8zwBXpVDgu8Jk1K__kc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNTM1Yjg1MDctMjU2Mi00ZTEyLWJjZWEtOTZjZGNjYzVmMzA5LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/u698B6dIpdoPz1CXmESuELHS9wr.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/n4NK2M3mvQfMjIYeTv67liQg6ZQ.png",
+      "description": ""
+    },
+    {
+      "id": "tt26675358",
+      "type": "series",
+      "name": "Love Is Blind: UK",
+      "poster": "https://resizing.flixster.com/FTasrFFoFFdaVF1tjDfVnwWAFr0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzEwZmQ3MWItNThkZi00ZGE4LWI1NmMtMzM5M2JjOGI3ZTE5LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/zXqjSkvpOtkr4qeHSnDBEVoqDV5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hdpMBQa6SfDPjGgUAyCun5KDwLq.png",
+      "description": ""
+    },
+    {
+      "id": "tt42498501",
+      "type": "series",
+      "name": "Gift",
+      "poster": "https://resizing.flixster.com/humDcOWWwvfiHM27uNktGbP4T54=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDM5NmQ1NzItMDhiMS00YjExLTk4Y2QtMWJlNGRkODE4OTE0LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/4C8nlqPrcZwwScTtdkPQKul4K8V.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9PDV6sJpjoPdTMAp5jUdfqcSdTp.png",
+      "description": ""
+    },
+    {
       "id": "tt39044730",
       "type": "series",
       "name": "Oxytoxin",
@@ -1001,6 +1029,14 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10077400_b_v12_db.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fJqJEoKWozJIgPKiOCwcOFqwAIj.png",
+      "description": ""
+    },
+    {
+      "id": "tt51129935",
+      "type": "series",
+      "name": "Chaalchitra: The Sacred Frame",
+      "poster": "https://images.fandango.com/cms/assets/688ae830-1663-11ec-a769-91f6c1f3c5b6--rtvideodefault.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mCNOnmUVzDqYwUFV7oZN3hktC5Q.jpg",
       "description": ""
     },
     {
@@ -1061,7 +1097,7 @@
       "id": "tt11860336",
       "type": "series",
       "name": "Mighty Express",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18698287_b_v12_am.jpg",
+      "poster": "https://resizing.flixster.com/H9HQ_-kWMRr_2LXIgFy3x2NEDTM=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18698287_b_v12_am.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/f9MkS25FLS3Fty39HQVpWpfEYip.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/I6ZlQnKiGHYH79pMDVvUrflT3n.png",
       "description": ""
@@ -1070,7 +1106,7 @@
       "id": "tt20859904",
       "type": "series",
       "name": "Mike Judge's Beavis and Butt-Head",
-      "poster": "https://resizing.flixster.com/Xf_r_scnLoZlerfYkIsrv8DhTUc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzkyNDc4ZWUtZDk1NC00NTJkLThhNWUtODI0ODNiZDE3MGI1LmpwZw==",
+      "poster": "https://resizing.flixster.com/lbYJPhHFEosskhxresekx2KS6cY=/164x246/v2/https://resizing.flixster.com/Xf_r_scnLoZlerfYkIsrv8DhTUc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzkyNDc4ZWUtZDk1NC00NTJkLThhNWUtODI0ODNiZDE3MGI1LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/j9K1F7lWLHk0BsdDYRgP9V68HUm.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/caRCqMwsn7vJTvlo3u4FSv59KEl.png",
       "description": ""
@@ -1079,7 +1115,7 @@
       "id": "tt27494436",
       "type": "series",
       "name": "Stranded With My Mother-in-Law",
-      "poster": "https://resizing.flixster.com/eFw-6erNsP0IqDG-DvcTB_-VQSo=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNTk5MTE1YzktMTMwNi00MTQyLWE2ZDItMjhiZGNhMTgxMmQyLmpwZw==",
+      "poster": "https://resizing.flixster.com/PW0hZmsIR4XqiwCKiL0Yf7aFBPg=/164x246/v2/https://resizing.flixster.com/eFw-6erNsP0IqDG-DvcTB_-VQSo=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNTk5MTE1YzktMTMwNi00MTQyLWE2ZDItMjhiZGNhMTgxMmQyLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/dVo7ITxL3jrMXVsBlqnkJsmVTP8.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/hOp2V4oTCPmJ31zlzTFRUEvZu4m.png",
       "description": ""
@@ -1191,15 +1227,6 @@
       "description": "Tomatometer 87%"
     },
     {
-      "id": "tt21433690",
-      "type": "series",
-      "name": "St. Denis Medical",
-      "poster": "https://resizing.flixster.com/4cRtgRVOMcrDYi1WFGUxX9NXml8=/164x246/v2/https://resizing.flixster.com/PB4NqlSz8zwBXpVDgu8Jk1K__kc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNTM1Yjg1MDctMjU2Mi00ZTEyLWJjZWEtOTZjZGNjYzVmMzA5LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/u698B6dIpdoPz1CXmESuELHS9wr.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/n4NK2M3mvQfMjIYeTv67liQg6ZQ.png",
-      "description": ""
-    },
-    {
       "id": "tt32639706",
       "type": "series",
       "name": "Blue Box",
@@ -1232,15 +1259,6 @@
       "poster": "https://resizing.flixster.com/1EiBI4dPXZ5PufnOTnncfoQcLX0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31790655_b_v8_ae.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uqcUOKfJviztoNhiKxNXq7SBdUa.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/f5261k7TXm7TupLaXE3ufvnaPBH.png",
-      "description": ""
-    },
-    {
-      "id": "tt16098700",
-      "type": "series",
-      "name": "Fire Country",
-      "poster": "https://resizing.flixster.com/Cdnzd39Lz0m82wM31EXhwhorLfM=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22213607_b_v12_an.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r6jUY6q3ObYOeFFWxM7jemS7IWE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/p3ERm7hTttnkOSb57Yq5xOZRlA3.png",
       "description": ""
     },
     {
@@ -1671,24 +1689,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/ulBGaxq9GmJexyEOi4Xci74g6Vt.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ff4nzGS3122NvLVN10dheKtEZ9E.png",
       "description": "Tomatometer 54%"
-    },
-    {
-      "id": "tt37578538",
-      "type": "series",
-      "name": "The Doll",
-      "poster": "https://resizing.flixster.com/O3xwRdogMuDkRfPZLyQXrwl2sOw=/164x246/v2/https://resizing.flixster.com/L4cJ4jK22HWhjNI48oPSF3cSXb8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYmNlNzg0Y2EtMjAyYi00MjYyLWI3NDctNGExNmM4ODk0NzliLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/lRDqXZ4LCFl7Rd8fVQ43AhKhtI5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/v61zyREQIx8BUBcXxgzvLqQHyz.png",
-      "description": ""
-    },
-    {
-      "id": "tt9165438",
-      "type": "series",
-      "name": "Gabby's Dollhouse",
-      "poster": "https://resizing.flixster.com/-SxdijCrNp_uQbp1Yq0gj86YbkE=/164x246/v2/https://resizing.flixster.com/_Nb5Njbh6yF_5Itx5x0q8ADP7X0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNTg3OWQ4NWQtMWY4OC00OTlmLWE0ODMtYjk0N2JkZjE4NmZhLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/lxy9FmBY7u2V7DE6alBF6GWp0py.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/aJ5Qw6xGZZY8YXk8iEY3OFOvCaA.png",
-      "description": ""
     }
   ]
 }

@@ -1766,6 +1766,16 @@
       "logo": "https://images.metahub.space/logo/medium/tt37344163/img"
     },
     {
+      "id": "tt38492786",
+      "type": "movie",
+      "name": "Have We Met This Christmas?",
+      "releaseInfo": "",
+      "description": "After a car accident leaves ambitious real estate executive Katie Sloan (McKellar) with amnesia at a cozy mountain inn, she unexpectedly falls for the innkeeper’s son (Hutch) from her forgotten past – while helping his family fight to save their beloved lodge before her memory returns and threatens their second chance at love.",
+      "poster": "https://image.tmdb.org/t/p/w500/8zmJbO0UmWWnM2KL5QAorRskYvi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6FdzOGQFh72iv0TwUBo1hSfH1zN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1Qy0swzdhgQVdRHICAdJZRwPaNK.png"
+    },
+    {
       "id": "tt32244794",
       "type": "movie",
       "name": "Lone Samurai",
@@ -1938,16 +1948,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/e0U601dhfUodjI9YbSzIjJD6PZw.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hzSomJSHrRKat7ZTKaw2OAxHeYU.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/yb43L94HsMUhywHtVZOoo04cGpu.png"
-    },
-    {
-      "id": "tt33057143",
-      "type": "movie",
-      "name": "Lost Horizon",
-      "releaseInfo": "",
-      "description": "A former soldier, now working for hire, fights to rescue the innocent in a land torn by war. Facing ruthless enemies and betrayal, he struggles for survival, justice, and redemption.",
-      "poster": "https://image.tmdb.org/t/p/w500/iPbMpXGTUhk39asHVye7VkBIdOz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ofp2O5yUNGjBGXGA5SXdRCFOS74.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ssUaw3cMNzZjaVWuxvOdxVcOea6.png"
     }
   ]
 }
