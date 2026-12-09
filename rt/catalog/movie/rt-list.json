@@ -31,16 +31,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/gymcyeWv779UYoj2gfvR5mApeOC.png"
     },
     {
-      "id": "tt50880016",
-      "type": "movie",
-      "name": "Postcards for Christmas",
-      "releaseInfo": "",
-      "description": "Hannah Norton moves to Mistletoe Valley for the holidays to work at the post office alongside her best friend from college. She discovers that the post office is full of undeliverable mail, including several love letters from the same man. Hannah sets out to solve the mystery - with the help of Ford Montgomery, a DJ at a local radio station.",
-      "poster": "https://image.tmdb.org/t/p/w500/aC3i0Dnm3hEDKuqVnMVPbP76rRg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aZSp5uEKlPuMTTKn30ywMMCSBKr.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ueXJb7dKZdHneFN21em7o1xIeIn.png"
-    },
-    {
       "id": "tt46027225",
       "type": "movie",
       "name": "Super Scam Me",
@@ -79,6 +69,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/hCALD2uCetzUjj40k8TUMnsA397.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cxAOlicoljfeXzuNKKpElM4Bovc.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/myB3m90njr1S9d8soBNhCBrBkVG.png"
+    },
+    {
+      "id": "tt38265603",
+      "type": "movie",
+      "name": "Pradhama Drishtiya Kuttakkar",
+      "releaseInfo": "",
+      "description": "After her husband's tragic death, Aleena joins the police force through a compassionate appointment. What begins as a quiet new chapter soon turns into a high-stakes battle of wits and courage, testing everything she believes about justice, loyalty, and herself.",
+      "poster": "https://image.tmdb.org/t/p/w500/zrvnu0M5NkO7aniAhfLYi3xGK7E.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zmfUqsFcQs6BjLJStofM5MD2l7L.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6Da7JBHLyyMcSHocBadzQyQ4ZAp.png"
     },
     {
       "id": "tt36150957",

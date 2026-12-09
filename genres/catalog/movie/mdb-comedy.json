@@ -91,6 +91,24 @@
       "logo": "https://image.tmdb.org/t/p/w500/xIPvTGk5NjgyYP2myFvQPdPik4p.png"
     },
     {
+      "id": "tt37232950",
+      "type": "movie",
+      "name": "Dasher",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt37232950/img",
+      "background": "https://image.tmdb.org/t/p/w1280/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cAqzyxd8OeROrDUHKJK2nRd7kTy.png"
+    },
+    {
+      "id": "tt39367834",
+      "type": "movie",
+      "name": "Bobby Lee: Finally",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt39367834/img",
+      "background": "https://image.tmdb.org/t/p/w1280/z9xWewzdJmH2ewuFcBkLywzAGyL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/lcjKpmViuUj16xwOghzFgrfoFsg.png"
+    },
+    {
       "id": "tt43589736",
       "type": "movie",
       "name": "Mickey's Home Alone",
@@ -151,6 +169,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt24818230/img",
       "background": "https://image.tmdb.org/t/p/w1280/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/jNbyhCjMpaTuofzIGiUvsjJs2eI.png"
+    },
+    {
+      "id": "tt36303063",
+      "type": "movie",
+      "name": "Unbearable Christmas",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt36303063/img",
+      "background": "https://image.tmdb.org/t/p/w1280/l5F9srTwYesGHzhPdBZDrktWYk1.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7Er1qOfo6WsPNAmai5FizGtam8q.png"
     },
     {
       "id": "tt6611324",
@@ -231,7 +258,16 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt52900445/img",
       "background": "https://image.tmdb.org/t/p/w1280/sriVc8FOjlZgTE7HRMBoLVFy9AB.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt52900445/img"
+      "logo": "https://image.tmdb.org/t/p/w500/pAE0suoHSPe5pJHC5Qw5k8BubhS.png"
+    },
+    {
+      "id": "tt32909364",
+      "type": "movie",
+      "name": "Mookuthi Amman 2",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt32909364/img",
+      "background": "https://image.tmdb.org/t/p/w1280/mxrT9YpOPuLq2PpSehAuCGCqu8r.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt32909364/img"
     },
     {
       "id": "tt38192494",
@@ -357,6 +393,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt39239818/img",
       "background": "https://images.metahub.space/background/medium/tt39239818/img",
       "logo": "https://image.tmdb.org/t/p/w500/jaCu9Va5hru6UvYVymFofj3S7ul.png"
+    },
+    {
+      "id": "tt40311603",
+      "type": "movie",
+      "name": "Ghosts: The Possession of Button House",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt40311603/img",
+      "background": "https://image.tmdb.org/t/p/w1280/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/n14MEzbFS8L9oNRSk1cq5GZO9Os.png"
     },
     {
       "id": "tt43986787",
@@ -1581,51 +1626,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt37544992/img",
       "background": "https://image.tmdb.org/t/p/w1280/tRRtE7OmypTR2kDoTqqTyQu6bD5.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/kRW9SUwhdw7RyQQvlo9vWSp6pXb.png"
-    },
-    {
-      "id": "tt39371050",
-      "type": "movie",
-      "name": "Summer's Last Resort",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt39371050/img",
-      "background": "https://image.tmdb.org/t/p/w1280/7iMZWD9ecKLAKpi71zR3impjHxr.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qJ6JwRnKJqS7rPWc6Cf2eqij7e2.png"
-    },
-    {
-      "id": "tt43140642",
-      "type": "movie",
-      "name": "Simpsley",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt43140642/img",
-      "background": "https://image.tmdb.org/t/p/w1280/xA2uHYgb5RCVPdFe1acQqOB3EhD.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yWLxalWURUXQKCk7ujGRVpMy0fb.png"
-    },
-    {
-      "id": "tt35453503",
-      "type": "movie",
-      "name": "Miss Mermaid",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt35453503/img",
-      "background": "https://image.tmdb.org/t/p/w1280/y3KBvJlbvaVO90YErdgiAlB4o16.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt35453503/img"
-    },
-    {
-      "id": "tt36961579",
-      "type": "movie",
-      "name": "François.e",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36961579/img",
-      "background": "https://image.tmdb.org/t/p/w1280/iVDsZzyJpxjU9jHG1ofXdllINyO.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt36961579/img"
-    },
-    {
-      "id": "tt32278481",
-      "type": "movie",
-      "name": "Enola Holmes 3",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt32278481/img",
-      "background": "https://image.tmdb.org/t/p/w1280/AsaeoBF2xIXnSwQ1oT4rbhthozv.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pVeJDWwmgXID7Bs8u0d21pr55Oj.png"
     }
   ]
 }

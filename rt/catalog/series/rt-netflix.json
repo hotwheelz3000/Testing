@@ -1,6 +1,35 @@
 {
   "metas": [
     {
+      "id": "tt38681839",
+      "type": "series",
+      "name": "The Riot",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//iVDjQgaZIvwUAHcUUoEvn5OUloU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/oK8Foq2fE1YBdl7Q2lVU75yAv4P.png",
+      "description": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt43610460",
+      "type": "series",
+      "name": "Gabby's Dollhouse: Makers and Bakers Holiday",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//e7gtd9EmEl6yN8gadikLiLurOyv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg",
+      "description": "Follow talented young baker-and-maker duos as they compete in whimsical baking and crafting challenges that bring the creativity of the Dollhouse to life, one challenge at a time.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:336108",
+      "type": "series",
+      "name": "Grifters",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//qNFhh1JqBAtJti0w2ztLEvZKvKT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
+      "description": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
+      "releaseInfo": "2026",
+      "logo": "https://image.tmdb.org/t/p/w500/alirgrIH5ye9PL49Na2nLy2Xjol.png"
+    },
+    {
       "id": "tmdb:340516",
       "type": "series",
       "name": "The December Breeze",
@@ -34,7 +63,7 @@
       "id": "tt28756872",
       "type": "series",
       "name": "All the Love Our Hearts Carry",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//i48guVmXv43Ki3c4bIRwhomBWZm.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tuReoldLccPYNMtG2vI9v0JKmhl.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/8BaJ3OVeH8F57eucc3EVdmee0w9.png",
       "description": "Story follows a group of interconnected people whose lives are shaped by love, friendship, family ties, and past wounds. As their stories come together, they face emotional struggles, difficult choices, and unexpected challenges—without revealing what lies ahead.",
@@ -321,7 +350,7 @@
       "name": "Miracles of the ER",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//AaeU5NdIyoRl3qXy1z2sT5hDyio.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wZ0EW0svlRLRBNaUpIYjSSOM9Rt.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt39494650/img",
+      "logo": "https://image.tmdb.org/t/p/w500/m6YOxmB9l5f1pZbKAv3P26qV3Pp.png",
       "description": "A bold decision brings an average med student to an elite ER team, where he encounters medical crises, ethical dilemmas, and personal growth.",
       "releaseInfo": "2026"
     },
@@ -358,7 +387,7 @@
       "id": "tt8014982",
       "type": "series",
       "name": "The Body",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/c7PCh5wDlXODksBXElQHiotV9M5.png",
       "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
@@ -921,34 +950,13 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:299939",
+      "id": "tt20859904",
       "type": "series",
-      "name": "Monster: The Lizzie Borden Story",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//57XScX1aYtKi1LvHYFQLPUxVhTG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gaew60NXUxok3Vmls7gkAT7lYW0.jpg",
-      "description": "Trapped in a cruel Victorian-era household, Lizzie Borden kills her parents in a gory ax murder that shocks the nation.",
-      "releaseInfo": "2026",
-      "logo": "https://image.tmdb.org/t/p/w500/ieyQiTGojX0osFVhDsg7D5L1ET2.svg"
-    },
-    {
-      "id": "tt37884325",
-      "type": "series",
-      "name": "Plastic Beauty",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//u0mCeqVvQW2HEfrRy1we9UklsQd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tvw5ipvdNBDSm8IazdVB5pm1yGw.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/eA4yjMrh1d2xhsW2a2vSQAuAUrF.png",
-      "description": "When a gifted ER surgeon is thrust into cosmetic medicine, her clash with a celebrity doctor exposes the greed and desire beneath the glamour.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt39390479",
-      "type": "series",
-      "name": "Physical 100: Mexico",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//ytMCiX6h6Rdblv35Bsu5dTxAAV7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hBBEXsg8odkVGUAJpxUTm2DiCcm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/iZWMGFIIYkNVwMQYrOKfeIn6yBM.png",
-      "description": "Reality competition show based on the original Korean format.",
-      "releaseInfo": "2026"
+      "name": "Mike Judge's Beavis and Butt-Head",
+      "poster": "https://resizing.flixster.com/Xf_r_scnLoZlerfYkIsrv8DhTUc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzkyNDc4ZWUtZDk1NC00NTJkLThhNWUtODI0ODNiZDE3MGI1LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/j9K1F7lWLHk0BsdDYRgP9V68HUm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/caRCqMwsn7vJTvlo3u4FSv59KEl.png",
+      "description": ""
     },
     {
       "id": "tt0364845",
@@ -1098,7 +1106,7 @@
       "id": "tt32378211",
       "type": "series",
       "name": "Mistletoe Murders",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28243292_b_v12_ak.jpg",
+      "poster": "https://resizing.flixster.com/8Js-kDzNaEhKHs6EBPwHjdynarg=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28243292_b_v12_ak.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9nOTLXRPFcjI8fpCebRTfy6TPJZ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6pw3u1e9LNN6iLp9YzG6ehyb0B9.png",
       "description": ""
@@ -1119,15 +1127,6 @@
       "poster": "https://resizing.flixster.com/H9HQ_-kWMRr_2LXIgFy3x2NEDTM=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18698287_b_v12_am.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/f9MkS25FLS3Fty39HQVpWpfEYip.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/I6ZlQnKiGHYH79pMDVvUrflT3n.png",
-      "description": ""
-    },
-    {
-      "id": "tt20859904",
-      "type": "series",
-      "name": "Mike Judge's Beavis and Butt-Head",
-      "poster": "https://resizing.flixster.com/lbYJPhHFEosskhxresekx2KS6cY=/164x246/v2/https://resizing.flixster.com/Xf_r_scnLoZlerfYkIsrv8DhTUc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzkyNDc4ZWUtZDk1NC00NTJkLThhNWUtODI0ODNiZDE3MGI1LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/j9K1F7lWLHk0BsdDYRgP9V68HUm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/caRCqMwsn7vJTvlo3u4FSv59KEl.png",
       "description": ""
     },
     {
@@ -1683,13 +1682,13 @@
       "description": "Tomatometer 40%"
     },
     {
-      "id": "tt27486290",
+      "id": "tt37884325",
       "type": "series",
-      "name": "Stranger Things: Tales From '85",
-      "poster": "https://resizing.flixster.com/9GawIRZft_SLyO-RieUjVhjyQN4=/164x246/v2/https://resizing.flixster.com/_9xMzOIsUZXtQd-27v3Mh3LD6z8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYWM4ODc2ZjUtZDUwZi00NTNiLTkxOWUtYmRhOTkxYzYwMGUxLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/ulBGaxq9GmJexyEOi4Xci74g6Vt.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ff4nzGS3122NvLVN10dheKtEZ9E.png",
-      "description": "Tomatometer 54%"
+      "name": "Plastic Beauty",
+      "poster": "https://resizing.flixster.com/apkLl54AnLnpR4VfuZMqmiwWVNI=/164x246/v2/https://resizing.flixster.com/Maeu7tuRih6sf9no93ypCQpQrXw=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZmZlYTY0MjYtNDVhMi00ZmRhLWEyYjktNWM5NDI2NTk5MTQzLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/tvw5ipvdNBDSm8IazdVB5pm1yGw.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eA4yjMrh1d2xhsW2a2vSQAuAUrF.png",
+      "description": ""
     }
   ]
 }

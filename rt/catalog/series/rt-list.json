@@ -1,6 +1,16 @@
 {
   "metas": [
     {
+      "id": "tt52829160",
+      "type": "series",
+      "name": "Overkill: What Happened to Todd Stermer?",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//thBRrSo5YiB6RZW4L4u6UgiScSC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AgHgwB0Ma11LOaKuBRHXqKhOKax.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/n51L8jvOnHpVS46h4VpAaUabSdK.png",
+      "description": "A family in turmoil. Suspicion at every turn. And a house divided. When a beloved husband is burned alive, his wife swears it’s an accident, and the family is left bitterly torn apart over who’s to blame.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tt49910378",
       "type": "series",
       "name": "The Circle",
@@ -572,15 +582,6 @@
       "releaseInfo": "2025"
     },
     {
-      "id": "tmdb:318497",
-      "type": "series",
-      "name": "Only Murders in the Building: Official Podcast",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//6FUCSYJwvXAdFVh4kN5poChdCpv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1Y7Z1LcruxeDg7g0DT4GX9r64OS.jpg",
-      "description": "A witty and revealing video and audio podcast hosted by Michael Cyril Creighton that takes fans behind the scenes of Only Murders in the Building season five—unpacking each episode with the cast and crew through never-before-heard stories, hidden details, and playful on-set moments that celebrate the mystery, comedy, and charm of the Arconia.",
-      "releaseInfo": "2025"
-    },
-    {
       "id": "tt38133714",
       "type": "series",
       "name": "Memphis to the Mountain",
@@ -976,22 +977,13 @@
       "releaseInfo": "2024"
     },
     {
-      "id": "tt11691774",
+      "id": "tt10752770",
       "type": "series",
-      "name": "Only Murders in the Building",
-      "poster": "https://resizing.flixster.com/xB1koLKX7TKIwGamPagWoBXWlg0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYjU3N2E2ZDctNzE5OC00OTdiLTlkYTktYmNhMzkzYjc1MTZiLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vNM4L9w45PIiXd8ErSPqPjDHhF0.png",
-      "description": "Tomatometer 92%"
-    },
-    {
-      "id": "tt36885662",
-      "type": "series",
-      "name": "Best Medicine",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30194083_b_v12_ae.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fRi1Qf51rtFzrYM3gvl9ihGjT5Q.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/eZCBWuvGRxBkq06gafLUJVGB63.png",
-      "description": "Tomatometer 75%"
+      "name": "Tyler Perry's Sistas",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p17380108_b_v13_an.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ehLvLgBKq5mK5qYBNMmhLtg8dO9.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xe0j1IJNdsIP3qusjTNEETR6NB9.png",
+      "description": ""
     },
     {
       "id": "tt8467296",
@@ -1003,21 +995,39 @@
       "description": ""
     },
     {
-      "id": "tt39602642",
+      "id": "tt14218830",
       "type": "series",
-      "name": "The Golden Life",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33642963_b_v12_ab.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pnWDLePHuMROfNN0a13asDpUr7I.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2nKQiCGVZ36EW0v3QB9nlI7vLzb.png",
+      "name": "Abbott Elementary",
+      "poster": "https://resizing.flixster.com/ArICUtQGSYbfgxVcHgYX2mvr1Xs=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMWU0YzdlZWItZmIxMy00ODlmLTkwMDEtM2EwNDkzYmYxOWZlLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/s3owzvmihtDrunVxB2DyGjn9iJt.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9pLFgxS80cUFZwvjEzEk2xoRxpB.png",
+      "description": "Tomatometer 99%"
+    },
+    {
+      "id": "tt0239195",
+      "type": "series",
+      "name": "Survivor",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p187348_b_v12_by.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1oaj0RL4cM0WuUQJUuarpVWrhb0.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rKebE7JhuVrixfQoN695u44hX5F.png",
       "description": ""
     },
     {
-      "id": "tt3455408",
+      "id": "tt0369117",
       "type": "series",
-      "name": "The Curse of Oak Island",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10402125_b_v12_bu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3dGIUAlrWUvPDMP7mk6GFvkQcSb.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7QgLCBhUTTz9Zsb7RecevEKFm5W.png",
+      "name": "House Hunters",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185405_b_v12_dg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ao8nyHyawWnuwRXdAnGUXBsjHRm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ZhBMa4VggywIhCawgozzrVrvPP.png",
+      "description": ""
+    },
+    {
+      "id": "tt0285335",
+      "type": "series",
+      "name": "The Amazing Race",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p188109_b_v12_aq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mSkisNewxu55Ivar5EubhcIuoqn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/c4eB0vUciffD2ukqLcdldBnq0Jt.png",
       "description": ""
     },
     {
@@ -1045,6 +1055,77 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184466_b_v12_ah.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tHZsAFdtNsKNxE58jopl9Eh4f7a.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/hGpt0llXFh5T3qDKxzeMNNh4TOB.png",
+      "description": ""
+    },
+    {
+      "id": "tt7914040",
+      "type": "series",
+      "name": "The Floor",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25652191_b_v12_ao.jpg",
+      "background": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25652191_b_v12_ao.jpg",
+      "description": ""
+    },
+    {
+      "id": "tt1492088",
+      "type": "series",
+      "name": "Pawn Stars",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p3565439_b_v12_ax.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zzZzApaNDa2IxQUWo8x3Rbgs7iW.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eNOtlAJX7ISkgy7ABJ9HtJH5OAk.png",
+      "description": ""
+    },
+    {
+      "id": "tt0159881",
+      "type": "series",
+      "name": "Jeopardy!",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184056_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/55tcKzl0gZ0lR1q7TrVJm0h9lkT.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hXubFnO5leCpSielP3s6yt4x3t5.png",
+      "description": ""
+    },
+    {
+      "id": "tt11691774",
+      "type": "series",
+      "name": "Only Murders in the Building",
+      "poster": "https://resizing.flixster.com/xB1koLKX7TKIwGamPagWoBXWlg0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYjU3N2E2ZDctNzE5OC00OTdiLTlkYTktYmNhMzkzYjc1MTZiLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vNM4L9w45PIiXd8ErSPqPjDHhF0.png",
+      "description": "Tomatometer 92%"
+    },
+    {
+      "id": "tt36885662",
+      "type": "series",
+      "name": "Best Medicine",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30194083_b_v12_ae.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fRi1Qf51rtFzrYM3gvl9ihGjT5Q.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eZCBWuvGRxBkq06gafLUJVGB63.png",
+      "description": "Tomatometer 75%"
+    },
+    {
+      "id": "tt39602642",
+      "type": "series",
+      "name": "The Golden Life",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33642963_b_v12_ab.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pnWDLePHuMROfNN0a13asDpUr7I.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2nKQiCGVZ36EW0v3QB9nlI7vLzb.png",
+      "description": ""
+    },
+    {
+      "id": "tt3455408",
+      "type": "series",
+      "name": "The Curse of Oak Island",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10402125_b_v12_bu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3dGIUAlrWUvPDMP7mk6GFvkQcSb.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7QgLCBhUTTz9Zsb7RecevEKFm5W.png",
+      "description": ""
+    },
+    {
+      "id": "tt0072584",
+      "type": "series",
+      "name": "Wheel of Fortune",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184057_b_v12_aj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A6Sp44grqCnvKs5Plhy3oQncUrq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5DK56vvQumUDylf4YHrQA3szIQe.png",
       "description": ""
     },
     {
@@ -1091,30 +1172,12 @@
       "description": ""
     },
     {
-      "id": "tt0159881",
-      "type": "series",
-      "name": "Jeopardy!",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184056_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/55tcKzl0gZ0lR1q7TrVJm0h9lkT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hXubFnO5leCpSielP3s6yt4x3t5.png",
-      "description": ""
-    },
-    {
       "id": "tt4226226",
       "type": "series",
       "name": "Holiday Baking Championship",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11107346_b_v12_be.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/elqlGbwpRCNTw4rhyOwMU4JWhS.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/8Mp3TFbwD2h3ywBLEQcceZILUS6.png",
-      "description": ""
-    },
-    {
-      "id": "tt0072584",
-      "type": "series",
-      "name": "Wheel of Fortune",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184057_b_v12_aj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/A6Sp44grqCnvKs5Plhy3oQncUrq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5DK56vvQumUDylf4YHrQA3szIQe.png",
       "description": ""
     },
     {
@@ -1156,7 +1219,7 @@
       "id": "tt0096697",
       "type": "series",
       "name": "The Simpsons",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183872_b_v12_ap.jpg",
+      "poster": "https://resizing.flixster.com/JWsWt2j7bVHpG-mVJLEctVQ56YU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183872_b_v12_ap.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/heDwFJx51IiBSJtjA1JYcWOXy7M.png",
       "description": ""
@@ -1165,7 +1228,7 @@
       "id": "tt0098740",
       "type": "series",
       "name": "America's Funniest Home Videos",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184249_b_v12_av.jpg",
+      "poster": "https://resizing.flixster.com/Pz1Nowp1yRpqC0uVnFQK0pzqsrY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184249_b_v12_av.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/edH0CCAwswUNj8h6CyHJpX5JdIE.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/2arzudTglKKvfybFcLKDCqrK3wm.png",
       "description": ""
@@ -1174,25 +1237,16 @@
       "id": "tt10862280",
       "type": "series",
       "name": "Marvel's Spidey and His Amazing Friends",
-      "poster": "https://resizing.flixster.com/KlUdhnDFyolHV1_Xlm1MWRuH9OE=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYThmMThjNjEtN2QxNy00OGIwLWJlZDctMzk3ZjZlMTY1MTQ0LmpwZw==",
+      "poster": "https://resizing.flixster.com/RNX5esAxrJ5f-LxA9dWYLIWVMHE=/164x246/v2/https://resizing.flixster.com/KlUdhnDFyolHV1_Xlm1MWRuH9OE=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYThmMThjNjEtN2QxNy00OGIwLWJlZDctMzk3ZjZlMTY1MTQ0LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/7CvmnHAVxhDbYE7jPp0PbKunqqs.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4cQRRcQJuAtCyFJJXzrea4QyEQ3.png",
-      "description": ""
-    },
-    {
-      "id": "tt0369117",
-      "type": "series",
-      "name": "House Hunters",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185405_b_v12_dg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ao8nyHyawWnuwRXdAnGUXBsjHRm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ZhBMa4VggywIhCawgozzrVrvPP.png",
       "description": ""
     },
     {
       "id": "tt38652227",
       "type": "series",
       "name": "The Terrors of Jordan Mendoza",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33833546_b_v12_aa.jpg",
+      "poster": "https://resizing.flixster.com/x5A-Ik-R00iKSRQVXLEQNnRBxXk=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33833546_b_v12_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/fSZ0LIiRiM74cypogZrh2HqVPge.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/pNjTQuGkxQYkuYZajXbjyrmJAkn.png",
       "description": ""
@@ -1201,7 +1255,7 @@
       "id": "tt1721666",
       "type": "series",
       "name": "Sister Wives",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8261699_b_v12_as.jpg",
+      "poster": "https://resizing.flixster.com/H7CxEC_0Iqd1LHTicx3nZcwRtIY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8261699_b_v12_as.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/bpD0l55NTyHzIGX0QdTdogTk1ro.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/pXjrIxIfWClX2LLtM8lK7yhqc8F.png",
       "description": ""
@@ -1210,7 +1264,7 @@
       "id": "tt23469464",
       "type": "series",
       "name": "Universal Basic Guys",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27386872_b_v12_ah.jpg",
+      "poster": "https://resizing.flixster.com/1KMRao268QMK1G3hs5v9G4feRZU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27386872_b_v12_ah.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6RPSHN0AGd0fMPS3YxJUjQh3TqI.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/c6Fw8ixtDwPPfk13WSv1nYAbsYs.png",
       "description": ""
@@ -1219,7 +1273,7 @@
       "id": "tt15791752",
       "type": "series",
       "name": "Grimsburg",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22196707_b_v12_ad.jpg",
+      "poster": "https://resizing.flixster.com/eBx5il1Bld-1EVepHFWAT7S3KLo=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22196707_b_v12_ad.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/vuHpCqV8f08NNw6yu4Nyb0sDQOm.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ovqmxPekAxzKI2lttRhw5f7fhKG.png",
       "description": ""
@@ -1460,33 +1514,6 @@
       "description": "Tomatometer 95%"
     },
     {
-      "id": "tt10752770",
-      "type": "series",
-      "name": "Tyler Perry's Sistas",
-      "poster": "https://resizing.flixster.com/oRAdoJhfxc8yC6BlWI-R_nuYdC8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p17380108_b_v13_an.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ehLvLgBKq5mK5qYBNMmhLtg8dO9.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xe0j1IJNdsIP3qusjTNEETR6NB9.png",
-      "description": ""
-    },
-    {
-      "id": "tt14218830",
-      "type": "series",
-      "name": "Abbott Elementary",
-      "poster": "https://resizing.flixster.com/PRcsF0hZMWB_p-Yv6EtugrvWosc=/164x246/v2/https://resizing.flixster.com/ArICUtQGSYbfgxVcHgYX2mvr1Xs=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMWU0YzdlZWItZmIxMy00ODlmLTkwMDEtM2EwNDkzYmYxOWZlLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/s3owzvmihtDrunVxB2DyGjn9iJt.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9pLFgxS80cUFZwvjEzEk2xoRxpB.png",
-      "description": "Tomatometer 99%"
-    },
-    {
-      "id": "tt0239195",
-      "type": "series",
-      "name": "Survivor",
-      "poster": "https://resizing.flixster.com/saSc0d1Nk0r572LvdHmkJ4LffUk=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p187348_b_v12_by.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1oaj0RL4cM0WuUQJUuarpVWrhb0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rKebE7JhuVrixfQoN695u44hX5F.png",
-      "description": ""
-    },
-    {
       "id": "tt2202488",
       "type": "series",
       "name": "Mountain Men",
@@ -1514,38 +1541,12 @@
       "description": ""
     },
     {
-      "id": "tt0285335",
-      "type": "series",
-      "name": "The Amazing Race",
-      "poster": "https://resizing.flixster.com/F_n3EtrCz13E9lVy5Fper292GiI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p188109_b_v12_aq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mSkisNewxu55Ivar5EubhcIuoqn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/c4eB0vUciffD2ukqLcdldBnq0Jt.png",
-      "description": ""
-    },
-    {
       "id": "tt35257695",
       "type": "series",
       "name": "Ozark Law",
       "poster": "https://resizing.flixster.com/upF2ymiEkhpcKIv3YLMZ-H2VV70=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28998531_b_v12_ae.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gJinaXMDVPStjPthSReaMrptbZH.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/2qLZF8Kht9dQ3lGEMbg2FDTKWOj.png",
-      "description": ""
-    },
-    {
-      "id": "tt7914040",
-      "type": "series",
-      "name": "The Floor",
-      "poster": "https://resizing.flixster.com/LxBuX9abXY6VENei4GKZNPy_Wzc=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25652191_b_v12_ao.jpg",
-      "background": "https://resizing.flixster.com/LxBuX9abXY6VENei4GKZNPy_Wzc=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25652191_b_v12_ao.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt1492088",
-      "type": "series",
-      "name": "Pawn Stars",
-      "poster": "https://resizing.flixster.com/H4dJetffV67sHXqGFtpuEwOYZ-g=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p3565439_b_v12_ax.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zzZzApaNDa2IxQUWo8x3Rbgs7iW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/eNOtlAJX7ISkgy7ABJ9HtJH5OAk.png",
       "description": ""
     },
     {

@@ -807,24 +807,13 @@
       "releaseInfo": "2025"
     },
     {
-      "id": "tt16027014",
+      "id": "tt9581768",
       "type": "series",
-      "name": "Marvel Zombies",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//mwKj9ERGFXsWot0nXgQ5yMQf9I7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lxQMxqao3vs2ehxESrkQU6acU86.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vCcAu90LQRlVzHlpVjiR65KvHoG.png",
-      "description": "After the Avengers are overtaken by a zombie plague, a desperate group of survivors discover the key to bringing an end to the super-powered undead, racing across a dystopian landscape and risking life and limb to save their world.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tt36272837",
-      "type": "series",
-      "name": "Vitória",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//hrReJqwC0TwvdNBin9hyplSJNpu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/znkFBYgwU35qjXHxoouzBl0u3ZO.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt36272837/img",
-      "description": "Vitória returns determined to recover her children, Afonso, Matilde, and Francisco, after serving an unjust prison sentence. Her father-in-law, Manuel Mendonça, a powerful and manipulative man, has managed to separate his grandchildren from their mother and will do everything to keep her away from her family. With the help of Jorge, a prestigious lawyer and her first love, Vitória will face the Mendonça empire and fight for what she loves most: her children. Vitória is a story of resilience, courage, and the purest of feelings: a mother's love.",
-      "releaseInfo": "2025"
+      "name": "The Circle",
+      "poster": "https://resizing.flixster.com/p8WzCsYY4kgY6Vc1JMElljfXb60=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZmQyY2Q0YWUtNWJmMi00YWRjLWE5OTYtOTU3OGU0ZGM2ZDE1LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/9RvOSdK6oHbTZmGswApOziC0zc8.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mgIcMlLLPJnhIOCBw9J32t3jdXk.svg",
+      "description": ""
     },
     {
       "id": "tt34153190",
@@ -842,15 +831,6 @@
       "poster": "https://resizing.flixster.com/ITE8aS7LfDuXzAviEJrML1BjAjY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10022254_b_v8_av.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qeVvoP9ZggSD14zIIrNWxteNzYb.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/lmUMFTJP36WDS1y6HgxHKQN2h3E.png",
-      "description": ""
-    },
-    {
-      "id": "tt9581768",
-      "type": "series",
-      "name": "The Circle",
-      "poster": "https://resizing.flixster.com/R9VveV-QJzBL3qnII4PVXMa_ROk=/164x246/v2/https://resizing.flixster.com/p8WzCsYY4kgY6Vc1JMElljfXb60=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZmQyY2Q0YWUtNWJmMi00YWRjLWE5OTYtOTU3OGU0ZGM2ZDE1LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/9RvOSdK6oHbTZmGswApOziC0zc8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mgIcMlLLPJnhIOCBw9J32t3jdXk.svg",
       "description": ""
     },
     {

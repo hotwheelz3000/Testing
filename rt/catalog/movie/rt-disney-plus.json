@@ -291,6 +291,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/hvHArG4NBuEyJzkyzmpOUQGXm9x.png"
     },
     {
+      "id": "tt38867449",
+      "type": "movie",
+      "name": "The Wonderful World of Disney: Holiday Spectacular",
+      "releaseInfo": "",
+      "description": "Hosted by Derek Hough, \"The Wonderful World of Disney: Holiday Spectacular\" returns for its 10th year, featuring dazzling new musical performances from Walt Disney World Resort in Florida, Disneyland Resort in California and Aulani, a Disney Resort & Spa in Ko Olina, Hawaiʻi. Narrated by Ginnifer Goodwin (voice of Judy Hopps in \"Zootopia 2\"), who carries on the tradition of sharing how the Disney Parks sparkle to life for the holidays, \"The Wonderful World of Disney: Holiday Spectacular\" airs MONDAY, DEC. 1, at 8:00 p.m. EST/PST on ABC, and streams next day on Hulu and Disney+.",
+      "poster": "https://image.tmdb.org/t/p/w500/uze5Z1wcGVKYBQTmD8F1Ahby42S.jpg",
+      "background": "https://image.tmdb.org/t/p/w500/uze5Z1wcGVKYBQTmD8F1Ahby42S.jpg"
+    },
+    {
       "id": "tt32594892",
       "type": "movie",
       "name": "Prep & Landing: The Snowball Protocol",
@@ -1185,15 +1194,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/t5TV6Y8yKZXTtg8Abf4uBGVH9mD.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/45kRTSFsRqOmmkSVJjgOE0XVPEQ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/76LBZ3ADDdjLdogQrcnTjfEOw39.png"
-    },
-    {
-      "id": "tt26895377",
-      "type": "movie",
-      "name": "The Freshly Cut Grass",
-      "releaseInfo": "",
-      "description": "Pablo, professor at the University of Buenos Aires, has an affair with Luciana, one of his students. Natalia, another professor at the University of Buenos Aires starts an affair with her student Gonzalo. Two stories, as two sides of the same coin.",
-      "poster": "https://image.tmdb.org/t/p/w500/kqgrVSn4xJ1fVgEqZC7m1JBU7qF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/v1d7HZqhLjxzxNcbelzlOH38oXr.jpg"
     }
   ]
 }

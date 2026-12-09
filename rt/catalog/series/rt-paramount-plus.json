@@ -978,24 +978,6 @@
       "releaseInfo": "2022"
     },
     {
-      "id": "tt11097072",
-      "type": "series",
-      "name": "Tyler Perry's Ruthless",
-      "poster": "https://resizing.flixster.com/wsauMEDuMu_ZY0_xZ3Yzur6UlQ8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjY3Njc3My53ZWJw",
-      "background": "https://image.tmdb.org/t/p/w1280/vhQffuCmvj9LGl5ZaEdt90VjfcM.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt11097072/img",
-      "description": ""
-    },
-    {
-      "id": "tt32125269",
-      "type": "series",
-      "name": "Beyond the Gates",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28339808_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
-      "description": "Tomatometer 100%"
-    },
-    {
       "id": "tt0069658",
       "type": "series",
       "name": "The Young and the Restless",
@@ -1020,6 +1002,68 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18629596_b_v12_af.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zv0KJTB36V59qBfVPd4c5FADQOk.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fwch6KV8DBlIZkFK3RRlZjfroTr.svg",
+      "description": ""
+    },
+    {
+      "id": "tt4781664",
+      "type": "series",
+      "name": "48 Hours on ID",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8061133_b_v12_ab.jpg",
+      "background": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8061133_b_v12_ab.jpg",
+      "description": ""
+    },
+    {
+      "id": "tt30796986",
+      "type": "series",
+      "name": "NCIS: Origins",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26467713_b_v12_ap.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mxq7PO5QCIqBEeU09xfthxx7wGY.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/AjFQsoR7MhvnVwHK96zZwgK0OZM.png",
+      "description": ""
+    },
+    {
+      "id": "tt41814550",
+      "type": "series",
+      "name": "NCIS: New York",
+      "poster": "https://resizing.flixster.com/FI32yF4f48KomQ1PybLVs8rV1X4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOWYzMjM1NTItYjM5OC00YjkzLTg0MWUtNzc5YTJiY2Q0MGI1LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/wLL8oRsz9XGFQpnCpgi8S0Pj6sO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1wcyS3C3JLbN9sipMhrDkWndoKd.png",
+      "description": ""
+    },
+    {
+      "id": "tt11097072",
+      "type": "series",
+      "name": "Tyler Perry's Ruthless",
+      "poster": "https://resizing.flixster.com/wsauMEDuMu_ZY0_xZ3Yzur6UlQ8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjY3Njc3My53ZWJw",
+      "background": "https://image.tmdb.org/t/p/w1280/vhQffuCmvj9LGl5ZaEdt90VjfcM.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt11097072/img",
+      "description": ""
+    },
+    {
+      "id": "tt32125269",
+      "type": "series",
+      "name": "Beyond the Gates",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28339808_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
+      "description": "Tomatometer 100%"
+    },
+    {
+      "id": "tt0068120",
+      "type": "series",
+      "name": "The Price Is Right",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183911_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/p0umYdTa7csDT9SkZX8DD52Sy4a.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/o6q4702ze6nvWJUn9nMWEkQZdWY.png",
+      "description": ""
+    },
+    {
+      "id": "tt1536749",
+      "type": "series",
+      "name": "Let's Make a Deal",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7805542_b_v12_ae.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ojZdqcOI3PjVfeNAAtLoruT4Fpl.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/aceBQl9zIFXWux50eKALeT3YtI2.png",
       "description": ""
     },
     {
@@ -1056,24 +1100,6 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30177542_b_v12_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cWpmxJNlQWOVF2wPH4TjzIozRZ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/32rj9BlkFpMSLwpbbwHQulXzEiW.png",
-      "description": ""
-    },
-    {
-      "id": "tt0068120",
-      "type": "series",
-      "name": "The Price Is Right",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183911_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/p0umYdTa7csDT9SkZX8DD52Sy4a.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/o6q4702ze6nvWJUn9nMWEkQZdWY.png",
-      "description": ""
-    },
-    {
-      "id": "tt1536749",
-      "type": "series",
-      "name": "Let's Make a Deal",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7805542_b_v12_ae.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ojZdqcOI3PjVfeNAAtLoruT4Fpl.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/aceBQl9zIFXWux50eKALeT3YtI2.png",
       "description": ""
     },
     {
@@ -1115,7 +1141,7 @@
       "id": "tt10521222",
       "type": "series",
       "name": "The Last Cowboy",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p17012883_b_v12_ah.jpg",
+      "poster": "https://resizing.flixster.com/lrTPraXkM0tZy3GaN1mOemODU1Q=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p17012883_b_v12_ah.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tLLKdlawWsTeWoQNYLxETrJigVA.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/7dG9DCWNbSmn9mrsfIqT688OC6j.png",
       "description": ""
@@ -1124,7 +1150,7 @@
       "id": "tt33270224",
       "type": "series",
       "name": "Cupertino",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32898304_b_v12_aa.jpg",
+      "poster": "https://resizing.flixster.com/OzXmv6IvGlONxPSeoEtk1c26seQ=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32898304_b_v12_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/rWpDBJIePBvmMD2GQk0BHRw8xgr.png",
       "description": "Tomatometer 100%"
@@ -1133,7 +1159,7 @@
       "id": "tt26591110",
       "type": "series",
       "name": "Elsbeth",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p24723426_b_v12_ai.jpg",
+      "poster": "https://resizing.flixster.com/mgrLqr2Yr9XnYrVSUphmQmT2rUI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p24723426_b_v12_ai.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5PqkJBZdzkZnfg0LCuKcrHlspco.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/cAG0bwJVYBbJwl0zyVZGI4M3Zcj.png",
       "description": ""
@@ -1142,7 +1168,7 @@
       "id": "tt33078239",
       "type": "series",
       "name": "Eternally Yours",
-      "poster": "https://resizing.flixster.com/hpN3nVIV4rxa3Y4VUqREGO7TgVM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzZmOWJjYWQtMDg2Ni00NmFlLWE2NjEtZWZlMmY0ZGVjMmNmLmpwZw==",
+      "poster": "https://resizing.flixster.com/_Vksxk-VTE81PHvL8h0jh1Za-Tc=/164x246/v2/https://resizing.flixster.com/hpN3nVIV4rxa3Y4VUqREGO7TgVM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzZmOWJjYWQtMDg2Ni00NmFlLWE2NjEtZWZlMmY0ZGVjMmNmLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/s5osBcZC9XgCDQCghdaf37UEvbO.png",
       "description": "Tomatometer 75%"
@@ -1229,7 +1255,7 @@
       "id": "tt0121955",
       "type": "series",
       "name": "South Park",
-      "poster": "https://resizing.flixster.com/WD4yc6z0NOn-c-Sy5Bncx82lzvQ=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184338_b_v12_av.jpg",
+      "poster": "https://resizing.flixster.com/glVCPqTjKn7HJ4uJm8Z4tTV1_tM=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184338_b_v11_aw.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3UviYOlhn8EgXMBuiT6MnUuo1w9.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4GZbeusQkSnYqH40W5ls67sYq5t.png",
       "description": "Tomatometer 80%"
@@ -1471,14 +1497,6 @@
       "name": "Basketball Wives",
       "poster": "https://resizing.flixster.com/s-Ply_G5fM36hm2H0XAa299MvKI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8060009_b_v8_ac.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yJha7RXAtxzvTjwhKcV3huNgPDr.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt4781664",
-      "type": "series",
-      "name": "48 Hours on ID",
-      "poster": "https://resizing.flixster.com/acaq-q2GogwByddRpVpfq4xa0Ow=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8061133_b_v12_ab.jpg",
-      "background": "https://resizing.flixster.com/acaq-q2GogwByddRpVpfq4xa0Ow=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8061133_b_v12_ab.jpg",
       "description": ""
     },
     {
