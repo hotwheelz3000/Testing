@@ -10,6 +10,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/apwBZohKtcm8yrHVAdnZSBT40IG.png"
     },
     {
+      "id": "tt48434154",
+      "type": "movie",
+      "name": "Primetime Preacher$",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt48434154/img",
+      "background": "https://image.tmdb.org/t/p/w1280/kWuGqljCzwqRm36qDXU85Yh6VhM.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rJ8Kaed58FCDte68xkcTFQd8oMq.png"
+    },
+    {
       "id": "tt50969289",
       "type": "movie",
       "name": "Russell Brand: Open Secret",
@@ -1778,15 +1787,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt22482764/img",
       "background": "https://image.tmdb.org/t/p/w1280/pVyI0faJI6jYIlVxUqhZ1AgBOOC.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/yrtitznJBVKF52XfyB53LH1Gdf0.png"
-    },
-    {
-      "id": "tt30023697",
-      "type": "movie",
-      "name": "Timeless Heroes: Indiana Jones and Harrison Ford",
-      "releaseInfo": "2023",
-      "poster": "https://images.metahub.space/poster/medium/tt30023697/img",
-      "background": "https://image.tmdb.org/t/p/w1280/fQj7RF2qc72PVRxuyXtpUMV4ME7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mCkvDCbD3fKrHRDrQrRqQwm2Nip.png"
     }
   ]
 }

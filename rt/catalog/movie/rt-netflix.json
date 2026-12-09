@@ -5,10 +5,20 @@
       "type": "movie",
       "name": "Who Killed the Banker's Widow?",
       "releaseInfo": "",
-      "description": "When a prominent banker dies, his wife inherits the powerful golden share, granting her control over key decisions within the family business empire. Five years later, the widow is found murdered, shot twice in the head, while collecting her Porsche from the dealership run by her son-in-law.  The crime exposes deep-rooted rivalries within the company’s leadership, a family divided into two opposing camps, and one unanswered question: Who killed the banker’s wife?",
+      "description": "The crime scene is a car wash — that belongs to her own family. When a wealthy Spanish widow turns up dead, the suspects are all in her inner circle.",
       "poster": "https://image.tmdb.org/t/p/w500/ifKH8CBPkJpu891rCx15ZRxK1fP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/iTlVguXADSNReHMrvHuYPXI03Pb.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/3eLdlbmOsICgnik50gPzHdstp5V.png"
+    },
+    {
+      "id": "tt50662545",
+      "type": "movie",
+      "name": "Gianmarco Soresi: God Forbid",
+      "releaseInfo": "",
+      "description": "Gianmarco Soresi makes his Netflix debut with sharp wit and offbeat insights, from the sanctity of the group chat to arguing as a love language.",
+      "poster": "https://image.tmdb.org/t/p/w500/5XPrQ0Ls5UNNyaK0SOn4na4kM8g.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zpbDxSp80rM8gx1tUIiC5xshyLq.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt50662545/img"
     },
     {
       "id": "tt39107065",

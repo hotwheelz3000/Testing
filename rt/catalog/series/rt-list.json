@@ -982,7 +982,43 @@
       "poster": "https://resizing.flixster.com/xB1koLKX7TKIwGamPagWoBXWlg0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYjU3N2E2ZDctNzE5OC00OTdiLTlkYTktYmNhMzkzYjc1MTZiLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/vNM4L9w45PIiXd8ErSPqPjDHhF0.png",
-      "description": "Tomatometer 91%"
+      "description": "Tomatometer 92%"
+    },
+    {
+      "id": "tt36885662",
+      "type": "series",
+      "name": "Best Medicine",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30194083_b_v12_ae.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fRi1Qf51rtFzrYM3gvl9ihGjT5Q.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eZCBWuvGRxBkq06gafLUJVGB63.png",
+      "description": "Tomatometer 75%"
+    },
+    {
+      "id": "tt8467296",
+      "type": "series",
+      "name": "Love Island Australia",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p15519836_b_v8_ba.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/e4HxxfDlSmlOzXaNoSuNZLX9IA7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wyTPfFEheq8LW0HteY3iBUuUCUt.png",
+      "description": ""
+    },
+    {
+      "id": "tt39602642",
+      "type": "series",
+      "name": "The Golden Life",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33642963_b_v12_ab.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pnWDLePHuMROfNN0a13asDpUr7I.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2nKQiCGVZ36EW0v3QB9nlI7vLzb.png",
+      "description": ""
+    },
+    {
+      "id": "tt3455408",
+      "type": "series",
+      "name": "The Curse of Oak Island",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10402125_b_v12_bu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3dGIUAlrWUvPDMP7mk6GFvkQcSb.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7QgLCBhUTTz9Zsb7RecevEKFm5W.png",
+      "description": ""
     },
     {
       "id": "tt0056758",
@@ -1003,21 +1039,64 @@
       "description": ""
     },
     {
-      "id": "tt8467296",
+      "id": "tt0123366",
       "type": "series",
-      "name": "Love Island Australia",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p15519836_b_v8_ba.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/e4HxxfDlSmlOzXaNoSuNZLX9IA7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wyTPfFEheq8LW0HteY3iBUuUCUt.png",
+      "name": "The View",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184466_b_v12_ah.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tHZsAFdtNsKNxE58jopl9Eh4f7a.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hGpt0llXFh5T3qDKxzeMNNh4TOB.png",
       "description": ""
     },
     {
-      "id": "tt0072584",
+      "id": "tt6459472",
       "type": "series",
-      "name": "Wheel of Fortune",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184057_b_v12_aj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/A6Sp44grqCnvKs5Plhy3oQncUrq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5DK56vvQumUDylf4YHrQA3szIQe.png",
+      "name": "Cold Case Files",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p13748348_b_v12_af.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yElRqLB6Iw1qAPTGdVT33Qym4rm.jpg",
+      "description": ""
+    },
+    {
+      "id": "tt3746948",
+      "type": "series",
+      "name": "7 Little Johnstons",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11388853_b_v12_cb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zAKM6hRSA4gigcrseamge38kVCX.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/j5LRap6bFlj5ScAuq4iOpMNAbaB.png",
+      "description": ""
+    },
+    {
+      "id": "tt21824196",
+      "type": "series",
+      "name": "Road Wars",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22416239_b_v12_ax.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2FscUqDVmosRc21b3jzQFv2KyUw.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bpN2ccPSfLgo2VhLt3o1AmNaWIq.png",
+      "description": ""
+    },
+    {
+      "id": "tt23709380",
+      "type": "series",
+      "name": "Customer Wars",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22962383_b_v12_au.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zL2IFr9H3o4H2YSN4r7pn5lRRLE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zCknaeFmlfX6ArMb1Suv8YSgz2v.png",
+      "description": ""
+    },
+    {
+      "id": "tt33406367",
+      "type": "series",
+      "name": "Northwoods Survival: Uncharted",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34539028_b_v12_ad.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zmOuER4hD6DC8mVe68TB8Wwg2nx.jpg",
+      "description": ""
+    },
+    {
+      "id": "tt0159881",
+      "type": "series",
+      "name": "Jeopardy!",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184056_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/55tcKzl0gZ0lR1q7TrVJm0h9lkT.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hXubFnO5leCpSielP3s6yt4x3t5.png",
       "description": ""
     },
     {
@@ -1027,6 +1106,15 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11107346_b_v12_be.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/elqlGbwpRCNTw4rhyOwMU4JWhS.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/8Mp3TFbwD2h3ywBLEQcceZILUS6.png",
+      "description": ""
+    },
+    {
+      "id": "tt0072584",
+      "type": "series",
+      "name": "Wheel of Fortune",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184057_b_v12_aj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A6Sp44grqCnvKs5Plhy3oQncUrq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5DK56vvQumUDylf4YHrQA3szIQe.png",
       "description": ""
     },
     {
@@ -1044,32 +1132,6 @@
       "name": "Live PD: Greatest Shifts",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31189202_b_v12_aa.jpg",
       "background": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31189202_b_v12_aa.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt6459472",
-      "type": "series",
-      "name": "Cold Case Files",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p13748348_b_v12_af.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yElRqLB6Iw1qAPTGdVT33Qym4rm.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt0123366",
-      "type": "series",
-      "name": "The View",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184466_b_v12_ah.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tHZsAFdtNsKNxE58jopl9Eh4f7a.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hGpt0llXFh5T3qDKxzeMNNh4TOB.png",
-      "description": ""
-    },
-    {
-      "id": "tt0159881",
-      "type": "series",
-      "name": "Jeopardy!",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184056_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/55tcKzl0gZ0lR1q7TrVJm0h9lkT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hXubFnO5leCpSielP3s6yt4x3t5.png",
       "description": ""
     },
     {
@@ -1100,6 +1162,15 @@
       "description": ""
     },
     {
+      "id": "tt0098740",
+      "type": "series",
+      "name": "America's Funniest Home Videos",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184249_b_v12_av.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/edH0CCAwswUNj8h6CyHJpX5JdIE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2arzudTglKKvfybFcLKDCqrK3wm.png",
+      "description": ""
+    },
+    {
       "id": "tt10862280",
       "type": "series",
       "name": "Marvel's Spidey and His Amazing Friends",
@@ -1127,12 +1198,12 @@
       "description": ""
     },
     {
-      "id": "tt0098740",
+      "id": "tt1721666",
       "type": "series",
-      "name": "America's Funniest Home Videos",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184249_b_v12_av.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/edH0CCAwswUNj8h6CyHJpX5JdIE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2arzudTglKKvfybFcLKDCqrK3wm.png",
+      "name": "Sister Wives",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8261699_b_v12_as.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bpD0l55NTyHzIGX0QdTdogTk1ro.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pXjrIxIfWClX2LLtM8lK7yhqc8F.png",
       "description": ""
     },
     {
@@ -1142,15 +1213,6 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27386872_b_v12_ah.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6RPSHN0AGd0fMPS3YxJUjQh3TqI.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/c6Fw8ixtDwPPfk13WSv1nYAbsYs.png",
-      "description": ""
-    },
-    {
-      "id": "tt1721666",
-      "type": "series",
-      "name": "Sister Wives",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8261699_b_v12_as.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bpD0l55NTyHzIGX0QdTdogTk1ro.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pXjrIxIfWClX2LLtM8lK7yhqc8F.png",
       "description": ""
     },
     {
@@ -1166,7 +1228,7 @@
       "id": "tt9170070",
       "type": "series",
       "name": "90 Day Fiancé: The Other Way",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p16849332_b_v12_cc.jpg",
+      "poster": "https://resizing.flixster.com/Tp75vUG97ydh1Ajf71_QhYDGFH4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p16849332_b_v12_cc.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9jmxvWOt5xTjrJ03FNmViZCuZ5f.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/hL4QYq289eNRwMgRhNmkjhJrEmY.png",
       "description": ""
@@ -1175,7 +1237,7 @@
       "id": "tt31131310",
       "type": "series",
       "name": "Mission: Yozakura Family",
-      "poster": "https://resizing.flixster.com/rqDyf1GW59FyiXnmZlB4371KBYM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNjZmYjQ0MWQtZDY1NC00Y2JiLThhM2ItMjkyZDZkZDZmNjcwLnBuZw==",
+      "poster": "https://resizing.flixster.com/EUsrCOTGJFh50GjfGCJWsOWL3xM=/164x246/v2/https://resizing.flixster.com/rqDyf1GW59FyiXnmZlB4371KBYM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNjZmYjQ0MWQtZDY1NC00Y2JiLThhM2ItMjkyZDZkZDZmNjcwLnBuZw==",
       "background": "https://image.tmdb.org/t/p/w1280/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/r8mTtuEErutYLiyj7Cj9arOdNGD.png",
       "description": ""
@@ -1184,7 +1246,7 @@
       "id": "tt31957835",
       "type": "series",
       "name": "The Great House Revival",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p15451679_b_v12_ah.jpg",
+      "poster": "https://resizing.flixster.com/EIk82FadkW7NMgnxhdbRIkRCdZA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p15451679_b_v12_ah.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/dzRCzcH8Y5ZjkDgwczImpaA4rh5.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/vcmmJjbaOr672CGYlRBfsJN34Bv.png",
       "description": ""
@@ -1193,7 +1255,7 @@
       "id": "tt6959438",
       "type": "series",
       "name": "American Pickers: Best Of",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31054015_b_v12_aa.jpg",
+      "poster": "https://resizing.flixster.com/CQSnk2vbhxzE5i4fKUw8JvmNYF4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31054015_b_v12_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/67suMm1WtUa0rUWvLjSfO1yf0dD.jpg",
       "description": ""
     },
@@ -1201,7 +1263,7 @@
       "id": "tt1785123",
       "type": "series",
       "name": "Storage Wars",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8354064_b_v12_ay.jpg",
+      "poster": "https://resizing.flixster.com/9n9jda94HuVHagqZabKNKwySgYo=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8354064_b_v12_ay.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wVuVvxpp1ljzlhBrFW22xktyaFL.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/7BQ9jDHrCmtRfeDYUQ98Ol1LTmF.png",
       "description": ""
@@ -1210,7 +1272,7 @@
       "id": "tt0271894",
       "type": "series",
       "name": "48 Hours",
-      "poster": "https://resizing.flixster.com/D9_1pnMOVOcmeQAjUibl_YuPR2o=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNmRlMzJhYmMtNzU3NC00MDE5LWEzNGItYzY3NjE1OTdjMDdkLmpwZw==",
+      "poster": "https://resizing.flixster.com/Wx5Lt6SAnLCc2VgkIIdEvlJIg4s=/164x246/v2/https://resizing.flixster.com/D9_1pnMOVOcmeQAjUibl_YuPR2o=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNmRlMzJhYmMtNzU3NC00MDE5LWEzNGItYzY3NjE1OTdjMDdkLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/dsf201EcCENveE99OHK6vwYgekn.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/zr0wxKDkqtBviBTFTDAdHjYWHD8.png",
       "description": ""
@@ -1219,7 +1281,7 @@
       "id": "tt37179448",
       "type": "series",
       "name": "Oceanfront Property Hunt",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p29074335_b_v12_ac.jpg",
+      "poster": "https://resizing.flixster.com/u3oYDJv_C9C4t2Eb_l1nL5V73aU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p29074335_b_v12_ac.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8v4OsVt22L0CobdZ72XJh37Bc9Q.jpg",
       "description": ""
     },
@@ -1389,15 +1451,6 @@
       "description": "Tomatometer 95%"
     },
     {
-      "id": "tt10752770",
-      "type": "series",
-      "name": "Tyler Perry's Sistas",
-      "poster": "https://resizing.flixster.com/oRAdoJhfxc8yC6BlWI-R_nuYdC8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p17380108_b_v13_an.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ehLvLgBKq5mK5qYBNMmhLtg8dO9.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xe0j1IJNdsIP3qusjTNEETR6NB9.png",
-      "description": ""
-    },
-    {
       "id": "tt40197357",
       "type": "series",
       "name": "Scrubs",
@@ -1405,6 +1458,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/qkxgja3V0eSjQYX8oLKidRVJ2Md.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6GsNbcjl08rIqGlAIJ7sMhdNRfA.png",
       "description": "Tomatometer 95%"
+    },
+    {
+      "id": "tt10752770",
+      "type": "series",
+      "name": "Tyler Perry's Sistas",
+      "poster": "https://resizing.flixster.com/oRAdoJhfxc8yC6BlWI-R_nuYdC8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p17380108_b_v13_an.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ehLvLgBKq5mK5qYBNMmhLtg8dO9.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xe0j1IJNdsIP3qusjTNEETR6NB9.png",
+      "description": ""
     },
     {
       "id": "tt14218830",
@@ -1461,20 +1523,20 @@
       "description": ""
     },
     {
-      "id": "tt7914040",
-      "type": "series",
-      "name": "The Floor",
-      "poster": "https://resizing.flixster.com/LxBuX9abXY6VENei4GKZNPy_Wzc=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25652191_b_v12_ao.jpg",
-      "background": "https://resizing.flixster.com/LxBuX9abXY6VENei4GKZNPy_Wzc=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25652191_b_v12_ao.jpg",
-      "description": ""
-    },
-    {
       "id": "tt35257695",
       "type": "series",
       "name": "Ozark Law",
       "poster": "https://resizing.flixster.com/upF2ymiEkhpcKIv3YLMZ-H2VV70=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28998531_b_v12_ae.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gJinaXMDVPStjPthSReaMrptbZH.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/2qLZF8Kht9dQ3lGEMbg2FDTKWOj.png",
+      "description": ""
+    },
+    {
+      "id": "tt7914040",
+      "type": "series",
+      "name": "The Floor",
+      "poster": "https://resizing.flixster.com/LxBuX9abXY6VENei4GKZNPy_Wzc=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25652191_b_v12_ao.jpg",
+      "background": "https://resizing.flixster.com/LxBuX9abXY6VENei4GKZNPy_Wzc=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25652191_b_v12_ao.jpg",
       "description": ""
     },
     {
@@ -1487,19 +1549,19 @@
       "description": ""
     },
     {
-      "id": "tt50623990",
-      "type": "series",
-      "name": "True Tales of the Mob",
-      "poster": "https://resizing.flixster.com/kac0mIACYGGhvf4Zo66zIziBP44=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34316297_b_v12_ab.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3CttqwZMPDICm4aheq1PrLnrV3W.jpg",
-      "description": ""
-    },
-    {
       "id": "tt1959088",
       "type": "series",
       "name": "Style Wars",
       "poster": "https://resizing.flixster.com/IlucVwL6PD5yb_rxVy6h2gm6UDM=/164x246/v2/https://resizing.flixster.com/PXJmQjpcttoNp05oqGPBB6BIrpE=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzVmZTc2OGMtMmI0OS00YWFlLWEwOTQtZTc4ODVkMTFiOWY2LmpwZw==",
       "background": "https://resizing.flixster.com/IlucVwL6PD5yb_rxVy6h2gm6UDM=/164x246/v2/https://resizing.flixster.com/PXJmQjpcttoNp05oqGPBB6BIrpE=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzVmZTc2OGMtMmI0OS00YWFlLWEwOTQtZTc4ODVkMTFiOWY2LmpwZw==",
+      "description": ""
+    },
+    {
+      "id": "tt50623990",
+      "type": "series",
+      "name": "True Tales of the Mob",
+      "poster": "https://resizing.flixster.com/kac0mIACYGGhvf4Zo66zIziBP44=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34316297_b_v12_ab.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3CttqwZMPDICm4aheq1PrLnrV3W.jpg",
       "description": ""
     },
     {
@@ -1527,68 +1589,6 @@
       "poster": "https://resizing.flixster.com/v9F7OObSouoF8PQdcTB44InD2CY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p24472079_b_v12_ah.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/iTt37Rl8AidvU5aQf5M4odroCuF.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/qx3EbpqSb2ITeqLISFWhZbW5omf.png",
-      "description": ""
-    },
-    {
-      "id": "tt36885662",
-      "type": "series",
-      "name": "Best Medicine",
-      "poster": "https://resizing.flixster.com/x1VBu6M1rN4dsBlPxt16ElbPSTM=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30194083_b_v12_ae.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fRi1Qf51rtFzrYM3gvl9ihGjT5Q.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/eZCBWuvGRxBkq06gafLUJVGB63.png",
-      "description": "Tomatometer 75%"
-    },
-    {
-      "id": "tt39602642",
-      "type": "series",
-      "name": "The Golden Life",
-      "poster": "https://resizing.flixster.com/pNvUdNrNYkkDPNN4KN0oBBNPI6s=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33642963_b_v12_ab.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pnWDLePHuMROfNN0a13asDpUr7I.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2nKQiCGVZ36EW0v3QB9nlI7vLzb.png",
-      "description": ""
-    },
-    {
-      "id": "tt3455408",
-      "type": "series",
-      "name": "The Curse of Oak Island",
-      "poster": "https://resizing.flixster.com/el-t0cEO5jR9xUVUXJYQLjKKo5M=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10402125_b_v12_bu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3dGIUAlrWUvPDMP7mk6GFvkQcSb.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7QgLCBhUTTz9Zsb7RecevEKFm5W.png",
-      "description": ""
-    },
-    {
-      "id": "tt3746948",
-      "type": "series",
-      "name": "7 Little Johnstons",
-      "poster": "https://resizing.flixster.com/Ex_p3aTxOJiXteOz-I2MG1NYv1g=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11388853_b_v12_cb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zAKM6hRSA4gigcrseamge38kVCX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/j5LRap6bFlj5ScAuq4iOpMNAbaB.png",
-      "description": ""
-    },
-    {
-      "id": "tt21824196",
-      "type": "series",
-      "name": "Road Wars",
-      "poster": "https://resizing.flixster.com/WjB4Q43idLTsoNEeocFw1LJAxo8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22416239_b_v12_ax.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2FscUqDVmosRc21b3jzQFv2KyUw.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bpN2ccPSfLgo2VhLt3o1AmNaWIq.png",
-      "description": ""
-    },
-    {
-      "id": "tt23709380",
-      "type": "series",
-      "name": "Customer Wars",
-      "poster": "https://resizing.flixster.com/38kMzSelIsImnE30EaJvj7bN7lI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22962383_b_v12_au.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zL2IFr9H3o4H2YSN4r7pn5lRRLE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zCknaeFmlfX6ArMb1Suv8YSgz2v.png",
-      "description": ""
-    },
-    {
-      "id": "tt33406367",
-      "type": "series",
-      "name": "Northwoods Survival: Uncharted",
-      "poster": "https://resizing.flixster.com/0QPyWeX7UJK1bBjOzIhWe16QA88=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34539028_b_v12_ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zmOuER4hD6DC8mVe68TB8Wwg2nx.jpg",
       "description": ""
     },
     {
@@ -1834,12 +1834,13 @@
       "description": ""
     },
     {
-      "id": "tt50369345",
+      "id": "tt28450216",
       "type": "series",
-      "name": "Cars That Changed History",
-      "poster": "https://resizing.flixster.com/ARNaSlXZ_PbGaiCF_q8ckLWNc5o=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34069046_b_v12_ab.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4C6ngOaRD1aQC4Ao7TZfWUwo4Iv.jpg",
-      "description": ""
+      "name": "Student of the Year: After Dark",
+      "poster": "https://resizing.flixster.com/fo4N0G72XtC94-9ZNt02R1DXfBU=/164x246/v2/https://resizing.flixster.com/HoycBkxX__qJYfoOAYIutqMasbY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvODFlY2RmNWEtZTNjMy00ODA1LWE4N2ItNDYyMjVhZDUwMzViLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/kaugQAtftkyTmZe9DxZOu01AIA3.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hJY5ujLN1bCiFBak8jPnUfBDs8L.png",
+      "description": "Tomatometer 30%"
     },
     {
       "id": "tt1433058",

@@ -827,10 +827,19 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "tt34153190",
+      "type": "series",
+      "name": "The Last Woodsmen",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28567573_b_v12_al.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wx4V7CcCKap3O74BzqCs2weL8SK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/76BGK43NL7SexmWMV4pDJnx7xus.png",
+      "description": ""
+    },
+    {
       "id": "tt2794380",
       "type": "series",
       "name": "Liv and Maddie",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10022254_b_v8_av.jpg",
+      "poster": "https://resizing.flixster.com/ITE8aS7LfDuXzAviEJrML1BjAjY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10022254_b_v8_av.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qeVvoP9ZggSD14zIIrNWxteNzYb.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/lmUMFTJP36WDS1y6HgxHKQN2h3E.png",
       "description": ""
