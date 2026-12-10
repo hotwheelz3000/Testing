@@ -151,16 +151,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/3W5uPtCCuXQjroWe2tpv4YkY6Gn.png"
     },
     {
-      "id": "tt39018643",
-      "type": "movie",
-      "name": "Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D)",
-      "releaseInfo": "",
-      "description": "Captured during Billie Eilish's sold-out world tour, a concert experience from one of the most celebrated and successful artists of her generation, presented in immersive 3D.",
-      "poster": "https://image.tmdb.org/t/p/w500/zfFvltKHntGBupFuubx3r61v48e.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vTk6KQRLomlkMG5xqQIrzvyQB8z.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4yWYKEApZcLj1lxntXdTIpJ7H8Q.png"
-    },
-    {
       "id": "tt13165898",
       "type": "movie",
       "name": "Ballistic",
@@ -1421,16 +1411,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/AhXsdIEZzCLMsVoL0AEiHy1jVVF.png"
     },
     {
-      "id": "tt28682039",
-      "type": "movie",
-      "name": "Vindicta",
-      "releaseInfo": "",
-      "description": "When a city is terrorized by a sadistic serial killer, a seasoned detective and a newly recruited paramedic discover the key to stopping the bloodshed lies in unlocking the truth of their own haunted pasts.",
-      "poster": "https://image.tmdb.org/t/p/w500/yeopyZbtwX0sgsndJU6vQj1uxrb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1NSe46x6Nfa9CFQC3oTCiUK78PL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1ogI02UCFVMDCnFrznWdhL3t24v.png"
-    },
-    {
       "id": "tt23026954",
       "type": "movie",
       "name": "Monster High 2",
@@ -1590,6 +1570,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/9rqfuvBOCkrBWhRfqRBOdCNIWMA.jpg"
     },
     {
+      "id": "tt27620778",
+      "type": "movie",
+      "name": "The French Montana Story: For Khadija",
+      "releaseInfo": "",
+      "description": "Chronicles the unlikely rise of Moroccan born, diamond-selling recording artist, French Montana as his single mother sacrifices everything to raise her three young sons in the Bronx, after being abandoned by their father and left destitute. The film spans the globe as it depicts the family's unique immigrant journey, a son's perseverance in the face of insurmountable obstacles, and a mother's unwavering faith — all in pursuit of the American dream.",
+      "poster": "https://image.tmdb.org/t/p/w500/qplPCPVpsVqv8UGwAVdR5bj38N0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xcM4nn27oyk5tJccbR4Xcp2GG88.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/nZHoRaJhsQ4nBnWHOSly1LXD592.png"
+    },
+    {
       "id": "tt14906708",
       "type": "movie",
       "name": "Pretty Red Dress",
@@ -1629,16 +1619,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/8Z9e3UtUojzQRBDns9hCLxWyZhX.png"
     },
     {
-      "id": "tt21241942",
-      "type": "movie",
-      "name": "Buddy Games: Spring Awakening",
-      "releaseInfo": "",
-      "description": "Faced with their biggest challenge yet, the gang sets out to honor a lost friend only to find themselves in the middle of where it all began – Spring Break – where they learn their old school ways of partying hardly compete with today's generation.",
-      "poster": "https://image.tmdb.org/t/p/w500/8Xye26gsr6MHWRzqolqz7y2u93g.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6IWAFezMXqgXDsPb2Y0w2Y2d5Ct.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/35jYVUJfmQtUiWXJlXt1GA0KnSI.png"
-    },
-    {
       "id": "tt16227002",
       "type": "movie",
       "name": "War Pony",
@@ -1657,26 +1637,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/cFAFtCrSb9JzxmUhP9SLC7hV1be.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/oRCmzBhspg2nfx9JtcAsWzCz0G9.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/56ZrIHhkqNJVFQSzipiMJohQM5U.png"
-    },
-    {
-      "id": "tt26082308",
-      "type": "movie",
-      "name": "Snag",
-      "releaseInfo": "",
-      "description": "An Australian lone wolf's quiet existence is shattered when he learns that the woman he once loved and thought was dead is alive and held captive by ruthless gangsters. Now, to take on this dangerous criminal organization, he must seek out allies and storm into a world of violence to rescue the love of his life in this gritty, modern day violent fairytale.",
-      "poster": "https://image.tmdb.org/t/p/w500/nhj4Q39qMSk6X5Ly9j9Yqyjrg5A.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rOKBBs0Hn4yu60wDF7xZUH7CVgh.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/iFV28lCpYOqmSbd3qj17yXkPKUD.png"
-    },
-    {
-      "id": "tt18071972",
-      "type": "movie",
-      "name": "Organ Trail",
-      "releaseInfo": "",
-      "description": "A young Abigale Archer is left friendless and alone in a brutal Montana winter during the 1870s—fighting for survival and to retrieve her one earthly possession, her family’s horse, from a gang of bloodthirsty bandits.",
-      "poster": "https://image.tmdb.org/t/p/w500/s9nwiVMOVvnS2Jt6hdy7UHoFSD0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dE1SUD70ptplI0bKbdQCbbS8RZ0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2ZBr4Lzpp0zcboZFYn9hzXgIMHl.png"
     },
     {
       "id": "tt15895490",
@@ -1716,26 +1676,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/wDWwtvkRRlgTiUr6TyLSMX8FCuZ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/44immBwzhDVyjn87b3x3l9mlhAD.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/1BNt7BwqBGPm5YvvRsTdZHoOC5D.png"
-    },
-    {
-      "id": "tt11145118",
-      "type": "movie",
-      "name": "Creed III",
-      "releaseInfo": "",
-      "description": "After dominating the boxing world, Adonis Creed has thrived in his career and family life. When a childhood friend and former boxing prodigy, Damian Anderson, resurfaces after serving a long sentence in prison, he is eager to prove that he deserves his shot in the ring. The face-off between former friends is more than just a fight. To settle the score, Adonis must put his future on the line to battle Damian — a fighter with nothing to lose.",
-      "poster": "https://image.tmdb.org/t/p/w500/cvsXj3I9Q2iyyIo95AecSd1tad7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8QsVX5C82mT7bB5sVsjsLcerWQK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cw3dD3grWIKX8LEcpjLwu12MLkE.png"
-    },
-    {
-      "id": "tt7720142",
-      "type": "movie",
-      "name": "Assassin Club",
-      "releaseInfo": "",
-      "description": "In this world of contract killers, Morgan Gaines is the best of the best. When Morgan is hired to kill six people around the world, he soon discovers all the targets are also assassins unknowingly hired to kill each other.",
-      "poster": "https://image.tmdb.org/t/p/w500/y2d2SBqK33mGOG2CqAYMo3YbWE4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cYyUinLXRbQwE4PAt2mQLTGBqti.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/g3MGJYgJRvDBwOPwWdWmxpzNWn.png"
     },
     {
       "id": "tt26083016",
@@ -1982,6 +1922,65 @@
       "poster": "https://image.tmdb.org/t/p/w500/f6AweNoG3q4tlVIHYUGzpM47mHf.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qSfeV3QAvBEuB4CnxhLaeblfaio.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/nnSquMqDBWANBFGaYjvDHjJWUuw.png"
+    },
+    {
+      "id": "tt16377430",
+      "type": "movie",
+      "name": "Last Flight Home",
+      "releaseInfo": "",
+      "description": "Eli Timoner, a dedicated husband, father, and entrepreneur who founded the airline Air Florida in the 1970s, decides to medically terminate his life. During the 15-day waiting period, the bedridden but sharp-witted Eli says goodbye to those closest to him and helps them prepare for his departure. While his loved ones look back on Eli's successes and devastating blows, they struggle to reconcile his choice.",
+      "poster": "https://image.tmdb.org/t/p/w500/o1bzdEvMF8qUTrUEn9KrqCGZAv6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/guTg8NYMNb7oDWyn3p3tgvWppVB.jpg"
+    },
+    {
+      "id": "tt15353964",
+      "type": "movie",
+      "name": "Significant Other",
+      "releaseInfo": "",
+      "description": "Ruth and Harry decide to take a romantic backpacking trip through the Pacific Northwest, but amongst the beautiful scenery, Ruth makes an unexpected discovery that sets her off on a strange, frightening new path. The couple aren't alone in the woods, and they might not be the same when they come out...if they come out.",
+      "poster": "https://image.tmdb.org/t/p/w500/liGvBdUsyOfiTJjNCD55JJfISzb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dR78i8aMsa8wIuBiHGfU8K5gNL7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/oFvb9X3ETvWBY0R2FKKerGyRYLA.png"
+    },
+    {
+      "id": "tt1447981",
+      "type": "movie",
+      "name": "Monster High: The Movie",
+      "releaseInfo": "",
+      "description": "Clawdeen Wolf, half human and half werewolf, has recently started attending Monster High, a school for monsters in all forms. After quickly befriending her classmates Frankie Stein and Draculaura, Clawdeen feels like she has finally found a place where she can truly be herself, or so she thinks. Soon, a devious plan to destroy Monster High threatens to reveal her real identity and Clawdeen must learn to embrace her true monster heart before it's too late.",
+      "poster": "https://image.tmdb.org/t/p/w500/768OBP28OA4mjavOUAIRlVo14Xu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gK9kQNHmq271E7Gx5FAet9CQHLI.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bKCTKnpWwSKv9aiUNgnC3ViydVS.png"
+    },
+    {
+      "id": "tt15275256",
+      "type": "movie",
+      "name": "The Infernal Machine",
+      "releaseInfo": "",
+      "description": "Reclusive and controversial author Bruce Cogburn is drawn out of hiding by an obsessive fan, forcing the novelist to confront a past that he thought he could escape, and to account for events set in motion by his bestseller decades earlier. Cogburn's search for who is behind the manipulation and mental torment he encounters leads to an emotional roller-coaster ride full of fear and danger, where things are not always as clear as they seem to be, and where past deeds can have dire consequences.",
+      "poster": "https://image.tmdb.org/t/p/w500/bSqpOGzaKBdGkBLmcm1JJIVryYy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/68t9YraLbv4BHikPmjcw7SOPJi3.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3oP8w4JXciY2Sy4TUF3xUfqVLEP.png"
+    },
+    {
+      "id": "tt10196368",
+      "type": "movie",
+      "name": "Nothing Compares",
+      "releaseInfo": "",
+      "description": "Since the beginning of her career, Sinéad O’Connor has used her powerful voice to challenge the narratives she was surrounded by while growing up in predominantly Roman Catholic Ireland. Despite her agency, depth and perspective, O’Connor’s unflinching refusal to conform means that she has often been patronized and unfairly dismissed as an attention-seeking pop star.",
+      "poster": "https://image.tmdb.org/t/p/w500/2GndW8LtfOonZsqmV3XKgxvmNeY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qbpsf5UcelWhslcw8sk0UIKJ1Oh.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt10196368/img"
+    },
+    {
+      "id": "tt15474916",
+      "type": "movie",
+      "name": "Smile",
+      "releaseInfo": "",
+      "description": "After witnessing a bizarre, traumatic incident involving a patient, Dr. Rose Cotter starts experiencing frightening occurrences that she can't explain.",
+      "poster": "https://image.tmdb.org/t/p/w500/aPqcQwu4VGEewPhagWNncDbJ9Xp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kMZIMqEXO5MFd5Y1Ha2jZZF4pvF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pCDfOpEvsXfDktrnY2h28tAJaHg.png"
     }
   ]
 }

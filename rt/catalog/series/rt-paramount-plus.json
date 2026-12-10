@@ -1,7 +1,16 @@
 {
   "metas": [
     {
-      "id": "tmdb:341792",
+      "id": "tt44082819",
+      "type": "series",
+      "name": "Who the Hell Is Hamish?",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/evOAQl8k7JbbyBo26odTf5eBJgE.jpg",
+      "description": "Inspired by an industrious fraudster, and the group of victims who eventually decided they had had enough of him, the charming and cultured Hamish sets his sights on Bec, a recently divorced single mother with three sons and access to a significant family trust. When Bec notices gaps in his story and some odd behaviour, what starts as private unease widens into something far larger: a pattern of deception spanning continents and suspected of leaving more than $70 million in its wake.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt53110328",
       "type": "series",
       "name": "The Elite: Army Rangers",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//lTLD2orOkHUOKNBbMPvITib1e7k.jpg",
@@ -969,13 +978,31 @@
       "releaseInfo": "2022"
     },
     {
-      "id": "tt19853304",
+      "id": "tt0115147",
       "type": "series",
-      "name": "Black Gold",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//ooHUE1RkyonmxHQtcUiHlRzZeWD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ga6gPXEJ9uAfCBGCkC0YzncfW8b.jpg",
-      "description": "The story of the coverup of the century: of the boss atop a trillion dollar industry who discovered a shocking truth 40 years ago, created a black ops campaign to hide the evidence, and stopped at nothing to keep the money flowing, as the world burned.",
-      "releaseInfo": "2022"
+      "name": "The Daily Show",
+      "poster": "https://resizing.flixster.com/49lTpKcaHWpx6B_BKooAcGifciA=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZDI0ODgwMjItNmIyMi00MDA4LTkxYjItNzM2NGJhZjE1NDMwLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/qLMfcvdCcCGD2BNLH8b6ZCBuO7D.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9eInNwjZGU0ZNQM0QYgJwFpZ7ka.png",
+      "description": ""
+    },
+    {
+      "id": "tt32125269",
+      "type": "series",
+      "name": "Beyond the Gates",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28339808_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
+      "description": "Tomatometer 100%"
+    },
+    {
+      "id": "tt0068120",
+      "type": "series",
+      "name": "The Price Is Right",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183911_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/p0umYdTa7csDT9SkZX8DD52Sy4a.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/o6q4702ze6nvWJUn9nMWEkQZdWY.png",
+      "description": ""
     },
     {
       "id": "tt0069658",
@@ -987,21 +1014,21 @@
       "description": ""
     },
     {
-      "id": "tt0115147",
-      "type": "series",
-      "name": "The Daily Show",
-      "poster": "https://resizing.flixster.com/49lTpKcaHWpx6B_BKooAcGifciA=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZDI0ODgwMjItNmIyMi00MDA4LTkxYjItNzM2NGJhZjE1NDMwLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/qLMfcvdCcCGD2BNLH8b6ZCBuO7D.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9eInNwjZGU0ZNQM0QYgJwFpZ7ka.png",
-      "description": ""
-    },
-    {
       "id": "tt10827252",
       "type": "series",
       "name": "The Drew Barrymore Show",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18629596_b_v12_af.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zv0KJTB36V59qBfVPd4c5FADQOk.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fwch6KV8DBlIZkFK3RRlZjfroTr.svg",
+      "description": ""
+    },
+    {
+      "id": "tt1536749",
+      "type": "series",
+      "name": "Let's Make a Deal",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7805542_b_v12_ae.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ojZdqcOI3PjVfeNAAtLoruT4Fpl.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/aceBQl9zIFXWux50eKALeT3YtI2.png",
       "description": ""
     },
     {
@@ -1037,33 +1064,6 @@
       "poster": "https://resizing.flixster.com/wsauMEDuMu_ZY0_xZ3Yzur6UlQ8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjY3Njc3My53ZWJw",
       "background": "https://image.tmdb.org/t/p/w1280/vhQffuCmvj9LGl5ZaEdt90VjfcM.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt11097072/img",
-      "description": ""
-    },
-    {
-      "id": "tt32125269",
-      "type": "series",
-      "name": "Beyond the Gates",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28339808_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
-      "description": "Tomatometer 100%"
-    },
-    {
-      "id": "tt0068120",
-      "type": "series",
-      "name": "The Price Is Right",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183911_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/p0umYdTa7csDT9SkZX8DD52Sy4a.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/o6q4702ze6nvWJUn9nMWEkQZdWY.png",
-      "description": ""
-    },
-    {
-      "id": "tt1536749",
-      "type": "series",
-      "name": "Let's Make a Deal",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7805542_b_v12_ae.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ojZdqcOI3PjVfeNAAtLoruT4Fpl.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/aceBQl9zIFXWux50eKALeT3YtI2.png",
       "description": ""
     },
     {
@@ -1163,15 +1163,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/5PqkJBZdzkZnfg0LCuKcrHlspco.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/cAG0bwJVYBbJwl0zyVZGI4M3Zcj.png",
       "description": ""
-    },
-    {
-      "id": "tt33078239",
-      "type": "series",
-      "name": "Eternally Yours",
-      "poster": "https://resizing.flixster.com/_Vksxk-VTE81PHvL8h0jh1Za-Tc=/164x246/v2/https://resizing.flixster.com/hpN3nVIV4rxa3Y4VUqREGO7TgVM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzZmOWJjYWQtMDg2Ni00NmFlLWE2NjEtZWZlMmY0ZGVjMmNmLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/s5osBcZC9XgCDQCghdaf37UEvbO.png",
-      "description": "Tomatometer 75%"
     },
     {
       "id": "tt31589662",

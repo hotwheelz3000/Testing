@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tt42690877",
+      "type": "movie",
+      "name": "Death Before Dawn",
+      "releaseInfo": "2026",
+      "poster": "https://image.tmdb.org/t/p/w500/2aMyIDnPmFUmo2GAUkHL8VOW2o8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hIoiWy7IrFFi1syL88R2emr0Li1.jpg",
+      "description": "Posted on r/movieleaks 2026-12-10"
+    },
+    {
       "id": "tt44766123",
       "type": "movie",
       "name": "Naza",
@@ -16,7 +25,7 @@
       "name": "Chronovisor",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt39196981/img",
-      "background": "https://image.tmdb.org/t/p/w1280/fpv7UeON9GgkOIjCHQV2LdY3J99.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/s3qfgrfNLVIXM5H6mqiIbHsPIgc.jpg",
       "description": "Posted on r/movieleaks 2026-12-09"
     },
     {
@@ -45,7 +54,8 @@
       "name": "A Simple Soldier",
       "releaseInfo": "2025",
       "poster": "https://images.metahub.space/poster/medium/tt36870674/img",
-      "background": "https://image.tmdb.org/t/p/w1280/reCsxkdvEXSyeF0jYbiD7vTUS0x.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2j6pxzwhMLQemy7G3KaYHmM1Ye.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/lg28bd2aiqSIrsINZabyQCRcg8R.png",
       "description": "Posted on r/movieleaks 2026-12-07"
     },
     {
@@ -1300,6 +1310,7 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt31418420/img",
       "background": "https://image.tmdb.org/t/p/w1280/4gK4T46Fu6EVuaK9TFYWNeMiAJa.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8d3gczMVxMoASsuigU6Bu61tTBU.png",
       "description": "Posted on r/movieleaks 2026-10-20"
     },
     {
