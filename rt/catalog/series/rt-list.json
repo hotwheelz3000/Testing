@@ -33,10 +33,10 @@
     {
       "id": "tmdb:344244",
       "type": "series",
-      "name": "Mother Knows Murder",
+      "name": "Mother Knows Murder with Niecy Nash-Betts & Dia La Ren",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//blOAThUGMLYPjkSgTh2hT2z0PrK.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ruT89BEu84p67coW3iLQxgzxPgS.jpg",
-      "description": "a true-crime series and podcast hosted by actress Niecy Nash-Betts and her daughter, Dia La Ren Nash.",
+      "description": "A true-crime series and podcast hosted by actress Niecy Nash-Betts and her daughter, Dia La Ren Nash.",
       "releaseInfo": "2026"
     },
     {
@@ -975,6 +975,15 @@
       "releaseInfo": "2024"
     },
     {
+      "id": "tt26743760",
+      "type": "series",
+      "name": "The Apothecary Diaries",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25535878_b_v8_ad.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6JpmIe9cJcbG6hecyN6ml8AG6RC.png",
+      "description": ""
+    },
+    {
       "id": "tt8467296",
       "type": "series",
       "name": "Love Island Australia",
@@ -984,12 +993,56 @@
       "description": ""
     },
     {
+      "id": "tt50873198",
+      "type": "series",
+      "name": "Can You Hide... Shaq?",
+      "poster": "https://resizing.flixster.com/s2MlzOREsYOowyfXREcRDWzIp48=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNTQwZWFlNGMtMDNlOC00ZWE2LWJkODYtOGJlOTgwYzllOTg4LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/v30wVFHnruIjsEQj6UKVLZnS6Kk.jpg",
+      "description": ""
+    },
+    {
+      "id": "tt15791630",
+      "type": "series",
+      "name": "The Kardashians",
+      "poster": "https://resizing.flixster.com/euNjkH2qWs6ZFJ8vBpF3oSuVfGM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNTUzMGQ4YTItZTJmMi00ODFlLTgwMWMtOWFmNTUyODU5NzJjLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/oUHVXnV7x5Lr3jxEQTedkFvXv2b.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yd17TqEcvP9FcbtRNtZpcLCOhFj.png",
+      "description": ""
+    },
+    {
+      "id": "tt0072584",
+      "type": "series",
+      "name": "Wheel of Fortune",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184057_b_v12_aj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A6Sp44grqCnvKs5Plhy3oQncUrq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5DK56vvQumUDylf4YHrQA3szIQe.png",
+      "description": ""
+    },
+    {
       "id": "tt0437005",
       "type": "series",
       "name": "Hell's Kitchen",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p187529_b_v12_bo.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kitfuCa2TqX6oY5HvdFRjMMaLwc.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fYRzVKvqCeFMOby2L16Fg5J86E.png",
+      "description": ""
+    },
+    {
+      "id": "tt38642046",
+      "type": "series",
+      "name": "Next Level Baker",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p29607199_b_v12_ac.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zssSmaV1VF0l7GHiVCsRctMK50v.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt38642046/img",
+      "description": ""
+    },
+    {
+      "id": "tt0123366",
+      "type": "series",
+      "name": "The View",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184466_b_v12_ah.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tHZsAFdtNsKNxE58jopl9Eh4f7a.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hGpt0llXFh5T3qDKxzeMNNh4TOB.png",
       "description": ""
     },
     {
@@ -1011,12 +1064,35 @@
       "description": ""
     },
     {
-      "id": "tt0123366",
+      "id": "tt43677373",
       "type": "series",
-      "name": "The View",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184466_b_v12_ah.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tHZsAFdtNsKNxE58jopl9Eh4f7a.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hGpt0llXFh5T3qDKxzeMNNh4TOB.png",
+      "name": "Killer Investigations",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30247259_b_v12_al.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cGjMEAyrXM3LXxFSMgW95d4CiYB.jpg",
+      "description": ""
+    },
+    {
+      "id": "tt37497791",
+      "type": "series",
+      "name": "Raising Chelsea",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32647340_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7Mx1wnpe0PDw11wVfenESACejW8.jpg",
+      "description": ""
+    },
+    {
+      "id": "tt0136655",
+      "type": "series",
+      "name": "Press Your Luck",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p16800070_b_v12_aq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hP4wScxGJBjwBKL4ft2Hok1or7h.jpg",
+      "description": ""
+    },
+    {
+      "id": "tt1996507",
+      "type": "series",
+      "name": "After the First 48",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7837306_b_v12_bj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pi2ILxOuBxKmLoyYoQtHdpFYANY.jpg",
       "description": ""
     },
     {
@@ -1029,15 +1105,6 @@
       "description": ""
     },
     {
-      "id": "tt40197357",
-      "type": "series",
-      "name": "Scrubs",
-      "poster": "https://resizing.flixster.com/FhB6P-mo17KEYhvr2ovJ1H8vwYg=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvN2VmNTA0NmQtYjliYS00NzBjLWJkZWYtNzcxZTViZjI0MWY0LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/qkxgja3V0eSjQYX8oLKidRVJ2Md.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6GsNbcjl08rIqGlAIJ7sMhdNRfA.png",
-      "description": "Tomatometer 95%"
-    },
-    {
       "id": "tt10752770",
       "type": "series",
       "name": "Tyler Perry's Sistas",
@@ -1045,6 +1112,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/ehLvLgBKq5mK5qYBNMmhLtg8dO9.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/xe0j1IJNdsIP3qusjTNEETR6NB9.png",
       "description": ""
+    },
+    {
+      "id": "tt40197357",
+      "type": "series",
+      "name": "Scrubs",
+      "poster": "https://resizing.flixster.com/FhB6P-mo17KEYhvr2ovJ1H8vwYg=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvN2VmNTA0NmQtYjliYS00NzBjLWJkZWYtNzcxZTViZjI0MWY0LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/qkxgja3V0eSjQYX8oLKidRVJ2Md.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6GsNbcjl08rIqGlAIJ7sMhdNRfA.png",
+      "description": "Tomatometer 95%"
     },
     {
       "id": "tt14218830",
@@ -1056,24 +1132,6 @@
       "description": "Tomatometer 99%"
     },
     {
-      "id": "tt2202488",
-      "type": "series",
-      "name": "Mountain Men",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9199091_b_v12_bz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gG1gpdr3Kc0MKgJGp3RQ1O6mofg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xUT14DwEaM48U8K1hN53AskP1QC.png",
-      "description": ""
-    },
-    {
-      "id": "tt0072584",
-      "type": "series",
-      "name": "Wheel of Fortune",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184057_b_v12_aj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/A6Sp44grqCnvKs5Plhy3oQncUrq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5DK56vvQumUDylf4YHrQA3szIQe.png",
-      "description": ""
-    },
-    {
       "id": "tt0239195",
       "type": "series",
       "name": "Survivor",
@@ -1083,12 +1141,12 @@
       "description": ""
     },
     {
-      "id": "tt36933520",
+      "id": "tt2202488",
       "type": "series",
-      "name": "99 to Beat",
-      "poster": "https://resizing.flixster.com/KrYjo82x2dmWLbdwVOKNrBxCqS8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZDk4Nzk3YmItYzBiOS00YjE5LWExODgtYjkzMjdlYTFlMDIwLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/3zpScPAgn0Z9ddfxKwvkRasKyf0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kgkqH3f0wH47fD2PWfWE8YHoZfp.png",
+      "name": "Mountain Men",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9199091_b_v12_bz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gG1gpdr3Kc0MKgJGp3RQ1O6mofg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xUT14DwEaM48U8K1hN53AskP1QC.png",
       "description": ""
     },
     {
@@ -1110,11 +1168,12 @@
       "description": ""
     },
     {
-      "id": "tt6459472",
+      "id": "tt36933520",
       "type": "series",
-      "name": "Cold Case Files",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p13748348_b_v12_af.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yElRqLB6Iw1qAPTGdVT33Qym4rm.jpg",
+      "name": "99 to Beat",
+      "poster": "https://resizing.flixster.com/KrYjo82x2dmWLbdwVOKNrBxCqS8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZDk4Nzk3YmItYzBiOS00YjE5LWExODgtYjkzMjdlYTFlMDIwLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/3zpScPAgn0Z9ddfxKwvkRasKyf0.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kgkqH3f0wH47fD2PWfWE8YHoZfp.png",
       "description": ""
     },
     {
@@ -1135,46 +1194,11 @@
       "description": ""
     },
     {
-      "id": "tt1492088",
+      "id": "tt6459472",
       "type": "series",
-      "name": "Pawn Stars",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p3565439_b_v12_ax.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zzZzApaNDa2IxQUWo8x3Rbgs7iW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/eNOtlAJX7ISkgy7ABJ9HtJH5OAk.png",
-      "description": ""
-    },
-    {
-      "id": "tt1959088",
-      "type": "series",
-      "name": "Style Wars",
-      "poster": "https://resizing.flixster.com/PXJmQjpcttoNp05oqGPBB6BIrpE=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzVmZTc2OGMtMmI0OS00YWFlLWEwOTQtZTc4ODVkMTFiOWY2LmpwZw==",
-      "background": "https://resizing.flixster.com/PXJmQjpcttoNp05oqGPBB6BIrpE=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzVmZTc2OGMtMmI0OS00YWFlLWEwOTQtZTc4ODVkMTFiOWY2LmpwZw==",
-      "description": ""
-    },
-    {
-      "id": "tt37232794",
-      "type": "series",
-      "name": "Disney Jr. Ariel - The Little Mermaid",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26861167_b_v12_ak.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4lZ3yCUa4Uum2bzbaF6EsCsXjl8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jrEwlLg3KCBnirdnidwsr7jeSuz.png",
-      "description": ""
-    },
-    {
-      "id": "tt50623990",
-      "type": "series",
-      "name": "True Tales of the Mob",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34316297_b_v12_ab.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3CttqwZMPDICm4aheq1PrLnrV3W.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt1531068",
-      "type": "series",
-      "name": "Alaska State Troopers",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7828643_b_v12_aq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ifnrPkfLOIu2l2Ym0K11u29Q6ri.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt1531068/img",
+      "name": "Cold Case Files",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p13748348_b_v12_af.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yElRqLB6Iw1qAPTGdVT33Qym4rm.jpg",
       "description": ""
     },
     {
@@ -1187,20 +1211,71 @@
       "description": ""
     },
     {
+      "id": "tt1492088",
+      "type": "series",
+      "name": "Pawn Stars",
+      "poster": "https://resizing.flixster.com/H4dJetffV67sHXqGFtpuEwOYZ-g=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p3565439_b_v12_ax.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zzZzApaNDa2IxQUWo8x3Rbgs7iW.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eNOtlAJX7ISkgy7ABJ9HtJH5OAk.png",
+      "description": ""
+    },
+    {
+      "id": "tt1959088",
+      "type": "series",
+      "name": "Style Wars",
+      "poster": "https://resizing.flixster.com/IlucVwL6PD5yb_rxVy6h2gm6UDM=/164x246/v2/https://resizing.flixster.com/PXJmQjpcttoNp05oqGPBB6BIrpE=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzVmZTc2OGMtMmI0OS00YWFlLWEwOTQtZTc4ODVkMTFiOWY2LmpwZw==",
+      "background": "https://resizing.flixster.com/IlucVwL6PD5yb_rxVy6h2gm6UDM=/164x246/v2/https://resizing.flixster.com/PXJmQjpcttoNp05oqGPBB6BIrpE=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzVmZTc2OGMtMmI0OS00YWFlLWEwOTQtZTc4ODVkMTFiOWY2LmpwZw==",
+      "description": ""
+    },
+    {
+      "id": "tt37232794",
+      "type": "series",
+      "name": "Disney Jr. Ariel - The Little Mermaid",
+      "poster": "https://resizing.flixster.com/dGlzj-VAU6APQj2LCHiK9NV8RvU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26861167_b_v12_ak.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4lZ3yCUa4Uum2bzbaF6EsCsXjl8.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jrEwlLg3KCBnirdnidwsr7jeSuz.png",
+      "description": ""
+    },
+    {
+      "id": "tt50623990",
+      "type": "series",
+      "name": "True Tales of the Mob",
+      "poster": "https://resizing.flixster.com/kac0mIACYGGhvf4Zo66zIziBP44=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34316297_b_v12_ab.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3CttqwZMPDICm4aheq1PrLnrV3W.jpg",
+      "description": ""
+    },
+    {
+      "id": "tt1531068",
+      "type": "series",
+      "name": "Alaska State Troopers",
+      "poster": "https://resizing.flixster.com/OlyWmfB0T7g6vekukeZBQquvdqY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7828643_b_v12_aq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ifnrPkfLOIu2l2Ym0K11u29Q6ri.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt1531068/img",
+      "description": ""
+    },
+    {
+      "id": "tt43028109",
+      "type": "series",
+      "name": "Southern Law",
+      "poster": "https://resizing.flixster.com/59FSrFFE_vsCrChM-xJckgSsSBA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32402578_b_v12_ac.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tdU51aEV7oJyNHpVyu9ouRJNV6e.jpg",
+      "description": ""
+    },
+    {
       "id": "tt11691774",
       "type": "series",
       "name": "Only Murders in the Building",
-      "poster": "https://resizing.flixster.com/xB1koLKX7TKIwGamPagWoBXWlg0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYjU3N2E2ZDctNzE5OC00OTdiLTlkYTktYmNhMzkzYjc1MTZiLmpwZw==",
+      "poster": "https://resizing.flixster.com/vgAxafeyXKxQ5YStxbMVKP8UrEw=/164x246/v2/https://resizing.flixster.com/xB1koLKX7TKIwGamPagWoBXWlg0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYjU3N2E2ZDctNzE5OC00OTdiLTlkYTktYmNhMzkzYjc1MTZiLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/vNM4L9w45PIiXd8ErSPqPjDHhF0.png",
-      "description": "Tomatometer 92%"
+      "description": "Tomatometer 93%"
     },
     {
       "id": "tt36885662",
       "type": "series",
       "name": "Best Medicine",
       "poster": "https://resizing.flixster.com/x1VBu6M1rN4dsBlPxt16ElbPSTM=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30194083_b_v12_ae.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fRi1Qf51rtFzrYM3gvl9ihGjT5Q.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/LdlhYdSZmp34pBlxPJ2mfPS9Ew.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/eZCBWuvGRxBkq06gafLUJVGB63.png",
       "description": "Tomatometer 75%"
     },
@@ -1306,7 +1381,7 @@
       "type": "series",
       "name": "The Simpsons",
       "poster": "https://resizing.flixster.com/JWsWt2j7bVHpG-mVJLEctVQ56YU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183872_b_v12_ap.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/heDwFJx51IiBSJtjA1JYcWOXy7M.png",
       "description": ""
     },
@@ -1461,15 +1536,6 @@
       "description": ""
     },
     {
-      "id": "tt26743760",
-      "type": "series",
-      "name": "The Apothecary Diaries",
-      "poster": "https://resizing.flixster.com/dho0sld55YiT7Va6xjBQNTUbRJE=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25535878_b_v8_ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6JpmIe9cJcbG6hecyN6ml8AG6RC.png",
-      "description": ""
-    },
-    {
       "id": "tt27053309",
       "type": "series",
       "name": "The UnBelievable With Dan Aykroyd",
@@ -1488,12 +1554,11 @@
       "description": ""
     },
     {
-      "id": "tt15791630",
+      "id": "tt32875185",
       "type": "series",
-      "name": "The Kardashians",
-      "poster": "https://resizing.flixster.com/A6ZfVuVgmbvFlr-dWDXViJQo2xs=/164x246/v2/https://resizing.flixster.com/euNjkH2qWs6ZFJ8vBpF3oSuVfGM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNTUzMGQ4YTItZTJmMi00ODFlLTgwMWMtOWFmNTUyODU5NzJjLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/oUHVXnV7x5Lr3jxEQTedkFvXv2b.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yd17TqEcvP9FcbtRNtZpcLCOhFj.png",
+      "name": "Dance Moms: A New Era",
+      "poster": "https://resizing.flixster.com/CBzFCQ9LLS6ul0tkqlELbtUAp0Y=/164x246/v2/https://resizing.flixster.com/iXzecBOJQ0w6LV5qBl9ICzsn0c0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNTg5ZjczYjktYjUzOC00YWI4LWFkYWYtZDY4ZjdlZjM3MzcyLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/7UgDzUp4iLBbXZcfHirYYzgYTyz.jpg",
       "description": ""
     },
     {
@@ -1506,22 +1571,6 @@
       "description": ""
     },
     {
-      "id": "tt50873198",
-      "type": "series",
-      "name": "Can You Hide... Shaq?",
-      "poster": "https://resizing.flixster.com/trk0DY4O7JE3-UcDsGSE0KQjyR8=/164x246/v2/https://resizing.flixster.com/s2MlzOREsYOowyfXREcRDWzIp48=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNTQwZWFlNGMtMDNlOC00ZWE2LWJkODYtOGJlOTgwYzllOTg4LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/v30wVFHnruIjsEQj6UKVLZnS6Kk.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt32875185",
-      "type": "series",
-      "name": "Dance Moms: A New Era",
-      "poster": "https://resizing.flixster.com/CBzFCQ9LLS6ul0tkqlELbtUAp0Y=/164x246/v2/https://resizing.flixster.com/iXzecBOJQ0w6LV5qBl9ICzsn0c0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNTg5ZjczYjktYjUzOC00YWI4LWFkYWYtZDY4ZjdlZjM3MzcyLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/7UgDzUp4iLBbXZcfHirYYzgYTyz.jpg",
-      "description": ""
-    },
-    {
       "id": "tt0203259",
       "type": "series",
       "name": "Law & Order: Special Victims Unit",
@@ -1531,36 +1580,11 @@
       "description": ""
     },
     {
-      "id": "tt38642046",
-      "type": "series",
-      "name": "Next Level Baker",
-      "poster": "https://resizing.flixster.com/WLzy-Cu_arp9Z8NDRTid6pPqVdg=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p29607199_b_v12_ac.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zssSmaV1VF0l7GHiVCsRctMK50v.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt38642046/img",
-      "description": ""
-    },
-    {
-      "id": "tt43677373",
-      "type": "series",
-      "name": "Killer Investigations",
-      "poster": "https://resizing.flixster.com/76MLbj9Sr3TxVeRs3uj7oca8VkU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30247259_b_v12_al.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cGjMEAyrXM3LXxFSMgW95d4CiYB.jpg",
-      "description": ""
-    },
-    {
       "id": "tt39230248",
       "type": "series",
       "name": "That Thrifting Show with Lara Spencer",
       "poster": "https://resizing.flixster.com/-W5_i45c94UsupsPlpsQPJHePWc=/164x246/v2/https://resizing.flixster.com/Z_s6pRCslh6LRupP8l4-KyLVW5Q=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvY2YxMTM0NjMtNGM1NS00ZGQxLWE0YWMtYjc5NjA5YjQ1ZDU3LmpwZw==",
       "background": "https://resizing.flixster.com/-W5_i45c94UsupsPlpsQPJHePWc=/164x246/v2/https://resizing.flixster.com/Z_s6pRCslh6LRupP8l4-KyLVW5Q=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvY2YxMTM0NjMtNGM1NS00ZGQxLWE0YWMtYjc5NjA5YjQ1ZDU3LmpwZw==",
-      "description": ""
-    },
-    {
-      "id": "tt1996507",
-      "type": "series",
-      "name": "After the First 48",
-      "poster": "https://resizing.flixster.com/hY69Q7ktSPzPFsUjq7GEnYolsSY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7837306_b_v12_bj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pi2ILxOuBxKmLoyYoQtHdpFYANY.jpg",
       "description": ""
     },
     {
@@ -1822,33 +1846,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/dF5w4FpM62F4wygVUJMiDhAGwX8.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/2sTyf5L00Axvj9SSflyb4GZvwBz.png",
       "description": "Tomatometer 100%"
-    },
-    {
-      "id": "tt0409591",
-      "type": "series",
-      "name": "Naruto",
-      "poster": "https://resizing.flixster.com/sTLVNxho6KGYWA5EY8HCg_vsRqw=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p194893_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mpsYIytXhDXjI9yYC1Fp1S3PxsS.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kaZ99sfclCKWnUgmW7AYrok03Am.png",
-      "description": ""
-    },
-    {
-      "id": "tt22003362",
-      "type": "series",
-      "name": "Special Forces: World's Toughest Test",
-      "poster": "https://resizing.flixster.com/yifibBgImh1x_NsNI2MuqmgB3bE=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22962634_b_v12_ao.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yviKDevRL5hmKA4MhKFGFyr0cW9.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4DCKsr3C8meAWNvp7PaC9svgREZ.png",
-      "description": ""
-    },
-    {
-      "id": "tt2964642",
-      "type": "series",
-      "name": "Life Below Zero",
-      "poster": "https://resizing.flixster.com/IHp2jATtLDXqRXb3P2Sa8kfJoas=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9895118_b_v12_ce.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rlr7ldDpT67kuublz5W6QGDR6OJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8NTe00TI0dMUffM4T2iA0ZdpkHg.png",
-      "description": ""
     }
   ]
 }

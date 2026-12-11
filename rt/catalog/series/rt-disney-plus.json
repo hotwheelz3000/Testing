@@ -11,6 +11,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:345257",
+      "type": "series",
+      "name": "Disney Storytime",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//lO2UQVrWswBFTHNmpEnl0X4i8gp.jpg",
+      "background": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//lO2UQVrWswBFTHNmpEnl0X4i8gp.jpg",
+      "description": "An animated read-along series that brings Disney, Pixar and Disney Jr. picture books to life with narration, sound effects and music. Episodes are grouped into themed seasons, beginning with bedtime-focused Sleepytime Stories.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tt39000685",
       "type": "series",
       "name": "Caldas: El último barco",
@@ -100,7 +109,7 @@
       "type": "series",
       "name": "VisionQuest",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/1SEW33fQb4RfXQ6hWeuo7j2d5sR.png",
       "description": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
       "releaseInfo": "2026"
@@ -542,7 +551,7 @@
       "id": "tt21066182",
       "type": "series",
       "name": "Wonder Man",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//6yy9nQlFt2l6UVWzrfhszFCaZ5C.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//2XSHwBHIvIDPpbcH4ntQIItlThG.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ldz9THIHaV4orMsUrPT1nlQF51T.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/pVjRPS9N0RG8EP12wnWBcNOOMIr.png",
       "description": "Simon and Trevor, two actors at opposite ends of their careers, chase life-changing roles.",
@@ -807,6 +816,16 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "tt16027014",
+      "type": "series",
+      "name": "Marvel Zombies",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//mwKj9ERGFXsWot0nXgQ5yMQf9I7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lxQMxqao3vs2ehxESrkQU6acU86.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vCcAu90LQRlVzHlpVjiR65KvHoG.png",
+      "description": "After the Avengers are overtaken by a zombie plague, a desperate group of survivors discover the key to bringing an end to the super-powered undead, racing across a dystopian landscape and risking life and limb to save their world.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tt9581768",
       "type": "series",
       "name": "The Circle",
@@ -816,21 +835,21 @@
       "description": ""
     },
     {
+      "id": "tt2794380",
+      "type": "series",
+      "name": "Liv and Maddie",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10022254_b_v8_av.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qeVvoP9ZggSD14zIIrNWxteNzYb.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/lmUMFTJP36WDS1y6HgxHKQN2h3E.png",
+      "description": ""
+    },
+    {
       "id": "tt34153190",
       "type": "series",
       "name": "The Last Woodsmen",
       "poster": "https://resizing.flixster.com/7rA4abERvpT7NvdH-d65c4Po-k4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28567573_b_v12_al.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wx4V7CcCKap3O74BzqCs2weL8SK.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/76BGK43NL7SexmWMV4pDJnx7xus.png",
-      "description": ""
-    },
-    {
-      "id": "tt2794380",
-      "type": "series",
-      "name": "Liv and Maddie",
-      "poster": "https://resizing.flixster.com/ITE8aS7LfDuXzAviEJrML1BjAjY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10022254_b_v8_av.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qeVvoP9ZggSD14zIIrNWxteNzYb.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/lmUMFTJP36WDS1y6HgxHKQN2h3E.png",
       "description": ""
     },
     {
@@ -884,15 +903,6 @@
       "poster": "https://resizing.flixster.com/162DFmEep9toiczRnKTZSwH1HC8=/164x246/v2/https://resizing.flixster.com/HPn4KARdpRRv-s4X3QgOArjSGJg=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMjU1YWNlMzItMDllMy00NzFjLTk4OGMtNzMyYzBiNmZhOGQ0LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/wGeYd7lVxOzZsbJV7iipK8298hT.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/yXImlppxBEV2eNArJnD2OX5WMZU.png",
-      "description": ""
-    },
-    {
-      "id": "tt21055930",
-      "type": "series",
-      "name": "Zombies: The Re-Animated Series",
-      "poster": "https://resizing.flixster.com/IJafH1qO5q5K8UVkNQNL_mvSz80=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27267773_b_v12_ar.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kZ7cgiYIqUVYl8Z81cLXhRY9Ofr.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/thjmZJ1gIGi5v5emyxGFjWZvtoZ.png",
       "description": ""
     }
   ]

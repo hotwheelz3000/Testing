@@ -14,7 +14,7 @@
       "id": "tt38681839",
       "type": "series",
       "name": "The Riot",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//iVDjQgaZIvwUAHcUUoEvn5OUloU.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//nbZc24BwcJjUwLZWqKqIj7IWVIx.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/oK8Foq2fE1YBdl7Q2lVU75yAv4P.png",
       "description": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
@@ -24,7 +24,7 @@
       "id": "tt43610460",
       "type": "series",
       "name": "Gabby's Dollhouse: Makers and Bakers Holiday",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//e7gtd9EmEl6yN8gadikLiLurOyv.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg",
       "description": "Follow talented young baker-and-maker duos as they compete in whimsical baking and crafting challenges that bring the creativity of the Dollhouse to life, one challenge at a time.",
       "releaseInfo": "2026"
@@ -63,9 +63,9 @@
       "id": "tt35933285",
       "type": "series",
       "name": "O Saathi Re",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iiaiTcXraRQ8QfOgMLSHciZxlXn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6bXv7YapIuR3woFadjnzBdKgjRz.png",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wBgaYDh5tlhursrrOt2kKuxu76s.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt35933285/img",
       "description": "When Karan finds out his wife Roshni is having an affair, he devotes himself to helping her thrive — even as it destroys him.",
       "releaseInfo": "2026"
     },
@@ -74,7 +74,7 @@
       "type": "series",
       "name": "All the Love Our Hearts Carry",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tuReoldLccPYNMtG2vI9v0JKmhl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/8BaJ3OVeH8F57eucc3EVdmee0w9.png",
       "description": "Story follows a group of interconnected people whose lives are shaped by love, friendship, family ties, and past wounds. As their stories come together, they face emotional struggles, difficult choices, and unexpected challenges—without revealing what lies ahead.",
       "releaseInfo": "2026"
@@ -751,7 +751,7 @@
       "type": "series",
       "name": "East of Eden",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//axdUor6gLMTrrB1UF4Qfy0TTSyX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/70RZX7kNjA0Qjn6HigB1oMvFJ8R.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4NTBRl66VLpp5N88wxPaxpvwRMj.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/jd9EWL7f9Mefmj4c3YGEPqVx4r7.png",
       "description": "In the early 1900s, a fiercely independent woman drives a rift between two brothers, igniting a saga that unfolds across two generations.",
       "releaseInfo": "2026"
@@ -940,6 +940,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tt11041332",
+      "type": "series",
+      "name": "Yellowjackets",
+      "poster": "https://resizing.flixster.com/HFC3tGB1ElYpM9aHGWufgVMAmVw=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDJjOTcxMzUtYjE4YS00MDY2LWFmYWYtMTU2ODY1NWI1ODJlLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rNTY34G4jfaT7YUiSRFw8vtSOjG.png",
+      "description": "Tomatometer 91%"
+    },
+    {
       "id": "tt32378211",
       "type": "series",
       "name": "Mistletoe Murders",
@@ -949,12 +958,30 @@
       "description": ""
     },
     {
-      "id": "tt20859904",
+      "id": "tt32125269",
       "type": "series",
-      "name": "Mike Judge's Beavis and Butt-Head",
-      "poster": "https://resizing.flixster.com/Xf_r_scnLoZlerfYkIsrv8DhTUc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzkyNDc4ZWUtZDk1NC00NTJkLThhNWUtODI0ODNiZDE3MGI1LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/j9K1F7lWLHk0BsdDYRgP9V68HUm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/caRCqMwsn7vJTvlo3u4FSv59KEl.png",
+      "name": "Beyond the Gates",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28339808_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
+      "description": "Tomatometer 100%"
+    },
+    {
+      "id": "tt39123061",
+      "type": "series",
+      "name": "The Ramparts of Ice",
+      "poster": "https://resizing.flixster.com/zrIumQUAXuYuW3WvM8vkBwPW5RM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTJjNTE5NmYtY2ViOC00NzNhLTg4MDUtYTFiNTg2MzljZDg2LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/a5okATkpmXxAClSnAjGP4ums77c.png",
+      "description": ""
+    },
+    {
+      "id": "tt33989829",
+      "type": "series",
+      "name": "Yolanthe",
+      "poster": "https://resizing.flixster.com/GGjs2BNwCq_txO-pkaz0aDfbGIQ=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYmZjOWQ3NmUtMTY3Ni00ZWRmLWJhNTctYzBjNDMwYzVhNDQ0LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/oIcCYbSJKv8wUjT5uxj79jsR5ru.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yXHcPi56YL3oV1eAqybXWznDR6K.png",
       "description": ""
     },
     {
@@ -964,6 +991,15 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34756902_b_v8_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/yxVl7WdUNvAFbesjEqQxhT1lGGA.png",
+      "description": ""
+    },
+    {
+      "id": "tt20859904",
+      "type": "series",
+      "name": "Mike Judge's Beavis and Butt-Head",
+      "poster": "https://resizing.flixster.com/Xf_r_scnLoZlerfYkIsrv8DhTUc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzkyNDc4ZWUtZDk1NC00NTJkLThhNWUtODI0ODNiZDE3MGI1LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/j9K1F7lWLHk0BsdDYRgP9V68HUm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/caRCqMwsn7vJTvlo3u4FSv59KEl.png",
       "description": ""
     },
     {
@@ -1047,15 +1083,6 @@
       "description": ""
     },
     {
-      "id": "tt11041332",
-      "type": "series",
-      "name": "Yellowjackets",
-      "poster": "https://resizing.flixster.com/HFC3tGB1ElYpM9aHGWufgVMAmVw=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDJjOTcxMzUtYjE4YS00MDY2LWFmYWYtMTU2ODY1NWI1ODJlLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rNTY34G4jfaT7YUiSRFw8vtSOjG.png",
-      "description": "Tomatometer 91%"
-    },
-    {
       "id": "tt9817298",
       "type": "series",
       "name": "Selling Sunset",
@@ -1068,7 +1095,7 @@
       "id": "tt51129935",
       "type": "series",
       "name": "Chaalchitra: The Sacred Frame",
-      "poster": "https://images.fandango.com/cms/assets/688ae830-1663-11ec-a769-91f6c1f3c5b6--rtvideodefault.jpg",
+      "poster": "https://images.metahub.space/poster/medium/tt51129935/img",
       "background": "https://image.tmdb.org/t/p/w1280/mCNOnmUVzDqYwUFV7oZN3hktC5Q.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt51129935/img",
       "description": ""
@@ -1077,7 +1104,7 @@
       "id": "tt0426769",
       "type": "series",
       "name": "Peppa Pig",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p274928_b_v8_br.jpg",
+      "poster": "https://resizing.flixster.com/KPbyBT16_dTcfT5oJarpI2kRw34=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p274928_b_v8_br.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/r9QAxAW2KGQaVnEOxXKJuZ6RSJe.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4ROhs4WEFyLn68mjrF9TkFrGzyH.png",
       "description": ""
@@ -1086,7 +1113,7 @@
       "id": "tt31106862",
       "type": "series",
       "name": "Happy's Place",
-      "poster": "https://resizing.flixster.com/Xdh3f_ZXA9oo_o-4qrqwd_aXXIY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYmIyZDU4NDgtMDFlNC00NjA1LTliNjEtZDc4MWI1Y2NlYzI2LmpwZw==",
+      "poster": "https://resizing.flixster.com/5snUXKDuVfbUwkzztEAVYy3FRXI=/164x246/v2/https://resizing.flixster.com/Xdh3f_ZXA9oo_o-4qrqwd_aXXIY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYmIyZDU4NDgtMDFlNC00NjA1LTliNjEtZDc4MWI1Y2NlYzI2LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/lQ9Yun6lMNNcQWFM0r2iKReKQeO.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fBNWt5oFlZY3BSBsodGP7MOkpXn.png",
       "description": ""
@@ -1095,7 +1122,7 @@
       "id": "tt3121722",
       "type": "series",
       "name": "PAW Patrol",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10077400_b_v12_db.jpg",
+      "poster": "https://resizing.flixster.com/iHos2xsU2_fWo6J_61LDzvGzk7k=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10077400_b_v12_db.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fJqJEoKWozJIgPKiOCwcOFqwAIj.png",
       "description": ""
@@ -1125,15 +1152,6 @@
       "poster": "https://resizing.flixster.com/dwngP2OKoFSDhrtqgvk-AjsBGYI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p29596880_b_v8_ac.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/l1aCXD98hU9CrS19egLd6Sz8AyV.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt37362320/img",
-      "description": ""
-    },
-    {
-      "id": "tt39123061",
-      "type": "series",
-      "name": "The Ramparts of Ice",
-      "poster": "https://resizing.flixster.com/-0WwiXeCVXyM60ly_hjwKlkPJ1M=/164x246/v2/https://resizing.flixster.com/zrIumQUAXuYuW3WvM8vkBwPW5RM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTJjNTE5NmYtY2ViOC00NzNhLTg4MDUtYTFiNTg2MzljZDg2LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/a5okATkpmXxAClSnAjGP4ums77c.png",
       "description": ""
     },
     {
@@ -1261,6 +1279,15 @@
       "description": ""
     },
     {
+      "id": "tt0409591",
+      "type": "series",
+      "name": "Naruto",
+      "poster": "https://resizing.flixster.com/sTLVNxho6KGYWA5EY8HCg_vsRqw=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p194893_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mpsYIytXhDXjI9yYC1Fp1S3PxsS.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kaZ99sfclCKWnUgmW7AYrok03Am.png",
+      "description": ""
+    },
+    {
       "id": "tt13720112",
       "type": "series",
       "name": "The Empress",
@@ -1297,21 +1324,21 @@
       "description": ""
     },
     {
-      "id": "tt0437700",
-      "type": "series",
-      "name": "America's Test Kitchen",
-      "poster": "https://resizing.flixster.com/tJG7fV2HyftZx-37jfm0sGqYjds=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p329265_b_v8_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dXSZzDVE6bQ6Y8fwDRijYYaOrob.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fXaDdaR5t2idrHRlFZXk8C9yAIJ.png",
-      "description": ""
-    },
-    {
       "id": "tt18246842",
       "type": "series",
       "name": "Last One Standing",
       "poster": "https://resizing.flixster.com/6eqBGlsZ5MkQScr45nRR_KeGT54=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p21638320_b_v12_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/crA00CIs9jFpn2BkhrBTtjF1afG.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/956r8zX3wC0hxo9cK8hfqBOD5Za.png",
+      "description": ""
+    },
+    {
+      "id": "tt0437700",
+      "type": "series",
+      "name": "America's Test Kitchen",
+      "poster": "https://resizing.flixster.com/tJG7fV2HyftZx-37jfm0sGqYjds=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p329265_b_v8_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dXSZzDVE6bQ6Y8fwDRijYYaOrob.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fXaDdaR5t2idrHRlFZXk8C9yAIJ.png",
       "description": ""
     },
     {
@@ -1645,15 +1672,6 @@
       "description": ""
     },
     {
-      "id": "tt1470837",
-      "type": "series",
-      "name": "The Garfield Show",
-      "poster": "https://resizing.flixster.com/IfZrPoePLban_slIV1ME0wFsND4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7889800_b_v12_ab.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fP8cKfxDbCBA8qGVlfGjk9j2S4H.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1Th45yF6T7HUF1OhWNTzRyew3XO.png",
-      "description": ""
-    },
-    {
       "id": "tt15527326",
       "type": "series",
       "name": "The Creature Cases",
@@ -1663,22 +1681,13 @@
       "description": ""
     },
     {
-      "id": "tt45403168",
+      "id": "tt1470837",
       "type": "series",
-      "name": "Stolen Heartbeats",
-      "poster": "https://resizing.flixster.com/9-OzITTZ7M2MFUqqJhxY54d6NG4=/164x246/v2/https://resizing.flixster.com/8gA6slw0orRH3cBZphneGo3gN1M=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZmZjMmFmZGQtOGYyNy00YTA4LThhNDUtMmMwMGEyZmJjMzVkLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/Aoz8YOuq0POpE7rDcYzpLdNMv70.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uDvDfrUCJBmt9nVzFv6VIO2g1MK.png",
+      "name": "The Garfield Show",
+      "poster": "https://resizing.flixster.com/IfZrPoePLban_slIV1ME0wFsND4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7889800_b_v12_ab.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fP8cKfxDbCBA8qGVlfGjk9j2S4H.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1Th45yF6T7HUF1OhWNTzRyew3XO.png",
       "description": ""
-    },
-    {
-      "id": "tt13207736",
-      "type": "series",
-      "name": "Monster",
-      "poster": "https://resizing.flixster.com/PZYpnU2v5fyY2xqNNGrY8tqGX-I=/164x246/v2/https://resizing.flixster.com/ohznCM4UdJs5DD8CtWLhhMGQyMY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvN2EwYzllZTUtNzgyNy00ODc4LTk1ZWQtMTM1NDNjOWM2MjQ5LndlYnA=",
-      "background": "https://images.metahub.space/background/medium/tt13207736/img",
-      "logo": "https://images.metahub.space/logo/medium/tt13207736/img",
-      "description": "Tomatometer 40%"
     }
   ]
 }
