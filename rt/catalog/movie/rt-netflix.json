@@ -1,6 +1,16 @@
 {
   "metas": [
     {
+      "id": "tt39396318",
+      "type": "movie",
+      "name": "Permafrost",
+      "releaseInfo": "",
+      "description": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
+      "poster": "https://image.tmdb.org/t/p/w500/c71BpBKqHB8eu3aUG2R48SSGYQq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cKCfSdeGx14XQU6Yh6hgmhbKHnq.png"
+    },
+    {
       "id": "tt50819963",
       "type": "movie",
       "name": "Who Killed the Banker's Widow?",
@@ -587,6 +597,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/5nZVjsCk5tWyyhLGt5U2TxsR85w.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mqz5t8PgmqXGiWsVuQXAqDkNO2F.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/zMSLBsrkEnP2BbNSd2725MCaXvJ.png"
+    },
+    {
+      "id": "tt34792531",
+      "type": "movie",
+      "name": "Avaraachan & Sons",
+      "releaseInfo": "",
+      "description": "When outrage over his unorthodox lifestyle forces Avarachan to leave home, the widower sets out on a journey to redeem himself to his grown sons.",
+      "poster": "https://image.tmdb.org/t/p/w500/xFCMObAyeWE7iWFH30XNiOjcWsv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fvfXiUaexUqCitmOftGBXgNO6Of.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt34792531/img"
     },
     {
       "id": "tt43738050",
@@ -1280,7 +1300,7 @@
       "name": "Heartstopper Forever",
       "releaseInfo": "",
       "description": "It's a new school year for the Truham-Higgs gang. As Nick and Charlie's relationship deepens, their thoughts turn to life after the last bell rings.",
-      "poster": "https://image.tmdb.org/t/p/w500/r4lVJVO1BeBb11cBcXBdbHc9e9k.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/msN87xAXVdHjIcL2aijzY08rOqO.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wG6yUcgv4xaj64KX7SSPEwBGXW0.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/oWOyUOqH3FwePHhFTx6KDS59b9u.png"
     },
@@ -1960,26 +1980,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/wRPgZUWMZ8fFszfduEPdKa4Mmwm.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/bDwOkqwRFDoGxUzyIe6KUSmye5e.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/7bmWcnqY0be0qGNf1TkZCjTwn91.png"
-    },
-    {
-      "id": "tt37737315",
-      "type": "movie",
-      "name": "29",
-      "releaseInfo": "",
-      "description": "A quirky 29-year-old named Sathya embarks on an unexpected journey of laughter, unlikely friendships, and self-discovery. Through hilarious misadventures and chance encounters, he slowly sees life's bigger picture - its surprises, joys, and second chances.",
-      "poster": "https://image.tmdb.org/t/p/w500/aQZ4OxzaYTN7cRN7fALi9BhPucp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gzOamXAMuBpWFcCitMdEoAVAjCf.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt37737315/img"
-    },
-    {
-      "id": "tt37161355",
-      "type": "movie",
-      "name": "Daadi Ki Shaadi",
-      "releaseInfo": "",
-      "description": "A grandmother’s mishap with a social media post causes consternation amongst her children and threatens the prospect of her granddaughter’s wedding.",
-      "poster": "https://image.tmdb.org/t/p/w500/hKbQjE5ZcZUpuzApEjyoVCUWwdx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4QTWMWtrBkN5PdsL4XX5Pp27VIO.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt37161355/img"
     }
   ]
 }

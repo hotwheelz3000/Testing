@@ -1771,6 +1771,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/7xS5LmGInwhFgI2YHK7YuSiuKRm.png"
     },
     {
+      "id": "tt29471661",
+      "type": "movie",
+      "name": "DNA",
+      "releaseInfo": "",
+      "description": "A young woman with borderline personality disorder, fights a lonely battle when she believes her newborn baby was swapped with someone else’s minutes after her delivery. Her loving husband, who initially doubts, eventually believes and starts investigating with an experienced cop.",
+      "poster": "https://image.tmdb.org/t/p/w500/82eWyEvVP01sV5DvBer9QyNgCh2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mDynWzuxyljITFYq4r3IsT9K2JZ.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt29471661/img"
+    },
+    {
       "id": "tt30877322",
       "type": "movie",
       "name": "Finding Faith",
@@ -1976,16 +1986,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/qtNdrKvD5MqvUbAQEja5WaKuVN1.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/lUvZ5DbcmPBFuTxLFEnSbsscpOe.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/lAIqQWUqiqVK04LsUhG566qjzaX.png"
-    },
-    {
-      "id": "tt35825882",
-      "type": "movie",
-      "name": "Pita Hall",
-      "releaseInfo": "",
-      "description": "Kalender runs a small restaurant, inherited from his father. Ten years ago, after the death of his wife, he became increasingly withdrawn. He's averse to innovation and averse to taking risks, and his shop is struggling. The recent opening of a new-generation restaurant, Pidburger, only makes things worse. However, with the arrival of Öcü, a transformation begins, and they embark on numerous adventures to save the shop.",
-      "poster": "https://image.tmdb.org/t/p/w500/wJ8wb0b4v8msHcZKqSjOY3WECCZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dfH7tbHEujr5o7yVKEduCbzgCt0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/lMt5gV4IDCr1swycgmoQvUAhpgT.png"
     }
   ]
 }

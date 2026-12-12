@@ -1,6 +1,16 @@
 {
   "metas": [
     {
+      "id": "tt40476444",
+      "type": "series",
+      "name": "Garfield",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//5bu2JTptdQDvw4mT3vzHTfV41D2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/50tz6EJXTho7TFrGFg5gY6Qa5YV.png",
+      "description": "Follows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tt44082819",
       "type": "series",
       "name": "Who the Hell Is Hamish?",
@@ -969,40 +979,22 @@
       "releaseInfo": "2022"
     },
     {
-      "id": "tt18271996",
+      "id": "tt32268630",
       "type": "series",
-      "name": "Yo! MTV Raps",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//3Y2B1WhxHFKlEdmkT7hiDDmY810.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gbjtpQVzvHKMWwKJQmO4GrCvtlB.jpg",
-      "description": "A comprehensive deep dive into the current state of hip hop, with hosted segments from renowned battle rapper Conceited and celebrated deejay DJ Diamond Kuts, live performances, cyphers and lifestyle content.",
-      "releaseInfo": "2022"
-    },
-    {
-      "id": "tt33078239",
-      "type": "series",
-      "name": "Eternally Yours",
-      "poster": "https://resizing.flixster.com/hpN3nVIV4rxa3Y4VUqREGO7TgVM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzZmOWJjYWQtMDg2Ni00NmFlLWE2NjEtZWZlMmY0ZGVjMmNmLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/s5osBcZC9XgCDQCghdaf37UEvbO.png",
+      "name": "Sheriff Country",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27323255_b_v12_ad.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mhTIUNa9BI019NuXrUBYYCkZ199.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jXm6nUvztPNFjXTbEZNOe3x096Y.png",
       "description": "Tomatometer 75%"
     },
     {
-      "id": "tt31589662",
+      "id": "tt35826715",
       "type": "series",
-      "name": "Georgie & Mandy's First Marriage",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27322987_b_v12_am.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/h927CLfeAjiy0MNKRxWZgEq7bHR.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xGuV6OX9CZgMZ4Qzu9uT3rrd4pK.png",
-      "description": ""
-    },
-    {
-      "id": "tt30292502",
-      "type": "series",
-      "name": "Aussie Shore",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28407528_b_v8_ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8gB9SRbr0XXxGUUbSD8VzTKsrxw.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uozRNiPMkcN04MOtXX4RELP6ja7.png",
-      "description": ""
+      "name": "Boston Blue",
+      "poster": "https://resizing.flixster.com/ALsb5VzKNv6FDJlOBaK2uuGNjNM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZGQ1YTUwMGQtOTYyYi00ZWM0LTg3YzAtYzBlZDQxMzg4ZjFjLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/lU3esiXkPlIccL8FUcrSE7LzOzy.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pH5p7NcPc86pWd0zvu0t8Jg8cfl.png",
+      "description": "Tomatometer 82%"
     },
     {
       "id": "tt0068120",
@@ -1032,12 +1024,12 @@
       "description": ""
     },
     {
-      "id": "tt0115147",
+      "id": "tt10521222",
       "type": "series",
-      "name": "The Daily Show",
-      "poster": "https://resizing.flixster.com/49lTpKcaHWpx6B_BKooAcGifciA=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZDI0ODgwMjItNmIyMi00MDA4LTkxYjItNzM2NGJhZjE1NDMwLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/qLMfcvdCcCGD2BNLH8b6ZCBuO7D.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9eInNwjZGU0ZNQM0QYgJwFpZ7ka.png",
+      "name": "The Last Cowboy",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p17012883_b_v12_ah.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tLLKdlawWsTeWoQNYLxETrJigVA.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7dG9DCWNbSmn9mrsfIqT688OC6j.png",
       "description": ""
     },
     {
@@ -1047,6 +1039,51 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7805542_b_v12_ae.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ojZdqcOI3PjVfeNAAtLoruT4Fpl.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/aceBQl9zIFXWux50eKALeT3YtI2.png",
+      "description": ""
+    },
+    {
+      "id": "tt26591110",
+      "type": "series",
+      "name": "Elsbeth",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p24723426_b_v12_ai.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5PqkJBZdzkZnfg0LCuKcrHlspco.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cAG0bwJVYBbJwl0zyVZGI4M3Zcj.png",
+      "description": ""
+    },
+    {
+      "id": "tt33078239",
+      "type": "series",
+      "name": "Eternally Yours",
+      "poster": "https://resizing.flixster.com/hpN3nVIV4rxa3Y4VUqREGO7TgVM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzZmOWJjYWQtMDg2Ni00NmFlLWE2NjEtZWZlMmY0ZGVjMmNmLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/s5osBcZC9XgCDQCghdaf37UEvbO.png",
+      "description": "Tomatometer 75%"
+    },
+    {
+      "id": "tt31589662",
+      "type": "series",
+      "name": "Georgie & Mandy's First Marriage",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27322987_b_v12_am.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/h927CLfeAjiy0MNKRxWZgEq7bHR.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xGuV6OX9CZgMZ4Qzu9uT3rrd4pK.png",
+      "description": ""
+    },
+    {
+      "id": "tt30292502",
+      "type": "series",
+      "name": "Aussie Shore",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28407528_b_v8_ad.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8gB9SRbr0XXxGUUbSD8VzTKsrxw.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uozRNiPMkcN04MOtXX4RELP6ja7.png",
+      "description": ""
+    },
+    {
+      "id": "tt0115147",
+      "type": "series",
+      "name": "The Daily Show",
+      "poster": "https://resizing.flixster.com/49lTpKcaHWpx6B_BKooAcGifciA=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZDI0ODgwMjItNmIyMi00MDA4LTkxYjItNzM2NGJhZjE1NDMwLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/qLMfcvdCcCGD2BNLH8b6ZCBuO7D.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9eInNwjZGU0ZNQM0QYgJwFpZ7ka.png",
       "description": ""
     },
     {
@@ -1079,7 +1116,7 @@
       "id": "tt11097072",
       "type": "series",
       "name": "Tyler Perry's Ruthless",
-      "poster": "https://resizing.flixster.com/wsauMEDuMu_ZY0_xZ3Yzur6UlQ8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjY3Njc3My53ZWJw",
+      "poster": "https://resizing.flixster.com/NJVB82f_ERNArSjqhh4QircRWEs=/164x246/v2/https://resizing.flixster.com/wsauMEDuMu_ZY0_xZ3Yzur6UlQ8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjY3Njc3My53ZWJw",
       "background": "https://image.tmdb.org/t/p/w1280/vhQffuCmvj9LGl5ZaEdt90VjfcM.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt11097072/img",
       "description": ""
@@ -1088,7 +1125,7 @@
       "id": "tt8273006",
       "type": "series",
       "name": "Disasters at Sea",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p15930957_b_v12_at.jpg",
+      "poster": "https://resizing.flixster.com/nRhHf3SjCLA7YBkRC6mMGtjOHX8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p15930957_b_v12_at.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mNQlC1BfJtJTQy2IZXS7zCaefBb.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/smoDuHSKiQE41zoueFyzW9CNqKN.png",
       "description": ""
@@ -1097,7 +1134,7 @@
       "id": "tt7491982",
       "type": "series",
       "name": "FBI",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p15528073_b_v12_bf.jpg",
+      "poster": "https://resizing.flixster.com/mlXk0-JZAUETnHQWFya3gfxRxSw=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p15528073_b_v12_bf.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/j9nU0GHNakbQhoFCDE61OrvMjTC.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/uGbXiqbgvxpz33n1jJn4AfctFgV.png",
       "description": ""
@@ -1106,7 +1143,7 @@
       "id": "tt35515227",
       "type": "series",
       "name": "CIA",
-      "poster": "https://resizing.flixster.com/cJ3ojqRz5ljsh5DfuHd8JiOTIj4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZWNiNjdhZTYtODFhNy00NGY1LWE2ODYtMmU2ZGJmMjIwZGJjLmpwZw==",
+      "poster": "https://resizing.flixster.com/xWDUkbZGycqutXkVTrGQB9iSCW0=/164x246/v2/https://resizing.flixster.com/cJ3ojqRz5ljsh5DfuHd8JiOTIj4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZWNiNjdhZTYtODFhNy00NGY1LWE2ODYtMmU2ZGJmMjIwZGJjLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/faxI8ewOUkQRy4z4vwP6kci8Ilk.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/enUFBYILCUcrvtEg6EJXu37V0vR.png",
       "description": "Tomatometer 63%"
@@ -1115,7 +1152,7 @@
       "id": "tt36852013",
       "type": "series",
       "name": "Harlan Coben's Final Twist",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30177542_b_v12_aa.jpg",
+      "poster": "https://resizing.flixster.com/iZiwVXP7wbXYz2Y741C8oXuq9iA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30177542_b_v12_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cWpmxJNlQWOVF2wPH4TjzIozRZ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/32rj9BlkFpMSLwpbbwHQulXzEiW.png",
       "description": ""
@@ -1124,8 +1161,8 @@
       "id": "tt21832056",
       "type": "series",
       "name": "Deep Waters",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32884904_b_v8_aa.jpg",
-      "background": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32884904_b_v8_aa.jpg",
+      "poster": "https://resizing.flixster.com/1PBWC6OagJNlgWEkkMnkiqpeZL8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32884904_b_v8_aa.jpg",
+      "background": "https://resizing.flixster.com/1PBWC6OagJNlgWEkkMnkiqpeZL8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32884904_b_v8_aa.jpg",
       "description": ""
     },
     {
@@ -1144,24 +1181,6 @@
       "poster": "https://resizing.flixster.com/yytcLqa-UJY9-p8PuFMx0CFlSfI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184224_b_v12_ar.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/s4jP2FlmBlFn3BgQJ0tWACl4bZN.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/oymXh0PRTAHhi7utBQzCgqBHqBn.png",
-      "description": ""
-    },
-    {
-      "id": "tt33043892",
-      "type": "series",
-      "name": "Dexter: Resurrection",
-      "poster": "https://resizing.flixster.com/IXQYxYQthurjfL8Cd4OSMw6UdVo=/164x246/v2/https://resizing.flixster.com/V3LduWMbAlkjqAUGqT_WXXcRNgY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTk3ODYyOWEtZDZiNi00NGIxLWE2YWEtZDdhM2JhMDliZjE1LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zmSrXguBz56KTnCR7Tvi5vLjjI1.png",
-      "description": "Tomatometer 90%"
-    },
-    {
-      "id": "tt10521222",
-      "type": "series",
-      "name": "The Last Cowboy",
-      "poster": "https://resizing.flixster.com/lrTPraXkM0tZy3GaN1mOemODU1Q=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p17012883_b_v12_ah.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tLLKdlawWsTeWoQNYLxETrJigVA.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7dG9DCWNbSmn9mrsfIqT688OC6j.png",
       "description": ""
     },
     {
@@ -1283,33 +1302,6 @@
       "poster": "https://resizing.flixster.com/6SauRZnuDSrdn-bRXA6l7gao1LE=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27831091_b_v12_ab.jpg",
       "background": "https://resizing.flixster.com/6SauRZnuDSrdn-bRXA6l7gao1LE=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27831091_b_v12_ab.jpg",
       "description": ""
-    },
-    {
-      "id": "tt32268630",
-      "type": "series",
-      "name": "Sheriff Country",
-      "poster": "https://resizing.flixster.com/2kR-6bSwUSIfF0Ycq-AiFhNTI5w=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27323255_b_v12_ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mhTIUNa9BI019NuXrUBYYCkZ199.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jXm6nUvztPNFjXTbEZNOe3x096Y.png",
-      "description": "Tomatometer 75%"
-    },
-    {
-      "id": "tt16098700",
-      "type": "series",
-      "name": "Fire Country",
-      "poster": "https://resizing.flixster.com/Cdnzd39Lz0m82wM31EXhwhorLfM=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22213607_b_v12_an.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r6jUY6q3ObYOeFFWxM7jemS7IWE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/p3ERm7hTttnkOSb57Yq5xOZRlA3.png",
-      "description": ""
-    },
-    {
-      "id": "tt35826715",
-      "type": "series",
-      "name": "Boston Blue",
-      "poster": "https://resizing.flixster.com/tJJIZ_-D3ljFRPIGNL7HLIk7zJY=/164x246/v2/https://resizing.flixster.com/ALsb5VzKNv6FDJlOBaK2uuGNjNM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZGQ1YTUwMGQtOTYyYi00ZWM0LTg3YzAtYzBlZDQxMzg4ZjFjLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/lU3esiXkPlIccL8FUcrSE7LzOzy.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pH5p7NcPc86pWd0zvu0t8Jg8cfl.png",
-      "description": "Tomatometer 82%"
     },
     {
       "id": "tt50940908",

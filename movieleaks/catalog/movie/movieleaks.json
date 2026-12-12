@@ -1,1595 +1,1225 @@
 {
   "metas": [
     {
-      "id": "tt22477012",
-      "type": "movie",
-      "name": "Tight Lettuce",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt22477012/img",
-      "background": "https://image.tmdb.org/t/p/w1280/cX274ZofNMaUX3OuToSilvbzddL.jpg",
-      "description": "Posted on r/movieleaks 2026-12-11"
-    },
-    {
-      "id": "tt37593192",
-      "type": "movie",
-      "name": "Bad Day",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt37593192/img",
-      "background": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/lz7VfdJc6DLpvpoMqaHOzidCi40.png",
-      "description": "Posted on r/movieleaks 2026-12-11"
-    },
-    {
-      "id": "tt38884015",
-      "type": "movie",
-      "name": "Steckerlfischfiasko",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt38884015/img",
-      "background": "https://image.tmdb.org/t/p/w1280/xUYOpSGPBlD2zJPElfzLdfLlant.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt38884015/img",
-      "description": "Posted on r/movieleaks 2026-12-10"
-    },
-    {
-      "id": "tt38807532",
-      "type": "movie",
-      "name": "Batman Knightfall Part 2: Knightquest",
-      "releaseInfo": "",
-      "poster": "https://images.metahub.space/poster/medium/tt38807532/img",
-      "background": "https://image.tmdb.org/t/p/w1280/2Jcw1LQCReeSLB1TRodHqs2a0Cv.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dekP9sA258va9mblJ64anWDqorP.png",
-      "description": "Posted on r/movieleaks 2026-12-10"
-    },
-    {
-      "id": "tt42690877",
-      "type": "movie",
-      "name": "Death Before Dawn",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt42690877/img",
-      "background": "https://image.tmdb.org/t/p/w1280/hIoiWy7IrFFi1syL88R2emr0Li1.jpg",
-      "description": "Posted on r/movieleaks 2026-12-10"
-    },
-    {
-      "id": "tt44766123",
-      "type": "movie",
-      "name": "Naza",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt44766123/img",
-      "background": "https://image.tmdb.org/t/p/w1280/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zHX6bjRHLksTdNlEODj1pyISJQD.png",
-      "description": "Posted on r/movieleaks 2026-12-09"
-    },
-    {
-      "id": "tt39196981",
-      "type": "movie",
-      "name": "Chronovisor",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt39196981/img",
-      "background": "https://image.tmdb.org/t/p/w1280/s3qfgrfNLVIXM5H6mqiIbHsPIgc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/c0clFWAvZUHJhOFTuB8ZhD5hZJq.png",
-      "description": "Posted on r/movieleaks 2026-12-09"
-    },
-    {
-      "id": "tt10098420",
-      "type": "movie",
-      "name": "Drummer Boy",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt10098420/img",
-      "background": "https://image.tmdb.org/t/p/w1280/5KF459N6jOfRV7kV9XV7ZQdCLKK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bx056S0x0dp7qt5HSQFx5Sc0KAc.png",
-      "description": "Posted on r/movieleaks 2026-12-08"
-    },
-    {
-      "id": "tt35866986",
-      "type": "movie",
-      "name": "How to Rob a Bank",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt35866986/img",
-      "background": "https://image.tmdb.org/t/p/w1280/u38hNQbxvIicUdfrHpqa9puBnA9.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kRnActYNrZlSHWFmd7Su0eNDZ3y.png",
-      "description": "Posted on r/movieleaks 2026-12-08"
-    },
-    {
-      "id": "tt36870674",
-      "type": "movie",
-      "name": "A Simple Soldier",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt36870674/img",
-      "background": "https://image.tmdb.org/t/p/w1280/2j6pxzwhMLQemy7G3KaYHmM1Ye.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/lg28bd2aiqSIrsINZabyQCRcg8R.png",
-      "description": "Posted on r/movieleaks 2026-12-07"
-    },
-    {
-      "id": "tt14371256",
-      "type": "movie",
-      "name": "Klara and the Sun",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt14371256/img",
-      "background": "https://image.tmdb.org/t/p/w1280/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2vl6hfDiqPS4Lsi3bMKiO210WnA.png",
-      "description": "Posted on r/movieleaks 2026-12-07"
-    },
-    {
-      "id": "tt35340614",
-      "type": "movie",
-      "name": "The Blue Trail",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt35340614/img",
-      "background": "https://image.tmdb.org/t/p/w1280/Am2T4CauyiYXyGGFiOccMm7rcVr.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gPsMYw460TQbgPGQaeIbjQkWKmn.png",
-      "description": "Posted on r/movieleaks 2026-12-07"
-    },
-    {
-      "id": "tt2056785",
-      "type": "movie",
-      "name": "Wildwood",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt2056785/img",
-      "background": "https://image.tmdb.org/t/p/w1280/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/v0o7BNqhNzOLFnvuWstrnrCTug8.png",
-      "description": "Posted on r/movieleaks 2026-12-07"
-    },
-    {
-      "id": "tt19499670",
-      "type": "movie",
-      "name": "Merry Christmas Aubrey Flint",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt19499670/img",
-      "background": "https://image.tmdb.org/t/p/w1280/y1qwFKNJhdlsknjpTI3Eob8yLvd.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mtnkNphlzNfa94T93T8oUSkUwXz.png",
-      "description": "Posted on r/movieleaks 2026-12-05"
-    },
-    {
-      "id": "tt8879928",
-      "type": "movie",
-      "name": "Cold Storage",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt8879928/img",
-      "background": "https://image.tmdb.org/t/p/w1280/jtUHnlGbcq70uHLJ36ZnkF5MJdc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xZss9D0jknRteWrlXwK2JkgdTD3.png",
-      "description": "Posted on r/movieleaks 2026-12-05"
-    },
-    {
-      "id": "tt34890576",
-      "type": "movie",
-      "name": "Clayface",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt34890576/img",
-      "background": "https://image.tmdb.org/t/p/w1280/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3NdFVn110FxT266MZ4OeUuleWUp.png",
-      "description": "Posted on r/movieleaks 2026-12-05"
-    },
-    {
-      "id": "tt48503221",
-      "type": "movie",
-      "name": "Diary of a Wimpy Kid Christmas: The Getaway",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt48503221/img",
-      "background": "https://image.tmdb.org/t/p/w1280/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/o35SspEF04m7CkiKaQlyEfxYtxZ.png",
-      "description": "Posted on r/movieleaks 2026-12-04"
-    },
-    {
-      "id": "tt23130254",
-      "type": "movie",
-      "name": "Long Day's Journey Into Night",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt23130254/img",
-      "background": "https://image.tmdb.org/t/p/w1280/mVfJ7jiw2HD8nOGvF045ldkjrXQ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/q3eguY9CaSyI0Da8AO7yMWCmvxo.png",
-      "description": "Posted on r/movieleaks 2026-12-04"
-    },
-    {
-      "id": "tt27808561",
-      "type": "movie",
-      "name": "The Designer",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt27808561/img",
-      "background": "https://image.tmdb.org/t/p/w1280/jWL6Rf3t8DaXbgwZ7W0NLct8F6B.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/sBIxXPNclkLKLeDuyJWco0JJ7TR.png",
-      "description": "Posted on r/movieleaks 2026-12-04"
-    },
-    {
-      "id": "tt27733119",
-      "type": "movie",
-      "name": "DreamQuil",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt27733119/img",
-      "background": "https://image.tmdb.org/t/p/w1280/Nri5jNAwzerZl4q5A5XCtnQxkC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/e7IGO567qe9BaeXaQFo1iFHKzle.png",
-      "description": "Posted on r/movieleaks 2026-12-04"
-    },
-    {
-      "id": "tt34382912",
-      "type": "movie",
-      "name": "The Gallerist",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt34382912/img",
-      "background": "https://image.tmdb.org/t/p/w1280/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/72YTxMaWFFHePwmbikNPIZhHJuK.png",
-      "description": "Posted on r/movieleaks 2026-12-03"
-    },
-    {
-      "id": "tt35511966",
-      "type": "movie",
-      "name": "LA BOLA NEGRA",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt35511966/img",
-      "background": "https://image.tmdb.org/t/p/w1280/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yo5bUoiAGu5kYJvIjzMq0iCIAU2.png",
-      "description": "Posted on r/movieleaks 2026-12-02"
-    },
-    {
-      "id": "tt42588704",
-      "type": "movie",
-      "name": "Christmas at the Kringles",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt42588704/img",
-      "background": "https://image.tmdb.org/t/p/w1280/k3S20laYwvbJfC7bGRnb5lAejBG.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1cKyJiS4uDmJxGcA8bdIN6zfPIy.png",
-      "description": "Posted on r/movieleaks 2026-12-02"
-    },
-    {
-      "id": "tt16995302",
-      "type": "movie",
-      "name": "The Man with the Bag",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt16995302/img",
-      "background": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cxNapqIxbpCRssRJckLb9YnQ4LA.png",
-      "description": "Posted on r/movieleaks 2026-12-02"
-    },
-    {
-      "id": "tt34691287",
-      "type": "movie",
-      "name": "In a Holidaze",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt34691287/img",
-      "background": "https://image.tmdb.org/t/p/w1280/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6nke72JVhKGChsXWyBJIBN0V5G9.png",
-      "description": "Posted on r/movieleaks 2026-12-02"
-    },
-    {
-      "id": "tt14538056",
-      "type": "movie",
-      "name": "The Night Driver",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt14538056/img",
-      "background": "https://image.tmdb.org/t/p/w1280/xgZ2CZkHgUyN8wfZYjjmXogsg50.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6VMShaImqoLlBZKtLN2WjxmGwBi.png",
-      "description": "Posted on r/movieleaks 2026-12-01"
-    },
-    {
-      "id": "tt37304295",
-      "type": "movie",
-      "name": "Fatherland",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt37304295/img",
-      "background": "https://image.tmdb.org/t/p/w1280/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2TYbiCAHRsOEsqbERv6gGwjPdLg.png",
-      "description": "Posted on r/movieleaks 2026-12-01"
-    },
-    {
-      "id": "tt31456607",
-      "type": "movie",
-      "name": "Trust Me, I'm a Doctor",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt31456607/img",
-      "background": "https://image.tmdb.org/t/p/w1280/r2Le4uxaKXxvg1Sf3nod6MQIMqM.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/AsAlO270o37MrUiuWVgetyZbShE.png",
-      "description": "Posted on r/movieleaks 2026-12-01"
-    },
-    {
-      "id": "tt42643242",
-      "type": "movie",
-      "name": "The Influencer Project",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt42643242/img",
-      "background": "https://image.tmdb.org/t/p/w1280/q4WeLp7kmLAvHYpzQXEzlZWJMsn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/suf6tOUW8vF4KtWb9to0rjWl9mz.png",
-      "description": "Posted on r/movieleaks 2026-11-30"
-    },
-    {
-      "id": "tt28535715",
-      "type": "movie",
-      "name": "Whalefall",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt28535715/img",
-      "background": "https://image.tmdb.org/t/p/w1280/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xOqGqHiv8USQMR94A8RjiLsQOTY.png",
-      "description": "Posted on r/movieleaks 2026-11-30"
-    },
-    {
-      "id": "tt39126701",
-      "type": "movie",
-      "name": "Holiday Ever After: A Disney World Wish Come True",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt39126701/img",
-      "background": "https://image.tmdb.org/t/p/w1280/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xIPvTGk5NjgyYP2myFvQPdPik4p.png",
-      "description": "Posted on r/movieleaks 2026-11-29"
-    },
-    {
-      "id": "tt14119302",
-      "type": "movie",
-      "name": "Hot Spot",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt14119302/img",
-      "background": "https://image.tmdb.org/t/p/w1280/mATo9RWAc7IWGVbetpmmKJqWDiJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nLqBtLc0KXeXkDb84NNowQFka7U.png",
-      "description": "Posted on r/movieleaks 2026-11-28"
-    },
-    {
-      "id": "tt33382323",
-      "type": "movie",
-      "name": "The Holy Boy",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt33382323/img",
-      "background": "https://image.tmdb.org/t/p/w1280/n7wHpEFThBgm15bUH7e07frPJvV.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5Z8GMTvzMOIeDovXYKkIyVPCYx5.png",
-      "description": "Posted on r/movieleaks 2026-11-28"
-    },
-    {
-      "id": "tt34268352",
-      "type": "movie",
-      "name": "The Ghost and the Gun",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt34268352/img",
-      "background": "https://image.tmdb.org/t/p/w1280/noDuq333yXzB9TbgIi1Fi7U64nF.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/eqiGhPScTIF9cODh4fDw6OGBXUJ.png",
-      "description": "Posted on r/movieleaks 2026-11-28"
-    },
-    {
-      "id": "tt37267166",
-      "type": "movie",
-      "name": "The Hunchback, Soul of Paris",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt37267166/img",
-      "background": "https://image.tmdb.org/t/p/w1280/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hYC6e1iagZeagj67E1cWGpvRpz2.png",
-      "description": "Posted on r/movieleaks 2026-11-27"
-    },
-    {
-      "id": "tt36823912",
-      "type": "movie",
-      "name": "The Child",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36823912/img",
-      "background": "https://image.tmdb.org/t/p/w1280/kkierrbus8z4QpsexmSg8QSKqak.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qgBi1aOFfwHyVCbnuYISUUjF2T6.png",
-      "description": "Posted on r/movieleaks 2026-11-27"
-    },
-    {
-      "id": "tt27419420",
-      "type": "movie",
-      "name": "Street Fighter",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt27419420/img",
-      "background": "https://image.tmdb.org/t/p/w1280/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qoyIWgvedhBFmoRFSoCPIFF3as8.png",
-      "description": "Posted on r/movieleaks 2026-11-26"
-    },
-    {
-      "id": "tt36867663",
-      "type": "movie",
-      "name": "Big Girls Don't Cry",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36867663/img",
-      "background": "https://image.tmdb.org/t/p/w1280/5SXqcE79Jn210KsFgIyIy7t1Kdo.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2qFnlP2ZrN6EeDHLHcyWXQixAMG.png",
-      "description": "Posted on r/movieleaks 2026-11-26"
-    },
-    {
-      "id": "tt40311603",
-      "type": "movie",
-      "name": "Ghosts: The Possession of Button House",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt40311603/img",
-      "background": "https://image.tmdb.org/t/p/w1280/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/n14MEzbFS8L9oNRSk1cq5GZO9Os.png",
-      "description": "Posted on r/movieleaks 2026-11-26"
-    },
-    {
-      "id": "tt35667902",
-      "type": "movie",
-      "name": "The Weed Eaters",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt35667902/img",
-      "background": "https://image.tmdb.org/t/p/w1280/zTntWFd3CNaMqXBPpOPTz4mvt5F.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/v5TzY7ZBW9yf67mjq3rRR0BZ55A.png",
-      "description": "Posted on r/movieleaks 2026-11-26"
-    },
-    {
-      "id": "tt39461889",
-      "type": "movie",
-      "name": "The Slightest Touch",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt39461889/img",
-      "background": "https://image.tmdb.org/t/p/w1280/h1fNLREGjyOBCUlUDrUBcp2eqDD.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9DPRj2NgbZUYX3Fr628SpuelBxo.png",
-      "description": "Posted on r/movieleaks 2026-11-26"
-    },
-    {
-      "id": "tt36413910",
-      "type": "movie",
-      "name": "The Mosquito Bowl",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36413910/img",
-      "background": "https://image.tmdb.org/t/p/w1280/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rIAGtabQ6B9RaQ5yqUDYZp5W9aa.png",
-      "description": "Posted on r/movieleaks 2026-11-25"
-    },
-    {
-      "id": "tt32213169",
-      "type": "movie",
-      "name": "Way of the Warrior Kid",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt32213169/img",
-      "background": "https://image.tmdb.org/t/p/w1280/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mCfaqYhkDzWKqijmIGWFwtSyllY.png",
-      "description": "Posted on r/movieleaks 2026-11-25"
-    },
-    {
-      "id": "tt6688234",
-      "type": "movie",
-      "name": "Love and Cameras in America",
-      "releaseInfo": "2008",
-      "poster": "https://images.metahub.space/poster/medium/tt6688234/img",
-      "background": "https://image.tmdb.org/t/p/w1280/rrc71Gc8dRDcwPiXtqyUMdB1gRz.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/d2uPEd4vj3Kau8VktvPwCFyifKE.png",
-      "description": "Posted on r/movieleaks 2026-11-24"
-    },
-    {
-      "id": "tt9213874",
-      "type": "movie",
-      "name": "Breeder",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt9213874/img",
-      "background": "https://image.tmdb.org/t/p/w1280/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yAQ0gAf8ea04FLrKkbZsNmXRqv5.png",
-      "description": "Posted on r/movieleaks 2026-11-24"
-    },
-    {
-      "id": "tt29611136",
-      "type": "movie",
-      "name": "Wicker",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
-      "background": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/edYXpYo4TgEirZuMeKTSkOkF96p.png",
-      "description": "Posted on r/movieleaks 2026-11-24"
-    },
-    {
-      "id": "tt45368240",
-      "type": "movie",
-      "name": "You Can See Everything",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
-      "background": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wz3JU2WtZMBeln4zpvR9RmVQ9gM.png",
-      "description": "Posted on r/movieleaks 2026-11-24"
-    },
-    {
-      "id": "tt32393988",
-      "type": "movie",
-      "name": "Insidious: Out of the Further",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt32393988/img",
-      "background": "https://image.tmdb.org/t/p/w1280/3KBNJDhN5SpcQxWCNHcvBS9IeXp.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/f65DhAYFi98FsRi4RWHTKkFtChu.png",
-      "description": "Posted on r/movieleaks 2026-11-24"
-    },
-    {
-      "id": "tt37510326",
-      "type": "movie",
-      "name": "The Social Reckoning",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt37510326/img",
-      "background": "https://image.tmdb.org/t/p/w1280/ycqTwRV7jUxjMospXxKTVS74nft.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cYJulf2GTqqzsnPE1Zy6TmirzOO.png",
-      "description": "Posted on r/movieleaks 2026-11-23"
-    },
-    {
-      "id": "tt39316936",
-      "type": "movie",
-      "name": "Clashing Through the Snow",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt39316936/img",
-      "background": "https://image.tmdb.org/t/p/w1280/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/59Pp7g2RCyIIM9nIK4doGQMnOCr.png",
-      "description": "Posted on r/movieleaks 2026-11-23"
-    },
-    {
-      "id": "tt36303063",
-      "type": "movie",
-      "name": "Unbearable Christmas",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36303063/img",
-      "background": "https://image.tmdb.org/t/p/w1280/l5F9srTwYesGHzhPdBZDrktWYk1.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7Er1qOfo6WsPNAmai5FizGtam8q.png",
-      "description": "Posted on r/movieleaks 2026-11-23"
-    },
-    {
-      "id": "tt35410859",
-      "type": "movie",
-      "name": "Fjord",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt35410859/img",
-      "background": "https://image.tmdb.org/t/p/w1280/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xop85vQfKsDbQZg6jheC62RpXVO.png",
-      "description": "Posted on r/movieleaks 2026-11-23"
-    },
-    {
-      "id": "tt38984184",
-      "type": "movie",
-      "name": "418",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt38984184/img",
-      "background": "https://image.tmdb.org/t/p/w1280/7frUB3WI7VgaYvHIRnJTfhB2FzX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6CeykE8UiFqF6KxtI8ub4juS6fs.png",
-      "description": "Posted on r/movieleaks 2026-11-22"
-    },
-    {
-      "id": "tt14413964",
-      "type": "movie",
-      "name": "Steps",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt14413964/img",
-      "background": "https://image.tmdb.org/t/p/w1280/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jvyG7hSjMWGRJ7QVKVHKXaKyKvj.png",
-      "description": "Posted on r/movieleaks 2026-11-20"
-    },
-    {
-      "id": "tt38258118",
-      "type": "movie",
-      "name": "Best Pancakes in the County",
-      "releaseInfo": "",
-      "poster": "https://images.metahub.space/poster/medium/tt38258118/img",
-      "background": "https://image.tmdb.org/t/p/w1280/J07IuhpnFtT4Ag7b2BXNauym3E.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zpR8JisFyRjCCtva7hjYyxfELpz.png",
-      "description": "Posted on r/movieleaks 2026-11-20"
-    },
-    {
-      "id": "tt40210362",
-      "type": "movie",
-      "name": "The Last Temptation of Becky",
-      "releaseInfo": "",
-      "poster": "https://images.metahub.space/poster/medium/tt40210362/img",
-      "background": "https://image.tmdb.org/t/p/w1280/4IyYpwIUAkWE3CiUEg2YItc4mIv.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rwZjHlfNy3AysDr24UzjFlpHy9o.png",
-      "description": "Posted on r/movieleaks 2026-11-20"
-    },
-    {
-      "id": "tt35669487",
-      "type": "movie",
-      "name": "No Rest for the Wicked",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt35669487/img",
-      "background": "https://image.tmdb.org/t/p/w1280/n7DcvhaideBFMQssXHxxCLmwH23.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt35669487/img",
-      "description": "Posted on r/movieleaks 2026-11-19"
-    },
-    {
-      "id": "tt37020296",
-      "type": "movie",
-      "name": "Gentle Monster",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt37020296/img",
-      "background": "https://image.tmdb.org/t/p/w1280/A8ZP4aE0gq9FrHydF9HU4LCmrtF.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yUZDqNwWMHTeA95pMJqRLQLSxk0.png",
-      "description": "Posted on r/movieleaks 2026-11-18"
-    },
-    {
-      "id": "tt6611324",
-      "type": "movie",
-      "name": "Guarding Stars",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt6611324/img",
-      "background": "https://image.tmdb.org/t/p/w1280/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/As9JtcYOw1siB7d9OgTmmhs9lHr.png",
-      "description": "Posted on r/movieleaks 2026-11-18"
-    },
-    {
-      "id": "tt24818230",
-      "type": "movie",
-      "name": "Madden",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt24818230/img",
-      "background": "https://image.tmdb.org/t/p/w1280/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jNbyhCjMpaTuofzIGiUvsjJs2eI.png",
-      "description": "Posted on r/movieleaks 2026-11-18"
-    },
-    {
-      "id": "tt29870331",
-      "type": "movie",
-      "name": "Appofeniacs",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt29870331/img",
-      "background": "https://image.tmdb.org/t/p/w1280/1SlHgHdWLvGowW91Uy4tfWfrbFf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xVWVNt8jM4uIQxfq15nM0oztVMC.png",
-      "description": "Posted on r/movieleaks 2026-11-17"
-    },
-    {
-      "id": "tt27541205",
-      "type": "movie",
-      "name": "Queen at Sea",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt27541205/img",
-      "background": "https://image.tmdb.org/t/p/w1280/308iVAhH5ByQb0wvaJmY3o79apn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gOrMK0GTcNVLB9fnLpUU476fgUS.png",
-      "description": "Posted on r/movieleaks 2026-11-17"
-    },
-    {
-      "id": "tt33184695",
-      "type": "movie",
-      "name": "Rolling Loud",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt33184695/img",
-      "background": "https://image.tmdb.org/t/p/w1280/eQC3h5fyEjNhSULe7yQlFaDkSub.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yn2wPM0tE4r85yGPQ74KDb3vT0l.png",
-      "description": "Posted on r/movieleaks 2026-11-17"
-    },
-    {
-      "id": "tt14129116",
-      "type": "movie",
-      "name": "A Talent for Murder",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt14129116/img",
-      "background": "https://image.tmdb.org/t/p/w1280/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mtrj1JEaLllN63oLSAXQVLCPvhB.png",
-      "description": "Posted on r/movieleaks 2026-11-17"
-    },
-    {
-      "id": "tt34798706",
-      "type": "movie",
-      "name": "Extra Geography",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt34798706/img",
-      "background": "https://image.tmdb.org/t/p/w1280/ptLT3O7XmXOLplR8T0e9ykGcw8l.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/g4zT8mPtQsIRuPCIsqjWIBbV761.png",
-      "description": "Posted on r/movieleaks 2026-11-14"
-    },
-    {
-      "id": "tt29256561",
-      "type": "movie",
-      "name": "The Beast",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt29256561/img",
-      "background": "https://image.tmdb.org/t/p/w1280/r5RYEmZzm1Z6imS7XfiKPnMlyc7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8cnahr30h0364ghPi5WooumtpTe.png",
-      "description": "Posted on r/movieleaks 2026-11-14"
-    },
-    {
-      "id": "tt47791876",
-      "type": "movie",
-      "name": "Snoopy Presents: 12 Days of Snoopy",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt47791876/img",
-      "background": "https://image.tmdb.org/t/p/w1280/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bvDdyHHWa7VefwjUELJqwkC2axC.png",
-      "description": "Posted on r/movieleaks 2026-11-13"
-    },
-    {
-      "id": "tt39370926",
-      "type": "movie",
-      "name": "Never Surrender",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt39370926/img",
-      "background": "https://image.tmdb.org/t/p/w1280/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/u1mJlxIpce2Bc2wVOlenGfwOEYt.png",
-      "description": "Posted on r/movieleaks 2026-11-13"
-    },
-    {
-      "id": "tt4154796",
-      "type": "movie",
-      "name": "Avengers: Endgame",
-      "releaseInfo": "",
-      "poster": "https://images.metahub.space/poster/medium/tt4154796/img",
-      "background": "https://image.tmdb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/g9ceyt6lxZwHgzdhgqrzy3WmZBB.png",
-      "description": "Posted on r/movieleaks 2026-11-13"
-    },
-    {
-      "id": "tt38213251",
-      "type": "movie",
-      "name": "Heartland",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt38213251/img",
-      "background": "https://image.tmdb.org/t/p/w1280/psTMZj8gvsfYVfvd7FZCHH4xL6P.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rKJfXPDkWPsGRuk3axzTAdANZdn.png",
-      "description": "Posted on r/movieleaks 2026-11-13"
-    },
-    {
-      "id": "tt15095848",
-      "type": "movie",
-      "name": "Being Heumann",
-      "releaseInfo": "",
-      "poster": "https://images.metahub.space/poster/medium/tt15095848/img",
-      "background": "https://image.tmdb.org/t/p/w1280/25aB8RXP4mfQLFRSuEEhk0d0sTC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/671zYXlxNOEgZfeff2zHTRe00HB.png",
-      "description": "Posted on r/movieleaks 2026-11-13"
-    },
-    {
-      "id": "tt35715953",
-      "type": "movie",
-      "name": "Urchin",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt35715953/img",
-      "background": "https://image.tmdb.org/t/p/w1280/jBPsLFv6J2VDOOLyBGBYfOjOrS7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/h7qaQ1ifSZhox0pcQnPGzr4MyJm.png",
-      "description": "Posted on r/movieleaks 2026-11-12"
-    },
-    {
-      "id": "tt21357150",
-      "type": "movie",
-      "name": "Avengers: Doomsday",
-      "releaseInfo": "",
-      "poster": "https://images.metahub.space/poster/medium/tt21357150/img",
-      "background": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ggTGX5lMwzoSbm2WmlAFBK0EQdO.png",
-      "description": "Posted on r/movieleaks 2026-11-12"
-    },
-    {
-      "id": "tt35856133",
-      "type": "movie",
-      "name": "De Gaulle: Liberté",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt35856133/img",
-      "background": "https://image.tmdb.org/t/p/w1280/xxV9AJ3n5izxUd88UduwroYqXZp.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/83cof4qaIvXtkhfVS9FUUfLM2xh.png",
-      "description": "Posted on r/movieleaks 2026-11-12"
-    },
-    {
-      "id": "tt37675123",
-      "type": "movie",
-      "name": "Allen",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt37675123/img",
-      "background": "https://image.tmdb.org/t/p/w1280/51fGmBW7WjyJouP9TjIcxRpCUNk.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nc5MVDGX2TOBRSYNYNhxUeULrQv.png",
-      "description": "Posted on r/movieleaks 2026-11-12"
-    },
-    {
-      "id": "tt31145438",
-      "type": "movie",
-      "name": "The Floaters",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt31145438/img",
-      "background": "https://image.tmdb.org/t/p/w1280/p6VH952NTR5ZkZ8GZ2HAE2R3EoR.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2LCHea5iBESqckzUrsAE6CG5BpT.png",
-      "description": "Posted on r/movieleaks 2026-11-10"
-    },
-    {
-      "id": "tt36789083",
-      "type": "movie",
-      "name": "Atonement",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36789083/img",
-      "background": "https://image.tmdb.org/t/p/w1280/1H3Jfx6JstIY1P3ePh04zp5HOTc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vZz9wHOwYREvM04NmZ8CmGA8ZYw.png",
-      "description": "Posted on r/movieleaks 2026-11-10"
-    },
-    {
-      "id": "tt36586020",
-      "type": "movie",
-      "name": "Other Mommy",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36586020/img",
-      "background": "https://image.tmdb.org/t/p/w1280/smZ8BT4Vzw4iCEppTLCnN8jNYtn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jUT3dz3VC5sCEPD6o325FpViQEj.png",
-      "description": "Posted on r/movieleaks 2026-11-10"
-    },
-    {
-      "id": "tt32752251",
-      "type": "movie",
-      "name": "Falling",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt32752251/img",
-      "background": "https://image.tmdb.org/t/p/w1280/qRL4a5J8unmbDbnwdEMFsXWm0J8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/maPuENOHLM1z8v3CTwR4G9fCIpj.png",
-      "description": "Posted on r/movieleaks 2026-11-10"
-    },
-    {
-      "id": "tt39402045",
-      "type": "movie",
-      "name": "Your Attention Please",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt39402045/img",
-      "background": "https://image.tmdb.org/t/p/w1280/zD8ap3XfIVFqI9ACZkFbwuXq2ts.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7M8QySHGo2uNbnWe2ikTx5vU9sV.png",
-      "description": "Posted on r/movieleaks 2026-11-09"
-    },
-    {
-      "id": "tt39453578",
-      "type": "movie",
-      "name": "The Good Lawyer",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt39453578/img",
-      "background": "https://image.tmdb.org/t/p/w1280/fzlch1j1aVGJKI0GB6IdgbG5gpJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gUdzjpRufPeKG8mhY6X4HCPp0j2.png",
-      "description": "Posted on r/movieleaks 2026-11-09"
-    },
-    {
-      "id": "tt39649289",
-      "type": "movie",
-      "name": "Vampire Carnival",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt39649289/img",
-      "background": "https://image.tmdb.org/t/p/w1280/ttko8eB0KwTTcfgIPmm8JqKH14Y.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1ocRZ6i0hqQ4oVSjnkFBgLxnT24.png",
-      "description": "Posted on r/movieleaks 2026-11-09"
-    },
-    {
-      "id": "tt46075500",
-      "type": "movie",
-      "name": "Holiday Unplugged",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt46075500/img",
-      "background": "https://image.tmdb.org/t/p/w1280/1qF3J2YtdmgN7eO8WUg817qVvFE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dLAnjH9wOnVFfBRflmwElnrqXED.png",
-      "description": "Posted on r/movieleaks 2026-11-08"
-    },
-    {
-      "id": "tt36933185",
-      "type": "movie",
-      "name": "Dead Howling",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36933185/img",
-      "background": "https://image.tmdb.org/t/p/w1280/bL2mZNrVdeNNOICyuFfPJq7YA4s.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xEj1ZeM1CnBKNmXEWr0odzSRETe.png",
-      "description": "Posted on r/movieleaks 2026-11-08"
-    },
-    {
-      "id": "tt39850240",
-      "type": "movie",
-      "name": "Angel and the Badman",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt39850240/img",
-      "background": "https://image.tmdb.org/t/p/w1280/hULWeQoEJUhiZ6NlANxsLoMJJ5p.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1ZZpyx1mx0TkknaK6SnXpzrxMid.png",
-      "description": "Posted on r/movieleaks 2026-11-08"
-    },
-    {
-      "id": "tt39219651",
-      "type": "movie",
-      "name": "The 12 Dates of Christmas",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt39219651/img",
-      "background": "https://image.tmdb.org/t/p/w1280/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1K1mVHef4LIiuDQ3VdPcNS8Tk6G.png",
-      "description": "Posted on r/movieleaks 2026-11-08"
-    },
-    {
-      "id": "tt33764258",
-      "type": "movie",
-      "name": "The Odyssey",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt33764258/img",
-      "background": "https://image.tmdb.org/t/p/w1280/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kX6ZX4GL7km04332caiOVapR2lb.png",
-      "description": "Posted on r/movieleaks 2026-11-07"
-    },
-    {
-      "id": "tt39602215",
-      "type": "movie",
-      "name": "The Samurai and the Prisoner",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt39602215/img",
-      "background": "https://image.tmdb.org/t/p/w1280/dk1EJbIBFKByf1ZyoAIm0GNRnl4.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hBnFjtQLmGm62tGsNRQS0qPaNmW.png",
-      "description": "Posted on r/movieleaks 2026-11-07"
-    },
-    {
-      "id": "tt34385184",
-      "type": "movie",
-      "name": "Misty Green",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt34385184/img",
-      "background": "https://image.tmdb.org/t/p/w1280/vb8ynrTs7xp7gaEIplf0zcjJZeh.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/z3TILXYRqSDRHiuxToiyBqos8I1.png",
-      "description": "Posted on r/movieleaks 2026-11-06"
-    },
-    {
-      "id": "tt43656794",
-      "type": "movie",
-      "name": "Making Marie Antoinette",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt43656794/img",
-      "background": "https://image.tmdb.org/t/p/w1280/x0jpUyJ5ETwRn5LmAKvDzEVHgb7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vCzRfjJNKK3OvmqozRGEI8o2y7Z.png",
-      "description": "Posted on r/movieleaks 2026-11-06"
-    },
-    {
-      "id": "tt12484760",
-      "type": "movie",
-      "name": "Do You Love Me",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt12484760/img",
-      "background": "https://image.tmdb.org/t/p/w1280/qTq1JPW0faawlAJXRCmyp4476G3.jpg",
-      "description": "Posted on r/movieleaks 2026-11-06"
-    },
-    {
-      "id": "tt37803364",
-      "type": "movie",
-      "name": "Possible Love",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt37803364/img",
-      "background": "https://image.tmdb.org/t/p/w1280/9RKhjTv0DQJ1UtmDS7GkDYoKQHH.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5jdF6iuVDkZaRObczlKvR5KVd4n.png",
-      "description": "Posted on r/movieleaks 2026-11-06"
-    },
-    {
-      "id": "tt27041231",
-      "type": "movie",
-      "name": "Musk",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt27041231/img",
-      "background": "https://image.tmdb.org/t/p/w1280/1CfHIKczBiAauSRBiNQ90bjLsCM.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/sy7OVjgV9i2rF0qaVFkbNEk0ugS.png",
-      "description": "Posted on r/movieleaks 2026-11-06"
-    },
-    {
-      "id": "tt31183803",
-      "type": "movie",
-      "name": "A Prayer for the Dying",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt31183803/img",
-      "background": "https://image.tmdb.org/t/p/w1280/yMqBFMvAGPw5aM4azNN07kSjNM0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/up74Ai49S2CSWtIBe0RVman7Q6d.png",
-      "description": "Posted on r/movieleaks 2026-11-06"
-    },
-    {
-      "id": "tt7526136",
-      "type": "movie",
-      "name": "Heart of the Beast",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt7526136/img",
-      "background": "https://image.tmdb.org/t/p/w1280/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zJ3jZa2gJzEQ8KWRxMYRox3qr2O.png",
-      "description": "Posted on r/movieleaks 2026-11-05"
-    },
-    {
-      "id": "tt13611778",
-      "type": "movie",
-      "name": "The Mongoose",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt13611778/img",
-      "background": "https://image.tmdb.org/t/p/w1280/uAe2LEuZ2xg312FY7D8Ei4bl0aG.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ekKD8MTZxgTS35QSw0mLdgPjHzN.png",
-      "description": "Posted on r/movieleaks 2026-11-04"
-    },
-    {
-      "id": "tt38515310",
-      "type": "movie",
-      "name": "A Dog's Perfect Christmas",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt38515310/img",
-      "background": "https://image.tmdb.org/t/p/w1280/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ldi3LYSHGJINmIKaATfuuKYZfdH.png",
-      "description": "Posted on r/movieleaks 2026-11-04"
-    },
-    {
-      "id": "tt30850718",
-      "type": "movie",
-      "name": "April X",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt30850718/img",
-      "background": "https://image.tmdb.org/t/p/w1280/e5HtlJjrEJDoRZOkM6UDXbSokH6.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/t5q9XUGsvy9cagLFKWhIpuNzwVa.png",
-      "description": "Posted on r/movieleaks 2026-11-04"
-    },
-    {
-      "id": "tt13884466",
-      "type": "movie",
-      "name": "Model Citizen",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt13884466/img",
-      "background": "https://image.tmdb.org/t/p/w1280/mC5Y5jmodmTp7T7eyQ8tTBnQRg5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gx2B6F1SwC7y8vZJFJsBfiL4sD2.png",
-      "description": "Posted on r/movieleaks 2026-11-03"
-    },
-    {
-      "id": "tt27739255",
-      "type": "movie",
-      "name": "Charlie Harper",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt27739255/img",
-      "background": "https://image.tmdb.org/t/p/w1280/wNj3vgm13CyKb04xIq7NQ8zTY1e.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/NRQgi1nH5Yyccy70aDAscAtD4M.png",
-      "description": "Posted on r/movieleaks 2026-11-03"
-    },
-    {
-      "id": "tt35856037",
-      "type": "movie",
-      "name": "Your Mother Your Mother Your Mother",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt35856037/img",
-      "background": "https://image.tmdb.org/t/p/w1280/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vTWwAyfrTYFLHDD4vF94JzBBBpB.png",
-      "description": "Posted on r/movieleaks 2026-11-03"
-    },
-    {
-      "id": "tt39150234",
-      "type": "movie",
-      "name": "The History of Concrete",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt39150234/img",
-      "background": "https://image.tmdb.org/t/p/w1280/dsyJUsyrl2rBiF0k9RpSKT2YQzL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rsrh84yfkS5HuUPYjsrl7hszSIQ.png",
-      "description": "Posted on r/movieleaks 2026-11-03"
-    },
-    {
-      "id": "tt34206385",
-      "type": "movie",
-      "name": "Primetime",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt34206385/img",
-      "background": "https://image.tmdb.org/t/p/w1280/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4cE5EHq7ifeBmsINDtvdwCKecNv.png",
-      "description": "Posted on r/movieleaks 2026-11-03"
-    },
-    {
-      "id": "tt35051162",
-      "type": "movie",
-      "name": "The Isolate Thief",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt35051162/img",
-      "background": "https://image.tmdb.org/t/p/w1280/mwqxKmbW6ssqa5CKHrgocqbkL0C.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/akAMlG5opOMPhWyZRUv7ZssYS5M.png",
-      "description": "Posted on r/movieleaks 2026-11-02"
-    },
-    {
-      "id": "tt38063160",
-      "type": "movie",
-      "name": "The Cycle of Love",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt38063160/img",
-      "background": "https://image.tmdb.org/t/p/w1280/jqbyogJrwUM0HBOLYjvZIOb4EQC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6sg8eE8qLmHdou1QOOmes3Frrje.png",
-      "description": "Posted on r/movieleaks 2026-11-02"
-    },
-    {
-      "id": "tt35538033",
-      "type": "movie",
-      "name": "Resident Evil",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt35538033/img",
-      "background": "https://image.tmdb.org/t/p/w1280/tPawm1uKbzaRaOTOVkarY2sZxsz.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rnnpGTBOOtKx5zLdvFHQ2HOTSnk.png",
-      "description": "Posted on r/movieleaks 2026-11-02"
-    },
-    {
-      "id": "tt47599036",
-      "type": "movie",
-      "name": "Paging Hezbollah",
-      "releaseInfo": "",
-      "poster": "https://resizing.flixster.com/su0D9M7nR0U3rFKJaCPZ1gYwqtQ=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2VkMzJmYWFhLWNkZDgtNGU1MS1iYzRlLTc3M2U1OTY5ODAzZi5qcGc=",
-      "background": "https://resizing.flixster.com/su0D9M7nR0U3rFKJaCPZ1gYwqtQ=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2VkMzJmYWFhLWNkZDgtNGU1MS1iYzRlLTc3M2U1OTY5ODAzZi5qcGc=",
-      "description": "Posted on r/movieleaks 2026-11-01"
-    },
-    {
-      "id": "tt36834996",
-      "type": "movie",
-      "name": "All of a Sudden",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36834996/img",
-      "background": "https://image.tmdb.org/t/p/w1280/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kLyjPAQh0hZjdPUdv5TH6NSGvXu.png",
-      "description": "Posted on r/movieleaks 2026-10-30"
-    },
-    {
-      "id": "tt37522541",
-      "type": "movie",
-      "name": "Apocalypse Z: New World",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt37522541/img",
-      "background": "https://image.tmdb.org/t/p/w1280/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/i9qka7Zx7QUvmhhEeR945k4H4iV.png",
-      "description": "Posted on r/movieleaks 2026-10-30"
-    },
-    {
-      "id": "tt44825373",
-      "type": "movie",
-      "name": "SCTV: The Greatest Show You've Never Heard Of",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt44825373/img",
-      "background": "https://image.tmdb.org/t/p/w1280/4EKa1ordKkch7bAYlV4e3fwsVCj.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qAo1wZYz5cRv8zKGj1IeEOVnHEx.png",
-      "description": "Posted on r/movieleaks 2026-10-30"
-    },
-    {
-      "id": "tt34470118",
-      "type": "movie",
-      "name": "Rise of the Footsoldier: Retribution",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt34470118/img",
-      "background": "https://image.tmdb.org/t/p/w1280/fBsKkb6ZaxfFLqHVF1YSHzmXlMn.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt34470118/img",
-      "description": "Posted on r/movieleaks 2026-10-28"
-    },
-    {
-      "id": "tt37028623",
-      "type": "movie",
-      "name": "The Lost Ones",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt37028623/img",
-      "background": "https://image.tmdb.org/t/p/w1280/a6UkZokyApBEZQH1ZUImptNguEg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9VhFNz3zaOLtCpPitjoUU63eUL8.png",
-      "description": "Posted on r/movieleaks 2026-10-28"
-    },
-    {
-      "id": "tt34347792",
-      "type": "movie",
-      "name": "Everybody Digs Bill Evans",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt34347792/img",
-      "background": "https://image.tmdb.org/t/p/w1280/tI0XbH8FhvVXLz8UDzEbr7ud4Ma.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt34347792/img",
-      "description": "Posted on r/movieleaks 2026-10-27"
-    },
-    {
-      "id": "tt28772290",
-      "type": "movie",
-      "name": "Ever After",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt28772290/img",
-      "background": "https://image.tmdb.org/t/p/w1280/zFT6pxNBYVQCMrmJpdx52VUliPJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fpoTRcrBsMji7nTkwMtmb9MxGvc.png",
-      "description": "Posted on r/movieleaks 2026-10-27"
-    },
-    {
-      "id": "tt18468926",
-      "type": "movie",
-      "name": "Concessions",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt18468926/img",
-      "background": "https://image.tmdb.org/t/p/w1280/tNfV5u9VuYm8wbmfVbTzRuVLR6y.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rW76VTPQxt7fLpDO14aO4IzzF08.png",
-      "description": "Posted on r/movieleaks 2026-10-27"
-    },
-    {
-      "id": "tt28784376",
-      "type": "movie",
-      "name": "Mum, I'm Alien Pregnant",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt28784376/img",
-      "background": "https://image.tmdb.org/t/p/w1280/2ASkOyNYZvDs3M9xzKhckYmcRz4.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yXSzReaVVpRD4Kl6hDwnXKOkqck.png",
-      "description": "Posted on r/movieleaks 2026-10-27"
-    },
-    {
-      "id": "tt38589433",
-      "type": "movie",
-      "name": "Never After Dark",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt38589433/img",
-      "background": "https://image.tmdb.org/t/p/w1280/o73vpmtXq89bfSUMcAulLVN4TKP.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/oLJgYhcLOeBa1YcJ0RRH1FMvRcN.png",
-      "description": "Posted on r/movieleaks 2026-10-27"
-    },
-    {
-      "id": "tt36809539",
-      "type": "movie",
-      "name": "After Impact",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36809539/img",
-      "background": "https://image.tmdb.org/t/p/w1280/k22XyPbce7zvzzf5OnT4uaY8ZD1.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bawc5X40uHOJdpucMXKVFyezeMu.png",
-      "description": "Posted on r/movieleaks 2026-10-27"
-    },
-    {
-      "id": "tt14374794",
-      "type": "movie",
-      "name": "The Teenage Vampire",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt14374794/img",
-      "background": "https://image.tmdb.org/t/p/w1280/8O4JRME9XyFGRcaNbJ2HIffuYDR.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rNUtxWbsYMocLIhrMuSpHvZHlf6.png",
-      "description": "Posted on r/movieleaks 2026-10-27"
-    },
-    {
-      "id": "tt36583977",
-      "type": "movie",
-      "name": "Forgotten Island",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36583977/img",
-      "background": "https://image.tmdb.org/t/p/w1280/2o9FzuBzCqrDTdlHRuEVnGD2d5h.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fOmlnljxFBuQ47kQhbPwZsNdskE.png",
-      "description": "Posted on r/movieleaks 2026-10-27"
-    },
-    {
-      "id": "tt32261958",
-      "type": "movie",
-      "name": "Verity",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt32261958/img",
-      "background": "https://image.tmdb.org/t/p/w1280/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xk8hyep02bTtTmZo6sh2d6ke0u5.svg",
-      "description": "Posted on r/movieleaks 2026-10-27"
-    },
-    {
-      "id": "tt34611096",
-      "type": "movie",
-      "name": "The Stunt Driver",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt34611096/img",
-      "background": "https://image.tmdb.org/t/p/w1280/mCSWDVb87GpfQKEyvHIlBt6Obht.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/k9vCHe6h3eHvO8xzkCjGdfdyd81.png",
-      "description": "Posted on r/movieleaks 2026-10-27"
-    },
-    {
-      "id": "tt13609648",
-      "type": "movie",
-      "name": "Sense and Sensibility",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt13609648/img",
-      "background": "https://image.tmdb.org/t/p/w1280/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/eVS7HIjPjPHeCmTfkQTNQFCqbAg.png",
-      "description": "Posted on r/movieleaks 2026-10-26"
-    },
-    {
-      "id": "tt36934612",
-      "type": "movie",
-      "name": "Hive",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36934612/img",
-      "background": "https://image.tmdb.org/t/p/w1280/75hExu4ecgwGftn2Ev2rpdAPaqq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/eJd8eeccVg95UN327rEBRwdY1i9.png",
-      "description": "Posted on r/movieleaks 2026-10-26"
-    },
-    {
-      "id": "tt21285562",
-      "type": "movie",
-      "name": "The Dog Stars",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt21285562/img",
-      "background": "https://image.tmdb.org/t/p/w1280/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kShfjkGuqc5zOWvYDlXC1YNwEHO.png",
-      "description": "Posted on r/movieleaks 2026-10-26"
-    },
-    {
-      "id": "tt18212138",
-      "type": "movie",
-      "name": "Kill Code",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt18212138/img",
-      "background": "https://image.tmdb.org/t/p/w1280/zyqAhNJqwiop5yUOJ8SHV27labY.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uUOYsKiaP9ipctf2SO4NulKfGdq.png",
-      "description": "Posted on r/movieleaks 2026-10-25"
-    },
-    {
-      "id": "tt32329539",
-      "type": "movie",
-      "name": "Crawlers",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt32329539/img",
-      "background": "https://image.tmdb.org/t/p/w1280/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/d17bx3lZCt088wyNODUgdjwMFBl.png",
-      "description": "Posted on r/movieleaks 2026-10-24"
-    },
-    {
-      "id": "tt21950128",
-      "type": "movie",
-      "name": "The 3 Killer Pigs",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt21950128/img",
-      "background": "https://image.tmdb.org/t/p/w1280/bM5eaVQlbrT0V1ZpU8pod8GNJdK.jpg",
-      "description": "Posted on r/movieleaks 2026-10-23"
-    },
-    {
-      "id": "tt33998222",
-      "type": "movie",
-      "name": "Love Language",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt33998222/img",
-      "background": "https://image.tmdb.org/t/p/w1280/snrOynVdMOZVA8aCxOAK9kBRQLm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8yDmzavVmUZTBEcYMs0Xj0u6vFZ.png",
-      "description": "Posted on r/movieleaks 2026-10-23"
-    },
-    {
-      "id": "tt36841161",
-      "type": "movie",
-      "name": "Shaun the Sheep: The Beast of Mossy Bottom",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36841161/img",
-      "background": "https://image.tmdb.org/t/p/w1280/v5iz2XlNDAy6Skhe4xRZcapuA1X.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/95vrh8aJrRLo2991GgkZQeDYMr3.png",
-      "description": "Posted on r/movieleaks 2026-10-23"
-    },
-    {
-      "id": "tt32358390",
-      "type": "movie",
-      "name": "The Cycle",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt32358390/img",
-      "background": "https://image.tmdb.org/t/p/w1280/bgHW6AJl2SdKzxglvf9tshXbI84.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vaBgaHTD5ge9uOUFQp35dAQ891A.png",
-      "description": "Posted on r/movieleaks 2026-10-23"
-    },
-    {
-      "id": "tt30294376",
-      "type": "movie",
-      "name": "Human",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt30294376/img",
-      "background": "https://image.tmdb.org/t/p/w1280/vAzvEkOPGXBZG5zXrbXqtgqutmd.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/aN0GgWEDGcr1UV1f7DgZVYF6yUa.png",
-      "description": "Posted on r/movieleaks 2026-10-23"
-    },
-    {
-      "id": "tt38453653",
-      "type": "movie",
-      "name": "The Exit State",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt38453653/img",
-      "background": "https://image.tmdb.org/t/p/w1280/9mRvuRKCmF4af1JlaN8vOvV8wzb.jpg",
-      "description": "Posted on r/movieleaks 2026-10-23"
-    },
-    {
-      "id": "tt36590606",
-      "type": "movie",
-      "name": "Confessions in Static",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36590606/img",
-      "background": "https://image.tmdb.org/t/p/w1280/qlKdYrUiKHxwqU9u6VTbygdTJg6.jpg",
-      "description": "Posted on r/movieleaks 2026-10-21"
-    },
-    {
-      "id": "tt31457111",
-      "type": "movie",
-      "name": "Capturing Bigfoot",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt31457111/img",
-      "background": "https://image.tmdb.org/t/p/w1280/tFP1ckHdNhrv8NK3nXF7L5sNngm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/k0lfC3c0Hod2zpmr0e7lNikxm6I.png",
-      "description": "Posted on r/movieleaks 2026-10-21"
-    },
-    {
-      "id": "tt31418420",
-      "type": "movie",
-      "name": "Heil Jupiter!",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt31418420/img",
-      "background": "https://image.tmdb.org/t/p/w1280/4gK4T46Fu6EVuaK9TFYWNeMiAJa.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8d3gczMVxMoASsuigU6Bu61tTBU.png",
-      "description": "Posted on r/movieleaks 2026-10-20"
-    },
-    {
-      "id": "tt37775809",
-      "type": "movie",
-      "name": "The Musical",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt37775809/img",
-      "background": "https://image.tmdb.org/t/p/w1280/475EwwQP3Lg0kqhSC0xnZC4XBBd.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xLJa2zeSML6rYJScu9Yxj2Fsch7.png",
-      "description": "Posted on r/movieleaks 2026-10-20"
-    },
-    {
-      "id": "tt32827454",
-      "type": "movie",
-      "name": "Tiny Fugitives",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt32827454/img",
-      "background": "https://image.tmdb.org/t/p/w1280/dWuKeIxbWszZgnxtQYw9vH8mw6h.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/prTDpWGdBEF0JWpGIWEpKG8JNFL.png",
-      "description": "Posted on r/movieleaks 2026-10-20"
-    },
-    {
-      "id": "tt10794054",
-      "type": "movie",
-      "name": "The Weight",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt10794054/img",
-      "background": "https://image.tmdb.org/t/p/w1280/4klejBUCWsq2F9GHB5EH5mQdFOg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/eQSz2dWxH8WtqOZ28BGjV6egONp.png",
-      "description": "Posted on r/movieleaks 2026-10-20"
-    },
-    {
-      "id": "tt34379051",
-      "type": "movie",
-      "name": "By Any Means",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt34379051/img",
-      "background": "https://image.tmdb.org/t/p/w1280/1jANqIbqrWJZb8GM5Kb3L6U8iHi.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ojaPgOho748TTZJWMMid28fjhkx.png",
-      "description": "Posted on r/movieleaks 2026-10-19"
-    },
-    {
-      "id": "tt29714073",
-      "type": "movie",
-      "name": "Bad Apples",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt29714073/img",
-      "background": "https://image.tmdb.org/t/p/w1280/dNCK3daKbOi6IHSsM9O2Nwyd91Y.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2D0cjEmXPgshMO0kRlxy1Bwa9Bd.png",
-      "description": "Posted on r/movieleaks 2026-10-19"
-    },
-    {
-      "id": "tt28689422",
-      "type": "movie",
-      "name": "49 Miles More",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt28689422/img",
-      "background": "https://image.tmdb.org/t/p/w1280/cX5Ej8DhkiIsn1RWyeCAUf4AsBf.jpg",
-      "description": "Posted on r/movieleaks 2026-10-17"
-    },
-    {
-      "id": "tt36415530",
-      "type": "movie",
-      "name": "Attack of the Killer Tomatoes: Organic Intelligence",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36415530/img",
-      "background": "https://image.tmdb.org/t/p/w1280/onCRqG4FxfKUsKvLriQ6cHpC1fc.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt36415530/img",
-      "description": "Posted on r/movieleaks 2026-10-17"
-    },
-    {
-      "id": "tt44822485",
-      "type": "movie",
-      "name": "Norm: The Tale of Norm Macdonald",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt44822485/img",
-      "background": "https://image.tmdb.org/t/p/w1280/hE90kqyiFm9apunHLQirvdO7KyR.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uBYReWhXWWyMoOvv7s0XpAcFqxb.png",
-      "description": "Posted on r/movieleaks 2026-10-17"
-    },
-    {
-      "id": "tt14541160",
-      "type": "movie",
-      "name": "Devour",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt14541160/img",
-      "background": "https://image.tmdb.org/t/p/w1280/kqzTOVIF5ITH7OfSUx0ybEZXd0W.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6t6ux4k1KQJjv25vqdiYNY8XtIm.png",
-      "description": "Posted on r/movieleaks 2026-10-16"
-    },
-    {
-      "id": "tt29703555",
-      "type": "movie",
-      "name": "Hallowarrior",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt29703555/img",
-      "background": "https://image.tmdb.org/t/p/w1280/AhDipoeCX5rGckm4r7nLHR46VVZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rjFAV6LvnBgQ3mgBEpVHoZfp3kj.png",
-      "description": "Posted on r/movieleaks 2026-10-16"
-    },
-    {
-      "id": "tt6262770",
-      "type": "movie",
-      "name": "Tenzing",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt6262770/img",
-      "background": "https://image.tmdb.org/t/p/w1280/tKvVgMfM6GS4AGZn2KhP8bX1mJm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/oGcjxm8gwgOgRvZ5TAsrCiwdLoS.png",
-      "description": "Posted on r/movieleaks 2026-10-16"
-    },
-    {
-      "id": "tt36271247",
-      "type": "movie",
-      "name": "Clean Hands",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36271247/img",
-      "background": "https://image.tmdb.org/t/p/w1280/py3XG3mFkdVMcw7VwfZ4HaXZIIU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/z8mXgFsayz2D1jIEHkbkoSaltoE.png",
-      "description": "Posted on r/movieleaks 2026-10-16"
-    },
-    {
-      "id": "tt38672588",
-      "type": "movie",
-      "name": "Masterplan",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt38672588/img",
-      "background": "https://image.tmdb.org/t/p/w1280/fAlQZsCOCvxOj0PmFmt4i8IWR2u.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/At6dSS7TWU8qzxjqlupn10cegcF.png",
-      "description": "Posted on r/movieleaks 2026-10-16"
-    },
-    {
-      "id": "tt15240120",
-      "type": "movie",
-      "name": "Dementium",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt15240120/img",
-      "background": "https://image.tmdb.org/t/p/w1280/qQovzTFV4t5eXRvoyoNCvOeHU9l.jpg",
-      "description": "Posted on r/movieleaks 2026-10-14"
-    },
-    {
-      "id": "tt9174288",
-      "type": "movie",
-      "name": "Let's Have Kids!",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt9174288/img",
-      "background": "https://image.tmdb.org/t/p/w1280/dtOHrO67PmcU8foXQIt3vHhNpX7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qufTSgXGkxaCA86SgPxNclnkgVB.png",
-      "description": "Posted on r/movieleaks 2026-10-14"
-    },
-    {
-      "id": "tt29630464",
-      "type": "movie",
-      "name": "Don't Move",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt29630464/img",
-      "background": "https://image.tmdb.org/t/p/w1280/1b0wNCRLYT3mGwvHyTEbqOk98Ix.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/iiFD2wdMASgmiKfeZ3P21QzoRUL.png",
-      "description": "Posted on r/movieleaks 2026-10-14"
-    },
-    {
-      "id": "tt9601292",
-      "type": "movie",
-      "name": "The Fix",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt9601292/img",
-      "background": "https://image.tmdb.org/t/p/w1280/dJTWIecL2vxsCRl5G0lRhPsfrhc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/e8GdKxhgIBVR06z1Xar4g2RHrN7.png",
-      "description": "Posted on r/movieleaks 2026-10-14"
-    },
-    {
-      "id": "tt34384900",
-      "type": "movie",
-      "name": "Love of Your Life",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt34384900/img",
-      "background": "https://image.tmdb.org/t/p/w1280/4hneB0UFKOZAGJHqJ3VhDcG72uH.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uhuoKyXfPZgzWdHhvC27VfdzUT.png",
-      "description": "Posted on r/movieleaks 2026-10-14"
-    },
-    {
-      "id": "tt35180305",
-      "type": "movie",
-      "name": "Last Chance Motel",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt35180305/img",
-      "background": "https://image.tmdb.org/t/p/w1280/eRENo77EGCRxudiLEpQg2h3XHqh.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dPMFtU5uDDxcaXAyD9rkEnARjNo.png",
-      "description": "Posted on r/movieleaks 2026-10-13"
-    },
-    {
       "id": "tt37818327",
       "type": "movie",
       "name": "The Sun Never Sets",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt37818327/img",
+      "poster": "https://image.tmdb.org/t/p/w500/hpzzGHyVN4nE0GzqoAu12ko6ER3.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ckDLzhqHG40CoNUwQWrAvzCYRIe.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/jEm9vSmY3pyZf2dClWIpKuNXIzR.png",
-      "description": "Posted on r/movieleaks 2026-10-13"
+      "description": "While on an unexpected break from her older, divorced boyfriend, a woman runs into her ex-partner, plunging her into a volatile love triangle that threatens to undo her life.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tt27369017",
       "type": "movie",
       "name": "Hope",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt27369017/img",
+      "poster": "https://image.tmdb.org/t/p/w500/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/hJG3cSi9z40smOi4Fac07xIlAqZ.png",
-      "description": "Posted on r/movieleaks 2026-10-13"
+      "description": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tt37281055",
       "type": "movie",
       "name": "Buddy",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt37281055/img",
+      "poster": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ytoLEl5yDaxB8AtZ52uKWjaQ9ql.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/wJ3Nfqd0QRHxcXuHQ9i8FEPrjuU.png",
-      "description": "Posted on r/movieleaks 2026-10-13"
-    },
-    {
-      "id": "tt33214716",
-      "type": "movie",
-      "name": "The Florist",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt33214716/img",
-      "background": "https://image.tmdb.org/t/p/w1280/lpk0MwAn0UA3qCy9Iub4xMe15gv.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9lTDbOAbW4rfzmKIdEkoadAVkTd.png",
-      "description": "Posted on r/movieleaks 2026-10-12"
+      "description": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tt36980182",
       "type": "movie",
       "name": "The Incomer",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36980182/img",
+      "poster": "https://image.tmdb.org/t/p/w500/iccroKK1eUTdCnLfmp7I3YXwAKF.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/e5PVIoe27b1jdDXHlz975J7p3FH.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/s3NSCNF4dFewbSe2aBITQsgTxIy.png",
-      "description": "Posted on r/movieleaks 2026-10-12"
+      "description": "On an Orkney isle, siblings Isla and Sandy survive by hunting seabirds, retelling the stories of their ancestors, and defending the isle from dreaded \"Incomers\". Their world is upended with the arrival of an awkward council worker who has come to uproot them from their homeland.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt46659729",
+      "type": "movie",
+      "name": "Clown Panic",
+      "poster": "https://image.tmdb.org/t/p/w500/pZ15WSO7UzzJ297SLBMvxHNQDC1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/51M331d6lEMidnZlAEbTKox5ih4.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eJwnd2R9AQApzzUruDJqmJ8ptMK.png",
+      "description": "In 2016, South Carolina children spotted clowns in woods. Reports spread across America, causing lockdowns and probes. Using archival content, and interviews, examines how fear and social media transformed a strange myth into hysteria.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt32588798",
+      "type": "movie",
+      "name": "Practical Magic 2",
+      "poster": "https://image.tmdb.org/t/p/w500/ogwQOLbCfncjvBhFb5l0OmQH8KC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oIglj0Jy9duG4LnrRUpH8n001Pk.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1XPnUdi7xocaAW2YGYBmddGmI3h.png",
+      "description": "The Owens sisters must confront the dark curse that threatens to unravel their family once and for all.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt25399154",
+      "type": "movie",
+      "name": "Rose",
+      "poster": "https://image.tmdb.org/t/p/w500/4k3ph6BoeZr7IMiQx8ioEV8d9cJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1KUzZMCBOtInUFoGUEJJsQyQKVi.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/iLlb9pOCTr9PGNR2NQSx5r2sgc7.png",
+      "description": "In the early 17th century, a soldier arrives at an isolated Protestant village in Germany claiming to be the heir to an abandoned farmstead. Even though he proves to be a good man, the villagers’ suspicions about his identity grow and they force a reckoning.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt23148884",
+      "type": "movie",
+      "name": "Funny Money: The Dane Cook Story",
+      "poster": "https://image.tmdb.org/t/p/w500/5oKnnzzoOJk8v1wR4Qal8iRgllg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uK74mGQvWIWE08jxOvSCb64RAj6.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kvLuZbJiJWta9YvEf6ow7f3R3Lx.png",
+      "description": "Comedian Dane Cook revisits his climb from stand-up stardom—and a devastating family betrayal that cost him millions—in this candid documentary.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt37520267",
+      "type": "movie",
+      "name": "Flush",
+      "poster": "https://image.tmdb.org/t/p/w500/ypund0tJ6ucQDoWfvM7t0kn1FpC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rx5BlsUw8LBZFf1YPJkv2yuo4H0.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt37520267/img",
+      "description": "A middle-aged cocaine addict becomes trapped in a nightclub bathroom while trying to win back his ex-girlfriend, setting off a night of increasingly bizarre and grotesque chaos.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tt40902212",
+      "type": "movie",
+      "name": "R.L. Stine's Pumpkinhead 2",
+      "poster": "https://image.tmdb.org/t/p/w500/4liM7YBglVRk2UVuKsN7YQDmMpr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/osHkvmg97Trv1QHVW1WIObbN1pu.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4esTGnlHenwFNisAoLVA7h11I3V.png",
+      "description": "Sam and Becka race to stop a new Pumpkinhead curse from claiming the entire town of Redhaven.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt43739386",
+      "type": "movie",
+      "name": "V/H/S/MIXTAPE",
+      "poster": "https://image.tmdb.org/t/p/w500/uS8yoiA6NfsuYeOTbVfpem8Ib9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yIDZiYea2Bah1yLYz14jlC89WJ5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/sk5s70Fsd5vxGw6FwnMZs5tTJZt.png",
+      "description": "V/H/S/MIXTAPE cranks the volume on horror with a blood-soaked collection of cursed music videos, terrifying performances, and found footage. Press play. Pray it stops.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1162240",
+      "type": "movie",
+      "name": "Chinese Erotic Movies",
+      "poster": "https://image.tmdb.org/t/p/w500/1NgnCYy0JfkaxKxThZZpr0tKPDN.jpg",
+      "background": "https://image.tmdb.org/t/p/w500/1NgnCYy0JfkaxKxThZZpr0tKPDN.jpg",
+      "description": "A full length documentary on sexy Chinese movies (including sizzling scenes from EROTIC GHOST STORY, SEX AND ZEN, CONFESSIONS OF A CONCUBINE, SEX AND THE EMPEROR and many more.",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "tt31049299",
+      "type": "movie",
+      "name": "Animals",
+      "poster": "https://image.tmdb.org/t/p/w500/iISM36voS1E8gX9BM0DVK0kgi3E.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5yzM78Tp8nYwSCQtyRcmnHmCn5C.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dl6aDoFDDjTgNMI4Cui2GmKZUpR.png",
+      "description": "When the son of an L.A. mayoral candidate is kidnapped, he and his wife have a few hours to come up with the ransom payment. With most of their money spent on his political campaign, they have to get their hands dirty and expose a side of their lives they never intended to see the light of day.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt28498219",
+      "type": "movie",
+      "name": "Matchbox the Movie",
+      "poster": "https://image.tmdb.org/t/p/w500/aHhHRz6nOpwkqJs5ASeRGAdK2dt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jdJsnhHfkIi3J7jwfiCFT4gXNx5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/m68Dkn7fNnhgsvV9VhzxfLFbQMe.png",
+      "description": "When a group of former childhood friends reconnect, their reunion takes a wild turn as they stumble upon a dangerous international plot—and must save the world.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt32298494",
+      "type": "movie",
+      "name": "Late Fame",
+      "poster": "https://image.tmdb.org/t/p/w500/bcyXE0p4XmZUlcxvTDbvdG9lgsN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vZtrJjhxMUhlnvdNd83nFJsWZsO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/i5LbA7MOTUL8mWltfY4u1wKLXuw.png",
+      "description": "At the very end of the 1970s, post office worker Ed Saxberger wrote a book of poetry that nobody cared about. After an eager and flattering fan appears on his doorstep, Saxberger is beckoned into a coterie of young admirers who anoint him a rediscovered genius. The group of downtown bohemians is led by their \"tragic heroine,\" Gloria. Intoxicated by the attention, and Gloria's alluring presence, Saxberger gradually reckons with the authenticity of his newfound poetic circle.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt32268691",
+      "type": "movie",
+      "name": "Onslaught",
+      "poster": "https://image.tmdb.org/t/p/w500/eAs7G3yFaULpfwfVdGvPo5HmFJS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pmPXXniQlb4EdYY0gVZO90rf54F.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bDjcbJZL2JpBuyab36UZzpEMTGO.png",
+      "description": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt31192372",
+      "type": "movie",
+      "name": "Fall 2: Deadpoint",
+      "poster": "https://image.tmdb.org/t/p/w500/fgSm5ylwiXbIHn8UbUXDjk9RRu4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nGau0KBOaRILSK5MqFcuTfv7GMl.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zh2WOCt6cXbBuSFrmdUT1vvM9K1.png",
+      "description": "On a perilous climb across Thailand's Mount Kwan, two climbers become trapped thousands of feet above the ground, where vertigo-inducing heights, sheer exposure, and impossible odds turn every moment into a fight for survival.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt32393988",
+      "type": "movie",
+      "name": "Insidious: Out of the Further",
+      "poster": "https://image.tmdb.org/t/p/w500/4tTrW9dXCByS5wt2pXVWb58zNjz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3KBNJDhN5SpcQxWCNHcvBS9IeXp.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/f65DhAYFi98FsRi4RWHTKkFtChu.png",
+      "description": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt22084616",
+      "type": "movie",
+      "name": "Spider-Man: Brand New Day",
+      "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dGMb0iSnNp7UMAHkKX63Kh6AJvy.png",
+      "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt28553375",
+      "type": "movie",
+      "name": "De Gaulle: Résistance",
+      "poster": "https://image.tmdb.org/t/p/w500/ylXQDz9eAQuC785UQaz5wum2GSe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dwUzYvKHEYsw8dOfv0M5mQf27hU.png",
+      "description": "June, 1940. France collapses and signs the armistice. In the midst of the chaos, one man refuses to give up. Alone against the odds, this unknown general flees to London to save what remains of freedom.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:991246",
+      "type": "movie",
+      "name": "999 Tamil Movie",
+      "poster": "https://image.tmdb.org/t/p/w500/pftH6OQIZ7kE1TmXP6hT0odotax.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aYLIZMB3v7c14PGDhdzEawkilWg.jpg",
+      "description": "Megna hails from a hill station remote village in Tamilnadu, she is uneducated, low in her financial condition, simple, and more beautiful. Once a Thailand photographer visits the place and accidentally meets Megna, he is drowned by her beauty and wanted to make her a big model by taking her to Thailand. Megna agrees to that and she became a big model, In between, she faces an injustice which is very cruel what happens next is the rest of the story.",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tt37535100",
+      "type": "movie",
+      "name": "Bethlehem Kudumba Unit",
+      "poster": "https://image.tmdb.org/t/p/w500/uaSZiH6yoGaVJcqzKtrfSkqDuHX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zms3m4kVz7RXmobU1B0nhrvUEmP.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/iCsnh0rgqjtBMY1dPd2sBhdkXZ7.png",
+      "description": "Ashley's homecoming from abroad takes an emotional turn when a wedding next door stirs memories of her first love, Justin.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt37853455",
+      "type": "movie",
+      "name": "One Night Only",
+      "poster": "https://image.tmdb.org/t/p/w500/f1v8IcYcQggeq1N0unoMJMrzTd9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bpll0oy6gHwLvypfFNfT2QI4VkT.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/AaHXwuFNm0gknm5FqwcjGxT415V.png",
+      "description": "Two love-starved strangers crash into each other on the one night of the year when single people are allowed to have sex.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt36983905",
+      "type": "movie",
+      "name": "The Uprising",
+      "poster": "https://image.tmdb.org/t/p/w500/7TUl15TOsIvndKlgMWTtLgtEzZP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kAlAFblqBI6aGXItR4DRpT5Tozg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/drBOdj4htH0Chlno2Ctt6OxCGgJ.png",
+      "description": "As war and plague devastate 14th-century England, a humble peasant ignites a rebellion, uniting an army of commoners to defy the King’s might in a desperate fight for justice and survival.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt17524850",
+      "type": "movie",
+      "name": "Ghost Light",
+      "poster": "https://image.tmdb.org/t/p/w500/ujPLJHM0K8wOCLDkHbHqskHCn9m.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6JQ41noDH8iyejUxPaJpPBwU7mR.jpg",
+      "description": "Actress Marion Neal finds herself mired in a lawsuit over the rights to her playhouse. As strange occurrences begin to take place, the hidden truth emerges regarding an intricate web of interwoven conspiracies and villainous agendas.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt33095251",
+      "type": "movie",
+      "name": "Tony",
+      "poster": "https://image.tmdb.org/t/p/w500/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uQvz6NdyhoWE6dMurFn0BriLIv9.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2FxtH9oC4p2ZUaO8Q656MSe0YD6.png",
+      "description": "A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt27802226",
+      "type": "movie",
+      "name": "Virginia Woolf's Night & Day",
+      "poster": "https://image.tmdb.org/t/p/w500/6psNzdIymhnN8KQggL4tiZRNIXg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1whoQ0wcc0GE7a5cSNG6CEhGMYu.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3WeLV1pWLf2lNnRs47omu3C1dqF.png",
+      "description": "In 1910 London, an independent-minded young woman challenges her family’s expectations of marriage to pursue astronomy, questioning the restrictions of society, love, and tradition as she searches for a life of her own.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt46076019",
+      "type": "movie",
+      "name": "Kill. Bury. Print.",
+      "poster": "https://image.tmdb.org/t/p/w500/lW2E1jC61YNJq46Wald6kvcUInF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ijx1AdiUtVU4Zzh7R0ZhqlGQcrP.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/q8DQ3nuix3KNuA7knh8DwcpcQ8U.png",
+      "description": "When the McCurtain Gazette, a small family-run newspaper, begins reporting on alleged sex, drugs, and violence within the county sheriff's office, they find themselves the target of the sheriff's retaliation. Tensions escalate when the paper obtains a secret recording revealing the sheriff and local officials allegedly discussing having the family killed, turning a local investigation into international news.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt31349844",
+      "type": "movie",
+      "name": "Runner",
+      "poster": "https://image.tmdb.org/t/p/w500/vJk2TW1QZAmBiD7oj9ZF9EPTYY1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ejW2cyJRy7S39ybQ9mLiPMeFbWB.png",
+      "description": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt34150444",
+      "type": "movie",
+      "name": "The Legend of Juan Jose Mundo",
+      "poster": "https://image.tmdb.org/t/p/w500/nQl2GGyMxi8WrwqI2SYJfa6dNEZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lF6iuytzv7ngoNrQ0cmRZvXsoui.jpg",
+      "description": "In 1980s suburban New York, a teenage girl becomes infatuated with a charismatic Spanish exchange student staying with her family, even as he romances several girls in her class and challenges her ideas of love.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tt31216533",
+      "type": "movie",
+      "name": "500 Miles",
+      "poster": "https://image.tmdb.org/t/p/w500/FhRosui9MSdxdyD3h0skOFhqED.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zpH5kZbQYcbRFTurvptemtFozy0.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/98X919jpgU7qdFEXtR3tCdyCNIH.png",
+      "description": "A broken family is forced to come together when 16-year-old Finn and his livewire younger brother Charlie run away from trouble at home in England to reach their estranged grandfather on Ireland’s stunning and wild west coast.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt36744394",
+      "type": "movie",
+      "name": "Whiskey Run",
+      "poster": "https://image.tmdb.org/t/p/w500/hm1HnGj9uCM3gBuxJ92d2AONExU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/j6Ni8rVtc0xiJwlJnNjV5DddRV7.jpg",
+      "description": "Once a prolific thief, Tyson Richmond now lives out of his car trying to make it big as a musician in Nashville, Tennessee. Despite swearing off a life of crime, Tyson decides to take a quick job heisting a pricey bottle of Whiskey from one of Nashville's biggest country music stars. What he discovers, however, will either bring untold riches or land him in jail for good.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tt35991849",
+      "type": "movie",
+      "name": "No Evidence of Man",
+      "poster": "https://image.tmdb.org/t/p/w500/k9tUijJKzjrTv3idj6pMiagTppg.jpg",
+      "background": "https://image.tmdb.org/t/p/w500/k9tUijJKzjrTv3idj6pMiagTppg.jpg",
+      "description": "In the wake of a crushing breakup from his long-time girlfriend, Peter escapes to the mountains to cleanse his spiritual palette.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:484421",
+      "type": "movie",
+      "name": "Money or Bullets",
+      "poster": "https://image.tmdb.org/t/p/w500/dyLtoT1TCE2ZZin6DoKh4pkfnBz.jpg",
+      "background": "https://image.tmdb.org/t/p/w500/dyLtoT1TCE2ZZin6DoKh4pkfnBz.jpg",
+      "description": "A young Colombian boy flees his country to avoid conflict. A longtime cousin in the U.S. introduces him to the world of illicit business, not knowing that the wing he's under is part of the dark organization that seeks vengeance.",
+      "releaseInfo": "2012"
+    },
+    {
+      "id": "tt39494460",
+      "type": "movie",
+      "name": "Hands Up Who'd Like a Hug?",
+      "poster": "https://image.tmdb.org/t/p/w500/3htJBluj19sBh8ytmLzuhrlpToA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wF3MBqTraEoh2SKujepdgoxY5aB.jpg",
+      "description": "An oddball young millionaire who can't make friends, sobers up a homeless drunk in an effort to make him his first friend.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt39182249",
+      "type": "movie",
+      "name": "Kidnapped in Her Own Home: The Martha Carelli Story",
+      "poster": "https://image.tmdb.org/t/p/w500/24o9ECIyaEBxAEUXLqes4LsAwuD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oyJ8zJJMAqtHTXZWxlPNhxfnDWN.jpg",
+      "description": "Follows Martha Carelli whose life is shattered when an escaped convict takes her hostage and forces her to drive his getaway car. She must outwit her increasingly volatile captor to survive.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt37286874",
+      "type": "movie",
+      "name": "The Rough Patch",
+      "poster": "https://image.tmdb.org/t/p/w500/64L1vgOK9bvsVgfu7hbnWcRWoox.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2vjk3bt4mpvzDWqV2CxmxNI0561.jpg",
+      "description": "Ben, a gifted skater with a crush on the school's queen bee, and Lionel, his bold but clueless best friend, chase popularity in their final year...until a run-in with a local drug lord makes them wish for their old lives back.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt27557561",
+      "type": "movie",
+      "name": "The Snare",
+      "poster": "https://image.tmdb.org/t/p/w500/vfRfUcRbqqUBntpuJD9q4B4iZtY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fi93gir8BfQnxCuapAOlcloRYGl.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt27557561/img",
+      "description": "When a high school student is arrested with a small amount of drugs, the police pressure her to become an informant—forcing her to choose between the people she most loves and the future she's worked so hard to create.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt34735922",
+      "type": "movie",
+      "name": "Bloody Tennis",
+      "poster": "https://image.tmdb.org/t/p/w500/3lc1DsvKGUEtAcd8Od0viYk327Y.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8dFWk2VWYKFnujoDWibTdFpnVmd.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3KRNC1xIaZd9fSXXCZmfzjIrMVI.png",
+      "description": "Sophie joins a prestigious tennis academy, where the brutality of competitive sports is taken to its extreme and only the hungriest survive.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt6933238",
+      "type": "movie",
+      "name": "UNABOMBER",
+      "poster": "https://image.tmdb.org/t/p/w500/39aMkR8Y5vhCG9dTkjiqRl8AVqp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fADahnU1BPuErlIcALx65eJdtQo.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uzfKF1RAAbKEgQXaSl0x14zAfIN.png",
+      "description": "Follow Ted Kaczynski's transformation from Harvard prodigy into the infamous Unabomber. Subjected to controversial psychological experiments by Professor Henry Murray, Kaczynski's troubled past resurfaces decades later when his manhunt, led by FBI agent Joanne Miller, brings to light the chilling consequences of ambition and isolation.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt29494959",
+      "type": "movie",
+      "name": "The Deputy",
+      "poster": "https://image.tmdb.org/t/p/w500/qL654LNOfBu49e12jnnQIv6mny.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3WBGquZOd4iNl288BmWzkp0Fbdy.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bCmgLJxpjsKsu4eEkWhGkuSAkw2.png",
+      "description": "A young sheriff's deputy finds himself in the crosshairs of dangerous criminals when the dead body he is assigned to keep an eye on disappears from a crime scene.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt43596978",
+      "type": "movie",
+      "name": "Pulp: What Do You Do for an Encore?",
+      "poster": "https://image.tmdb.org/t/p/w500/iOdcLIc1mAlczfD1Mq6dg4IupIh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7VDiAet6Cj0G5TQMdu3DibuJte2.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/p33mpkUl2sJBHSzYz6b3oQFAz8.png",
+      "description": "A fusion of the brilliantly choreographed stage spectacle of Pulp’s biggest ever arena show — part of the global tour for More, the band’s first album in 24 years — with four decades of colorful, never-seen-before archival material.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt19064024",
+      "type": "movie",
+      "name": "Complicated",
+      "poster": "https://image.tmdb.org/t/p/w500/xl6hXyDjOVGcPhnsK3booIkyuug.jpg",
+      "background": "https://image.tmdb.org/t/p/w500/xl6hXyDjOVGcPhnsK3booIkyuug.jpg",
+      "description": "In a time when the failures of healthcare in America are coming under scrutiny, COMPLICATED tells the poignant story of kids with complicated illness suffering at the margins of mainstream medicine—and their parents who risk losing them if they go too far to help: a shocking look at a hidden epidemic in pediatric care when complex disease, lack of research, and the limits of child protection collide.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tt27511235",
+      "type": "movie",
+      "name": "One More Game",
+      "poster": "https://image.tmdb.org/t/p/w500/xN9xl2DueIt3R25zI07ozszUXva.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tOKfTsZ5aSsYxjVLzf0tENrBR5R.jpg",
+      "description": "Martin, a 16-year-old from Čučer-Sandevo, Macedonia, dreams of becoming a star as a professional gamer — an aspiration that conflicts with his mother’s wishes for him to have a traditional education. When his best friend, Dimitar, gets the opportunity to try out for Europe’s top eSports team, Dynasty, Martin eagerly embraces the chance to make his mark.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt39528902",
+      "type": "movie",
+      "name": "Don't Be Shy!",
+      "poster": "https://image.tmdb.org/t/p/w500/lBeDq7KmZaQNnnIXgExCAmfLMqT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xnGBwwD9QjeQeRKzDEVp0cNAEFe.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vhmPqjJgCpD3YgkMJ0IQNKxap01.png",
+      "description": "Quintessential Mean Girl, Shyamili ‘Shy’ Das, finds herself suddenly relegated to Loser-ville when Mayank, her boyfriend of three years, suddenly dumps her. But Shy, all set to get her revenge, finds herself falling into friendship and compassion with someone unexpected… Mayank’s new girlfriend - Tara.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt37654454",
+      "type": "movie",
+      "name": "Boorman and the Devil",
+      "poster": "https://image.tmdb.org/t/p/w500/4HJzmhP8iMzkIQ7cjr2zfIcReiK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/igS7kqXk6KJX7pe3xOHsWfKrgmp.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/d4ehbbGwHDZtye8A2ZykHGfWChw.png",
+      "description": "Featuring commentary from surviving participants, as well as other filmmakers and critics, this documentary chronicles the career of director John Boorman and the tumultuous production of his film Exorcist II: The Heretic, exploring its critical and commercial failure, how it changed the industry, and the importance of risk-taking in art.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt44085358",
+      "type": "movie",
+      "name": "Neil Peart: No One's Disciple",
+      "poster": "https://image.tmdb.org/t/p/w500/7FoNihuGcbhKsjLcCPalHZXq8Tf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jFG4BHWbkISWxK6zs3ionv06cgV.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6Ky5jNnI8Kw251Y2Ful7bxfLCCf.png",
+      "description": "Geddy Lee and Alex Lifeson team up with four revered drummers — Stewart Copeland, Danny Carey, Chad Smith, and Gavin Harrison — for an exhilarating and poignant tribute to late Rush legend Neil Peart.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt37547609",
+      "type": "movie",
+      "name": "CHAT",
+      "poster": "https://image.tmdb.org/t/p/w500/vrRq1li3Yfbz5ntRnH7k7zRkarO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cVCFsTKdeNX7iA3PW850cqwjPU8.jpg",
+      "description": "A family's fresh start unravels when their son discovers an AI powered tablet, unleashing a wave of terror tied not only to the supernatural but to dark secrets of greed and corruption that surround them.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt14604836",
+      "type": "movie",
+      "name": "Clutch",
+      "poster": "https://image.tmdb.org/t/p/w500/lHaTfA5UvjDpZwlDWweh1p0wIxP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sKXh5XycO1zzF5efsRdnZ1Ir9M4.jpg",
+      "description": "A ride-hailing driver is hijacked by a criminal on the run from his crime boss, setting in motion a series of events, placing both their lives in peril.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tt36016626",
+      "type": "movie",
+      "name": "Mermaid Beach",
+      "poster": "https://image.tmdb.org/t/p/w500/1VD9jPmGUkaEQg8h2OI70KApYEr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2eFUv3q2nu0Y4yeRZMJVAzXnYRw.jpg",
+      "description": "Two sisters move with their mother and stepdad to a new town by the sea. As they try to get used to their new home, they make a startling discovery that changes their lives forever.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt34673881",
+      "type": "movie",
+      "name": "Blackout",
+      "poster": "https://image.tmdb.org/t/p/w500/gFy3I3hJeLKKJt8EGpc1ZbGTwoH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/83uchihWWD5Kd6OcPI7R51gcn1k.jpg",
+      "description": "After a nuclear strike devastates California, a group of veterans and criminals trapped in a warehouse must fight to survive marauders, radiation, and each other in a world where the line between good and evil is gone.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt36646880",
+      "type": "movie",
+      "name": "Parallel Tales",
+      "poster": "https://image.tmdb.org/t/p/w500/eK7CmUQm6cIP8kOekSW0n4a37Am.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mJxnzi4GNQ5i9HGLcTwyrqCEKkl.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt36646880/img",
+      "description": "In search of inspiration for her new novel, Sylvie spies on her neighbors in the building across the street using a telescope. When she hires young Adam to help her with her daily routine, she has no idea that he will turn her life and her work upside down, until the fiction she had imagined surpasses the reality of them all.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt12446086",
+      "type": "movie",
+      "name": "Legend of the White Dragon",
+      "poster": "https://image.tmdb.org/t/p/w500/k0L5ZQP4PjdNziVGvcOeaihXyCc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3xiLFw1af1NtAxIcgLaGNVCJtFJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/lpz2s32fiYwe9OVv5BmdjSC8BTF.png",
+      "description": "Forced to hide in the shadows, fugitive hero Erik Reed must clear his name to reunite with his family. Standing in his way is a mysterious villain obsessed with destroying the White Dragon for good.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt6628920",
+      "type": "movie",
+      "name": "Idiots",
+      "poster": "https://image.tmdb.org/t/p/w500/l1JFNC1SdgyXVr7BaD5ehaYBvOC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/keFyE4bqrfiXruon9i44q2tMKbl.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/icOjb0xgKgdkNhxEhFMYGOAdryO.png",
+      "description": "Two rock-bottom drivers transport a wealthy teen to rehab, but their simple job spirals into a chaotic journey of drugs, danger, and crime as their passenger derails their plans.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt37971717",
+      "type": "movie",
+      "name": "One Last Shot",
+      "poster": "https://image.tmdb.org/t/p/w500/niQ4NBh2jqAf1hDZP5m6ReWFAb7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7AArZYRp6zGtbvSbbqoHn9xFp0L.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eUfI2sn6ZYlKfjFxNY7EKIGJIa9.png",
+      "description": "Navy Seal Jake Harris must stop a team of mercenaries, led by his disillusioned former comrade, from disabling the US missile defense network.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt35298123",
+      "type": "movie",
+      "name": "Teenage Sex and Death at Camp Miasma",
+      "poster": "https://image.tmdb.org/t/p/w500/jcGvB76v8p1sqYXXkBetWASV0uM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qNAG8RHWfpS1ZsK2Z9oygVN9uuE.png",
+      "description": "An ambitious director sets out to revive a faded slasher franchise, but her meeting with the film’s reclusive original star spirals into a terrifying maze of obsession, fear, and blood-soaked delusion.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt36893729",
+      "type": "movie",
+      "name": "Ice Cream Man",
+      "poster": "https://image.tmdb.org/t/p/w500/w2dr5aFRtRB1ojcHbCEPlfTXkbf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3DV7c9FoogMORFGUFDbTcCtzxOr.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xPECqXn0jAYTvo7O5KqiHyNHhLq.png",
+      "description": "An idyllic summer town descends into madness when an ice cream man serves kids sweet delights with horrifying results.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt33305867",
+      "type": "movie",
+      "name": "Spa Weekend",
+      "poster": "https://image.tmdb.org/t/p/w500/uhx4YjT9YbSxrKVE7GWJdjI412J.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ftFf9sfJq69xJ0AuiaIuDKBtfzg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/iZoXvejO50O8xlVJoSJS3qWcTfo.png",
+      "description": "Four lifelong friends realize that somewhere between careers, relationships, families, and everyday responsibilities, they’ve forgotten how to take care of themselves and each other. Burned out and overdue for a break, the women escape to a luxury spa retreat for an unforgettable weekend dedicated to fun, laughter, and a lot of really bad decisions.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt43617372",
+      "type": "movie",
+      "name": "You+Me - Against the World",
+      "poster": "https://image.tmdb.org/t/p/w500/bAbBNVplg7h79sm94OyHeKk8Phz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nkEhDomjmPHJSA4Tx8pxv0NlKEy.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/aXWC2XPcpn7Ta8KHzt1NCKXxJBi.png",
+      "description": "Alma Lancaster, 18, appears to lead a perfect life within a wealthy family who believes she is studying law. In secret, she pursues her true dream: filmmaking. On campus, she meets Vadim Arcadi, 20, a magnetic and solitary rebel with a troubled past. Forced to collaborate on a student film, they clash, grow closer and fall in love — despite themselves. But someone is watching them, determined to tear them apart and expose secrets that could destroy both Alma and Vadim.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt16478058",
+      "type": "movie",
+      "name": "Best of the Best",
+      "poster": "https://image.tmdb.org/t/p/w500/9soOjsZ91vtMzypK2F3MC378JI5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5m1j7Wibh3HnZq5QHm97v8dI3GH.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/GMJnz1j3QSypwGnelO31EgAKj5.png",
+      "description": "Two childhood besties join UCLA's competitive Bollywood-fusion dance team, only to find the road to the US championships is fiercer than they imagined.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt35936560",
+      "type": "movie",
+      "name": "Do Us Part",
+      "poster": "https://image.tmdb.org/t/p/w500/6GCPxCcpWTPhfgguAWP0QH2uUh2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w0w5uzc3rZCkjuAVrN0QWjSbhEh.jpg",
+      "description": "When Rose—Ryan’s college best friend and unrequited love—crashes his wedding with a change of heart, years of buried emotions threaten to shatter his world. As Ryan reels, his best man must navigate a minefield of secrets to get his friend to \"I do\" before the past rewrites the future.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt29514817",
+      "type": "movie",
+      "name": "Best Boy",
+      "poster": "https://image.tmdb.org/t/p/w500/pkKonz6i3Ug1IFmQYQ28NK1CZVZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sGf33rpLtalped5ifFXUr0FH27R.jpg",
+      "description": "After the death of their abusive and tyrannic father, three children – now adults – and their aging mother return to their long-abandoned summer cottage. They will have to partake in a strange competition that tore their family apart 30 years prior – a nightmarish return to the past for the family's children.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt40231163",
+      "type": "movie",
+      "name": "Run Hide Fight: Infidels",
+      "poster": "https://image.tmdb.org/t/p/w500/gkVq1Pd46NF7AP5XQZfRHjQfCXX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xSrMnN6IBmNgQqAbECRPZO8Ielv.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/b57TMCh4LkBCFTjgQJaXWvr6irT.png",
+      "description": "When radical Islamist terrorists hijack a liberal college's pro-Palestine encampment, a ragtag band of red-blooded students, a security guard, and a Delta Force vet must arm up to save their clueless peers.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt35519455",
+      "type": "movie",
+      "name": "It Ends",
+      "poster": "https://image.tmdb.org/t/p/w500/6dfAGvZWbJnzWfSZ8gxFj63BNAH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9Wf1xwPOycnxvdVnpr6Di381Zf.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zdQxpyMN8sVaOeViiTyumnTUwqO.png",
+      "description": "A group of recent grads head out on a late night drive for grub, hoping to enjoy one final hangout before their paths diverge. Instead, they accidentally turn onto a never-ending, two-lane hellscape surrounded by untold horrors and cosmic forces beyond their understanding. Cramped together inside a Jeep Cherokee and with the miles stretching infinitely ahead, they face a choice: embrace their new existence or fight to escape it.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt38630008",
+      "type": "movie",
+      "name": "Gator Face",
+      "poster": "https://image.tmdb.org/t/p/w500/tUkIHTfiMIa5ipTvgYZW86fIoQX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qLPLBWEyjlpCaNOt3NHiM8dmLAB.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ywAXVXrb7a0wvV8EA01Ae5nrMSJ.png",
+      "description": "A Florida vacation becomes a blood-soaked fight for survival when a group of friends are hunted through the swamps by a savage cult that feeds its victims to ravenous alligators in the name of an ancient reptilian god.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt27706593",
+      "type": "movie",
+      "name": "The Rivals of Amziah King",
+      "poster": "https://image.tmdb.org/t/p/w500/xAdcsPCcW3I0bS4zUwDHWWZjSpd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nBSlvQrDX60rmngwcxMeMq33I9m.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6eXy55BkHwua4TMmBedwbpx8O6z.png",
+      "description": "Deep within the backwoods of rural Oklahoma, charismatic and musically gifted Amziah King herds a bluegrass-playing band of misfits while overseeing the premier honey-making operation in town. When Amziah’s estranged foster daughter unexpectedly returns, Amziah leaps at the possibility to renew connection and create a family business. But the honey game is ruthless, and Amziah’s rivals threaten to destroy everything he has built.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt2355896",
+      "type": "movie",
+      "name": "Life Support",
+      "poster": "https://image.tmdb.org/t/p/w500/AdTvNdus38Y9ir5i411lFv7AFQe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tDvU9GhVEjuzGH09TwJWdr3QbXS.jpg",
+      "description": "Since October 2023, Gaza has been sealed from the world-except for one group. International doctors breach the blockade, what they find is not just a humanitarian crisis, but a calculated dismantling of life itself.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt27165187",
+      "type": "movie",
+      "name": "The End of Oak Street",
+      "poster": "https://image.tmdb.org/t/p/w500/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jTJ8vWFYbHYCZobgjJEs44MOZN7.svg",
+      "description": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt38953026",
+      "type": "movie",
+      "name": "Lion Fist",
+      "poster": "https://image.tmdb.org/t/p/w500/ezFIXWTbIXlBuZ4kKgto4N3i3of.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mfevSm3elJX1IqCjBxC7bGl07s2.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5TQhjSRoOcQwXmbcvgIgVG1EmAG.png",
+      "description": "Martial arts fighter Joe goes to prison for four years and takes his wife's blame for a drug bust. After his release, he learns that his son needs expensive surgery because of a life-threatening tumor. Joe's only chance to save him: a brutal all-styles tournament with a $100,000 prize.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt24057286",
+      "type": "movie",
+      "name": "One of the Good Ones",
+      "poster": "https://image.tmdb.org/t/p/w500/zuAzDGV3mSRpW0sZaZkexL2phx1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qxJk1j5FgTyVnk6cep2trOWMBEv.jpg",
+      "description": "In a system corrupted by politics, greed and sex, there's an honest man in Buffalo who's made it his life's mission to hold his peers accountable. Dean Alessi is an attorney in Buffalo's Lawyer Disciplinary Office who fights for justice, even as he battles his own personal demons. Dean took an oath to protect the public from bad lawyers, and is willing to risk everything to keep that sacred promise. As the bodies pile up, Dean puts his own life on the line when he disobeys orders to expose a corrupt District Attorney who has committed the ultimate ethical wrong - murder.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt30188981",
+      "type": "movie",
+      "name": "A Perfect Copy",
+      "poster": "https://image.tmdb.org/t/p/w500/vRnF1UlOw4cm8UTBz3Pe6m3Yq8b.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yE2ERfzWhuR7tUP55jfDEuySkT9.jpg",
+      "description": "When Deb breaks up with Hansel, he seeks out an experimental service that \"clones\" your ex.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt41340331",
+      "type": "movie",
+      "name": "A Modest Killing",
+      "poster": "https://image.tmdb.org/t/p/w500/vIoyr9dey2XWwtmuLlgJLA3Mvst.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rKg0CS4ccnQ1Tbhub8WzKUq2Kj8.jpg",
+      "description": "Young lovers turn on one another in the aftermath of a deadly car crash.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt33029849",
+      "type": "movie",
+      "name": "Blessed: Live, Laugh,Run!",
+      "poster": "https://image.tmdb.org/t/p/w500/zaMgsbXT66MkAulxuINyXwdqZz8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xLOTS1Jdn9KRcBdJuSI67KHt9rk.jpg",
+      "description": "When Ashley, a poor college student, takes a nanny job in rural Indiana, she's kidnapped by a family forcing young women to bear children. Nomi, a survivor of assault seeking an abortion, unknowingly steps into the same family's trap.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt17079684",
+      "type": "movie",
+      "name": "Melaleuca",
+      "poster": "https://image.tmdb.org/t/p/w500/66dP68aqZSD36SjisSd6fUjj0pM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c9Voj0TzNlqOvt04kCU44ByhOsu.jpg",
+      "description": "A couple heads to a remote cabin during a pandemic but a new variant throws the world into chaos, leaving them to reconcile their marriage and themselves, all while trying to outrun a survivalist intent on being the last man standing.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt35591785",
+      "type": "movie",
+      "name": "Four Birds",
+      "poster": "https://image.tmdb.org/t/p/w500/bLjtBVYrjEF4ND695lTr7eBcKFY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qxuQGLL8a8lmgR4jWNcpaDRKfxp.jpg",
+      "description": "A falsely accused and convicted man is released from prison and pushed back into his community where he's in conflict over drugs, love, and violence after changing his life.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt34842418",
+      "type": "movie",
+      "name": "Dead Bloom",
+      "poster": "https://image.tmdb.org/t/p/w500/7f0W5tPV5fJgeCKFAwfl9cvtfZh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jiMl2ZbJAyWXuULkKzlwuIREYb.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt34842418/img",
+      "description": "Dead Bloom unfolds as a socially charged horror story about the lingering effects of environmental contamination and corporate denial.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tt28109112",
+      "type": "movie",
+      "name": "Bigfoot I Love You",
+      "poster": "https://image.tmdb.org/t/p/w500/eTMSS2K3qGRLiwJoveBqRUiNQJG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qBGuPBQjiXDclYS8bFSubbQHFnt.jpg",
+      "description": "When two young filmmakers search for Bigfoot in the forests of Normandy, they first must get through the crazy French townspeople who guard his secret.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt44112659",
+      "type": "movie",
+      "name": "Dirty Games",
+      "poster": "https://image.tmdb.org/t/p/w500/4fGPBV5sexQVYL9ViNbfLrPbTyD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kg7qUOa5r6NAlxsqnlPU3VCM4XU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uhM21WA3WoZ3fVRRWKjRrMybbso.png",
+      "description": "Four crime stories follow desperate people crossing dangerous lines for money, truth, power and survival, where every choice has consequences and nobody gets out clean.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt43630534",
+      "type": "movie",
+      "name": "Glitch",
+      "poster": "https://image.tmdb.org/t/p/w500/946LaY30KD8s6Hql0iFwbNQ46RY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pBXfEHKSoYKPfMNwWBNEI3HTxJq.jpg",
+      "description": "Four twisted tales where technology turns, strangers become monsters, and the darkness outside the door is the least of your problems. An AI that won't let go. A mind unravelling online. A Christmas Eve that ends in screaming. A ghost who makes the rules.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt30420705",
+      "type": "movie",
+      "name": "Little Lorraine",
+      "poster": "https://image.tmdb.org/t/p/w500/rUzBqWq7idfMTBLCWs55Hkt9lpq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/utpd4H566GFpw6hjufRxEuoSIIg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fiK4MjUtmK209KGndhG9BtSGhr3.png",
+      "description": "Little Lorraine, a North Atlantic seaside town with a population of 60, becomes embroiled in an international cocaine smuggling operation under the noses of multiple governments, distributed in coffins through a network of funeral homes.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt35619656",
+      "type": "movie",
+      "name": "Late Runner",
+      "poster": "https://image.tmdb.org/t/p/w500/uo1Ml11rkRTfSKBN7ROVNjfXK7I.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yg2isQx4ak85wqQbTIMgStLH9kB.jpg",
+      "description": "Suffering from insomnia, Robert Kowalski is a sleepless loner. Unable to rest, Robert spends late evenings working as a delivery driver. Devastated by violence and injustice, Robert gets involved in the solitary mission to save his soul.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt41142128",
+      "type": "movie",
+      "name": "Breach",
+      "poster": "https://image.tmdb.org/t/p/w500/vQ8amOlqlcsUmydMqHOl1VqcZGR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/p8RytbLCL9gOovs3IIFiBiCjo6l.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/gXBkqVRbPCt9i9jBC887sBrs7EZ.png",
+      "description": "Five haunting visions of the future collide in this gripping sci-fi anthology where technology spirals out of control, society begins to collapse, and humanity is pushed to its limits.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt33366456",
+      "type": "movie",
+      "name": "Corina",
+      "poster": "https://image.tmdb.org/t/p/w500/8iEAU6fKvqizHeHgd5NJ4LomZdO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yLGubEHuzksxoGL1R09CAmnoSra.jpg",
+      "description": "Corina is 20 years old and does not leave her house except to work in a publishing house located in the neighborhood where she lives. After making a serious mistake with the end of the company's most famous book saga, Corina must overcome her fears with the help of Carlos and embark on a journey in search of a mysterious writer to save her job and that of her colleagues.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tt43696908",
+      "type": "movie",
+      "name": "The Hunted",
+      "poster": "https://image.tmdb.org/t/p/w500/g1SmwQiIPsbcJjqiI3vnB76DCDv.jpg",
+      "background": "https://image.tmdb.org/t/p/w500/g1SmwQiIPsbcJjqiI3vnB76DCDv.jpg",
+      "description": "Three deadly stories of pursuit collide in this horror-thriller anthology: a concussed runner and her dog are stalked in the wilderness, a serial killer targets an abusive man, and bank robbers turn on one another over a priceless score.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt43640339",
+      "type": "movie",
+      "name": "Resident Dead",
+      "poster": "https://image.tmdb.org/t/p/w500/qKhMVWwFikSUzOpkhOl35GBLkGH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yKx5gYrYgakKZuUWAsuFDStBroy.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/oRQSdmeZKAqrFZeiIMNyTgNm4O4.png",
+      "description": "A man keeping his recently zombified daughter secure in hopes of a cure is tasked with delivering an unknown package through hordes of undead. If he succeeds, he will be given a cure for his daughter. If he fails, or opens the package, they will both be killed.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt35660730",
+      "type": "movie",
+      "name": "God of This Age",
+      "poster": "https://image.tmdb.org/t/p/w500/4sBHLCCESv8nmeNTgR25KKOMeaw.jpg",
+      "background": "https://image.tmdb.org/t/p/w500/4sBHLCCESv8nmeNTgR25KKOMeaw.jpg",
+      "description": "Several friends gather for a night of fun and relaxation; unfortunately, it might be their last. What appeared to be a simple game turned into something darker. One wrong job, one random text, one group of friends, opens the world to a new type of danger. Is it just technology running rogue or something more sinister?",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt43701184",
+      "type": "movie",
+      "name": "Breaking Point",
+      "poster": "https://image.tmdb.org/t/p/w500/tJ7piW0Awz9DJfJ2kgxWSpvL1qm.jpg",
+      "background": "https://image.tmdb.org/t/p/w500/tJ7piW0Awz9DJfJ2kgxWSpvL1qm.jpg",
+      "description": "Three people are pushed to their limits in this dark thriller anthology: an armed robber faces the fallout of a violent night, a troubled young man questions his own mind, and a pregnant woman fights to escape an abusive marriage.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt38267923",
+      "type": "movie",
+      "name": "Call My Agent! The Movie",
+      "poster": "https://image.tmdb.org/t/p/w500/bzzybUph7A2nrzKvXsGWXZlNquP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4v8XgcmtUFVXUzGb7noltdjg2Ou.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/r3Njjs8PeIH5MlUKxBPRRJemWJz.png",
+      "description": "Five years after ASK Agency closed, debut director Andréa loses her lead actor just days before filming and reunited with her old team — for better or worse.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt26676597",
+      "type": "movie",
+      "name": "The Undistilled",
+      "poster": "https://image.tmdb.org/t/p/w500/wAUtzhPJoITCbs7YEQX87irxCQt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w1YTRGdb5XELVA61wLPROg8ffuv.jpg",
+      "description": "The Undistilled is a supernatural thriller that tells the tale of a secluded distiller haunted by his past. The darkness of night brings a great battle to fight against unknown forces that bind him to his land and are hiding one of the greatest mythological wonders of mankind.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt38061210",
+      "type": "movie",
+      "name": "Why Did I Get Married Again?",
+      "poster": "https://image.tmdb.org/t/p/w500/bryabj342aiJaPirbcxMdS6Tde6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lJYniNRM2i9wXnfWVHOB4PxygFZ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/opsE1rUAgCy29Bdv6EbXnP1e5PO.png",
+      "description": "The couples reunite for the destination wedding of Marcus and Angela's daughter, bringing drama old and new as they ask, \"Why did we get married again?\"",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt29356163",
+      "type": "movie",
+      "name": "PAW Patrol: The Dino Movie",
+      "poster": "https://image.tmdb.org/t/p/w500/cxXSF4aY5N2cOGwaga5OnpPFHzk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6TSxLmwT7j1ugtKi8NyMmdzWAGj.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/Bw024JsfPIsxp26W4tZlUtAtU.png",
+      "description": "The Paw Patrol lands on a mysterious dinosaur island after a storm, where they meet Rex, a stranded pup. When Humdinger's reckless mining triggers a volcano, the team faces their biggest rescue mission yet to save the island.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt37660544",
+      "type": "movie",
+      "name": "Remake",
+      "poster": "https://image.tmdb.org/t/p/w500/zcN0Sv43IKkp5jrr0kNgqSkkpOk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7Q2NBPXyK0hKnE7o58sPhQ0eTQ5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/72v03atPNfTSJvkixEGh0ykglJf.png",
+      "description": "The death of his son causes McElwee, an autobiographical filmmaker, to look back on his life’s work. He eventually turns to his archive of home movies. To what extent did his camera affect their relationship when Adrian was alive? To what extent does it define that relationship now that he is gone? Meanwhile, an effort to adapt McElwee’s first feature, Sherman’s March, into a work of fiction lurches along, giving the filmmaker another perspective from which to meditate on movie making and mortality.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt32331644",
+      "type": "movie",
+      "name": "A Mosquito in the Ear",
+      "poster": "https://image.tmdb.org/t/p/w500/kiU9L3YUi8IWmsZw8V1YHiwYtqE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fZQKk36AxZIhoRjEMe67j0CTECM.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/lnMkOrrvi8sZH6c1FQhQQB0OCOu.png",
+      "description": "After struggling with fertility issues, an American couple decides to pursue international adoption. They are matched with a 4-year-old girl named Sarvari and travel to an orphanage in Goa, India, to bring her home.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt31936369",
+      "type": "movie",
+      "name": "On the Sea",
+      "poster": "https://image.tmdb.org/t/p/w500/hP4JpQe7F7rcs5lOH97fM7kaSFs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eskKodKZgrh6gOK58MZiyxA5u9v.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/iCmIHhI6XUzeeFTmXGa2Ru1e8s0.png",
+      "description": "In a rural town in North Wales, mussel harvester Jack has been married to his wife Maggie for over half of his life. He is troubled by his son Tom, who has little interest in the family trade. When Jack crosses paths with Daniel, an itinerant deckhand, their attraction poses an impossible dilemma.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tt39368189",
+      "type": "movie",
+      "name": "Downbeat",
+      "poster": "https://image.tmdb.org/t/p/w500/txMC2qiZHlMO3rHHqFGztLntomB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8d0Y6NRpBV5Zlautpevjy6EbgLO.jpg",
+      "description": "After fleeing his mistakes in Atlanta to crash with his sister in Boston, a self-destructive street bucket drummer repeatedly undermines his own fresh start, dragging everyone around him into the fallout of his feral behavior.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt31187012",
+      "type": "movie",
+      "name": "For God's Sake Wake Her Up",
+      "poster": "https://image.tmdb.org/t/p/w500/u3zmCuYYtIE4b8H3aFeRbGTRUQv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7ltGswHsvHFJHt9WRPoX7w7HCwV.jpg",
+      "description": "Haunted by guilt after her mother's death, Rizz and her loyal friend Myles flee the funeral, stumbling upon a deserted house in a rough part of town. Inside, they find April, trapped in a nightmarish cycle of sleep paralysis by a malevolent generational entity. To redeem herself and save April, Rizz must unravel the chilling secrets hidden within April's video diaries. Racing against a relentless demonic entity, Rizz puts everything at risk, including Myles, to break the supernatural cycle.",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tt29543015",
+      "type": "movie",
+      "name": "Portal to Hell",
+      "poster": "https://image.tmdb.org/t/p/w500/uLgEnYGsR3buE3b1vfYcdlRdZlI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/j2FL2qFt2MFgzTjmXjbp4ZvFTAB.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4RzHfqvx4t3AmHCbfSMdd2vGc0b.svg",
+      "description": "After a debt-collector finds a portal to hell in a washing machine at his local laundromat, he’s propositioned into feeding it sinners to save his neighbor’s soul, maybe even at the expense of his own.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tt10312938",
+      "type": "movie",
+      "name": "Tales from the Magic Garden",
+      "poster": "https://image.tmdb.org/t/p/w500/kJ2V6J6E0PfuCm6B8UpMehQQBxi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AupBUhnJEFedxF4vQ82LU9rOXDC.jpg",
+      "description": "Tom (4 years old), Suzanne (8) and Derek (10) spend the weekend with their grandparents. But nothing is as usual: Grandpa seems to be elsewhere; Tom wonders where Grandma has gone, she who always tells him incredible stories; Derek is hard at work renovating the old apple tree hut. So following in the footsteps of her ancestor, Suzanne improvises herself as a storyteller to illuminate the house with imaginary and wonderful stories and try to fill the absence of Grandmother. The movie is an adaptation of three tales written by Arnost Goldflam.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tt31511441",
+      "type": "movie",
+      "name": "Parasomnia",
+      "poster": "https://image.tmdb.org/t/p/w500/hXbKeuO6yIvVpt385E2OLUikKWj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yJKZ7MpvFKRtnusAxNMdweMZK6J.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mqdwUtSFq7nm4Ng3zpsveb9x4op.png",
+      "description": "After her friend vanishes, Riley must confront the demon from her night terrors that may have crossed into reality, while facing her own tragic past.",
+      "releaseInfo": "2027"
+    },
+    {
+      "id": "tt21452628",
+      "type": "movie",
+      "name": "The Girl in the River",
+      "poster": "https://image.tmdb.org/t/p/w500/zk2saSFclmoJDxBovrOTp8W6NSz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8eGdhSaOiGYpybNsGHuJXqNK5JY.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jy4Y06h5cBmQSUVfZ5lbYPWDyuW.png",
+      "description": "A seasoned criminologist and a young female psychologist are lured to a remote Mississippi town to investigate the murder of a little girl and the disappearance of her twin sister.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt36980377",
+      "type": "movie",
+      "name": "Zip Wire",
+      "poster": "https://image.tmdb.org/t/p/w500/cO7J0XSVKPlAjUCMWC7DVBn1Py2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yIwdIsM2Nr6EaiWy23mQqxvmoNh.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jd9GlqNP86mV7W3x5XWXdKTlOJa.png",
+      "description": "When her ground-breaking pharmaceutical discovery is stolen and partner murdered, researcher Amy must face her fear of heights to escape nefarious attackers, with the only path to salvation being a treacherous aerial runway. To outsmart the mysterious hostiles, she has to summon every ounce of courage to protect the world-changing scientific discovery — and herself — before it's too late.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt39833109",
+      "type": "movie",
+      "name": "Salmokji: Whispering Water",
+      "poster": "https://image.tmdb.org/t/p/w500/bOl0rJ86WWxVYlQlGttHhHuYiPQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/edVIvTc8RofOTxoAZN7a5kxIAay.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rsazs1yMkl1d69SejBZ2KjklXsS.png",
+      "description": "An incident unfolds when a film crew goes to a reservoir to update the road view where an unidentified figure was filmed, and they encounter something in the dark, deep waters.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt43662509",
+      "type": "movie",
+      "name": "Dread",
+      "poster": "https://image.tmdb.org/t/p/w500/2GtykQnr2L0fmI3zxEsaTEaunXF.jpg",
+      "background": "https://image.tmdb.org/t/p/w500/2GtykQnr2L0fmI3zxEsaTEaunXF.jpg",
+      "description": "Terror takes many forms. In five chilling tales, the mundane becomes monstrous and no one gets out clean.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt7265638",
+      "type": "movie",
+      "name": "The Room Below",
+      "poster": "https://image.tmdb.org/t/p/w500/qKDDXjFlWbSJIjSmSH6EzNENSy7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5zGpKdXLGFYFqX0we1blyFiH3J1.jpg",
+      "description": "After losing her son to cancer, a grieving mother living with a mysterious creature in her home befriends another boy to replace her dead son. But when a retired detective begins investigating the child's disappearance, her carefully constructed world starts to unravel.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt33070884",
+      "type": "movie",
+      "name": "The Brink of War",
+      "poster": "https://image.tmdb.org/t/p/w500/vCIQeQ2ynVqEjIvtbOXGnKtcgAX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/E812GNXYQqjJwN0cVPY3icHpaj.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eK12frHpxejeWQ5uVGRsskKjpId.png",
+      "description": "President Ronald Reagan races against time to salvage a deal with Soviet leader Mikhail Gorbachev that could dismantle nuclear arsenals—or ignite disaster. With pressure mounting on all sides, every word spoken brings the world closer to peace... or destruction.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt22406048",
+      "type": "movie",
+      "name": "Spider Island",
+      "poster": "https://image.tmdb.org/t/p/w500/eKw6aF7oNEaTnVvN396Q1is9R1n.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gZt1KXQRawEg3CTqzTamXYkniT4.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4pI6OChyJlCpXcUKOpEosSMz6dw.png",
+      "description": "A group of social media influencers go to the launch of a new hotel on a tropical island, where they find deadly spiders.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt38907741",
+      "type": "movie",
+      "name": "Confinement",
+      "poster": "https://image.tmdb.org/t/p/w500/i92X6pBSqZgHAvIX28p0AZJU8xz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xQbHmeJdT95pSDMzP92CrvjceBh.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jYAwtOIZ8L6hwmcsErWMHk9aKYu.png",
+      "description": "Pregnant and recently widowed, Stella is taken in by her late husband’s estranged family. But beneath their generosity lies something deeply unsettling, leaving Stella fighting for her life as their obsession with her unborn child turns deadly.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt36948232",
+      "type": "movie",
+      "name": "Just Play Dead",
+      "poster": "https://image.tmdb.org/t/p/w500/e0WaDBrrBAMcq2stAXCR7rXEsiw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lBWfbmUj9Jw0EM1OYtDXr0B5FPW.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8UgR1FD7IrRIswAgp4JGm7XW3ih.png",
+      "description": "A criminal mastermind plans to fake his death for insurance money while framing his wife's lover. His wife plots to kill him for real and take it all. Both race to outmanoeuvre each other in a deadly battle of wits.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt35060353",
+      "type": "movie",
+      "name": "The Wrong Girls",
+      "poster": "https://image.tmdb.org/t/p/w500/iEJshwO6g4WKTP4HJgCHRTJMWEd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/opubkXrPWbXKXIv8hBsiamTmKoM.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/50Uw26nfG9grIsosp3M06aCWoOD.png",
+      "description": "Two codependent best friends living paycheck to paycheck and bong rip to bong rip get caught in a case of mistaken identity that throws their lives into chaos.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt32332915",
+      "type": "movie",
+      "name": "I Want Your Sex",
+      "poster": "https://image.tmdb.org/t/p/w500/pR7SIX3AwqdoD96OI44oLG98e7g.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/o9xJmqCCgV4CVR99GpPyhaDFl0E.png",
+      "description": "When a naive young man becomes the sexual muse for a renowned and provocative artist, his dream job quickly turns dangerous as he is drawn into an obsessive world of power, betrayal, and murder.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt33256086",
+      "type": "movie",
+      "name": "Gaskins: The Hitchhiker Killer",
+      "poster": "https://image.tmdb.org/t/p/w500/7hQX3DJlN5aH3mNCR7w84n2t2tr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oD24mHAPRb4sPxg2K8CBVoIBqh3.jpg",
+      "description": "South Carolina serial killer Donald “Pee-Wee” Gaskins carried out a reign of terror marked by extreme brutality. He stabbed, shot, drowned, and poisoned victims from his own community as well as hitchhikers, often targeting the vulnerable. Beneath the rural land near his home, bodies lay hidden in shallow graves, concealing years of violence. His history of crime masked the depth of his cruelty—until authorities uncovered the truth, exposing the full horror of his murders.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt43706402",
+      "type": "movie",
+      "name": "Barreda",
+      "poster": "https://image.tmdb.org/t/p/w500/hnr0QkZSDLlrJTvU2ecco65wcHo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4pXBWLKMew7Xmtq3OgMQxTHp060.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/67PEINpq4qxI2uZQb45BVaZSNSz.png",
+      "description": "A fictionalized drama film based on one of the most shocking crimes in Argentina's history. In 1992, Ricardo Barreda was an unassuming dentist, brutally murdered his wife, mother-in-law, and two adult daughters in their family home. Branding himself as a victim, Ricardo Barreda ignited a media storm and fueled a national scandal.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt1756855",
+      "type": "movie",
+      "name": "Coyote vs. Acme",
+      "poster": "https://image.tmdb.org/t/p/w500/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3m1raTve2RWZ0jfnUwHSnRtjVK3.png",
+      "description": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt32333324",
+      "type": "movie",
+      "name": "Batman: Knightfall Part 1: Knightfall",
+      "poster": "https://image.tmdb.org/t/p/w500/360qdtu2hLnqMu8SVHMywn420w1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yH9NHHGZx4H5Zt7dZtCJqbUdViN.png",
+      "description": "Arkham Asylum has been destroyed, and all its inmates have been unleashed upon Gotham City. As Batman races to round up some of his greatest enemies, he is pushed to his physical and mental limits and into a final confrontation with a new threat: the man called Bane!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt33451014",
+      "type": "movie",
+      "name": "The Beloved",
+      "poster": "https://image.tmdb.org/t/p/w500/whk02IOeEHz8KCYZGm3fF92zg0v.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cOVksdufHNF6OHuH7D3yBSxSBbL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qDqMvq23DZsIoY5dE33PV8zrwuw.png",
+      "description": "Acclaimed film director Esteban Martínez is a legend both for his films and for his past marked by violence and excess. For his latest project, he offers his daughter Emilia a role under the pretext of helping her with her stalled acting career. Living together on set will foster a closeness they haven’t shared for years, but it will also reopen old wounds that never healed.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt37654096",
+      "type": "movie",
+      "name": "The Last Sunrise",
+      "poster": "https://image.tmdb.org/t/p/w500/3PWJqDfygN0YNNjWsDUOXclCp3h.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zFCWfU2ViMIm38G1W8UsnSpqmWn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/huW0TRfi1OKLbpNkb9VzU5zJVf2.png",
+      "description": "Ry, a college student with a chronic illness, escapes to Mallorca for the summer with her mother, where she unexpectedly falls for a local and begins to embrace living in the moment. But as her condition worsens and long-hidden family secrets come to light, everything she has found before summer's end is threatened.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1514682",
+      "type": "movie",
+      "name": "Above & Below",
+      "poster": "https://image.tmdb.org/t/p/w500/7bOuu1SRALGwsG2fLCTvRkCmQBj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lSd6nEnlaeQkswLLUgHC5gyuXyU.jpg",
+      "description": "A group of friends' dream diving vacation turns into a fight for survival when brutal criminals attack their boat in open waters.",
+      "releaseInfo": "2026",
+      "logo": "https://image.tmdb.org/t/p/w500/j5f6yg5SdxdKGqqdrGf7qLFxv1H.png"
+    },
+    {
+      "id": "tt35255434",
+      "type": "movie",
+      "name": "Blood Shine",
+      "poster": "https://image.tmdb.org/t/p/w500/tIFl8WiKgxAU91XjreyCHSl8YmJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/J8QNHboPuAtLqne4w1Teu79mqI.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/r3NZ6ePke2IpsrJW5kCNc30F33m.png",
+      "description": "In her remote country home, a religious zealot takes a young filmmaker captive, claiming her sadistic rituals will change him into a god.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tt36629665",
+      "type": "movie",
+      "name": "Her Private Hell",
+      "poster": "https://image.tmdb.org/t/p/w500/kiFacg75KVjy0AM3S4QmbPas8zL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hS4FcOM5y71FurkBQgDLTBxmWZh.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6EnT8apJKN1KOcS1UMJPj9XjSxV.png",
+      "description": "When a mysterious mist engulfs a futuristic metropolis, unleashing a deadly and elusive entity, a troubled young woman searches for her father. Her quest collides with an American GI on a harrowing odyssey to rescue his daughter from Hell.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt2012616",
+      "type": "movie",
+      "name": "Motor City",
+      "poster": "https://image.tmdb.org/t/p/w500/ca1kEKtTgMeCPipkcneVSPzj0NC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l7asYmqOad01F2u0oCMM8nQjoEP.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8ZQEEyXS8etgigeWrptogslHe41.png",
+      "description": "In 1970s Detroit, John Miller falls for a local gangster's girl and lands in prison for a crime he didn't commit. With his life ruined, Miller plots revenge against the man who took his girl away.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt36307021",
+      "type": "movie",
+      "name": "Hadestown: The Musical",
+      "poster": "https://image.tmdb.org/t/p/w500/iJNVygzkuOSCOdCPNI1nLSeF7sz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n2Lx80fUrEp8OZOjfBNx0a7d37u.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/sjS1MYNwDNiN6BarINERtxOGl03.png",
+      "description": "The tragic love of Orpheus and Eurydice is intertwined with the complex relationship of Hades and Persephone. Eurydice, struggling with poverty, is lured to the industrial underworld of Hadestown by Hades, while Orpheus, a struggling musician, ventures down below to bring her back. (Filmed live at the Lyric Theatre, London, featuring the core five original Broadway cast members.)",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt36733913",
+      "type": "movie",
+      "name": "Everyone Is Lying to You for Money",
+      "poster": "https://image.tmdb.org/t/p/w500/oWr91tk4m8YS77sGY64Tg7KQsIb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1zfDdIeGYSwLi7j1sL9HgEEL30V.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6AxXduvltsM3QW8HAN8FQlrWBS5.png",
+      "description": "With any and all things crypto being pushed by celebrities, influencers, and politicians alike, actor-turned-author and director Ben McKenzie decides to investigate. Leveraging his celebrity status to gain access to eager prospectors, McKenzie finds himself unraveling the loosely regulated world of cryptocurrency. This skeptical but evenhanded take on the present and future of what we consider money gives a firsthand account of the chaotic financial frontier of our time.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt29719182",
+      "type": "movie",
+      "name": "Bury the Devil",
+      "poster": "https://image.tmdb.org/t/p/w500/yQ3GeVsebrhOPIBhIdoSslbndEv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lWVnUBYG7nIb84gxa3tSeP8CghA.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/nPiCcUe6MQ2aH4Jh2sdNjKLHNW7.png",
+      "description": "When a hospice nurse finds herself trapped with a dementia patient, she begins to suspect something else is wrong with the woman, something otherworldly, and must fight to survive the night.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt9000310",
+      "type": "movie",
+      "name": "Ghost in the Cell",
+      "poster": "https://image.tmdb.org/t/p/w500/zxcMdx0w5Zmg8yZuuiS7CJ8vOea.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tK3QdOOrX4qEkmSlvrmc8cK7iOU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pEzRWmKyXZYnqWQGisS8Q8CiXcb.png",
+      "description": "In a notorious prison, an invisible force begins killing inmates brutally, compelling enemy gangs and corrupt guards to work together as they try to survive the mounting bloodshed.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt20564678",
+      "type": "movie",
+      "name": "Landship",
+      "poster": "https://image.tmdb.org/t/p/w500/iYMX7oUGxHn6Z9pSqcAgl5r0E4N.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jdb7kGp1UE1dot7rtCZlPuY4b6W.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kqG7240RVtD9O3q89JYc8TX03fD.png",
+      "description": "The Battle of Passchendaele, 1917. For three years the great war has been waging, and the two armies find themselves entrenched along the four-hundred-mile Western Front. At the start of a pivotal allied offensive to break the stalemate, the nine-man crew of a British MKIV Tank set out to destroy a series of heavily defended German bunkers.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt32889884",
+      "type": "movie",
+      "name": "Freefall: A Reckoning for Boeing",
+      "poster": "https://image.tmdb.org/t/p/w500/oadqt3V5c8j5ZIbYkdfQLcWzI4C.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dYOH6BTxKmf1LTnQPZR3XxRvLrc.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/sr93TZtTcbAs8Cf5Lzr4meFLVig.png",
+      "description": "Following the highly publicized death of Boeing whistleblower John Barnett, the investigation continues into the once-iconic aviation giant, uncovering startling new revelations and insider accounts in the wake of a deepening corporate crisis..",
+      "releaseInfo": "2026"
     }
   ]
 }

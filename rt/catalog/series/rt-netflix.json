@@ -1,6 +1,16 @@
 {
   "metas": [
     {
+      "id": "tt35685457",
+      "type": "series",
+      "name": "Tantara",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ijYxv1GpYVpZpENQPgxacc2PpCC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fnjmiEQmZo23SNKWQq2ByFakhze.png",
+      "description": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tt31614143",
       "type": "series",
       "name": "The Murder of JonBenét Ramsey",
@@ -14,7 +24,7 @@
       "id": "tt38681839",
       "type": "series",
       "name": "The Riot",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//nbZc24BwcJjUwLZWqKqIj7IWVIx.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/oK8Foq2fE1YBdl7Q2lVU75yAv4P.png",
       "description": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
@@ -53,7 +63,7 @@
       "id": "tt51383874",
       "type": "series",
       "name": "Love Is Blind: South Africa",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//5vxweLB8xLb6QaQ2IUgH48gXOD4.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/aeliT8bttaAknTYbSYCE5F6FVDN.png",
       "description": "Is love blind in Mzansi? Dineo and Solo Langa host this love experiment where South African singles date and connect sight unseen, hoping to find forever.",
@@ -93,7 +103,7 @@
       "id": "tt39749939",
       "type": "series",
       "name": "Empress of Flames",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//uisfifX5MFwLIGdlG5mP3wTuZFr.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/vIMrCzyKDMumrMPmOqMkVVW6XP3.png",
       "description": "Born of royal blood, a fallen princess weaves through treachery and betrayal, trading her virtue for vengeance in a bid to reclaim her throne.",
@@ -113,7 +123,7 @@
       "id": "tt50986405",
       "type": "series",
       "name": "World War II: Behind Enemy Lines",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//gzLIWGxiZmK5QmNdUu4kg55wJT4.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/d49oZfol0Jf5SIihPRXPvZrMgWz.png",
       "description": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage.",
@@ -142,7 +152,7 @@
       "id": "tt43728785",
       "type": "series",
       "name": "Collect & Praise",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//xUoJkZ4zNYdMD8XrAAnSnTKYTv3.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//sv6XxYblK99shoVkPI3uMa3bA4.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pezW0kNDntXW0kX6UPEG6wPNxIx.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/vQTj6Ept6dgsKgXOmHGIyI1Bz1A.png",
       "description": "Faith comes second to fortune as a money-hungry pastor and his unpredictable deacon scheme their way through scandal, chaos and controversy.",
@@ -221,7 +231,7 @@
       "id": "tt38681811",
       "type": "series",
       "name": "Toos: The Van der Valk Kidnapping",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//wVMnb4zWFeLGUJF7y6SqNbXSgV6.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//rewkMAsPWi7VzCKTWtadA0IidSY.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6k5dug3eriqHf1kgJeLHXrfBROc.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/3kkjD0F5E9etkH3JufiQEF4xgGx.png",
       "description": "1982. When the matriarch of a Dutch hotel empire is kidnapped for ransom, her family launches a desperate effort to free her.",
@@ -931,15 +941,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:335292",
-      "type": "series",
-      "name": "Rescapé : La Série",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//uvwbWBqk4mZibIsqKjqakRGHAKP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2D1GEWbL6DX1RxYXRPXM1ezceyY.jpg",
-      "description": "In the northern districts of Marseille, Soso navigates the world of drug trafficking amidst friendships, rivalries, and betrayals. Inspired by the early life of Soso Maness—who plays the lead role—the series chronicles the choices and trials that shaped his journey.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tt11041332",
       "type": "series",
       "name": "Yellowjackets",
@@ -949,12 +950,12 @@
       "description": "Tomatometer 91%"
     },
     {
-      "id": "tt32378211",
+      "id": "tt16098700",
       "type": "series",
-      "name": "Mistletoe Murders",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28243292_b_v12_ak.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9nOTLXRPFcjI8fpCebRTfy6TPJZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6pw3u1e9LNN6iLp9YzG6ehyb0B9.png",
+      "name": "Fire Country",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22213607_b_v12_an.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r6jUY6q3ObYOeFFWxM7jemS7IWE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/p3ERm7hTttnkOSb57Yq5xOZRlA3.png",
       "description": ""
     },
     {
@@ -965,6 +966,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
       "description": "Tomatometer 100%"
+    },
+    {
+      "id": "tt32378211",
+      "type": "series",
+      "name": "Mistletoe Murders",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28243292_b_v12_ak.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9nOTLXRPFcjI8fpCebRTfy6TPJZ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6pw3u1e9LNN6iLp9YzG6ehyb0B9.png",
+      "description": ""
     },
     {
       "id": "tt39123061",
@@ -1086,7 +1096,7 @@
       "id": "tt9817298",
       "type": "series",
       "name": "Selling Sunset",
-      "poster": "https://resizing.flixster.com/jyXcY6yVp44KBTslVwn1iE-qK78=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZjc2YmU2MjctZmIzNS00YzYxLThmMmUtY2E0NWI5ZWZhNTk5LmpwZw==",
+      "poster": "https://resizing.flixster.com/pHVCr5g5ubyaEnJ2Kp1373ayWYE=/164x246/v2/https://resizing.flixster.com/jyXcY6yVp44KBTslVwn1iE-qK78=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZjc2YmU2MjctZmIzNS00YzYxLThmMmUtY2E0NWI5ZWZhNTk5LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/zzAPTDTHi7wrP99iD6x940wLjPy.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/zSVUoPlO8FQOks8WrkF56xhNgTQ.png",
       "description": ""
@@ -1110,21 +1120,21 @@
       "description": ""
     },
     {
-      "id": "tt31106862",
-      "type": "series",
-      "name": "Happy's Place",
-      "poster": "https://resizing.flixster.com/5snUXKDuVfbUwkzztEAVYy3FRXI=/164x246/v2/https://resizing.flixster.com/Xdh3f_ZXA9oo_o-4qrqwd_aXXIY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYmIyZDU4NDgtMDFlNC00NjA1LTliNjEtZDc4MWI1Y2NlYzI2LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/lQ9Yun6lMNNcQWFM0r2iKReKQeO.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fBNWt5oFlZY3BSBsodGP7MOkpXn.png",
-      "description": ""
-    },
-    {
       "id": "tt3121722",
       "type": "series",
       "name": "PAW Patrol",
       "poster": "https://resizing.flixster.com/iHos2xsU2_fWo6J_61LDzvGzk7k=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10077400_b_v12_db.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fJqJEoKWozJIgPKiOCwcOFqwAIj.png",
+      "description": ""
+    },
+    {
+      "id": "tt31106862",
+      "type": "series",
+      "name": "Happy's Place",
+      "poster": "https://resizing.flixster.com/5snUXKDuVfbUwkzztEAVYy3FRXI=/164x246/v2/https://resizing.flixster.com/Xdh3f_ZXA9oo_o-4qrqwd_aXXIY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYmIyZDU4NDgtMDFlNC00NjA1LTliNjEtZDc4MWI1Y2NlYzI2LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/lQ9Yun6lMNNcQWFM0r2iKReKQeO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fBNWt5oFlZY3BSBsodGP7MOkpXn.png",
       "description": ""
     },
     {
@@ -1232,7 +1242,7 @@
       "poster": "https://resizing.flixster.com/OijyAhBjGqbcZETT1WRE0yPT_1I=/164x246/v2/https://resizing.flixster.com/E5eSKxLJ-muUftU3fBjHNtfrsss=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOWEwNzQ0MTctZjNjZC00ODA2LWJlZGUtMzEwYWYzMWQyZGMxLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/dT0HdklknEGQYkn1dNACIs4IeAt.png",
-      "description": "Tomatometer 85%"
+      "description": "Tomatometer 83%"
     },
     {
       "id": "tt47021035",
@@ -1253,20 +1263,20 @@
       "description": ""
     },
     {
+      "id": "tt16161100",
+      "type": "series",
+      "name": "The Great British Baking Show: Holidays",
+      "poster": "https://resizing.flixster.com/V0scTSkR8LspLvKuy0jkeR2HR_g=/164x246/v2/https://resizing.flixster.com/Kb3y_6kX-yNupSXvYxBCerwmFe8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZTJlZGU2OTgtY2Q3Zi00YjZkLTgyODAtYWFhMjdjMGQxM2JmLmpwZw==",
+      "background": "https://resizing.flixster.com/V0scTSkR8LspLvKuy0jkeR2HR_g=/164x246/v2/https://resizing.flixster.com/Kb3y_6kX-yNupSXvYxBCerwmFe8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZTJlZGU2OTgtY2Q3Zi00YjZkLTgyODAtYWFhMjdjMGQxM2JmLmpwZw==",
+      "description": ""
+    },
+    {
       "id": "tt0063951",
       "type": "series",
       "name": "Sesame Street",
       "poster": "https://resizing.flixster.com/YhP9G7L3wRYoYmKfhkz6zNmk4UE=/164x246/v2/https://resizing.flixster.com/3q7dO1hzzA8Ly5_nAIZr6UGKTN0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNGIxODIwNjktZjYxOS00N2YzLTk1YmItYzA0ZmY1ZDBhZTM5LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/tNi2aJPdCKfielGYzIi3IKxStz9.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/b4ZhunEpCI8NsPP4UeUs3spN6U.svg",
-      "description": ""
-    },
-    {
-      "id": "tt16161100",
-      "type": "series",
-      "name": "The Great British Baking Show: Holidays",
-      "poster": "https://resizing.flixster.com/V0scTSkR8LspLvKuy0jkeR2HR_g=/164x246/v2/https://resizing.flixster.com/Kb3y_6kX-yNupSXvYxBCerwmFe8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZTJlZGU2OTgtY2Q3Zi00YjZkLTgyODAtYWFhMjdjMGQxM2JmLmpwZw==",
-      "background": "https://resizing.flixster.com/V0scTSkR8LspLvKuy0jkeR2HR_g=/164x246/v2/https://resizing.flixster.com/Kb3y_6kX-yNupSXvYxBCerwmFe8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZTJlZGU2OTgtY2Q3Zi00YjZkLTgyODAtYWFhMjdjMGQxM2JmLmpwZw==",
       "description": ""
     },
     {

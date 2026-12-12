@@ -81,6 +81,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/i5A8UZtgyduV5yhRl4RaIrKkmi8.png"
     },
     {
+      "id": "tt40855841",
+      "type": "movie",
+      "name": "Nayyi Navelli",
+      "releaseInfo": "",
+      "description": "A new bride's arrival turns a turbulent household in Meerut into a picture of domestic harmony, until her brother-in-law grows convinced that his seemingly perfect sister-in-law is secretly a witch.",
+      "poster": "https://image.tmdb.org/t/p/w500/aZEKuzGt7ObqoKjTM4kcMd0klYy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vodgHodsVp7tUeoyZMhanADnXUy.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/iGcjZCCquAKJFYaN8PD8ZpbDAy5.png"
+    },
+    {
       "id": "tt38672588",
       "type": "movie",
       "name": "Masterplan",
@@ -880,6 +890,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/nTUugfWCMPmFa3stV81NRYLhX6n.png"
     },
     {
+      "id": "tt32161395",
+      "type": "movie",
+      "name": "The Sheriff",
+      "releaseInfo": "",
+      "description": "A local sheriff investigates a recent murder, uncovering disturbing connections to his son's unsolved death five years earlier.",
+      "poster": "https://image.tmdb.org/t/p/w500/pba15JjYAoyuFIM6kkZ7qE6oqG2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jrYEcctu1rUa5OhRuGc3ooU7uSO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/61ZwZGN39dbiz5TYQK7Vry7v66y.png"
+    },
+    {
       "id": "tt25868520",
       "type": "movie",
       "name": "Rise of the Conqueror",
@@ -1116,6 +1136,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/lV8YHwGkYZsm6EfIqnhaSz2avKt.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uXgWbwxmCW6XZ3ylRThk9Sqhwwq.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6kxnmU1SaB8EG31veibwgVQWQSi.png"
+    },
+    {
+      "id": "tt14630308",
+      "type": "movie",
+      "name": "When We Get There",
+      "releaseInfo": "",
+      "description": "Brothers Cal and Ty, embark on a cross-country trek to meet the father they’ve never known, and the only family they have left. Along with Cal’s long-term girlfriend Ellie and a new guitar named Stevie, the trio are forced to navigate uncertain futures on a 2000-mile journey in a car on its last leg. Along the way they discover what, and who, it’s worth showing up for.",
+      "poster": "https://image.tmdb.org/t/p/w500/1E0Iy5CRaxR8AiaGYmuRH2ng4NS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6FLeTgA5avNLZNAm35bFqTUFxKm.jpg"
     },
     {
       "id": "tt37532179",
@@ -1921,35 +1950,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/hiXmIKopb67hwmkbNgsaFBbebGD.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3xOCxyiMP3WUNKPYs6pkAuNfvgC.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt29732319/img"
-    },
-    {
-      "id": "tt32537226",
-      "type": "movie",
-      "name": "Hunting Season",
-      "releaseInfo": "",
-      "description": "When a reclusive survivalist and his daughter rescue a mysterious, wounded woman from a river, they become entangled in a deadly web of violence and revenge, forcing them to confront a brutal criminal to survive.",
-      "poster": "https://image.tmdb.org/t/p/w500/cbryTyaWdqrKpQCw6K7zm2jrB5v.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eJ0HooOOD1uzI39CfOQNWIiWKlJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cCAbTsmsDaJdnevjrB7NZPQItXD.png"
-    },
-    {
-      "id": "tt34370951",
-      "type": "movie",
-      "name": "Frontier Crucible",
-      "releaseInfo": "",
-      "description": "In 1870s Arizona Territory, a desperately needed wagon full of medical supplies falls victim to an Apache attack. The only man who can guide it through is Merrick Beckford, but in order to get there, he’ll need to enlist the help of a trio of dangerous outlaws hellbent on survival. When they accidentally kill an Apache scout, all bets are off, and survival is the name of the game.",
-      "poster": "https://image.tmdb.org/t/p/w500/aRdbTNiklT1xsv6mk30ZXnkt0A1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8zaOztqN9Xu1WNRdKfpN5zmthL2.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wSjMq53n6JzGBXhvbui2MxMpz1E.png"
-    },
-    {
-      "id": "tt37535298",
-      "type": "movie",
-      "name": "Under Current",
-      "releaseInfo": "",
-      "description": "A renowned charity foundation is holding its annual charity party. It’s a glamourous meeting of the foundation’s friends, associates and the city’s most elite socialites. Just as foundation chairman Ko Shing Man is about to give his annual speech to the attendees, Yeung To – the foundation’s chief financial officer - suddenly hangs to his death on the stage. As suspicions surround Yeung’s death, rumors of a missing $200 million charitable donation begin to run rampant, attracting the attention of the masses. The mystery brings barrister Ma Ying Fung and police officer Or Ting Bong together as they form a temporary partnership to uncover the truth behind the foundation’s dealings. Can they expose all the dark truths behind the foundation’s wrongdoings and restore justice?",
-      "poster": "https://image.tmdb.org/t/p/w500/qrFw6frQsWOZdmMpt2PkYgdHgWW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gadbee46WGw74n8Ce6oomB0Ti7z.jpg"
     }
   ]
 }

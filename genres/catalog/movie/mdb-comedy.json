@@ -24,7 +24,7 @@
       "name": "Diary of a Wimpy Kid Christmas: The Getaway",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt48503221/img",
-      "background": "https://image.tmdb.org/t/p/w1280/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/o35SspEF04m7CkiKaQlyEfxYtxZ.png"
     },
     {
@@ -198,6 +198,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/3iWhf5rCvpwxyMVBG8DYPQCyOk4.png"
     },
     {
+      "id": "tt47791876",
+      "type": "movie",
+      "name": "Snoopy Presents: 12 Days of Snoopy",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt47791876/img",
+      "background": "https://image.tmdb.org/t/p/w1280/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bvDdyHHWa7VefwjUELJqwkC2axC.png"
+    },
+    {
       "id": "tt39313557",
       "type": "movie",
       "name": "The Christmas Switch",
@@ -259,6 +268,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt52900445/img",
       "background": "https://image.tmdb.org/t/p/w1280/sriVc8FOjlZgTE7HRMBoLVFy9AB.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/pAE0suoHSPe5pJHC5Qw5k8BubhS.png"
+    },
+    {
+      "id": "tt43089752",
+      "type": "movie",
+      "name": "Summer Holidays",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt43089752/img",
+      "background": "https://image.tmdb.org/t/p/w1280/3ZXLQCJ8y85RVOa5XFMoPnWm3nX.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/syyldZ3INXe1vYNQNliaoMMKoKj.png"
     },
     {
       "id": "tt19499670",
@@ -690,6 +708,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt45584335/img",
       "background": "https://image.tmdb.org/t/p/w1280/wUU2MY2wK9SNsSaFzitJvhXAZez.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4RncGF0il5UPc69JIAtElAy8Qw4.png"
+    },
+    {
+      "id": "tt31450459",
+      "type": "movie",
+      "name": "Digger",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt31450459/img",
+      "background": "https://image.tmdb.org/t/p/w1280/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yihRNwM4YjIaDHGd3K9pHCfJweo.png"
     },
     {
       "id": "tt34611096",
@@ -1574,6 +1601,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/l8v0vBTZ6hLp0W94Gtio7GSJcon.png"
     },
     {
+      "id": "tt36468125",
+      "type": "movie",
+      "name": "FOUFO",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt36468125/img",
+      "background": "https://image.tmdb.org/t/p/w1280/u68lJ7NzvOLlEE4kyyCSKAo8qxz.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt36468125/img"
+    },
+    {
       "id": "tt27419466",
       "type": "movie",
       "name": "Moana",
@@ -1581,51 +1617,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt27419466/img",
       "background": "https://image.tmdb.org/t/p/w1280/c6BPbkO5Npt1OdwttAxCFo06wtH.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4tJ2G8iecjDp5jL3HqjnJJsyKA0.png"
-    },
-    {
-      "id": "tt43616650",
-      "type": "movie",
-      "name": "Jeff Arcuri: Nice to Meet You",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt43616650/img",
-      "background": "https://image.tmdb.org/t/p/w1280/h1vftUKvYQccqtxSJPv6XXzv9TZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xTd76tLtYzflghwIoRlBF67dq6g.png"
-    },
-    {
-      "id": "tt42483037",
-      "type": "movie",
-      "name": "Marave",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt42483037/img",
-      "background": "https://image.tmdb.org/t/p/w1280/izU1W6ljGsjoSpBC1SSyl72112f.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt42483037/img"
-    },
-    {
-      "id": "tt43140642",
-      "type": "movie",
-      "name": "Simpsley",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt43140642/img",
-      "background": "https://image.tmdb.org/t/p/w1280/xA2uHYgb5RCVPdFe1acQqOB3EhD.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yWLxalWURUXQKCk7ujGRVpMy0fb.png"
-    },
-    {
-      "id": "tt39371050",
-      "type": "movie",
-      "name": "Summer's Last Resort",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt39371050/img",
-      "background": "https://image.tmdb.org/t/p/w1280/7iMZWD9ecKLAKpi71zR3impjHxr.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qJ6JwRnKJqS7rPWc6Cf2eqij7e2.png"
-    },
-    {
-      "id": "tt37544992",
-      "type": "movie",
-      "name": "Baby Do Die Do",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt37544992/img",
-      "background": "https://image.tmdb.org/t/p/w1280/tRRtE7OmypTR2kDoTqqTyQu6bD5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kRW9SUwhdw7RyQQvlo9vWSp6pXb.png"
     }
   ]
 }
