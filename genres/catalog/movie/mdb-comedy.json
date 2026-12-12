@@ -10,6 +10,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/1K1mVHef4LIiuDQ3VdPcNS8Tk6G.png"
     },
     {
+      "id": "tt37593192",
+      "type": "movie",
+      "name": "Bad Day",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt37593192/img",
+      "background": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/lz7VfdJc6DLpvpoMqaHOzidCi40.png"
+    },
+    {
       "id": "tt29630535",
       "type": "movie",
       "name": "Straight Circle",
@@ -17,6 +26,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt29630535/img",
       "background": "https://image.tmdb.org/t/p/w1280/cX7F226WqkQ7Ly2GHEdIuGaai0u.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/52pI8oyYHiFM2FaA5GITauIVeXQ.png"
+    },
+    {
+      "id": "tt51012870",
+      "type": "movie",
+      "name": "Tranny Jackass",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt51012870/img",
+      "background": "https://image.tmdb.org/t/p/w1280/mcqhCBe3EiBwUEh80CWO1peJPza.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt51012870/img"
     },
     {
       "id": "tt48503221",
@@ -1068,7 +1086,7 @@
     {
       "id": "tt40123429",
       "type": "movie",
-      "name": "Castration Movie Chapter iii. Junior Ghosts—Premorphic Drift; a fragmentary passage",
+      "name": "Castration Movie Chapter iii.ii: Junior Ghosts—Premorphic Drift; a fragmentary passage",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt40123429/img",
       "background": "https://image.tmdb.org/t/p/w1280/3n1YILG3Dlz8RkwrpntCfHDvHwM.jpg",
@@ -1599,24 +1617,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt36834010/img",
       "background": "https://image.tmdb.org/t/p/w1280/7Mmzdcq0NDPlIt79WwtUMYa1zjI.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/l8v0vBTZ6hLp0W94Gtio7GSJcon.png"
-    },
-    {
-      "id": "tt36468125",
-      "type": "movie",
-      "name": "FOUFO",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36468125/img",
-      "background": "https://image.tmdb.org/t/p/w1280/u68lJ7NzvOLlEE4kyyCSKAo8qxz.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt36468125/img"
-    },
-    {
-      "id": "tt27419466",
-      "type": "movie",
-      "name": "Moana",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt27419466/img",
-      "background": "https://image.tmdb.org/t/p/w1280/c6BPbkO5Npt1OdwttAxCFo06wtH.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4tJ2G8iecjDp5jL3HqjnJJsyKA0.png"
     }
   ]
 }

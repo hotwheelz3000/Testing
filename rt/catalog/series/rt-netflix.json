@@ -21,6 +21,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tt43610460",
+      "type": "series",
+      "name": "Gabby's Dollhouse: Makers and Bakers Holiday",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//8ik0AlYNc9h4xSHmIy6BXYKCpEy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg",
+      "description": "",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tt38681839",
       "type": "series",
       "name": "The Riot",
@@ -28,15 +37,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/oK8Foq2fE1YBdl7Q2lVU75yAv4P.png",
       "description": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt43610460",
-      "type": "series",
-      "name": "Gabby's Dollhouse: Makers and Bakers Holiday",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg",
-      "description": "Follow talented young baker-and-maker duos as they compete in whimsical baking and crafting challenges that bring the creativity of the Dollhouse to life, one challenge at a time.",
       "releaseInfo": "2026"
     },
     {
@@ -734,16 +734,8 @@
       "name": "#Love",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//cyJKP6Fsg8ds4O4g1Q1SCOKJQdn.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1jr06GaOUgdpYCZeLypjlrBF4Rt.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eJTFperkUaMp8jg1SafAcpspJ3z.png",
       "description": "The pragmatic creator of a dating app and her adventurous competitor test their theories about love in a 60-day challenge to find their ideal partner.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:337188",
-      "type": "series",
-      "name": "Sam and Colby: Paranormal Investigators",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//htpwxP4F3Zi3eHRHugWCz1KkKIO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bp2ILAUzQGkrOJ63jZ5GTCJhtdh.jpg",
-      "description": "Best friends Sam and Colby visit some of the world’s most haunted locations in search of paranormal evidence, trying to answer one question: Are ghosts real?",
       "releaseInfo": "2026"
     },
     {
@@ -941,6 +933,24 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tt32344704",
+      "type": "series",
+      "name": "Tougen Anki",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30289253_b_v11_ad.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/k7h9p81H6X6TGV70TgOp4TmjXco.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5KJjTVvl4ZDFJNHT5NV6etyBHCy.png",
+      "description": ""
+    },
+    {
+      "id": "tt42498501",
+      "type": "series",
+      "name": "Gift",
+      "poster": "https://resizing.flixster.com/humDcOWWwvfiHM27uNktGbP4T54=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDM5NmQ1NzItMDhiMS00YjExLTk4Y2QtMWJlNGRkODE4OTE0LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/4C8nlqPrcZwwScTtdkPQKul4K8V.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9PDV6sJpjoPdTMAp5jUdfqcSdTp.png",
+      "description": ""
+    },
+    {
       "id": "tt11041332",
       "type": "series",
       "name": "Yellowjackets",
@@ -1039,6 +1049,15 @@
       "description": "Tomatometer 87%"
     },
     {
+      "id": "tt15211330",
+      "type": "series",
+      "name": "Octonauts: Above & Beyond",
+      "poster": "https://resizing.flixster.com/CY200EaV-_6sOr1bm5_Gr9Xg6tY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjEwMDc2NTMud2VicA==",
+      "background": "https://image.tmdb.org/t/p/w1280/2TGXOSMJ57s9Ole7nBTMK2CxneP.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/QEkc6hEXcBc8NCvj5mR4Qt1oOz.png",
+      "description": ""
+    },
+    {
       "id": "tt21433690",
       "type": "series",
       "name": "St. Denis Medical",
@@ -1075,19 +1094,10 @@
       "description": ""
     },
     {
-      "id": "tt42498501",
-      "type": "series",
-      "name": "Gift",
-      "poster": "https://resizing.flixster.com/humDcOWWwvfiHM27uNktGbP4T54=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDM5NmQ1NzItMDhiMS00YjExLTk4Y2QtMWJlNGRkODE4OTE0LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/4C8nlqPrcZwwScTtdkPQKul4K8V.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9PDV6sJpjoPdTMAp5jUdfqcSdTp.png",
-      "description": ""
-    },
-    {
       "id": "tt39044730",
       "type": "series",
       "name": "Oxytoxin",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34580379_b_v8_aa.jpg",
+      "poster": "https://resizing.flixster.com/lmT8rqjNalLwwiFMZd08ZY8nxDE=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34580379_b_v8_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yXkRoVxzXRl23nZcLABWfiAlTye.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/uOvxgYUV63Ow4ntdXiUhEVS2l2q.png",
       "description": ""
@@ -1207,15 +1217,6 @@
       "poster": "https://resizing.flixster.com/2dup6x3S8MhwJA8kImAaT5uMpkI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26973720_b_v8_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/w8L2oVjsSRZdZ1Wcszot9cKZMRO.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ulJpJulH2l9OKopOKZuWmZXKDhW.png",
-      "description": ""
-    },
-    {
-      "id": "tt32344704",
-      "type": "series",
-      "name": "Tougen Anki",
-      "poster": "https://resizing.flixster.com/tnWtO30zGQIs9kjBRdjdzOolT2s=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30289253_b_v11_ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/k7h9p81H6X6TGV70TgOp4TmjXco.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5KJjTVvl4ZDFJNHT5NV6etyBHCy.png",
       "description": ""
     },
     {
@@ -1688,15 +1689,6 @@
       "poster": "https://resizing.flixster.com/WTHWcgoD2OuYxgCnTR0Q3UZxOO0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p21890924_b_v8_aw.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/nVvn89XVd5IRLbcra5BcYcWbH9I.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/heK7QpkDW4L0HCjLoG3428djDQw.png",
-      "description": ""
-    },
-    {
-      "id": "tt1470837",
-      "type": "series",
-      "name": "The Garfield Show",
-      "poster": "https://resizing.flixster.com/IfZrPoePLban_slIV1ME0wFsND4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7889800_b_v12_ab.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fP8cKfxDbCBA8qGVlfGjk9j2S4H.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1Th45yF6T7HUF1OhWNTzRyew3XO.png",
       "description": ""
     }
   ]

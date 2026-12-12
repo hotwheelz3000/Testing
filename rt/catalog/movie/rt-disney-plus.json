@@ -388,6 +388,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/xH31sQ0K0G27pCOvO5I47oVywOE.jpg"
     },
     {
+      "id": "tt31909270",
+      "type": "movie",
+      "name": "Swiped",
+      "releaseInfo": "",
+      "description": "Whitney Wolfe uses extraordinary grit and ingenuity to break into the male-dominated tech industry.",
+      "poster": "https://image.tmdb.org/t/p/w500/mEeFRU5ADkyP7JtOFFV8tYMm3zD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6Gv1h3yDmyX42mh6TypoEdQO1yl.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/en0lEy0GwcZsXDX98GgOrFQSMvR.png"
+    },
+    {
       "id": "tt8503618",
       "type": "movie",
       "name": "Hamilton",

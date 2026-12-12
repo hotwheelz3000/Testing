@@ -131,7 +131,7 @@
       "type": "series",
       "name": "American Horror Story Official Podcast",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//8ustmzB6e36Frm3X3skX0iN2Q85.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7fDT4wSUFPppYTyjTP5oUWMhtuC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AiQChzQHbqDPeo6hiJq8fnjruq9.jpg",
       "description": "Go deeper into the terrifying world of American Horror Story: 13 as each new episode is unpacked through discussions of its biggest twists, returning characters, hidden details and the stories behind the season’s latest nightmares.",
       "releaseInfo": "2026",
       "logo": "https://image.tmdb.org/t/p/w500/4wdhfJ04iWPFJNhhIfTbVTjB6Ko.png"
@@ -975,6 +975,33 @@
       "releaseInfo": "2024"
     },
     {
+      "id": "tt1785123",
+      "type": "series",
+      "name": "Storage Wars",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8354064_b_v12_ay.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wVuVvxpp1ljzlhBrFW22xktyaFL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7BQ9jDHrCmtRfeDYUQ98Ol1LTmF.png",
+      "description": ""
+    },
+    {
+      "id": "tt0369117",
+      "type": "series",
+      "name": "House Hunters",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185405_b_v12_dg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ao8nyHyawWnuwRXdAnGUXBsjHRm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ZhBMa4VggywIhCawgozzrVrvPP.png",
+      "description": ""
+    },
+    {
+      "id": "tt0271894",
+      "type": "series",
+      "name": "48 Hours",
+      "poster": "https://resizing.flixster.com/D9_1pnMOVOcmeQAjUibl_YuPR2o=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNmRlMzJhYmMtNzU3NC00MDE5LWEzNGItYzY3NjE1OTdjMDdkLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/dsf201EcCENveE99OHK6vwYgekn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zr0wxKDkqtBviBTFTDAdHjYWHD8.png",
+      "description": ""
+    },
+    {
       "id": "tt12324366",
       "type": "series",
       "name": "Percy Jackson and the Olympians",
@@ -993,12 +1020,12 @@
       "description": ""
     },
     {
-      "id": "tt0369117",
+      "id": "tt0072584",
       "type": "series",
-      "name": "House Hunters",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185405_b_v12_dg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ao8nyHyawWnuwRXdAnGUXBsjHRm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ZhBMa4VggywIhCawgozzrVrvPP.png",
+      "name": "Wheel of Fortune",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184057_b_v12_aj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A6Sp44grqCnvKs5Plhy3oQncUrq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5DK56vvQumUDylf4YHrQA3szIQe.png",
       "description": ""
     },
     {
@@ -1091,15 +1118,6 @@
       "description": ""
     },
     {
-      "id": "tt0072584",
-      "type": "series",
-      "name": "Wheel of Fortune",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184057_b_v12_aj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/A6Sp44grqCnvKs5Plhy3oQncUrq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5DK56vvQumUDylf4YHrQA3szIQe.png",
-      "description": ""
-    },
-    {
       "id": "tt38642046",
       "type": "series",
       "name": "Next Level Baker",
@@ -1189,7 +1207,7 @@
       "id": "tt0239195",
       "type": "series",
       "name": "Survivor",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p187348_b_v12_by.jpg",
+      "poster": "https://resizing.flixster.com/saSc0d1Nk0r572LvdHmkJ4LffUk=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p187348_b_v12_by.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1oaj0RL4cM0WuUQJUuarpVWrhb0.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/rKebE7JhuVrixfQoN695u44hX5F.png",
       "description": ""
@@ -1198,7 +1216,7 @@
       "id": "tt2202488",
       "type": "series",
       "name": "Mountain Men",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9199091_b_v12_bz.jpg",
+      "poster": "https://resizing.flixster.com/l_5V9a1P4XgJoDdgX9yg7dAJn4g=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9199091_b_v12_bz.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gG1gpdr3Kc0MKgJGp3RQ1O6mofg.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/xUT14DwEaM48U8K1hN53AskP1QC.png",
       "description": ""
@@ -1207,7 +1225,7 @@
       "id": "tt36933520",
       "type": "series",
       "name": "99 to Beat",
-      "poster": "https://resizing.flixster.com/KrYjo82x2dmWLbdwVOKNrBxCqS8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZDk4Nzk3YmItYzBiOS00YjE5LWExODgtYjkzMjdlYTFlMDIwLmpwZw==",
+      "poster": "https://resizing.flixster.com/o4Sqp4_qMv0VhEEUBYp7zBxQKhs=/164x246/v2/https://resizing.flixster.com/KrYjo82x2dmWLbdwVOKNrBxCqS8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZDk4Nzk3YmItYzBiOS00YjE5LWExODgtYjkzMjdlYTFlMDIwLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/3zpScPAgn0Z9ddfxKwvkRasKyf0.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/kgkqH3f0wH47fD2PWfWE8YHoZfp.png",
       "description": ""
@@ -1508,24 +1526,6 @@
       "name": "American Pickers: Best Of",
       "poster": "https://resizing.flixster.com/CQSnk2vbhxzE5i4fKUw8JvmNYF4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31054015_b_v12_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/67suMm1WtUa0rUWvLjSfO1yf0dD.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt1785123",
-      "type": "series",
-      "name": "Storage Wars",
-      "poster": "https://resizing.flixster.com/9n9jda94HuVHagqZabKNKwySgYo=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8354064_b_v12_ay.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wVuVvxpp1ljzlhBrFW22xktyaFL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7BQ9jDHrCmtRfeDYUQ98Ol1LTmF.png",
-      "description": ""
-    },
-    {
-      "id": "tt0271894",
-      "type": "series",
-      "name": "48 Hours",
-      "poster": "https://resizing.flixster.com/Wx5Lt6SAnLCc2VgkIIdEvlJIg4s=/164x246/v2/https://resizing.flixster.com/D9_1pnMOVOcmeQAjUibl_YuPR2o=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNmRlMzJhYmMtNzU3NC00MDE5LWEzNGItYzY3NjE1OTdjMDdkLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/dsf201EcCENveE99OHK6vwYgekn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zr0wxKDkqtBviBTFTDAdHjYWHD8.png",
       "description": ""
     },
     {

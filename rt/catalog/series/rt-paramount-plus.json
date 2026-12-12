@@ -4,7 +4,7 @@
       "id": "tt40476444",
       "type": "series",
       "name": "Garfield",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//5bu2JTptdQDvw4mT3vzHTfV41D2.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/50tz6EJXTho7TFrGFg5gY6Qa5YV.png",
       "description": "Follows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
@@ -979,6 +979,15 @@
       "releaseInfo": "2022"
     },
     {
+      "id": "tt33043892",
+      "type": "series",
+      "name": "Dexter: Resurrection",
+      "poster": "https://resizing.flixster.com/V3LduWMbAlkjqAUGqT_WXXcRNgY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTk3ODYyOWEtZDZiNi00NGIxLWE2YWEtZDdhM2JhMDliZjE1LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zmSrXguBz56KTnCR7Tvi5vLjjI1.png",
+      "description": "Tomatometer 90%"
+    },
+    {
       "id": "tt32268630",
       "type": "series",
       "name": "Sheriff Country",
@@ -1107,7 +1116,7 @@
       "id": "tt41814550",
       "type": "series",
       "name": "NCIS: New York",
-      "poster": "https://resizing.flixster.com/FI32yF4f48KomQ1PybLVs8rV1X4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOWYzMjM1NTItYjM5OC00YjkzLTg0MWUtNzc5YTJiY2Q0MGI1LmpwZw==",
+      "poster": "https://resizing.flixster.com/atZaYU0uatkqUuLsc_JAzSlzvP0=/164x246/v2/https://resizing.flixster.com/FI32yF4f48KomQ1PybLVs8rV1X4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOWYzMjM1NTItYjM5OC00YjkzLTg0MWUtNzc5YTJiY2Q0MGI1LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/wLL8oRsz9XGFQpnCpgi8S0Pj6sO.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/1wcyS3C3JLbN9sipMhrDkWndoKd.png",
       "description": ""

@@ -1373,26 +1373,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt36971130/img"
     },
     {
-      "id": "tt36943034",
-      "type": "movie",
-      "name": "The Voice of Hind Rajab",
-      "releaseInfo": "",
-      "description": "January 29, 2024. Red Crescent volunteers receive an emergency call. A five-year old girl is trapped in a car under fire in Gaza, pleading for rescue. While trying to keep her on the line, they do everything they can to get an ambulance to her. Her name was Hind Rajab.",
-      "poster": "https://image.tmdb.org/t/p/w500/q7M8kQB46T11vmDMD6E239jsqTz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nBraEAWIC4DMf5lybx8fNiidtW3.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ds7Kevb1Xaskpnar9UFzrCjEFFV.png"
-    },
-    {
-      "id": "tt31909270",
-      "type": "movie",
-      "name": "Swiped",
-      "releaseInfo": "",
-      "description": "Whitney Wolfe uses extraordinary grit and ingenuity to break into the male-dominated tech industry.",
-      "poster": "https://image.tmdb.org/t/p/w500/mEeFRU5ADkyP7JtOFFV8tYMm3zD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6Gv1h3yDmyX42mh6TypoEdQO1yl.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/en0lEy0GwcZsXDX98GgOrFQSMvR.png"
-    },
-    {
       "id": "tt35144943",
       "type": "movie",
       "name": "Bad Girl",
@@ -1528,7 +1508,7 @@
       "name": "Sentimental Value",
       "releaseInfo": "",
       "description": "Sisters Nora and Agnes reunite with their estranged father, the charismatic Gustav, a once-renowned director who offers stage actress Nora a role in what he hopes will be his comeback film. When Nora turns it down, she soon discovers he has given her part to an eager young Hollywood star.",
-      "poster": "https://image.tmdb.org/t/p/w500/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/o6c4TQsnZilCFuQExQuRkF2letr.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fjYXCZDQRyRYPDYfHn20ZbxSYky.png"
     },
@@ -1966,26 +1946,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/oAKzcqUCP3EK7rgAx9Jj8Futv8O.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2hthvh4L1pHYZ5alepSqIAFYrRv.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/cNzDV7MIBy1v9yurtGIg3tCvW01.png"
-    },
-    {
-      "id": "tt32919734",
-      "type": "movie",
-      "name": "Padakkalam",
-      "releaseInfo": "",
-      "description": "Four nerdy comic book enthusiasts find themselves in an unexpected adventure when their school's charming new professor turns their academic world upside down with supernatural events.",
-      "poster": "https://image.tmdb.org/t/p/w500/9m4lvnqvwppA4BIoxqcWsWna5is.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c8hXBIgdTwPtF3PhiJayD6YHqAk.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rF37T7nG0D4RNcqoofF4Gp0n83Q.png"
-    },
-    {
-      "id": "tt25147850",
-      "type": "movie",
-      "name": "King Ivory",
-      "releaseInfo": "",
-      "description": "Based on extensive research involving law enforcement and gang members, a never-before-seen, authentic look inside the underworld of fentanyl trafficking from gangs inside the Oklahoma State Penitentiary at McAlester a.k.a. \"Big Mac.\"",
-      "poster": "https://image.tmdb.org/t/p/w500/qtNdrKvD5MqvUbAQEja5WaKuVN1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lUvZ5DbcmPBFuTxLFEnSbsscpOe.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/lAIqQWUqiqVK04LsUhG566qjzaX.png"
     }
   ]
 }
