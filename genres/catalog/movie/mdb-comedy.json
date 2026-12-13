@@ -10,6 +10,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/1K1mVHef4LIiuDQ3VdPcNS8Tk6G.png"
     },
     {
+      "id": "tt49892305",
+      "type": "movie",
+      "name": "Recep Ivedik 8 - Part 1: On Tab",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt49892305/img",
+      "background": "https://image.tmdb.org/t/p/w1280/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/gQqR0YdH4o398dABzeXgMYQ1n0v.png"
+    },
+    {
       "id": "tt37593192",
       "type": "movie",
       "name": "Bad Day",
@@ -726,15 +735,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt45584335/img",
       "background": "https://image.tmdb.org/t/p/w1280/wUU2MY2wK9SNsSaFzitJvhXAZez.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4RncGF0il5UPc69JIAtElAy8Qw4.png"
-    },
-    {
-      "id": "tt31450459",
-      "type": "movie",
-      "name": "Digger",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt31450459/img",
-      "background": "https://image.tmdb.org/t/p/w1280/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yihRNwM4YjIaDHGd3K9pHCfJweo.png"
     },
     {
       "id": "tt34611096",

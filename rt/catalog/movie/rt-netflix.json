@@ -16,7 +16,7 @@
       "name": "Bad Day",
       "releaseInfo": "",
       "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-      "poster": "https://image.tmdb.org/t/p/w500/sWtEGYtjxdWnStGDObst0QQK7Ij.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/lz7VfdJc6DLpvpoMqaHOzidCi40.png"
     },
@@ -29,6 +29,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/cKCfSdeGx14XQU6Yh6hgmhbKHnq.png"
+    },
+    {
+      "id": "tt53142050",
+      "type": "movie",
+      "name": "Sing: Holiday Dance-Off",
+      "releaseInfo": "",
+      "description": "Teenage Buster Moon directs a spectacular high school holiday concert, then works tirelessly to take the girl of his dreams and the star of his show to an exclusive dance-off. But an evening he imagined as a perfect first date turns into a painful public humiliation.",
+      "poster": "https://image.tmdb.org/t/p/w500/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5tjugOHNlHX3JHew207GG044nsJ.jpg"
     },
     {
       "id": "tt50819963",
@@ -465,7 +474,7 @@
       "name": "418",
       "releaseInfo": "",
       "description": "Set in a medical college in a dread-stricken village, the film confronts the science behind superstitions, the superstitions in science, and an anomaly that neither can explain.",
-      "poster": "https://image.tmdb.org/t/p/w500/oaZFZQtqQFQOdSoaZanDeNQZc25.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/1UUwomcPXFMLW3JT9JNFjQAGkKk.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7frUB3WI7VgaYvHIRnJTfhB2FzX.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6CeykE8UiFqF6KxtI8ub4juS6fs.png"
     },
@@ -1969,16 +1978,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/veskdPx4YUTmkrFrTs6zRJ8VV4E.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2iqLoDsatVBwAvHTEzI71p3qBe9.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/d5JOqqEYntVgRX3S8eMMqyEJuUo.png"
-    },
-    {
-      "id": "tt37024319",
-      "type": "movie",
-      "name": "The Bus: A French Football Mutiny",
-      "releaseInfo": "",
-      "description": "This documentary revisits the French football team's controversial 2010 World Cup and the bus strike that sparked global headlines and national outrage.",
-      "poster": "https://image.tmdb.org/t/p/w500/vLYxo8SDMLfroqT3fMVnbvddXRF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dTEbfFiaYupyhgFg9ZC4NpH5p8G.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt37024319/img"
     }
   ]
 }

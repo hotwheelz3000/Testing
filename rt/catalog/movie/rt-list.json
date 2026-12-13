@@ -1,6 +1,16 @@
 {
   "metas": [
     {
+      "id": "tt49892305",
+      "type": "movie",
+      "name": "Recep Ivedik 8 - Part 1: On Tab",
+      "releaseInfo": "",
+      "description": "Nurullah’s coffeehouse is on the verge of closing under mounting unpaid tabs. When Recep learns that one of its biggest debtors, Hulusi, was fired and denied his retirement payment, he decides to step in. Taking Hulusi’s place, Recep becomes a security guard for the first time. His new job soon leads him into a string of funny, unexpected, and increasingly complicated adventures in every new role.",
+      "poster": "https://image.tmdb.org/t/p/w500/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/gQqR0YdH4o398dABzeXgMYQ1n0v.png"
+    },
+    {
       "id": "tt39126701",
       "type": "movie",
       "name": "Holiday Ever After: A Disney World Wish Come True",
@@ -118,6 +128,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/vQ69OZWDZ90ktHcW2Ku01ht4eis.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1lN0J2L4j0U2gtwZtfjET5tYbtc.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/uNNULjSeqGU5Jb18GaSku6xpCSY.png"
+    },
+    {
+      "id": "tt36948232",
+      "type": "movie",
+      "name": "Just Play Dead",
+      "releaseInfo": "",
+      "description": "A criminal mastermind plans to fake his death for insurance money while framing his wife's lover. His wife plots to kill him for real and take it all. Both race to outmanoeuvre each other in a deadly battle of wits.",
+      "poster": "https://image.tmdb.org/t/p/w500/e0WaDBrrBAMcq2stAXCR7rXEsiw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lBWfbmUj9Jw0EM1OYtDXr0B5FPW.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8UgR1FD7IrRIswAgp4JGm7XW3ih.png"
     },
     {
       "id": "tt21285562",
@@ -1371,6 +1391,26 @@
       "poster": "https://image.tmdb.org/t/p/w500/c3Yp3frukrUFpK6dRKvJVx73lSX.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/reKEqs6nT2zQxI7la8YakPsKLOk.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt36971130/img"
+    },
+    {
+      "id": "tt36943034",
+      "type": "movie",
+      "name": "The Voice of Hind Rajab",
+      "releaseInfo": "",
+      "description": "January 29, 2024. Red Crescent volunteers receive an emergency call. A five-year old girl is trapped in a car under fire in Gaza, pleading for rescue. While trying to keep her on the line, they do everything they can to get an ambulance to her. Her name was Hind Rajab.",
+      "poster": "https://image.tmdb.org/t/p/w500/q7M8kQB46T11vmDMD6E239jsqTz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nBraEAWIC4DMf5lybx8fNiidtW3.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ds7Kevb1Xaskpnar9UFzrCjEFFV.png"
+    },
+    {
+      "id": "tt31909270",
+      "type": "movie",
+      "name": "Swiped",
+      "releaseInfo": "",
+      "description": "Whitney Wolfe uses extraordinary grit and ingenuity to break into the male-dominated tech industry.",
+      "poster": "https://image.tmdb.org/t/p/w500/mEeFRU5ADkyP7JtOFFV8tYMm3zD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6Gv1h3yDmyX42mh6TypoEdQO1yl.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/en0lEy0GwcZsXDX98GgOrFQSMvR.png"
     },
     {
       "id": "tt35144943",
