@@ -37,6 +37,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/52pI8oyYHiFM2FaA5GITauIVeXQ.png"
     },
     {
+      "id": "tt39396318",
+      "type": "movie",
+      "name": "Permafrost",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt39396318/img",
+      "background": "https://image.tmdb.org/t/p/w1280/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cKCfSdeGx14XQU6Yh6hgmhbKHnq.png"
+    },
+    {
       "id": "tt51012870",
       "type": "movie",
       "name": "Tranny Jackass",
@@ -232,6 +241,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt47791876/img",
       "background": "https://image.tmdb.org/t/p/w1280/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/bvDdyHHWa7VefwjUELJqwkC2axC.png"
+    },
+    {
+      "id": "tt43738410",
+      "type": "movie",
+      "name": "DNK",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt43738410/img",
+      "background": "https://image.tmdb.org/t/p/w1280/sdqt5U97QRDLMgKyn5dXfpQjrGp.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/aSo0SzHV8RmEOD8WpedPUVjPbfj.png"
     },
     {
       "id": "tt39313557",
@@ -481,7 +499,7 @@
       "name": "Titans",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt37547793/img",
-      "background": "https://images.metahub.space/background/medium/tt37547793/img",
+      "background": "https://image.tmdb.org/t/p/w1280/5gyoabCIlU5SNToB3qO3SZTfG8P.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt37547793/img"
     },
     {
@@ -1599,24 +1617,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt35723557/img",
       "background": "https://image.tmdb.org/t/p/w1280/5zlZIu96KoBBa9yCmgtgdi1Bf8j.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/aeI0gsEH4DReeQtBnBhAIyiFCJQ.png"
-    },
-    {
-      "id": "tt27548557",
-      "type": "movie",
-      "name": "Dhamaal 4",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt27548557/img",
-      "background": "https://image.tmdb.org/t/p/w1280/95sjD0dRajtU6SKD6Gq6PtrGoGY.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt27548557/img"
-    },
-    {
-      "id": "tt36834010",
-      "type": "movie",
-      "name": "Gail Daughtry and the Celebrity Sex Pass",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36834010/img",
-      "background": "https://image.tmdb.org/t/p/w1280/7Mmzdcq0NDPlIt79WwtUMYa1zjI.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/l8v0vBTZ6hLp0W94Gtio7GSJcon.png"
     }
   ]
 }

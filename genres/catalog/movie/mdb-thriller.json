@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tt38973703",
+      "type": "movie",
+      "name": "Proxies",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt38973703/img",
+      "background": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hGE4ePHPNUHPJBtBusDB0q1tzyN.png"
+    },
+    {
       "id": "tt34382912",
       "type": "movie",
       "name": "The Gallerist",
@@ -8,6 +17,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt34382912/img",
       "background": "https://image.tmdb.org/t/p/w1280/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/72YTxMaWFFHePwmbikNPIZhHJuK.png"
+    },
+    {
+      "id": "tt29634374",
+      "type": "movie",
+      "name": "Above the Below",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt29634374/img",
+      "background": "https://image.tmdb.org/t/p/w1280/iQyfEtvOlBYH4jGVDsdkVdTK8sN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/p1Kqy9Eb5JYe7wNaLEjluuDIQwW.png"
     },
     {
       "id": "tt39370903",
