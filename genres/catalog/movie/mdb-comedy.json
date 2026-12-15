@@ -55,6 +55,14 @@
       "logo": "https://images.metahub.space/logo/medium/tt51012870/img"
     },
     {
+      "id": "tt37922558",
+      "type": "movie",
+      "name": "Castration Movie ⅗ Year of the Hyaena",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt37922558/img",
+      "background": "https://image.tmdb.org/t/p/w1280/pvXrADDDY0kGzLHdVKmHWwkLOUD.jpg"
+    },
+    {
       "id": "tt48503221",
       "type": "movie",
       "name": "Diary of a Wimpy Kid Christmas: The Getaway",
@@ -302,8 +310,8 @@
       "name": "How to Rob a Bank",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt35866986/img",
-      "background": "https://image.tmdb.org/t/p/w1280/u38hNQbxvIicUdfrHpqa9puBnA9.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kRnActYNrZlSHWFmd7Su0eNDZ3y.png"
+      "background": "https://image.tmdb.org/t/p/w1280/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2vFxYs7C5FnEFPT5l9EfLUOZ86p.png"
     },
     {
       "id": "tt52900445",
@@ -340,6 +348,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt32909364/img",
       "background": "https://image.tmdb.org/t/p/w1280/mxrT9YpOPuLq2PpSehAuCGCqu8r.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt32909364/img"
+    },
+    {
+      "id": "tt11995650",
+      "type": "movie",
+      "name": "I Play Rocky",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt11995650/img",
+      "background": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hN2wGKbEOmWSduRIdgT05CGVZ8m.png"
     },
     {
       "id": "tt50107649",
@@ -521,6 +538,14 @@
       "logo": "https://image.tmdb.org/t/p/w500/MVcqKPWBkvcPSylTJ4QSJyvxoE.png"
     },
     {
+      "id": "tt43626808",
+      "type": "movie",
+      "name": "Gavin Matts: present",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt43626808/img",
+      "background": "https://image.tmdb.org/t/p/w1280/gMxyqgwdPLo28eAduo2FzeALBUG.jpg"
+    },
+    {
       "id": "tt43662087",
       "type": "movie",
       "name": "Holiday Touchdown: A Bears Love Story",
@@ -599,7 +624,7 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt33318732/img",
       "background": "https://image.tmdb.org/t/p/w1280/uxGoKyTnXylK5M4z1hyyaWbmBV7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/u8hrzttxVgcoCbO8kNZDi0t21ZA.png"
+      "logo": "https://images.metahub.space/logo/medium/tt33318732/img"
     },
     {
       "id": "tt47658621",
@@ -816,6 +841,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt27739255/img",
       "background": "https://image.tmdb.org/t/p/w1280/wNj3vgm13CyKb04xIq7NQ8zTY1e.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/NRQgi1nH5Yyccy70aDAscAtD4M.png"
+    },
+    {
+      "id": "tt39149197",
+      "type": "movie",
+      "name": "Ha-Chan, Shake Your Booty!",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt39149197/img",
+      "background": "https://image.tmdb.org/t/p/w1280/dEu8lwu4q6k3m8xOLxGJzYoxjix.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3k6frLAWBpj8w6hSXvbmBkpC9Sl.png"
     },
     {
       "id": "tt37263549",
@@ -1572,51 +1606,6 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt43612895/img",
       "background": "https://image.tmdb.org/t/p/w1280/kWhKdgR3AiIcHItC6y6RGWVPtd7.jpg"
-    },
-    {
-      "id": "tt39370887",
-      "type": "movie",
-      "name": "Me Before Me",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt39370887/img",
-      "background": "https://image.tmdb.org/t/p/w1280/1QiFfqaAhZi4HMlJNMvJVXOovc6.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nzE1L4IX9XQIv4ubV42uyRQqyXj.png"
-    },
-    {
-      "id": "tt43515101",
-      "type": "movie",
-      "name": "All Wishes Come True!",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt43515101/img",
-      "background": "https://image.tmdb.org/t/p/w1280/aazqIVNIqgRp3YwUNv5nEhdJE0T.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/r86LJLMopPOmXxvJ1E3IDeCBTbQ.png"
-    },
-    {
-      "id": "tt42203456",
-      "type": "movie",
-      "name": "Love Oh Love",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt42203456/img",
-      "background": "https://image.tmdb.org/t/p/w1280/fEUJSGa6MZFEl32Gx83UXwEy98L.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/sN2cAPHnAg2vqtdC3O31XXDnHJh.png"
-    },
-    {
-      "id": "tt32377397",
-      "type": "movie",
-      "name": "Mockbuster",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt32377397/img",
-      "background": "https://image.tmdb.org/t/p/w1280/jPHnzX5YzhkxMM46pmUYUrqzzjT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zod5Uzr7wgxcnvfS2GcKtljruaf.png"
-    },
-    {
-      "id": "tt35723557",
-      "type": "movie",
-      "name": "Idhayam Murali",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt35723557/img",
-      "background": "https://image.tmdb.org/t/p/w1280/5zlZIu96KoBBa9yCmgtgdi1Bf8j.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/aeI0gsEH4DReeQtBnBhAIyiFCJQ.png"
     }
   ]
 }

@@ -19,15 +19,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/72YTxMaWFFHePwmbikNPIZhHJuK.png"
     },
     {
-      "id": "tt29634374",
-      "type": "movie",
-      "name": "Above the Below",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt29634374/img",
-      "background": "https://image.tmdb.org/t/p/w1280/iQyfEtvOlBYH4jGVDsdkVdTK8sN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/p1Kqy9Eb5JYe7wNaLEjluuDIQwW.png"
-    },
-    {
       "id": "tt39370903",
       "type": "movie",
       "name": "Secrets",
@@ -35,6 +26,23 @@
       "poster": "https://images.metahub.space/poster/medium/tt39370903/img",
       "background": "https://image.tmdb.org/t/p/w1280/kIRulLmC9Q4UlQXqs5om4LxS40Y.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/w26BQLvz96ZeNd8zThJ5KRPp6BJ.png"
+    },
+    {
+      "id": "tt40440961",
+      "type": "movie",
+      "name": "Beck 55 - The Wages of Sin",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt40440961/img",
+      "background": "https://image.tmdb.org/t/p/w1280/gtkJ4EpaupEYSqw1R8uk1F9iOu1.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt40440961/img"
+    },
+    {
+      "id": "tt33473834",
+      "type": "movie",
+      "name": "Scorpion",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt33473834/img",
+      "background": "https://image.tmdb.org/t/p/w1280/4HGguU2fNzhw3GRa1KQ6vGiHLWB.jpg"
     },
     {
       "id": "tt18351090",
@@ -53,6 +61,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt38213251/img",
       "background": "https://image.tmdb.org/t/p/w1280/psTMZj8gvsfYVfvd7FZCHH4xL6P.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/rKJfXPDkWPsGRuk3axzTAdANZdn.png"
+    },
+    {
+      "id": "tt34385689",
+      "type": "movie",
+      "name": "Paper Tiger",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt34385689/img",
+      "background": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yw5ZxHGnVnY6jhilsZI3uKB3on.png"
     },
     {
       "id": "tt32880540",
@@ -87,8 +104,8 @@
       "name": "How to Rob a Bank",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt35866986/img",
-      "background": "https://image.tmdb.org/t/p/w1280/u38hNQbxvIicUdfrHpqa9puBnA9.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kRnActYNrZlSHWFmd7Su0eNDZ3y.png"
+      "background": "https://image.tmdb.org/t/p/w1280/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2vFxYs7C5FnEFPT5l9EfLUOZ86p.png"
     },
     {
       "id": "tt38793125",
@@ -1187,24 +1204,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt33303521/img",
       "background": "https://image.tmdb.org/t/p/w1280/1pI2Crm9YjSDbH75NZaW8FrYjs9.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/kc8hFVFHlPo7WgFdGJbweZDJGOM.png"
-    },
-    {
-      "id": "tt14330326",
-      "type": "movie",
-      "name": "King of Dope",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt14330326/img",
-      "background": "https://image.tmdb.org/t/p/w1280/wo17fhgQsnW62UEfDHDsUUmPInm.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt14330326/img"
-    },
-    {
-      "id": "tt39368489",
-      "type": "movie",
-      "name": "#SKYKING",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt39368489/img",
-      "background": "https://image.tmdb.org/t/p/w1280/nBO0TV1N3BbY25BWLRUqLrefxe8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/z4EwC3LZo6QYFeHhxZUw9USrlE1.png"
     }
   ]
 }

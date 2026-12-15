@@ -16,7 +16,7 @@
       "name": "Bad Day",
       "releaseInfo": "",
       "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-      "poster": "https://image.tmdb.org/t/p/w500/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/lz7VfdJc6DLpvpoMqaHOzidCi40.png"
     },
@@ -26,7 +26,7 @@
       "name": "Permafrost",
       "releaseInfo": "",
       "description": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
-      "poster": "https://image.tmdb.org/t/p/w500/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/7ZDnX56F1UcXxNJCwbM9o45zkaa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/cKCfSdeGx14XQU6Yh6hgmhbKHnq.png"
     },
@@ -49,6 +49,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/9n7qh21FnsS2mO7dIIHK61Q6vxy.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/iTlVguXADSNReHMrvHuYPXI03Pb.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/3eLdlbmOsICgnik50gPzHdstp5V.png"
+    },
+    {
+      "id": "tt50662545",
+      "type": "movie",
+      "name": "Gianmarco Soresi: God Forbid",
+      "releaseInfo": "",
+      "description": "Gianmarco Soresi makes his Netflix debut with sharp wit and offbeat insights, from the sanctity of the group chat to arguing as a love language.",
+      "poster": "https://image.tmdb.org/t/p/w500/5XPrQ0Ls5UNNyaK0SOn4na4kM8g.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zpbDxSp80rM8gx1tUIiC5xshyLq.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt50662545/img"
     },
     {
       "id": "tt39107065",
@@ -198,6 +208,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/rYhOUFkNRwD4ETV7BFcsID53yyi.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/sdYU5S9SMWk9Wr3IMP0538k341l.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/78g7VIcJifXkvYP6yClFOJgrX2T.png"
+    },
+    {
+      "id": "tt49855692",
+      "type": "movie",
+      "name": "John Doe",
+      "releaseInfo": "",
+      "description": "A police officer investigates a young boy's disappearance and uncovers a serial murder case involving 17 other missing children in a Tamil Nadu town.",
+      "poster": "https://image.tmdb.org/t/p/w500/rplUk1YBmMOYFQD1caNyTmY1F0u.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/phqVN0jRiLT8PqYc7TUqQ6HrGBx.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dyu0RbDabw3cVpiLziyta6evZZh.png"
     },
     {
       "id": "tt38213251",
@@ -743,7 +763,7 @@
       "name": "LA BOLA NEGRA",
       "releaseInfo": "",
       "description": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
-      "poster": "https://image.tmdb.org/t/p/w500/1RQ59MdEDsd3ArHJsf0luS6R6Dd.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/yo5bUoiAGu5kYJvIjzMq0iCIAU2.png"
     },
@@ -1959,26 +1979,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/x0RUPvba4JlCCkyyEZGlQFIFVuF.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pA4Cg2DW1a2s9HQzqueKgYVaVua.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ekd8BohR1DQoGYeYubSRjNXQkkL.png"
-    },
-    {
-      "id": "tt32135632",
-      "type": "movie",
-      "name": "LifeHack",
-      "releaseInfo": "",
-      "description": "A thrill-seeking gang of teen hackers must pull off their riskiest heist yet when a woman blackmails them into targeting her crypto-billionaire father.",
-      "poster": "https://image.tmdb.org/t/p/w500/ab8uFG6L3gKnog7ntrUdgo28hzK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/k13za3wUhd8uejKJ2v9XQsRjxaw.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cBAD1QuROoDQTjLxvvLKxfEahln.png"
-    },
-    {
-      "id": "tt40792117",
-      "type": "movie",
-      "name": "The Crash",
-      "releaseInfo": "",
-      "description": "A teen slams her car into a building, killing her boyfriend and his friend. What seems like a tragic accident becomes a murder case.",
-      "poster": "https://image.tmdb.org/t/p/w500/veskdPx4YUTmkrFrTs6zRJ8VV4E.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2iqLoDsatVBwAvHTEzI71p3qBe9.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/d5JOqqEYntVgRX3S8eMMqyEJuUo.png"
     }
   ]
 }
