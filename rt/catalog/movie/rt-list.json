@@ -26,9 +26,19 @@
       "name": "Bobby Lee: Finally",
       "releaseInfo": "",
       "description": "Comedian Bobby Lee is releasing his first-ever hour-long stand-up comedy special, Bobby Lee: Finally, after more than 30 years in comedy.",
-      "poster": "https://image.tmdb.org/t/p/w500/ahQKkfWgg4mJv9hIZIdC4cXObSA.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/E1BbYcYdzmHiVvu2FXnBX0MLk1.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/z9xWewzdJmH2ewuFcBkLywzAGyL.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/lcjKpmViuUj16xwOghzFgrfoFsg.png"
+    },
+    {
+      "id": "tt39131708",
+      "type": "movie",
+      "name": "Itllu Arjuna",
+      "releaseInfo": "",
+      "description": "A speech-impaired Arjun finds love in Keerthi, while trying to escape his past — until an unexpected encounter draws him into a massive criminal plot.",
+      "poster": "https://image.tmdb.org/t/p/w500/305TOBJYCjuZriRu9FrbRHOprPX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w2wlWZwPeQFGpSlkOv7RPFjNFPg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zgnruvUNxYlGdv3dNTfw9pCIhtZ.png"
     },
     {
       "id": "tt49241977",
@@ -39,6 +49,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/fopmDU345HPkMC9iUaNQEY0uRkk.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8uRYkZe2pbQ3m0l7pwb52I2dJyB.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/gymcyeWv779UYoj2gfvR5mApeOC.png"
+    },
+    {
+      "id": "tt50880016",
+      "type": "movie",
+      "name": "Postcards for Christmas",
+      "releaseInfo": "",
+      "description": "Hannah Norton moves to Mistletoe Valley for the holidays to work at the post office alongside her best friend from college. She discovers that the post office is full of undeliverable mail, including several love letters from the same man. Hannah sets out to solve the mystery - with the help of Ford Montgomery, a DJ at a local radio station.",
+      "poster": "https://image.tmdb.org/t/p/w500/aC3i0Dnm3hEDKuqVnMVPbP76rRg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aZSp5uEKlPuMTTKn30ywMMCSBKr.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ueXJb7dKZdHneFN21em7o1xIeIn.png"
     },
     {
       "id": "tt46027225",
@@ -1966,26 +1986,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/hl3jiH0YjLRUZXWY2xqHNNTi1Eg.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qRItTUp4SY6zXzWGpqjfmgSDKa9.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/bSfBOVJLGPn8BDE7FtcVEaA2Enf.png"
-    },
-    {
-      "id": "tt9569096",
-      "type": "movie",
-      "name": "Sharp Corner",
-      "releaseInfo": "",
-      "description": "A dedicated family man becomes obsessed with saving the lives of the car accident victims on the sharp corner in front of his house – an obsession that could cost him everything.",
-      "poster": "https://image.tmdb.org/t/p/w500/nuYg70w27rSgcE14NW9pPRDRXY6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oYS8CgjoMXoYtLm6mg1TF1c4NAV.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zE8dsr8LP00NAtKgB8Y2HCpRfi3.png"
-    },
-    {
-      "id": "tt33022710",
-      "type": "movie",
-      "name": "Ocean with David Attenborough",
-      "releaseInfo": "",
-      "description": "David Attenborough takes viewers on a breathtaking journey showing there is nowhere more vital for our survival, more full of life, wonder, or surprise, than the ocean. Through spectacular sequences featuring coral reefs, kelp forests and the open ocean, Attenborough shares why a healthy ocean keeps the entire planet stable and flourishing.",
-      "poster": "https://image.tmdb.org/t/p/w500/oAKzcqUCP3EK7rgAx9Jj8Futv8O.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2hthvh4L1pHYZ5alepSqIAFYrRv.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cNzDV7MIBy1v9yurtGIg3tCvW01.png"
     }
   ]
 }

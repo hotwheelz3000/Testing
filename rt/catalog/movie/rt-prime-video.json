@@ -111,6 +111,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/At6dSS7TWU8qzxjqlupn10cegcF.png"
     },
     {
+      "id": "tt36271247",
+      "type": "movie",
+      "name": "Clean Hands",
+      "releaseInfo": "",
+      "description": "Based on a true story, a veteran narcotics officer turned recovery advocate and his daughter, who struggles with addiction, confront the American drug crisis from opposing sides of the law while navigating their complicated family bond.",
+      "poster": "https://image.tmdb.org/t/p/w500/szIEtkFLOMsPX6AVQSfzalNEEDd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/py3XG3mFkdVMcw7VwfZ4HaXZIIU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/z8mXgFsayz2D1jIEHkbkoSaltoE.png"
+    },
+    {
       "id": "tt33318732",
       "type": "movie",
       "name": "Jailer 2",
@@ -229,6 +239,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/y6S1EYJvM8r2kz11RmPa72XLe8S.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/40Ta26H37lc67c5HXjD8TyDo3CM.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/17vrgtQGtH2klSJ6UtJdPPWpWfY.png"
+    },
+    {
+      "id": "tt36809539",
+      "type": "movie",
+      "name": "After Impact",
+      "releaseInfo": "",
+      "description": "After losing his father, Ethan Nichols inherits one of the largest greenhouses in the country, just as the world faces a devastating threat from an approaching asteroid. As society begins to unravel, Ethan grapples with personal betrayal, overwhelming loneliness, and the growing fear that survival may come at the cost of his humanity. Seeking refuge in his family’s bunker, Ethan endures the harsh aftermath of the impact, wrestling with physical injury and emotional despair. When a faint voice crackles over his radio, Ethan discovers he's not as alone as he believed.",
+      "poster": "https://image.tmdb.org/t/p/w500/yzDuAQCY2n6zzOlBkn6JzhLhY3k.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/k22XyPbce7zvzzf5OnT4uaY8ZD1.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bawc5X40uHOJdpucMXKVFyezeMu.png"
     },
     {
       "id": "tt28541577",
@@ -1441,6 +1461,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/aOotdsLLjdwrxKj2mIfkbS9N0i1.png"
     },
     {
+      "id": "tt28682323",
+      "type": "movie",
+      "name": "The Strangers: Chapter 3",
+      "releaseInfo": "",
+      "description": "Tethered by a frightening conclusion, Maya and the Strangers are locked on an unavoidable, unforgiving collision course — a showdown that proves they’re far from strangers now.",
+      "poster": "https://image.tmdb.org/t/p/w500/dWi4D1rUX1Pg4MaafpwwssqJ9lv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fPfDB0IHOqvmKIzFP9CA51OOS1N.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/tEyY5BHOhOfSC840nhUv1w2Q1Hz.png"
+    },
+    {
       "id": "tt35718349",
       "type": "movie",
       "name": "Relationship Goals",
@@ -1922,35 +1952,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/xCdSd7NnRdnL8DGLVhI95WhUNoi.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/bOHF8j3A5FadUl1eDaVpWW1w3xY.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/kpLTzFbg0oUj5EMWfAdicCwQkIC.png"
-    },
-    {
-      "id": "tt27660975",
-      "type": "movie",
-      "name": "Down River",
-      "releaseInfo": "",
-      "description": "A sheriff and deputy probe a crime at an abandoned farmhouse in West Virginia's coal country. Their investigation uncovers dark secrets that endanger both the town and the sheriff's grip on reality.",
-      "poster": "https://image.tmdb.org/t/p/w500/6nc1ovWJrJGOz3XQAuTlNm7ueki.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zVOAg4JDRB7SvhIBP7rZdYUMOZf.jpg"
-    },
-    {
-      "id": "tt31281659",
-      "type": "movie",
-      "name": "Merv",
-      "releaseInfo": "",
-      "description": "When their beloved dog Merv loses his spark after their split, Anna and Russ are forced into the world's most awkward co-parenting arrangement. Hoping to shake Merv out of his funk, Russ takes him to Florida for a much-needed getaway-only for Anna to show up unexpectedly. As Merv slowly gets his groove back, turns out fixing their dog's broken heart may lead to a few sparks of their own.",
-      "poster": "https://image.tmdb.org/t/p/w500/nfGlYjINEcGtxV46viW4olwHHSz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3MphYnIcLOqy5oVkDTZUiaGfPtN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/soEB2qzV4IuN2zEVHKjKWhU5WKg.png"
-    },
-    {
-      "id": "tt4150424",
-      "type": "movie",
-      "name": "Above the Line",
-      "releaseInfo": "",
-      "description": "Six struggling Hollywood hopefuls team up for the ultimate comeback by plotting to steal the Oscar statuettes from the crooked producer who crushed their dreams.",
-      "poster": "https://image.tmdb.org/t/p/w500/gOC89NMH4vFcbtqwc7mx9EWxap1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2EsRplRfwXA6sX0SWWZPEjzcuWu.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mqXaGxZXrtCw8vz5pP2cjGkblBH.png"
     }
   ]
 }

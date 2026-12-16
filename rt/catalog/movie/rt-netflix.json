@@ -185,7 +185,7 @@
       "name": "Guarding Stars",
       "releaseInfo": "",
       "description": "When a no-nonsense bodyguard is assigned to protect a charming action star over the holidays, sparks fly, secrets unravel, and Christmas gets a whole lot more complicated.",
-      "poster": "https://image.tmdb.org/t/p/w500/mZcYrgNoEqmLexNiP3bcRHQc3NK.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/jqgeN5KDzk3HPUrQotXcKQHGq2M.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/As9JtcYOw1siB7d9OgTmmhs9lHr.png"
     },
@@ -1090,7 +1090,7 @@
       "name": "Insidious: Out of the Further",
       "releaseInfo": "",
       "description": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
-      "poster": "https://image.tmdb.org/t/p/w500/4tTrW9dXCByS5wt2pXVWb58zNjz.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/8cT4UySP5VmojUyntoBhkQlfxVw.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3KBNJDhN5SpcQxWCNHcvBS9IeXp.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/f65DhAYFi98FsRi4RWHTKkFtChu.png"
     },
@@ -1624,6 +1624,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/3dDM4ljvtidqt6JPYaI17NkOinr.png"
     },
     {
+      "id": "tt32432654",
+      "type": "movie",
+      "name": "Girls Like Girls",
+      "releaseInfo": "",
+      "description": "After her mother's passing, 17-year-old Coley navigates new feelings of intimacy with Sonya in rural Oregon, where both girls must overcome their mutual uncertainties and self-doubt to embrace their connection.",
+      "poster": "https://image.tmdb.org/t/p/w500/gbP30EOIwUW0HZY9BwQMTRrk8uX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f1L2n701wbcjlJ80vx9acAWLRdY.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/EfTvfnkJReFY2MxquRxZxAMzCJ.png"
+    },
+    {
       "id": "tt34888871",
       "type": "movie",
       "name": "Little Brother",
@@ -1969,16 +1979,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/doTwMyAphlDL5Z8WqE3elWWvj8M.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3uDyPIGNZ6OxGPaFgGs47JhNUuK.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt39664733/img"
-    },
-    {
-      "id": "tt33054858",
-      "type": "movie",
-      "name": "Pati Patni Aur Woh Do",
-      "releaseInfo": "",
-      "description": "A seemingly perfect marriage in Prayagraj takes an unexpected turn when one decision leads to a chain of misunderstandings, suspicion, and comedic chaos.",
-      "poster": "https://image.tmdb.org/t/p/w500/x0RUPvba4JlCCkyyEZGlQFIFVuF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pA4Cg2DW1a2s9HQzqueKgYVaVua.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ekd8BohR1DQoGYeYubSRjNXQkkL.png"
     }
   ]
 }

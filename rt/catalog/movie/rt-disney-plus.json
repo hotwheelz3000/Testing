@@ -349,6 +349,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/yqb851pYkvS4kk8AcKfrHGZk9z0.jpg"
     },
     {
+      "id": "tt51099038",
+      "type": "movie",
+      "name": "A Merry Marvel Christmas Carol",
+      "releaseInfo": "",
+      "description": "Iron Man must learn the true meaning of the holiday season by traveling through time to his Christmas past, present, and future with help from his fellow Avengers like Captain America, Thor, Hulk, and Doctor Strange.",
+      "poster": "https://image.tmdb.org/t/p/w500/9RdXKuIoGtG9HcrkLT3GioBBQpU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jrFIrYUogphybCOrPqwAvpljjTs.jpg"
+    },
+    {
       "id": "tt38607240",
       "type": "movie",
       "name": "LEGO Frozen: Operation Puffins",
@@ -506,6 +515,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/ckQzKpQJO4ZQDCN5evdpKcfm7Ys.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7Zx3wDG5bBtcfk8lcnCWDOLM4Y4.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/zpy8hxXLEJ8R72s06JgDHidEDov.png"
+    },
+    {
+      "id": "tt33022710",
+      "type": "movie",
+      "name": "Ocean with David Attenborough",
+      "releaseInfo": "",
+      "description": "David Attenborough takes viewers on a breathtaking journey showing there is nowhere more vital for our survival, more full of life, wonder, or surprise, than the ocean. Through spectacular sequences featuring coral reefs, kelp forests and the open ocean, Attenborough shares why a healthy ocean keeps the entire planet stable and flourishing.",
+      "poster": "https://image.tmdb.org/t/p/w500/oAKzcqUCP3EK7rgAx9Jj8Futv8O.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2hthvh4L1pHYZ5alepSqIAFYrRv.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cNzDV7MIBy1v9yurtGIg3tCvW01.png"
     },
     {
       "id": "tmdb:1505652",
@@ -1184,16 +1203,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/jrbBVDmC4lTquL5NvNbom9RAzbx.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/A3Vlvhhu2IxKXnv5EXAczuNWCys.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/deztxPbH3zBxzHnMpQlaOwZF4Aq.png"
-    },
-    {
-      "id": "tt7983904",
-      "type": "movie",
-      "name": "She Taught Love",
-      "releaseInfo": "",
-      "description": "Ever since getting off a prestigious cable television series, Frank Cooper has been coasting through life distracting himself with women, booze and blow, while auditioning to play stereotypical gang members and drug dealers. But the minute he meets Mali Waters, a sports agent living for the present, his whole world changes.",
-      "poster": "https://image.tmdb.org/t/p/w500/hTcsoaYkQnOj6YSPDpeLv9kpaPm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aOebav1Zi5jBr0d5FXuDLKy8J2y.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pSzbrzXZ3u9sF2qxZAtBDEuimsA.png"
     }
   ]
 }
