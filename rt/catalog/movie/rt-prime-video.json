@@ -368,6 +368,15 @@
       "logo": "https://images.metahub.space/logo/medium/tt37540328/img"
     },
     {
+      "id": "tt35058562",
+      "type": "movie",
+      "name": "Evel",
+      "releaseInfo": "",
+      "description": "Trapped inside an autonomous electric vehicle on an isolated highway, a young woman must survive as a malevolent force systematically erases her digital footprint before delivering her to a ruthless billionaire predator.",
+      "poster": "https://image.tmdb.org/t/p/w500/dX2sCXB2IitzS2ZZ6JVoPZUGgwO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7xKQT6JE6yLU5OU8ZUHBJzlJmwJ.jpg"
+    },
+    {
       "id": "tt36300841",
       "type": "movie",
       "name": "Awarapan 2",
@@ -386,16 +395,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/jFN9LcCG4a02wRWm2qfJ6nLY8BO.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qmAcOMXT6oyzHntXvPM5jVUYX2n.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/qLEIhXP5soL5NiGoAdUl57QoqSF.png"
-    },
-    {
-      "id": "tt30505578",
-      "type": "movie",
-      "name": "Feed",
-      "releaseInfo": "",
-      "description": "Five social media influencers spend a weekend at a forest retreat but inadvertently awaken and confront the world's first vampire.",
-      "poster": "https://image.tmdb.org/t/p/w500/8AI6GBlESvZ4RWhreSWHfqg03HA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4ZeaWA6DzFVOjWTi70b9ZAaQktf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/56l4jv9ZwCEK10H6nVrDgQhb6MY.png"
     },
     {
       "id": "tt36958312",
@@ -1065,7 +1064,7 @@
       "name": "Project Hail Mary",
       "releaseInfo": "",
       "description": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
-      "poster": "https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/JYigeoTgWK9WCbaYqYYp22Fg5W.png"
     },
@@ -1942,16 +1941,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/6Z37lW0JfLdeFcgH9yaTyg6B9A6.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rtv6da2U8poERiAZSAbCOePXzql.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/nqrXkP9A9vJLHKVcnVyYiFA8Cia.png"
-    },
-    {
-      "id": "tt34508974",
-      "type": "movie",
-      "name": "Silent Night, Deadly Night",
-      "releaseInfo": "",
-      "description": "After witnessing his parents' brutal murder on Christmas Eve, Billy transforms into a Killer Santa, delivering a yearly spree of calculated, chilling violence. This year, his blood-soaked mission collides with love, as a young woman challenges him to confront his darkness.",
-      "poster": "https://image.tmdb.org/t/p/w500/xCdSd7NnRdnL8DGLVhI95WhUNoi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bOHF8j3A5FadUl1eDaVpWW1w3xY.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kpLTzFbg0oUj5EMWfAdicCwQkIC.png"
     }
   ]
 }

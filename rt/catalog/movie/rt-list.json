@@ -51,16 +51,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/gymcyeWv779UYoj2gfvR5mApeOC.png"
     },
     {
-      "id": "tt50880016",
-      "type": "movie",
-      "name": "Postcards for Christmas",
-      "releaseInfo": "",
-      "description": "Hannah Norton moves to Mistletoe Valley for the holidays to work at the post office alongside her best friend from college. She discovers that the post office is full of undeliverable mail, including several love letters from the same man. Hannah sets out to solve the mystery - with the help of Ford Montgomery, a DJ at a local radio station.",
-      "poster": "https://image.tmdb.org/t/p/w500/aC3i0Dnm3hEDKuqVnMVPbP76rRg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aZSp5uEKlPuMTTKn30ywMMCSBKr.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ueXJb7dKZdHneFN21em7o1xIeIn.png"
-    },
-    {
       "id": "tt46027225",
       "type": "movie",
       "name": "Super Scam Me",
@@ -907,6 +897,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/27XJfNIZST0N9iXuOgLZyT6PTZK.png"
     },
     {
+      "id": "tt38347292",
+      "type": "movie",
+      "name": "Single on the 25th",
+      "releaseInfo": "",
+      "description": "After Nell’s family cancels holiday plans at the last minute, she decides to spend the week of Christmas having fun on her own — and crosses paths with her neighbor, who is “happily unattached.”",
+      "poster": "https://image.tmdb.org/t/p/w500/5tYw1fstvTdpH6wInqY23oTIiiI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ow0fjNLTQeI8trA3oH3d1szqdl.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/EScOYNpmtDqnap0PH8GHO9yycw.png"
+    },
+    {
       "id": "tt33350512",
       "type": "movie",
       "name": "100 Nights of Hero",
@@ -945,6 +945,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/mi40Td9jtcdKw0EJCTzLDrfODxY.jpg"
     },
     {
+      "id": "tt36604797",
+      "type": "movie",
+      "name": "Holiday Touchdown: A Bills Love Story",
+      "releaseInfo": "",
+      "description": "The Quinns and DeLucas have lived next door to each other for decades in the shadow of Highmark Stadium – the home of their beloved Buffalo Bills. With their longtime friendship rooted in being proud members of Bills Mafia, the two clans have enjoyed cherished traditions that revolve around cheering for their favorite team – especially at the holidays when they celebrate the last home game before Christmas.",
+      "poster": "https://image.tmdb.org/t/p/w500/ZotF04zyv7iVTSbpCHEbx4HUde.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2MIJOoBXGTN4igYeibSz7tlImLk.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uVPefFZJ4cWressx5lSxuZ2HLbL.png"
+    },
+    {
       "id": "tt34253990",
       "type": "movie",
       "name": "Sebastian Maniscalco: It Ain't Right",
@@ -965,6 +975,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/zMrpGsFBNUzdz8w8GRnQd0BJq6n.png"
     },
     {
+      "id": "tt38353925",
+      "type": "movie",
+      "name": "Tidings for the Season",
+      "releaseInfo": "",
+      "description": "A local newscaster’s life changes when he meets a 10-year-old fan — and his single mother — during the holidays.",
+      "poster": "https://image.tmdb.org/t/p/w500/8B59ieVpMESoKNircV4GyvdJ48U.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jiZa6ydRLQLS7aJWto7SDHktsEA.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wUeCkdJ3TuluHlS0UQpl0jxBGqu.png"
+    },
+    {
       "id": "tt32395062",
       "type": "movie",
       "name": "Muzzle: City of Wolves",
@@ -983,6 +1003,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/mbGHijUc0C3fcM12l6ro6FgxIvg.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8GjH1BU5PtoqAlhMeXQ46eq9z1D.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/xFegoIijFLPQSzAVoXMB8075OeM.png"
+    },
+    {
+      "id": "tt38353730",
+      "type": "movie",
+      "name": "A Keller Christmas Vacation",
+      "releaseInfo": "",
+      "description": "The Keller family, including the parents and their three adult children, decide to take a European river cruise touring the Christmas Markets over the holidays, and each sibling is going through their own life challenge.",
+      "poster": "https://image.tmdb.org/t/p/w500/4RiHKqA8d36YKvkbfl0YCcPLgt1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ohLMMEpkbX2usOBJdqUnZ4uLhtP.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1XEb8rgJamxvP7YuFe12392wkEN.png"
     },
     {
       "id": "tt32801387",
@@ -1013,6 +1043,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/kajpShbFhOdpl6yCrLezMrr9tB4.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/dEkFlZzj2cb5F7SShvqkL54E4lr.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/sa79M5TiTLIt4OC45v7FHXAONqc.png"
+    },
+    {
+      "id": "tt36491858",
+      "type": "movie",
+      "name": "A Newport Christmas",
+      "releaseInfo": "",
+      "description": "A charitable and spirited Newport socialite in 1905 finds out her father intends for her to become engaged to a man she’s never met at the upcoming Christmas Eve ball. When she wishes for a different life, a man appears — and she somehow time-travels to 2025.",
+      "poster": "https://image.tmdb.org/t/p/w500/bNWUsEOg7HzHlZmSTVKuZ6SglxM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8MrEu8zAq1K7twoojzafMiVzj4A.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/sXq7EQFwZAFWyZvm2fziHAC6spb.png"
     },
     {
       "id": "tt38785668",
@@ -1083,6 +1123,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/sSdpXGBNt3mQzjZZVK6eV5NcPdc.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mNUciC3vHhoskveYsO3hiFypqMz.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/jrnN8s7xDifBFAGM1vPtBlCOuoP.png"
+    },
+    {
+      "id": "tt37263154",
+      "type": "movie",
+      "name": "Merry Christmas, Ted Cooper!",
+      "releaseInfo": "",
+      "description": "A Christmas-loving weatherman has had a tough year; upon returning to his hometown, he bumps into a former teacher who always cheered him on, and his former crush — and things start to look up.",
+      "poster": "https://image.tmdb.org/t/p/w500/cdPfcMltESmaYukwnDqvDcqEJUF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nSbzj6FnxJi6EbPDT0owCzkqE6l.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2b2pkTUPQXJByFTXtkcpEZKw9TY.png"
     },
     {
       "id": "tt37815958",
@@ -1937,55 +1987,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/oHmvjEHFqkGy9tCmxfYW9udvo9n.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hBi7KXBAo258ai6tOFPU526CWWE.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/3plurPSQctjXb2x9db9dqFPASPP.png"
-    },
-    {
-      "id": "tt32812105",
-      "type": "movie",
-      "name": "Trail of Vengeance",
-      "releaseInfo": "",
-      "description": "In 1875, Katherine's life is shattered when her beloved husband Caleb falls victim to a murder orchestrated by the nefarious Colonel Davis. Alone and overwhelmed, Katherine’s path crosses with John Scobell, a Black man with a troubled past as a former Pinkerton agent. Despite initial reluctance, John is drawn to Katherine’s determination and the injustice of Caleb’s death. Together, they form an unlikely alliance fueled by a shared desire for retribution.",
-      "poster": "https://image.tmdb.org/t/p/w500/y6P0tUlkDw8Jc4BiuNKKw6KFjHU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9efYsFniSuNieXj8Og97MBttEcF.jpg"
-    },
-    {
-      "id": "tt20258920",
-      "type": "movie",
-      "name": "Tin Soldier",
-      "releaseInfo": "",
-      "description": "An ex-special forces operative seeks revenge against a cult leader who has corrupted his former comrades, the Shinjas. This leader, known as The Bokushi, promises veterans a purpose and protection, but is revealed to be a destructive influence. The ex-soldier, Nash Cavanaugh, joins forces with military operative Emmanuel Ashburn to infiltrate the Bokushi's fortress and expose his reign of terror.",
-      "poster": "https://image.tmdb.org/t/p/w500/lFFDrFLXywFhy6khHes1LCFVMsL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5VY1i8ET5xUeg0zEEwNjFfWYJJF.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/iN1tD2cAmuaFyQHAFZhwPgaKvJi.png"
-    },
-    {
-      "id": "tt35931285",
-      "type": "movie",
-      "name": "Girl Taken",
-      "releaseInfo": "",
-      "description": "After she blames her mother for a break-up, a teen girl runs away and hitches a ride with a family friend, only to be abducted by him. Now she must fight to survive as her mother fights to find her.",
-      "poster": "https://image.tmdb.org/t/p/w500/bmhauLO6p0RFyKf0SY09f49wrxk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/Z32yJopItrRqNrBM2ZTTaA2jMA.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt35931285/img"
-    },
-    {
-      "id": "tt33998357",
-      "type": "movie",
-      "name": "Matteo Lane: The Al Dente Special",
-      "releaseInfo": "",
-      "description": "Matteo Lane shares stories from his life, travels and family - like chatting with a friend over brunch.",
-      "poster": "https://image.tmdb.org/t/p/w500/vQxT9Piea1pGzHp4MKlUuwQySHf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/t1V3P9a5eiwqQPA2IcAqQYeJZEj.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pJyB1BmnB7HjmMuGyAWmr1EGnWt.png"
-    },
-    {
-      "id": "tt34376523",
-      "type": "movie",
-      "name": "Subham",
-      "releaseInfo": "",
-      "description": "Set in the early 2000s, in the pre-internet days of coastal Bheemili, A group of married men band together to find solutions, after their wives get possessed while watching a cable TV soap opera serial.",
-      "poster": "https://image.tmdb.org/t/p/w500/hl3jiH0YjLRUZXWY2xqHNNTi1Eg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qRItTUp4SY6zXzWGpqjfmgSDKa9.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bSfBOVJLGPn8BDE7FtcVEaA2Enf.png"
     }
   ]
 }

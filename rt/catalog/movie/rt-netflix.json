@@ -390,16 +390,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/ldi3LYSHGJINmIKaATfuuKYZfdH.png"
     },
     {
-      "id": "tt46068179",
-      "type": "movie",
-      "name": "Mike Tyson: Return of the Mike",
-      "releaseInfo": "",
-      "description": "The former heavyweight champion returns to the stage for a raw one-man show, turning his wildest life stories into comedy gold at Seminole Hard Rock Hotel and Casino.",
-      "poster": "https://image.tmdb.org/t/p/w500/uaeL5BLgmGhIZXfViBsLSnvYB4i.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/um7sdTFaPlvbWdefAHsio4PmQ3L.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5BsB3LjAw1a1taevPNN1Bqo4Z6c.png"
-    },
-    {
       "id": "tt45922240",
       "type": "movie",
       "name": "Barbie in the Nutcracker",
@@ -1960,25 +1950,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/nHE1A7YA51xegolfczZShIsO4dc.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ehn5kALlpjJtApSOdjAeEWqgXfw.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/d4FUGeELYuzf71nUCVGvZ6RZMTU.png"
-    },
-    {
-      "id": "tt42192201",
-      "type": "movie",
-      "name": "Bride of the Year",
-      "releaseInfo": "",
-      "description": "When Lienkie's dream of budding a family of her own come crashing down, she hatches a devious plan to win \"Bride of the Year\" and get back at her ex.",
-      "poster": "https://image.tmdb.org/t/p/w500/2AiO7wnTrY5ktq0pLco3eS6g8NL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/es6wAAA72qIKGecMggiRZNQK0fa.jpg"
-    },
-    {
-      "id": "tt39664733",
-      "type": "movie",
-      "name": "Kartavya",
-      "releaseInfo": "",
-      "description": "With his family's safety at stake and menacing threats closing in, a police officer must decide how far he'll go to uphold his duty.",
-      "poster": "https://image.tmdb.org/t/p/w500/doTwMyAphlDL5Z8WqE3elWWvj8M.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3uDyPIGNZ6OxGPaFgGs47JhNUuK.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt39664733/img"
     }
   ]
 }
