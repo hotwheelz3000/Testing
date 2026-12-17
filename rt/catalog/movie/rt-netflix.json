@@ -1,6 +1,16 @@
 {
   "metas": [
     {
+      "id": "tt39385923",
+      "type": "movie",
+      "name": "The Champs",
+      "releaseInfo": "",
+      "description": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.",
+      "poster": "https://image.tmdb.org/t/p/w500/dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/aj1zNBceONIa1F2wSRZcbTj4iKe.png"
+    },
+    {
       "id": "tt38973703",
       "type": "movie",
       "name": "Proxies",
@@ -872,7 +882,7 @@
       "name": "Gentle Monster",
       "releaseInfo": "",
       "description": "After relocating with her family to the countryside, a renowned pianist uncovers a life-shattering truth that forces her to confront the complexities of love, trust, and deception.",
-      "poster": "https://image.tmdb.org/t/p/w500/tZg30lLnTwXFayKbVdgtk69zMim.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/eau3PMQkL3DeNP4Bew5zUIYltbX.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/A8ZP4aE0gq9FrHydF9HU4LCmrtF.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/yUZDqNwWMHTeA95pMJqRLQLSxk0.png"
     },
@@ -1970,16 +1980,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/sXsB1CVtX4LGn3TWrf2V1KILLpJ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/83fohWMjp8t62bOQTrUoUhiMKvC.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/gHjddtehfmOJXgLkGsq0ljHl8ZD.png"
-    },
-    {
-      "id": "tt41269788",
-      "type": "movie",
-      "name": "Wanda Sykes: Legacy",
-      "releaseInfo": "",
-      "description": "Wanda Sykes returns to her alma mater with a fearlessly funny takedown of everything from the state of the world to the cultural clash over washcloths.",
-      "poster": "https://image.tmdb.org/t/p/w500/nHE1A7YA51xegolfczZShIsO4dc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ehn5kALlpjJtApSOdjAeEWqgXfw.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/d4FUGeELYuzf71nUCVGvZ6RZMTU.png"
     }
   ]
 }

@@ -335,7 +335,7 @@
       "id": "tt37180305",
       "type": "series",
       "name": "Friends Sex and Games",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//gpAdaAqJQraMQuER88u9qA333At.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//zijeb3WqqTIYJm3mmp1sb0uNGUj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/geSUajSeWBu14vLk0NyuR1OnrX7.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt37180305/img",
       "description": "A group of friends starts a daring game. Everyone throws their keys into a bowl—whoever picks one spends the night with the owner of that key.",
@@ -936,6 +936,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tt2815522",
+      "type": "series",
+      "name": "Southern Charm",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9897386_b_v12_am.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m0uNha1CSBDxJmqvcNWm7fMgppe.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/b3UHjwZrTOjeJD03Etw4Ec4PcU8.png",
+      "description": ""
+    },
+    {
       "id": "tt31812476",
       "type": "series",
       "name": "Beast Games",
@@ -972,6 +981,14 @@
       "description": ""
     },
     {
+      "id": "tt49909449",
+      "type": "series",
+      "name": "Small Town Trouble: Texas",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33949506_b_v12_ac.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/54OIzxOag4gmFdhXz4GIerPfcuq.jpg",
+      "description": ""
+    },
+    {
       "id": "tt1454824",
       "type": "series",
       "name": "Monsters Inside Me",
@@ -990,12 +1007,30 @@
       "description": ""
     },
     {
+      "id": "tt11820890",
+      "type": "series",
+      "name": "Weather Hunters",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30635533_b_v13_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iBUfIKGh0ByFike26gHs1btkNj0.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rr4ml1wfIMy3yBYp8UJNvdy6C05.png",
+      "description": ""
+    },
+    {
       "id": "tt4317598",
       "type": "series",
       "name": "Kirstie's Handmade Christmas",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10376582_b_v12_as.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tmI5rUsLjPgt3jJl1y643Hu1tcG.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/rDZK5k3OexgMV0xFOP5fOHqFyfv.png",
+      "description": ""
+    },
+    {
+      "id": "tt5330088",
+      "type": "series",
+      "name": "The $100,000 Pyramid",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12504707_b_v12_ao.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eptaUIUYrbJEK7Nfwlw49RXclrd.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bI1eduL7nparzyM2z0i2hZkQ9eE.png",
       "description": ""
     },
     {
@@ -1019,7 +1054,7 @@
       "id": "tt36694933",
       "type": "series",
       "name": "90 Day: Hunt for Love",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30136796_b_v12_ah.jpg",
+      "poster": "https://resizing.flixster.com/W_5CruvjrxChLarJ3FGy98B9Tfk=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30136796_b_v12_ah.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/u33XkP4bARiOCW72AvrQU2MT6ls.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/aANislJBozR7nM7Y7yQlzlpODNK.png",
       "description": ""
@@ -1028,7 +1063,7 @@
       "id": "tt1191056",
       "type": "series",
       "name": "The Real Housewives of New York City",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186003_b_v12_ag.jpg",
+      "poster": "https://resizing.flixster.com/gfgKTrLlY3W32ataJJM6Y47rssU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186003_b_v12_ag.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kQ7i9d8c7egG0natUkycngBV6hJ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/i04lsaW0a2qXWTtWFTCyzFfXbLT.png",
       "description": ""
@@ -1037,7 +1072,7 @@
       "id": "tt1877005",
       "type": "series",
       "name": "Moonshiners",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8938792_b_v12_by.jpg",
+      "poster": "https://resizing.flixster.com/3AWJPaydYUuMwfnRIHXUSIYNCqA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8938792_b_v12_by.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jH8BWwd1kIfY3N614o9idhW8rOJ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/bmVWu2sZ56uLW1DHbg5TcsuVzJF.png",
       "description": ""
@@ -1046,7 +1081,7 @@
       "id": "tt51991551",
       "type": "series",
       "name": "Deadly Women 2.0",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34539872_b_v12_ab.jpg",
+      "poster": "https://resizing.flixster.com/Rz6XGEUUnMENsZLyJh0sI6I54zE=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34539872_b_v12_ab.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rjnc9guLqVYrTf3BDyoiO8JjrUe.jpg",
       "description": ""
     },
@@ -1054,15 +1089,15 @@
       "id": "tt52595394",
       "type": "series",
       "name": "Hells Angels: At War",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30992346_b_v12_aa.jpg",
-      "background": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30992346_b_v12_aa.jpg",
+      "poster": "https://resizing.flixster.com/uwLALJevA80H9kU3TUm-1pvkak8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30992346_b_v12_aa.jpg",
+      "background": "https://resizing.flixster.com/uwLALJevA80H9kU3TUm-1pvkak8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30992346_b_v12_aa.jpg",
       "description": ""
     },
     {
       "id": "tt4388486",
       "type": "series",
       "name": "My Big Fat Fabulous Life",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11343925_b_v12_at.jpg",
+      "poster": "https://resizing.flixster.com/ShVhkAUcR4kIYmYdKUlfaIjU5bA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11343925_b_v12_at.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/u8EUQWxMVYnUENwAhKyoRE5iBCa.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/qZ3c19g0RE8rDiOuKDUj4ZU92wl.png",
       "description": ""
@@ -1071,7 +1106,7 @@
       "id": "tt49996033",
       "type": "series",
       "name": "History's Mystery Files",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34353658_b_v12_ab.jpg",
+      "poster": "https://resizing.flixster.com/lnv599KcAxDP-QMEf2hdsT1yE30=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34353658_b_v12_ab.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zY9QA23zuQAwLU9FxcgV5O3za8S.jpg",
       "description": ""
     },
@@ -1112,15 +1147,6 @@
       "description": ""
     },
     {
-      "id": "tt11820890",
-      "type": "series",
-      "name": "Weather Hunters",
-      "poster": "https://resizing.flixster.com/ebYuzJ9Vfc1LNbuL-g7aoxM1Me4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30635533_b_v13_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iBUfIKGh0ByFike26gHs1btkNj0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rr4ml1wfIMy3yBYp8UJNvdy6C05.png",
-      "description": ""
-    },
-    {
       "id": "tt49047699",
       "type": "series",
       "name": "Big Bargain Holiday Showdown",
@@ -1154,15 +1180,6 @@
       "poster": "https://resizing.flixster.com/X1diCRnVV34EshufbYiIZgoifKI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30888135_b_v8_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4BE1aoCu5mCG3ZJ7alNDQkB3oK4.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ukWiOIWceHNGiS81CurwkfOSwWc.png",
-      "description": ""
-    },
-    {
-      "id": "tt5330088",
-      "type": "series",
-      "name": "The $100,000 Pyramid",
-      "poster": "https://resizing.flixster.com/fdBNfzHSfbMu6ulkRLyptNTcWC0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12504707_b_v12_ao.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eptaUIUYrbJEK7Nfwlw49RXclrd.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bI1eduL7nparzyM2z0i2hZkQ9eE.png",
       "description": ""
     },
     {
@@ -1421,24 +1438,6 @@
       "poster": "https://resizing.flixster.com/9cYvqJsghkaqNPuNYftGbd4vro8=/164x246/v2/https://resizing.flixster.com/E7ajOn3sJ7NvdFEgAoTg3IGN8G0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNWVjNGIwYzctZjI5OC00NjdkLThhMDEtMGRlZGU3M2YxNGUwLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/hbWqmgF9NYU2ATBWqvhLnOCeW2V.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6mddSQ09Intb2KXv9JXiejmD5tN.png",
-      "description": ""
-    },
-    {
-      "id": "tt1800864",
-      "type": "series",
-      "name": "Gold Rush",
-      "poster": "https://resizing.flixster.com/PpqPwnWfaC9RkjqA4T_Wm-QHH7w=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8825082_b_v12_bb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7phPrvswZeLQDc0n381q6xmgJGw.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dhoW3tgHqolJ862K0xHpaylgGYm.png",
-      "description": ""
-    },
-    {
-      "id": "tt39394153",
-      "type": "series",
-      "name": "Firefly Wedding",
-      "poster": "https://resizing.flixster.com/bhsX6Fetc8fZ6BRZKF7toP_s7Tg=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33803147_i_v8_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jF0Y73x1pWq6noava9Cp900i8Tm.png",
       "description": ""
     }
   ]
