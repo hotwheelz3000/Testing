@@ -4,8 +4,8 @@
       "id": "tt50463687",
       "type": "series",
       "name": "Hide and See!",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
-      "background": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+      "background": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
       "description": "When a murder lands on a fearless journalist's desk, a sleepy small town's tangled bonds and buried secrets come undone, one devastating truth at a time.",
       "releaseInfo": "2026"
     },
@@ -13,8 +13,9 @@
       "id": "tt36634761",
       "type": "series",
       "name": "Unaccustomed Earth",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//woKoBzADQDl6roxcCERAnGLgYf9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2cCTiVmwziEEenFFm4nVEN0zKDi.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/v27ZgqTWCa0cUvuTOoiXstbc1Go.png",
       "description": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community.",
       "releaseInfo": "2026"
     },
@@ -288,7 +289,7 @@
       "type": "series",
       "name": "A Filipino Christmas",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//zYUsYASG6gLiSnddKEj2fNRS4R3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f4ocST2EI5HDUPVB2FyQ7pkk7Ns.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ywHXePiLGUXcUgRDHxiHaaXQLDN.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ee6UmVBMyI3aSQxRK3d76mU2sh2.png",
       "description": "Discover the true meaning of the season in this touching anthology featuring estranged friends, a snowy Christmas, office rivals, and clashing sisters.",
       "releaseInfo": "2026"
@@ -678,6 +679,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:339010",
+      "type": "series",
+      "name": "Madam Inspector",
+      "poster": "https://image.tmdb.org/t/p/w500/eJiNlxNETkObHmmQXOrN1ZkaNPx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7unZkzk9RKVtFetxvvrIAM94p32.jpg",
+      "description": "When brides preparing to remarry begin dying in eerily similar ways, Inspector Chitra races to find the hidden link connecting their deaths.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tt49319437",
       "type": "series",
       "name": "Socorro",
@@ -960,6 +970,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tt32125269",
+      "type": "series",
+      "name": "Beyond the Gates",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28339808_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
+      "description": "Tomatometer 100%"
+    },
+    {
       "id": "tt33995822",
       "type": "series",
       "name": "The Cage",
@@ -976,15 +995,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/j9K1F7lWLHk0BsdDYRgP9V68HUm.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/caRCqMwsn7vJTvlo3u4FSv59KEl.png",
       "description": ""
-    },
-    {
-      "id": "tt32125269",
-      "type": "series",
-      "name": "Beyond the Gates",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28339808_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
-      "description": "Tomatometer 100%"
     },
     {
       "id": "tt7829834",
@@ -1068,15 +1078,6 @@
       "description": ""
     },
     {
-      "id": "tt11041332",
-      "type": "series",
-      "name": "Yellowjackets",
-      "poster": "https://resizing.flixster.com/HFC3tGB1ElYpM9aHGWufgVMAmVw=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDJjOTcxMzUtYjE4YS00MDY2LWFmYWYtMTU2ODY1NWI1ODJlLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rNTY34G4jfaT7YUiSRFw8vtSOjG.png",
-      "description": "Tomatometer 91%"
-    },
-    {
       "id": "tt16098700",
       "type": "series",
       "name": "Fire Country",
@@ -1107,7 +1108,7 @@
       "id": "tt33989829",
       "type": "series",
       "name": "Yolanthe",
-      "poster": "https://resizing.flixster.com/GGjs2BNwCq_txO-pkaz0aDfbGIQ=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYmZjOWQ3NmUtMTY3Ni00ZWRmLWJhNTctYzBjNDMwYzVhNDQ0LmpwZw==",
+      "poster": "https://resizing.flixster.com/D70U-MBfTLWPbWR-rKU8_hxF234=/164x246/v2/https://resizing.flixster.com/GGjs2BNwCq_txO-pkaz0aDfbGIQ=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYmZjOWQ3NmUtMTY3Ni00ZWRmLWJhNTctYzBjNDMwYzVhNDQ0LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/oIcCYbSJKv8wUjT5uxj79jsR5ru.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/yXHcPi56YL3oV1eAqybXWznDR6K.png",
       "description": ""
@@ -1181,15 +1182,6 @@
       "poster": "https://resizing.flixster.com/pHVCr5g5ubyaEnJ2Kp1373ayWYE=/164x246/v2/https://resizing.flixster.com/jyXcY6yVp44KBTslVwn1iE-qK78=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZjc2YmU2MjctZmIzNS00YzYxLThmMmUtY2E0NWI5ZWZhNTk5LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/zzAPTDTHi7wrP99iD6x940wLjPy.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/zSVUoPlO8FQOks8WrkF56xhNgTQ.png",
-      "description": ""
-    },
-    {
-      "id": "tt3121722",
-      "type": "series",
-      "name": "PAW Patrol",
-      "poster": "https://resizing.flixster.com/iHos2xsU2_fWo6J_61LDzvGzk7k=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10077400_b_v12_db.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fJqJEoKWozJIgPKiOCwcOFqwAIj.png",
       "description": ""
     },
     {

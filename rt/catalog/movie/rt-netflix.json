@@ -1,6 +1,16 @@
 {
   "metas": [
     {
+      "id": "tt38884617",
+      "type": "movie",
+      "name": "Give Me Some Sugah",
+      "releaseInfo": "",
+      "description": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
+      "poster": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xS0JpHjhYf2mxsWYvDKDYF8yw5M.png"
+    },
+    {
       "id": "tt39385923",
       "type": "movie",
       "name": "The Champs",
@@ -49,16 +59,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5tjugOHNlHX3JHew207GG044nsJ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/1iXXHsUczvQ4e2MqS4G5MJqYR6m.png"
-    },
-    {
-      "id": "tt52219324",
-      "type": "movie",
-      "name": "Jagun Jagun 2 (War of Warriors)",
-      "releaseInfo": "",
-      "description": "In the aftermath of Ogundiji's death, the fragile balance of power begins to collapse. Long-standing rivalries resurface, rival factions seize the opportunity to advance their ambitions, and alliances once thought unbreakable are pushed to their limits. While some seek to resurrect the fallen warrior, believing his return could restore order, others are determined to ensure he remains gone, fearing the destruction his return could unleash. As revenge, loyalty, and ambition collide, warriors are forced to choose where they stand in a conflict that threatens to reshape their world. With old enemies emerging and new battles taking shape, the struggle for power becomes a fight for survival, and the war is far from over.",
-      "poster": "https://image.tmdb.org/t/p/w500/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6aDkKXC4dfyLzrtjGFhZcr174yF.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt52219324/img"
     },
     {
       "id": "tt50819963",
@@ -486,7 +486,7 @@
       "releaseInfo": "",
       "description": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
       "poster": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/rIAGtabQ6B9RaQ5yqUDYZp5W9aa.png"
     },
     {
@@ -597,16 +597,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/1DbNbV9zWT29yAUr45qSbCGCtFz.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jfAvD40XLlFvDrvJx1yY2Bfkuyb.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/wMFHT374xAiSSeYKjjCvfZfA8ll.png"
-    },
-    {
-      "id": "tt48437216",
-      "type": "movie",
-      "name": "Instadocs: AI Gone Wild",
-      "releaseInfo": "",
-      "description": "Did AI just commit a felony? \"Instadocs\" investigates the Hugging Face hack and why this cyberattack may be a warning shot for humanity's future.",
-      "poster": "https://image.tmdb.org/t/p/w500/g2emP9oTYXzpNyxgti8GKhjOveB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9EfbnudTOAoiPVOEWL0vwhdbdBq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6p0s1tLdON7IdFzl3V3P2Uk7za6.png"
     },
     {
       "id": "tt39150035",

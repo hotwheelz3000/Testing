@@ -194,7 +194,7 @@
       "name": "Way of the Warrior Kid",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt32213169/img",
-      "background": "https://image.tmdb.org/t/p/w1280/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hKw8dqVdqNRIuBJUAjUkyaWEnvs.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/mCfaqYhkDzWKqijmIGWFwtSyllY.png"
     },
     {
@@ -214,6 +214,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt6611324/img",
       "background": "https://image.tmdb.org/t/p/w1280/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/As9JtcYOw1siB7d9OgTmmhs9lHr.png"
+    },
+    {
+      "id": "tt37501891",
+      "type": "movie",
+      "name": "ENE Repeat",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt37501891/img",
+      "background": "https://image.tmdb.org/t/p/w1280/emoRIi1MdtinzkHBGxCZoQRmRh.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zKR4XDD1zOTRKXXHjhDvS7BuBeb.png"
     },
     {
       "id": "tt36303063",
@@ -1581,15 +1590,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt43123022/img",
       "background": "https://image.tmdb.org/t/p/w1280/iInWVhzCKcGDLwcnhtvbtm9NOps.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt43123022/img"
-    },
-    {
-      "id": "tt38907371",
-      "type": "movie",
-      "name": "Oh..! Sukumari",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt38907371/img",
-      "background": "https://image.tmdb.org/t/p/w1280/sbQTtNk3d2qpHWF35GfG28mAiKP.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt38907371/img"
     }
   ]
 }
