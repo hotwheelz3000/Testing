@@ -976,6 +976,24 @@
       "releaseInfo": "2024"
     },
     {
+      "id": "tt10752770",
+      "type": "series",
+      "name": "Tyler Perry's Sistas",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p17380108_b_v13_an.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ehLvLgBKq5mK5qYBNMmhLtg8dO9.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xe0j1IJNdsIP3qusjTNEETR6NB9.png",
+      "description": ""
+    },
+    {
+      "id": "tt8467296",
+      "type": "series",
+      "name": "Love Island Australia",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p15519836_b_v8_ba.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/e4HxxfDlSmlOzXaNoSuNZLX9IA7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wyTPfFEheq8LW0HteY3iBUuUCUt.png",
+      "description": ""
+    },
+    {
       "id": "tt0239195",
       "type": "series",
       "name": "Survivor",
@@ -994,11 +1012,47 @@
       "description": ""
     },
     {
+      "id": "tt35257695",
+      "type": "series",
+      "name": "Ozark Law",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28998531_b_v12_ae.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gJinaXMDVPStjPthSReaMrptbZH.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2qLZF8Kht9dQ3lGEMbg2FDTKWOj.png",
+      "description": ""
+    },
+    {
+      "id": "tt0072584",
+      "type": "series",
+      "name": "Wheel of Fortune",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184057_b_v12_aj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A6Sp44grqCnvKs5Plhy3oQncUrq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5DK56vvQumUDylf4YHrQA3szIQe.png",
+      "description": ""
+    },
+    {
       "id": "tt7914040",
       "type": "series",
       "name": "The Floor",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25652191_b_v12_ao.jpg",
       "background": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25652191_b_v12_ao.jpg",
+      "description": ""
+    },
+    {
+      "id": "tt0369117",
+      "type": "series",
+      "name": "House Hunters",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185405_b_v12_dg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ao8nyHyawWnuwRXdAnGUXBsjHRm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ZhBMa4VggywIhCawgozzrVrvPP.png",
+      "description": ""
+    },
+    {
+      "id": "tt4305162",
+      "type": "series",
+      "name": "Expedition Unknown",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11308404_b_v12_de.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7pWfwtREzL47QvYbZxerGKwIUE9.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4R6qf5o5zAelBZPKzSzvDeIl9RY.png",
       "description": ""
     },
     {
@@ -1035,16 +1089,7 @@
       "poster": "https://resizing.flixster.com/xB1koLKX7TKIwGamPagWoBXWlg0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYjU3N2E2ZDctNzE5OC00OTdiLTlkYTktYmNhMzkzYjc1MTZiLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/bVS4hS5NZpunwBMzDBKNpMtdooS.png",
-      "description": "Tomatometer 92%"
-    },
-    {
-      "id": "tt8467296",
-      "type": "series",
-      "name": "Love Island Australia",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p15519836_b_v8_ba.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/e4HxxfDlSmlOzXaNoSuNZLX9IA7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wyTPfFEheq8LW0HteY3iBUuUCUt.png",
-      "description": ""
+      "description": "Tomatometer 93%"
     },
     {
       "id": "tt39602642",
@@ -1062,15 +1107,6 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10402125_b_v12_bu.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3dGIUAlrWUvPDMP7mk6GFvkQcSb.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/7QgLCBhUTTz9Zsb7RecevEKFm5W.png",
-      "description": ""
-    },
-    {
-      "id": "tt0072584",
-      "type": "series",
-      "name": "Wheel of Fortune",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184057_b_v12_aj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/A6Sp44grqCnvKs5Plhy3oQncUrq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5DK56vvQumUDylf4YHrQA3szIQe.png",
       "description": ""
     },
     {
@@ -1153,15 +1189,6 @@
       "description": ""
     },
     {
-      "id": "tt0369117",
-      "type": "series",
-      "name": "House Hunters",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185405_b_v12_dg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ao8nyHyawWnuwRXdAnGUXBsjHRm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ZhBMa4VggywIhCawgozzrVrvPP.png",
-      "description": ""
-    },
-    {
       "id": "tt9170070",
       "type": "series",
       "name": "90 Day Fiancé: The Other Way",
@@ -1183,7 +1210,7 @@
       "id": "tt15791752",
       "type": "series",
       "name": "Grimsburg",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22196707_b_v12_ad.jpg",
+      "poster": "https://resizing.flixster.com/eBx5il1Bld-1EVepHFWAT7S3KLo=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22196707_b_v12_ad.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/vuHpCqV8f08NNw6yu4Nyb0sDQOm.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ovqmxPekAxzKI2lttRhw5f7fhKG.png",
       "description": ""
@@ -1192,7 +1219,7 @@
       "id": "tt1721666",
       "type": "series",
       "name": "Sister Wives",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8261699_b_v12_as.jpg",
+      "poster": "https://resizing.flixster.com/H7CxEC_0Iqd1LHTicx3nZcwRtIY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8261699_b_v12_as.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/bpD0l55NTyHzIGX0QdTdogTk1ro.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/pXjrIxIfWClX2LLtM8lK7yhqc8F.png",
       "description": ""
@@ -1201,7 +1228,7 @@
       "id": "tt31131310",
       "type": "series",
       "name": "Mission: Yozakura Family",
-      "poster": "https://resizing.flixster.com/rqDyf1GW59FyiXnmZlB4371KBYM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNjZmYjQ0MWQtZDY1NC00Y2JiLThhM2ItMjkyZDZkZDZmNjcwLnBuZw==",
+      "poster": "https://resizing.flixster.com/EUsrCOTGJFh50GjfGCJWsOWL3xM=/164x246/v2/https://resizing.flixster.com/rqDyf1GW59FyiXnmZlB4371KBYM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNjZmYjQ0MWQtZDY1NC00Y2JiLThhM2ItMjkyZDZkZDZmNjcwLnBuZw==",
       "background": "https://image.tmdb.org/t/p/w1280/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/r8mTtuEErutYLiyj7Cj9arOdNGD.png",
       "description": ""
@@ -1332,7 +1359,7 @@
       "id": "tt0437005",
       "type": "series",
       "name": "Hell's Kitchen",
-      "poster": "https://resizing.flixster.com/DYuBufgk3SX1dcmw4I85I-weKkk=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p187529_b_v12_bo.jpg",
+      "poster": "https://resizing.flixster.com/uTSOqKvMQJgjPrlr9_E9JkfjbJ0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p187529_b_v8_br.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kitfuCa2TqX6oY5HvdFRjMMaLwc.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fYRzVKvqCeFMOby2L16Fg5J86E.png",
       "description": ""
@@ -1370,15 +1397,6 @@
       "description": ""
     },
     {
-      "id": "tt10752770",
-      "type": "series",
-      "name": "Tyler Perry's Sistas",
-      "poster": "https://resizing.flixster.com/oRAdoJhfxc8yC6BlWI-R_nuYdC8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p17380108_b_v13_an.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ehLvLgBKq5mK5qYBNMmhLtg8dO9.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xe0j1IJNdsIP3qusjTNEETR6NB9.png",
-      "description": ""
-    },
-    {
       "id": "tt40197357",
       "type": "series",
       "name": "Scrubs",
@@ -1403,24 +1421,6 @@
       "poster": "https://resizing.flixster.com/l_5V9a1P4XgJoDdgX9yg7dAJn4g=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9199091_b_v12_bz.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gG1gpdr3Kc0MKgJGp3RQ1O6mofg.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/xUT14DwEaM48U8K1hN53AskP1QC.png",
-      "description": ""
-    },
-    {
-      "id": "tt35257695",
-      "type": "series",
-      "name": "Ozark Law",
-      "poster": "https://resizing.flixster.com/upF2ymiEkhpcKIv3YLMZ-H2VV70=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28998531_b_v12_ae.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gJinaXMDVPStjPthSReaMrptbZH.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2qLZF8Kht9dQ3lGEMbg2FDTKWOj.png",
-      "description": ""
-    },
-    {
-      "id": "tt4305162",
-      "type": "series",
-      "name": "Expedition Unknown",
-      "poster": "https://resizing.flixster.com/fk6mFGYesAPaD2_lR35IK4N4RCc=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11308404_b_v12_de.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7pWfwtREzL47QvYbZxerGKwIUE9.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4R6qf5o5zAelBZPKzSzvDeIl9RY.png",
       "description": ""
     },
     {
@@ -1471,7 +1471,7 @@
       "type": "series",
       "name": "Alaska State Troopers",
       "poster": "https://resizing.flixster.com/OlyWmfB0T7g6vekukeZBQquvdqY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7828643_b_v12_aq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ifnrPkfLOIu2l2Ym0K11u29Q6ri.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dGGZY62MaDv6jmYZZEGD7Q2myhn.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt1531068/img",
       "description": ""
     },

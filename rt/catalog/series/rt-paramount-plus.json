@@ -979,12 +979,30 @@
       "releaseInfo": "2022"
     },
     {
+      "id": "tt0068120",
+      "type": "series",
+      "name": "The Price Is Right",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183911_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/p0umYdTa7csDT9SkZX8DD52Sy4a.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/o6q4702ze6nvWJUn9nMWEkQZdWY.png",
+      "description": ""
+    },
+    {
       "id": "tt10827252",
       "type": "series",
       "name": "The Drew Barrymore Show",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18629596_b_v12_af.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zv0KJTB36V59qBfVPd4c5FADQOk.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fwch6KV8DBlIZkFK3RRlZjfroTr.svg",
+      "description": ""
+    },
+    {
+      "id": "tt0069658",
+      "type": "series",
+      "name": "The Young and the Restless",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183904_b_v12_ai.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/24plaX4WSNEbqx74MzZBLPwlpBE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7kDWTV2oeNucKzSjyURtuoq7iFh.png",
       "description": ""
     },
     {
@@ -997,29 +1015,11 @@
       "description": ""
     },
     {
-      "id": "tt0068120",
-      "type": "series",
-      "name": "The Price Is Right",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183911_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/p0umYdTa7csDT9SkZX8DD52Sy4a.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/o6q4702ze6nvWJUn9nMWEkQZdWY.png",
-      "description": ""
-    },
-    {
       "id": "tt12849834",
       "type": "series",
       "name": "Tyler Perry's Assisted Living",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18537710_b_v12_aj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3zAzYjSUMYjdeY5gBTe7HTP0sMt.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt0069658",
-      "type": "series",
-      "name": "The Young and the Restless",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183904_b_v12_ai.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/24plaX4WSNEbqx74MzZBLPwlpBE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7kDWTV2oeNucKzSjyURtuoq7iFh.png",
       "description": ""
     },
     {
@@ -1133,7 +1133,7 @@
       "id": "tt33078239",
       "type": "series",
       "name": "Eternally Yours",
-      "poster": "https://resizing.flixster.com/hpN3nVIV4rxa3Y4VUqREGO7TgVM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzZmOWJjYWQtMDg2Ni00NmFlLWE2NjEtZWZlMmY0ZGVjMmNmLmpwZw==",
+      "poster": "https://resizing.flixster.com/_Vksxk-VTE81PHvL8h0jh1Za-Tc=/164x246/v2/https://resizing.flixster.com/hpN3nVIV4rxa3Y4VUqREGO7TgVM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzZmOWJjYWQtMDg2Ni00NmFlLWE2NjEtZWZlMmY0ZGVjMmNmLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/s5osBcZC9XgCDQCghdaf37UEvbO.png",
       "description": "Tomatometer 75%"
@@ -1142,7 +1142,7 @@
       "id": "tt30292502",
       "type": "series",
       "name": "Aussie Shore",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28407528_b_v8_ad.jpg",
+      "poster": "https://resizing.flixster.com/z5cB1rGEVVTkjcTqV21kcqVIygo=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28407528_b_v8_ad.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8gB9SRbr0XXxGUUbSD8VzTKsrxw.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/uozRNiPMkcN04MOtXX4RELP6ja7.png",
       "description": ""
@@ -1718,7 +1718,7 @@
       "id": "tt1588754",
       "type": "series",
       "name": "RuPaul's Drag Race: Untucked!",
-      "poster": "https://resizing.flixster.com/zbbFXa33709WH_r3dZB0XWptPCY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8506120_b_v12_bq.jpg",
+      "poster": "https://resizing.flixster.com/Q0woYxYGRDPumHbvKmwt662RUXk=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8506120_b_v12_bs.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xxgmphUJJOGwhKFKFU3aIKPv96O.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/xH88YkcrjQUnMOelht5hPGLOrRS.png",
       "description": ""

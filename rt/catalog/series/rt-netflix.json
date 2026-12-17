@@ -45,7 +45,7 @@
       "type": "series",
       "name": "The Riot",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xQ3lWnRtFlrizPajc6R74IAy27V.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/oK8Foq2fE1YBdl7Q2lVU75yAv4P.png",
       "description": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
       "releaseInfo": "2026"
@@ -953,6 +953,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tt20859904",
+      "type": "series",
+      "name": "Mike Judge's Beavis and Butt-Head",
+      "poster": "https://resizing.flixster.com/Xf_r_scnLoZlerfYkIsrv8DhTUc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzkyNDc4ZWUtZDk1NC00NTJkLThhNWUtODI0ODNiZDE3MGI1LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/j9K1F7lWLHk0BsdDYRgP9V68HUm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/caRCqMwsn7vJTvlo3u4FSv59KEl.png",
+      "description": ""
+    },
+    {
       "id": "tt32125269",
       "type": "series",
       "name": "Beyond the Gates",
@@ -962,10 +971,19 @@
       "description": "Tomatometer 100%"
     },
     {
+      "id": "tt33995822",
+      "type": "series",
+      "name": "The Cage",
+      "poster": "https://resizing.flixster.com/6WoYtM4JlYKqevjYWIJiNLrwHe0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYWUxNDYxYzgtM2RhZC00ZTY1LWIyY2EtMGQ5YTliNTI3ZmNkLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/biL1DowUN0htUUnldrsFz828A7M.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mwkifDpZRLU6kyNiO33ZPpWeAqY.png",
+      "description": ""
+    },
+    {
       "id": "tt7829834",
       "type": "series",
       "name": "My Next Guest Needs No Introduction With David Letterman",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p15021770_b_v11_am.jpg",
+      "poster": "https://resizing.flixster.com/nsNlAQmN4XvJHNtjoGqkz1RMH-Y=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjM0NjE3OC53ZWJw",
       "background": "https://image.tmdb.org/t/p/w1280/7oX1mr71ymBEJOBSDS5UZQDrhng.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/mRe8W4TcZJCqsU4UupNJJqalqmZ.png",
       "description": ""
@@ -1085,15 +1103,6 @@
       "poster": "https://resizing.flixster.com/GGjs2BNwCq_txO-pkaz0aDfbGIQ=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYmZjOWQ3NmUtMTY3Ni00ZWRmLWJhNTctYzBjNDMwYzVhNDQ0LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/oIcCYbSJKv8wUjT5uxj79jsR5ru.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/yXHcPi56YL3oV1eAqybXWznDR6K.png",
-      "description": ""
-    },
-    {
-      "id": "tt20859904",
-      "type": "series",
-      "name": "Mike Judge's Beavis and Butt-Head",
-      "poster": "https://resizing.flixster.com/Xf_r_scnLoZlerfYkIsrv8DhTUc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzkyNDc4ZWUtZDk1NC00NTJkLThhNWUtODI0ODNiZDE3MGI1LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/j9K1F7lWLHk0BsdDYRgP9V68HUm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/caRCqMwsn7vJTvlo3u4FSv59KEl.png",
       "description": ""
     },
     {
@@ -1692,15 +1701,6 @@
       "poster": "https://resizing.flixster.com/hyk8V9t1qpbk9qil8SjkcaREKRs=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185369_b_v12_ac.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/vytqfH9mt77DrpoojA2IqbN3FbY.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/9kOryvxHT7K39kZxPsm4Tj4J3L1.png",
-      "description": ""
-    },
-    {
-      "id": "tt0315008",
-      "type": "series",
-      "name": "Great Teacher Onizuka",
-      "poster": "https://images.metahub.space/poster/medium/tt0315008/img",
-      "background": "https://image.tmdb.org/t/p/w1280/pOhJoBPgw0GmwAO3O3YueZCJW2A.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5EsSjcltlc6ibiU3FpoylCuItNr.png",
       "description": ""
     }
   ]

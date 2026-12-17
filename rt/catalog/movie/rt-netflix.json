@@ -41,6 +41,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/1iXXHsUczvQ4e2MqS4G5MJqYR6m.png"
     },
     {
+      "id": "tt52219324",
+      "type": "movie",
+      "name": "Jagun Jagun 2 (War of Warriors)",
+      "releaseInfo": "",
+      "description": "In the aftermath of Ogundiji's death, the fragile balance of power begins to collapse. Long-standing rivalries resurface, rival factions seize the opportunity to advance their ambitions, and alliances once thought unbreakable are pushed to their limits. While some seek to resurrect the fallen warrior, believing his return could restore order, others are determined to ensure he remains gone, fearing the destruction his return could unleash. As revenge, loyalty, and ambition collide, warriors are forced to choose where they stand in a conflict that threatens to reshape their world. With old enemies emerging and new battles taking shape, the struggle for power becomes a fight for survival, and the war is far from over.",
+      "poster": "https://image.tmdb.org/t/p/w500/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6aDkKXC4dfyLzrtjGFhZcr174yF.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt52219324/img"
+    },
+    {
       "id": "tt50819963",
       "type": "movie",
       "name": "Who Killed the Banker's Widow?",
@@ -390,6 +400,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/ldi3LYSHGJINmIKaATfuuKYZfdH.png"
     },
     {
+      "id": "tt46068179",
+      "type": "movie",
+      "name": "Mike Tyson: Return of the Mike",
+      "releaseInfo": "",
+      "description": "The former heavyweight champion returns to the stage for a raw one-man show, turning his wildest life stories into comedy gold at Seminole Hard Rock Hotel and Casino.",
+      "poster": "https://image.tmdb.org/t/p/w500/uaeL5BLgmGhIZXfViBsLSnvYB4i.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/um7sdTFaPlvbWdefAHsio4PmQ3L.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5BsB3LjAw1a1taevPNN1Bqo4Z6c.png"
+    },
+    {
       "id": "tt45922240",
       "type": "movie",
       "name": "Barbie in the Nutcracker",
@@ -500,6 +520,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/nqMFwyj6duePmukKry4fTMOurR9.png"
     },
     {
+      "id": "tt48933405",
+      "type": "movie",
+      "name": "Theo Von: I'm Doing Fine",
+      "releaseInfo": "",
+      "description": "Comedian and chart-topping podcaster Theo Von returns to Netflix with his third stand-up special and his first in five years. The comedian opens up about the wild world that raised him, from his back-road upbringing to acid-filled adventures, in this revealing stand-up hour.",
+      "poster": "https://image.tmdb.org/t/p/w500/vsi8ZKYKXmoQDFuZ9HJu92jrQei.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/15VQXwZNuWgNION6MKZ4CZzUlga.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/MVcqKPWBkvcPSylTJ4QSJyvxoE.png"
+    },
+    {
       "id": "tt45858039",
       "type": "movie",
       "name": "Seriously Single Too",
@@ -525,7 +555,7 @@
       "name": "Prahaar: The Untold Story of Ujjwal Nikam",
       "releaseInfo": "",
       "description": "Public prosecutor Ujjwal Nikam takes on one of the most high-profile criminal cases in India’s history, leading the prosecution in the trial of Ajmal Kasab following the 26/11 Mumbai terror attacks. As he battles to uncover the truth and secure justice, Nikam must confront the immense personal and professional burden of a case that will define his legacy.",
-      "poster": "https://image.tmdb.org/t/p/w500/wTrBTNfHHmpPwiB9rpn0tGbSW1m.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/xDmIlymL7XAmWQGlhppFlYhYGD8.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tLhBTwfpQyQTGjR0UqWK6nLsp3k.jpg"
     },
     {

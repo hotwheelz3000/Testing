@@ -397,6 +397,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/qLEIhXP5soL5NiGoAdUl57QoqSF.png"
     },
     {
+      "id": "tt30505578",
+      "type": "movie",
+      "name": "Feed",
+      "releaseInfo": "",
+      "description": "Five social media influencers spend a weekend at a forest retreat but inadvertently awaken and confront the world's first vampire.",
+      "poster": "https://image.tmdb.org/t/p/w500/8AI6GBlESvZ4RWhreSWHfqg03HA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4ZeaWA6DzFVOjWTi70b9ZAaQktf.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/56l4jv9ZwCEK10H6nVrDgQhb6MY.png"
+    },
+    {
       "id": "tt36958312",
       "type": "movie",
       "name": "The Devil's Mouth",
@@ -442,7 +452,7 @@
       "releaseInfo": "",
       "description": "After falling in love with Ivan, a stranger who once helped her, Julia marries him, but his suspicious behavior soon threatens their happiness.",
       "poster": "https://image.tmdb.org/t/p/w500/7kV1a5KUaeh9QYHwjiMqeymrYLG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/T6vpaiIyZm756ZtKIiUYOL3o84.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/7tuvj7DwcSbQbEkRWpvnVf8seRc.jpg"
     },
     {
       "id": "tt29218808",
