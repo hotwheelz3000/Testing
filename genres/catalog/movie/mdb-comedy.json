@@ -360,6 +360,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/hN2wGKbEOmWSduRIdgT05CGVZ8m.png"
     },
     {
+      "id": "tt13652154",
+      "type": "movie",
+      "name": "Mouse",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt13652154/img",
+      "background": "https://image.tmdb.org/t/p/w1280/hhYNSY9q8qFGr7hIwY7CSOT6VuW.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fvsVxeBwvkysbRZwApie3xPSkHI.png"
+    },
+    {
       "id": "tt50107649",
       "type": "movie",
       "name": "Dilwali Diwali",
@@ -1139,7 +1148,7 @@
     {
       "id": "tt40123429",
       "type": "movie",
-      "name": "Castration Movie Chapter iii.ii: Junior Ghosts—Premorphic Drift; a fragmentary passage",
+      "name": "Castration Movie Chapter iii. Junior Ghosts—Premorphic Drift; a fragmentary passage",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt40123429/img",
       "background": "https://image.tmdb.org/t/p/w1280/3n1YILG3Dlz8RkwrpntCfHDvHwM.jpg",
@@ -1581,32 +1590,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt38907371/img",
       "background": "https://image.tmdb.org/t/p/w1280/sbQTtNk3d2qpHWF35GfG28mAiKP.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt38907371/img"
-    },
-    {
-      "id": "tt39300072",
-      "type": "movie",
-      "name": "Anbe Diana",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt39300072/img",
-      "background": "https://image.tmdb.org/t/p/w1280/l4xqxKS7nlOni6bnTHWi3USyp4o.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt39300072/img"
-    },
-    {
-      "id": "tt34477910",
-      "type": "movie",
-      "name": "Descendants: Wicked Wonderland",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt34477910/img",
-      "background": "https://image.tmdb.org/t/p/w1280/qlfqDJ9Piv5ufzYA8j2319mwKZU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/55cqo91SyUKwCczFj4y0XckHRns.png"
-    },
-    {
-      "id": "tt43612895",
-      "type": "movie",
-      "name": "Chunks",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt43612895/img",
-      "background": "https://image.tmdb.org/t/p/w1280/kWhKdgR3AiIcHItC6y6RGWVPtd7.jpg"
     }
   ]
 }

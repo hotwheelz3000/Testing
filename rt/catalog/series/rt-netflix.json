@@ -1,6 +1,33 @@
 {
   "metas": [
     {
+      "id": "tt50463687",
+      "type": "series",
+      "name": "Hide and See!",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
+      "background": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
+      "description": "When a murder lands on a fearless journalist's desk, a sleepy small town's tangled bonds and buried secrets come undone, one devastating truth at a time.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt36634761",
+      "type": "series",
+      "name": "Unaccustomed Earth",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//woKoBzADQDl6roxcCERAnGLgYf9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2cCTiVmwziEEenFFm4nVEN0zKDi.jpg",
+      "description": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt35609216",
+      "type": "series",
+      "name": "Quiztopia",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//3L8El6VH4CL1pdz9JgnGsHXeGra.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg",
+      "description": "In an alternate Japan, a charismatic host runs a deadly quiz where winners get any wish and losers pay dearly. His world unravels when rebels target him.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tt44230388",
       "type": "series",
       "name": "Sunshine Girls",
@@ -68,6 +95,15 @@
       "description": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
       "releaseInfo": "2026",
       "logo": "https://image.tmdb.org/t/p/w500/alirgrIH5ye9PL49Na2nLy2Xjol.png"
+    },
+    {
+      "id": "tmdb:344658",
+      "type": "series",
+      "name": "Yabik: Az Demli Ekip",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//tlyj5zYK60EjgtI8qB6NIiiY14n.jpg",
+      "background": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//tlyj5zYK60EjgtI8qB6NIiiY14n.jpg",
+      "description": "",
+      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:340516",
@@ -924,33 +960,13 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt36258621",
+      "id": "tt33995822",
       "type": "series",
-      "name": "Wonka's The Golden Ticket",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//5padVOGD7QxyFLlTAWdCFY2FQf1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3BXEJ0qtVPHj1PL0M78xhYOiBkq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qGNycBalPBrAQRE4hUNEGHqRnoL.png",
-      "description": "In this one-of-a-kind reality competition, lucky players step inside Wonka's Chocolate Factory to face unpredictable games, tests and temptations.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt28765828",
-      "type": "series",
-      "name": "Minerva Academy",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//mVXUJjlOSiYMpApFoPyWTnqBhUm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4LbceO1PH5nTAPd3E9aoqKnkOh.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jNoYbHU2oC1njpCTqSILbte0bXK.png",
-      "description": "At Minerva Military High School, teens navigate discipline, rivalry and family pressure as a young cadet searches for answers about his missing friend.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt33503513",
-      "type": "series",
-      "name": "SML",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//i3FzKk66Qj42rvYCO0qkk5WDIQ3.jpg",
-      "background": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//i3FzKk66Qj42rvYCO0qkk5WDIQ3.jpg",
-      "description": "SML, formerly SuperMarioLogan, offers funny puppet comedy, wild characters, and entertaining stories for comedy fans.",
-      "releaseInfo": "2026"
+      "name": "The Cage",
+      "poster": "https://resizing.flixster.com/6WoYtM4JlYKqevjYWIJiNLrwHe0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYWUxNDYxYzgtM2RhZC00ZTY1LWIyY2EtMGQ5YTliNTI3ZmNkLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/biL1DowUN0htUUnldrsFz828A7M.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mwkifDpZRLU6kyNiO33ZPpWeAqY.png",
+      "description": ""
     },
     {
       "id": "tt20859904",
@@ -969,15 +985,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
       "description": "Tomatometer 100%"
-    },
-    {
-      "id": "tt33995822",
-      "type": "series",
-      "name": "The Cage",
-      "poster": "https://resizing.flixster.com/6WoYtM4JlYKqevjYWIJiNLrwHe0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYWUxNDYxYzgtM2RhZC00ZTY1LWIyY2EtMGQ5YTliNTI3ZmNkLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/biL1DowUN0htUUnldrsFz828A7M.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mwkifDpZRLU6kyNiO33ZPpWeAqY.png",
-      "description": ""
     },
     {
       "id": "tt7829834",
@@ -1319,21 +1326,21 @@
       "description": ""
     },
     {
-      "id": "tt39053780",
-      "type": "series",
-      "name": "Mark Rober's CrunchLabs",
-      "poster": "https://resizing.flixster.com/1EiBI4dPXZ5PufnOTnncfoQcLX0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31790655_b_v8_ae.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uqcUOKfJviztoNhiKxNXq7SBdUa.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/f5261k7TXm7TupLaXE3ufvnaPBH.png",
-      "description": ""
-    },
-    {
       "id": "tt0063951",
       "type": "series",
       "name": "Sesame Street",
       "poster": "https://resizing.flixster.com/YhP9G7L3wRYoYmKfhkz6zNmk4UE=/164x246/v2/https://resizing.flixster.com/3q7dO1hzzA8Ly5_nAIZr6UGKTN0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNGIxODIwNjktZjYxOS00N2YzLTk1YmItYzA0ZmY1ZDBhZTM5LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/tNi2aJPdCKfielGYzIi3IKxStz9.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/b4ZhunEpCI8NsPP4UeUs3spN6U.svg",
+      "description": ""
+    },
+    {
+      "id": "tt39053780",
+      "type": "series",
+      "name": "Mark Rober's CrunchLabs",
+      "poster": "https://resizing.flixster.com/1EiBI4dPXZ5PufnOTnncfoQcLX0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31790655_b_v8_ae.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uqcUOKfJviztoNhiKxNXq7SBdUa.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/f5261k7TXm7TupLaXE3ufvnaPBH.png",
       "description": ""
     },
     {
@@ -1605,6 +1612,15 @@
       "description": "Tomatometer 100%"
     },
     {
+      "id": "tt36258621",
+      "type": "series",
+      "name": "Wonka's the Golden Ticket",
+      "poster": "https://resizing.flixster.com/7ULEFQdpYtbTVesQMvkOBGY0A4c=/164x246/v2/https://resizing.flixster.com/dpx3xXo-4ZebHnt9EBOWv-c2JsY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNmFmYjA4ZGUtYTMzNi00YTU3LWJiYjEtZmQ2MThmZmQyMjFkLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/3BXEJ0qtVPHj1PL0M78xhYOiBkq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qGNycBalPBrAQRE4hUNEGHqRnoL.png",
+      "description": "Tomatometer 11%"
+    },
+    {
       "id": "tt35836959",
       "type": "series",
       "name": "Medusa",
@@ -1692,15 +1708,6 @@
       "poster": "https://resizing.flixster.com/Zkwt0OoA6bFfWJNeNEN5xDjmgYo=/164x246/v2/https://resizing.flixster.com/O7pRc1bdnHLVYjks5rjQCd9g6fY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYzM5OTNmODgtMjdiMC00YjY3LTk3OWEtNGVmOTAyNmQxYjVhLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/7HTP5m1BTMMHhBpLqkjfGvHbVZJ.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt43589481/img",
-      "description": ""
-    },
-    {
-      "id": "tt0782374",
-      "type": "series",
-      "name": "Little People, Big World",
-      "poster": "https://resizing.flixster.com/hyk8V9t1qpbk9qil8SjkcaREKRs=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185369_b_v12_ac.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vytqfH9mt77DrpoojA2IqbN3FbY.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9kOryvxHT7K39kZxPsm4Tj4J3L1.png",
       "description": ""
     }
   ]

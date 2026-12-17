@@ -936,15 +936,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt27792190",
-      "type": "series",
-      "name": "Maxton Hall - The World Between Us",
-      "poster": "https://resizing.flixster.com/xHDjYWwXJKweOEiv3y7_lhHd8JE=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDc3NDFjMjItNzE3Yi00NjQ3LWJlNjItMjFmZTYyMzFlM2IzLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wG2KCdoQV6GohNdq99f7dASSTJH.png",
-      "description": "Tomatometer 72%"
-    },
-    {
       "id": "tt31812476",
       "type": "series",
       "name": "Beast Games",
@@ -952,6 +943,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/29l60qZ4l4kyhIvQPHP0olTZQnz.png",
       "description": "Tomatometer 49%"
+    },
+    {
+      "id": "tt27792190",
+      "type": "series",
+      "name": "Maxton Hall - The World Between Us",
+      "poster": "https://resizing.flixster.com/xHDjYWwXJKweOEiv3y7_lhHd8JE=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDc3NDFjMjItNzE3Yi00NjQ3LWJlNjItMjFmZTYyMzFlM2IzLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wG2KCdoQV6GohNdq99f7dASSTJH.png",
+      "description": "Tomatometer 72%"
     },
     {
       "id": "tt11363282",
@@ -1059,12 +1059,12 @@
       "description": ""
     },
     {
-      "id": "tt43691412",
+      "id": "tt4388486",
       "type": "series",
-      "name": "The Laid-off Cheat-Granting Mage Enjoys a Second Lease on Life",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34188885_i_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/icq6GuO0cxICLRiL6RYlen7h3UW.png",
+      "name": "My Big Fat Fabulous Life",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11343925_b_v12_at.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/u8EUQWxMVYnUENwAhKyoRE5iBCa.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qZ3c19g0RE8rDiOuKDUj4ZU92wl.png",
       "description": ""
     },
     {
@@ -1073,24 +1073,6 @@
       "name": "History's Mystery Files",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34353658_b_v12_ab.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zY9QA23zuQAwLU9FxcgV5O3za8S.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt6289132",
-      "type": "series",
-      "name": "The Boulet Brothers' Dragula",
-      "poster": "https://resizing.flixster.com/B0YefldnrcT8Hd46Bt3Q6R8Nvg8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14519968_b_v12_ag.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o5HFD1RbugnCc1TTAWI3TJrp4ix.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ou6IuSAcQxr5qIdZfv7jqfVJZEo.png",
-      "description": ""
-    },
-    {
-      "id": "tt4388486",
-      "type": "series",
-      "name": "My Big Fat Fabulous Life",
-      "poster": "https://resizing.flixster.com/ShVhkAUcR4kIYmYdKUlfaIjU5bA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11343925_b_v12_at.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/u8EUQWxMVYnUENwAhKyoRE5iBCa.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qZ3c19g0RE8rDiOuKDUj4ZU92wl.png",
       "description": ""
     },
     {
@@ -1103,12 +1085,30 @@
       "description": ""
     },
     {
+      "id": "tt6289132",
+      "type": "series",
+      "name": "The Boulet Brothers' Dragula",
+      "poster": "https://resizing.flixster.com/B0YefldnrcT8Hd46Bt3Q6R8Nvg8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14519968_b_v12_ag.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o5HFD1RbugnCc1TTAWI3TJrp4ix.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ou6IuSAcQxr5qIdZfv7jqfVJZEo.png",
+      "description": ""
+    },
+    {
       "id": "tt42281320",
       "type": "series",
       "name": "Love & Hip Hop: The Final Chapter",
       "poster": "https://resizing.flixster.com/MavYadQSs3im5TuqTzJ51RcMOqY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34375969_b_v12_ab.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7hczGpm9C4TtOo5qDkeQ6Ebic00.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt42281320/img",
+      "description": ""
+    },
+    {
+      "id": "tt43691412",
+      "type": "series",
+      "name": "The Laid-off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "poster": "https://resizing.flixster.com/7fgX7Ozgz4PfBTAadsSXM7jCBI0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34188885_i_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/icq6GuO0cxICLRiL6RYlen7h3UW.png",
       "description": ""
     },
     {
@@ -1130,15 +1130,6 @@
       "description": ""
     },
     {
-      "id": "tt35769369",
-      "type": "series",
-      "name": "Chitose Is in the Ramune Bottle",
-      "poster": "https://resizing.flixster.com/X1diCRnVV34EshufbYiIZgoifKI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30888135_b_v8_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4BE1aoCu5mCG3ZJ7alNDQkB3oK4.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ukWiOIWceHNGiS81CurwkfOSwWc.png",
-      "description": ""
-    },
-    {
       "id": "tt0133302",
       "type": "series",
       "name": "Frontline",
@@ -1148,21 +1139,30 @@
       "description": ""
     },
     {
-      "id": "tt5330088",
-      "type": "series",
-      "name": "The $100,000 Pyramid",
-      "poster": "https://resizing.flixster.com/fdBNfzHSfbMu6ulkRLyptNTcWC0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12504707_b_v12_ao.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eptaUIUYrbJEK7Nfwlw49RXclrd.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bI1eduL7nparzyM2z0i2hZkQ9eE.png",
-      "description": ""
-    },
-    {
       "id": "tt8337704",
       "type": "series",
       "name": "The Killer Beside Me",
       "poster": "https://resizing.flixster.com/bs304Snyaum5pLNE1vDd7Grdoxc=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p15376890_b_v13_aj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/dhQFH1GSar1SVxSAr5hYTT3MbbI.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt8337704/img",
+      "description": ""
+    },
+    {
+      "id": "tt35769369",
+      "type": "series",
+      "name": "Chitose Is in the Ramune Bottle",
+      "poster": "https://resizing.flixster.com/X1diCRnVV34EshufbYiIZgoifKI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30888135_b_v8_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4BE1aoCu5mCG3ZJ7alNDQkB3oK4.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ukWiOIWceHNGiS81CurwkfOSwWc.png",
+      "description": ""
+    },
+    {
+      "id": "tt5330088",
+      "type": "series",
+      "name": "The $100,000 Pyramid",
+      "poster": "https://resizing.flixster.com/fdBNfzHSfbMu6ulkRLyptNTcWC0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12504707_b_v12_ao.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eptaUIUYrbJEK7Nfwlw49RXclrd.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bI1eduL7nparzyM2z0i2hZkQ9eE.png",
       "description": ""
     },
     {
@@ -1290,6 +1290,15 @@
       "description": ""
     },
     {
+      "id": "tt41296506",
+      "type": "series",
+      "name": "Magical Explorer",
+      "poster": "https://resizing.flixster.com/cu03c1cg6mBs77D2J85JnwImMaM=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33996215_i_v8_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oxS6i62MRfIeXFKN2F3uEipKwt7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yjtn1dgaIsIQmLFo1Jm0fvocbBL.png",
+      "description": ""
+    },
+    {
       "id": "tt44861829",
       "type": "series",
       "name": "Aerial Thailand",
@@ -1313,15 +1322,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt41298100/img",
       "background": "https://image.tmdb.org/t/p/w1280/k5G4ALskmO8GcSOO3fN8fePa9Ny.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/2n7hXr6wbzFwwJ0rWLiEkQHZByy.png",
-      "description": ""
-    },
-    {
-      "id": "tt41296506",
-      "type": "series",
-      "name": "Magical Explorer",
-      "poster": "https://resizing.flixster.com/cu03c1cg6mBs77D2J85JnwImMaM=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33996215_i_v8_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oxS6i62MRfIeXFKN2F3uEipKwt7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yjtn1dgaIsIQmLFo1Jm0fvocbBL.png",
       "description": ""
     },
     {
