@@ -127,6 +127,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/wuvZxoSm9HwevUuXK2nqtkDXnXk.png"
     },
     {
+      "id": "tt43700444",
+      "type": "movie",
+      "name": "Untold Mr. T: I Pity the Fool",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt43700444/img",
+      "background": "https://image.tmdb.org/t/p/w1280/laiVx3X4J7GNUyWWNvwGpSgT7MX.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/w8UZhVeER1A22GDjgFtLPGQOQlb.png"
+    },
+    {
       "id": "tt43676563",
       "type": "movie",
       "name": "Novak Djokovic: The Wolf in Winter",
@@ -1778,15 +1787,6 @@
       "releaseInfo": "2023",
       "poster": "https://images.metahub.space/poster/medium/tt27845543/img",
       "background": "https://image.tmdb.org/t/p/w1280/19t6jI75nJckzxtU629ugJ920ne.jpg"
-    },
-    {
-      "id": "tt22482764",
-      "type": "movie",
-      "name": "Thriller 40",
-      "releaseInfo": "2023",
-      "poster": "https://images.metahub.space/poster/medium/tt22482764/img",
-      "background": "https://image.tmdb.org/t/p/w1280/pVyI0faJI6jYIlVxUqhZ1AgBOOC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yrtitznJBVKF52XfyB53LH1Gdf0.png"
     }
   ]
 }

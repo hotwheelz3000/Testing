@@ -460,16 +460,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/sRjbOFvEJp4xCFnxWEtGtvu97Ri.png"
     },
     {
-      "id": "tt33245761",
-      "type": "movie",
-      "name": "Vaazha II",
-      "releaseInfo": "",
-      "description": "Four friends – Hashir, Alan, Ajin and Vinayak – are considered losers and troublemakers by parents, family and the school management. They face immense social pressure as they reach adulthood, embarking them on an emotional journey of self discovery and acceptance, where they finally learn to take up their responsibilities and find success.",
-      "poster": "https://image.tmdb.org/t/p/w500/1yLZ7kExd0UGGbaZW4LxmYD4OIf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uNA0OVk09Hbwflye3eBoOiGIKGc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2TrLW5m15FDpph2u8jmwo70tpaX.png"
-    },
-    {
       "id": "tt34966562",
       "type": "movie",
       "name": "The Christophers",
@@ -1987,6 +1977,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/oHmvjEHFqkGy9tCmxfYW9udvo9n.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hBi7KXBAo258ai6tOFPU526CWWE.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/3plurPSQctjXb2x9db9dqFPASPP.png"
+    },
+    {
+      "id": "tt32812105",
+      "type": "movie",
+      "name": "Trail of Vengeance",
+      "releaseInfo": "",
+      "description": "In 1875, Katherine's life is shattered when her beloved husband Caleb falls victim to a murder orchestrated by the nefarious Colonel Davis. Alone and overwhelmed, Katherine’s path crosses with John Scobell, a Black man with a troubled past as a former Pinkerton agent. Despite initial reluctance, John is drawn to Katherine’s determination and the injustice of Caleb’s death. Together, they form an unlikely alliance fueled by a shared desire for retribution.",
+      "poster": "https://image.tmdb.org/t/p/w500/y6P0tUlkDw8Jc4BiuNKKw6KFjHU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9efYsFniSuNieXj8Og97MBttEcF.jpg"
     }
   ]
 }
