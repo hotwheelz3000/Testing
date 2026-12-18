@@ -936,6 +936,33 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tt33043892",
+      "type": "series",
+      "name": "Dexter: Resurrection",
+      "poster": "https://resizing.flixster.com/V3LduWMbAlkjqAUGqT_WXXcRNgY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTk3ODYyOWEtZDZiNi00NGIxLWE2YWEtZDdhM2JhMDliZjE1LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zmSrXguBz56KTnCR7Tvi5vLjjI1.png",
+      "description": "Tomatometer 90%"
+    },
+    {
+      "id": "tt35826715",
+      "type": "series",
+      "name": "Boston Blue",
+      "poster": "https://resizing.flixster.com/ALsb5VzKNv6FDJlOBaK2uuGNjNM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZGQ1YTUwMGQtOTYyYi00ZWM0LTg3YzAtYzBlZDQxMzg4ZjFjLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/lU3esiXkPlIccL8FUcrSE7LzOzy.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pH5p7NcPc86pWd0zvu0t8Jg8cfl.png",
+      "description": "Tomatometer 82%"
+    },
+    {
+      "id": "tt0924651",
+      "type": "series",
+      "name": "The Graham Norton Show",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186449_b_v11_an.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5UNcEz7Lc3OGilpPn1Tb9cd1xsc.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xZkWYamzlT6nFu9MI2Rr6NkjedX.png",
+      "description": ""
+    },
+    {
       "id": "tt33246591",
       "type": "series",
       "name": "The Assassin",
@@ -943,6 +970,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/7EB84rTBUmjY2tPhNpGjxnKJVeo.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ptMbRJPQ1dlpNEGIJyGGqUoGWZF.png",
       "description": "Tomatometer 72%"
+    },
+    {
+      "id": "tt2396135",
+      "type": "series",
+      "name": "Shetland",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9809946_b_v8_as.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AdlDrgoNCDu3naYjZMwmiklBHnV.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/t3YeSQyOIrQquSBrEQfeWkAuaM0.png",
+      "description": ""
     },
     {
       "id": "tt21908964",
@@ -969,6 +1005,24 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185817_b_v12_db.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/q0zY5AbqOhCghYWWwzpfT7dhcfb.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/3ClRDwDNP8OOID7MCbZOvcyYKpv.png",
+      "description": ""
+    },
+    {
+      "id": "tt4317598",
+      "type": "series",
+      "name": "Kirstie's Handmade Christmas",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10376582_b_v12_as.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tmI5rUsLjPgt3jJl1y643Hu1tcG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rDZK5k3OexgMV0xFOP5fOHqFyfv.png",
+      "description": ""
+    },
+    {
+      "id": "tt5330088",
+      "type": "series",
+      "name": "The $100,000 Pyramid",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12504707_b_v12_ao.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eptaUIUYrbJEK7Nfwlw49RXclrd.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bI1eduL7nparzyM2z0i2hZkQ9eE.png",
       "description": ""
     },
     {
@@ -1011,7 +1065,7 @@
       "id": "tt32374361",
       "type": "series",
       "name": "Harry Potter: Wizards of Baking",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28440858_b_v12_bd.jpg",
+      "poster": "https://resizing.flixster.com/QuaPGPabJ4T9Q1a_DazMF2ZfPE4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28440858_b_v12_bd.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9mDlwBdCu501924dXnzz2Gtc8XI.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6UyNPkN149yMyLANdSnYTvvIczI.png",
       "description": ""
@@ -1020,7 +1074,7 @@
       "id": "tt49909449",
       "type": "series",
       "name": "Small Town Trouble: Texas",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33949506_b_v12_ac.jpg",
+      "poster": "https://resizing.flixster.com/Zu65FwS_TDx6zyTbDopcHmpF8ww=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33949506_b_v12_ac.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/54OIzxOag4gmFdhXz4GIerPfcuq.jpg",
       "description": ""
     },
@@ -1028,7 +1082,7 @@
       "id": "tt1454824",
       "type": "series",
       "name": "Monsters Inside Me",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p3542051_b_v12_ad.jpg",
+      "poster": "https://resizing.flixster.com/errbogJWMKLk5A9tyuP9Sf5Ol3E=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p3542051_b_v12_ad.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zPwurtClWPxo5xlVOGnwzRsd4EI.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/7kQlZCi1lecidc17ibHTHuBWQFK.png",
       "description": ""
@@ -1037,7 +1091,7 @@
       "id": "tt0206501",
       "type": "series",
       "name": "NOVA",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184159_b_v12_af.jpg",
+      "poster": "https://resizing.flixster.com/Co-mSxa89EbKpqWxc3X11BqP-2E=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184159_b_v12_af.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6tIHF6spOHL5rQ5HoQ3EVyL5uag.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/zyWr7OFH5klMjsTRX3t4RPZsj3t.png",
       "description": ""
@@ -1049,24 +1103,6 @@
       "poster": "https://resizing.flixster.com/ebYuzJ9Vfc1LNbuL-g7aoxM1Me4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30635533_b_v13_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/iBUfIKGh0ByFike26gHs1btkNj0.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/rr4ml1wfIMy3yBYp8UJNvdy6C05.png",
-      "description": ""
-    },
-    {
-      "id": "tt4317598",
-      "type": "series",
-      "name": "Kirstie's Handmade Christmas",
-      "poster": "https://resizing.flixster.com/eXOnWPUjDnVTh1KpVYNaprqsjH4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10376582_b_v12_as.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tmI5rUsLjPgt3jJl1y643Hu1tcG.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rDZK5k3OexgMV0xFOP5fOHqFyfv.png",
-      "description": ""
-    },
-    {
-      "id": "tt5330088",
-      "type": "series",
-      "name": "The $100,000 Pyramid",
-      "poster": "https://resizing.flixster.com/fdBNfzHSfbMu6ulkRLyptNTcWC0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12504707_b_v12_ao.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eptaUIUYrbJEK7Nfwlw49RXclrd.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bI1eduL7nparzyM2z0i2hZkQ9eE.png",
       "description": ""
     },
     {
@@ -1403,51 +1439,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/ejxWnm30XZh7Kq4xmoZR6i4ZelU.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/lMNvGLOvDcp4ODbNhHDNKyfTKyB.png",
       "description": ""
-    },
-    {
-      "id": "tt1190931",
-      "type": "series",
-      "name": "American Greed",
-      "poster": "https://resizing.flixster.com/HcRycUeGD1XHeYrBVtGdpEWZWR0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185958_b_v12_am.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AqrHCKseQYMcdrMxFtCMYj56wUD.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wtNDQ8RlApxBDefa7r7Fzn8mHlw.png",
-      "description": ""
-    },
-    {
-      "id": "tt31975847",
-      "type": "series",
-      "name": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
-      "poster": "https://resizing.flixster.com/_BB-V_aj0hGut4DwfNKbsAsh-II=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26845997_i_v8_ae.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cANCBWXhNYtgq6Iu3pZmTDGBWOf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/aQiYM1K2rIbiblU9vnZNVBrWj7I.png",
-      "description": ""
-    },
-    {
-      "id": "tt33258199",
-      "type": "series",
-      "name": "A Wild Last Boss Appeared!",
-      "poster": "https://resizing.flixster.com/KFfULxR4L66NYnuPHCGnpnYlCXs=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31056308_b_v12_ab.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gNYmU3RUlCb6dVqkiPCT7vglMfg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cklffgw8EqqWLiobCuXI1jBa2fU.png",
-      "description": ""
-    },
-    {
-      "id": "tt13303478",
-      "type": "series",
-      "name": "We Baby Bears",
-      "poster": "https://resizing.flixster.com/D6J4hU1g9-zFKIg54VQPJXe8wMI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p21056863_b_v12_ac.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/A1g8X7atNe7sjIEDJIyGbmaDfJn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/sUGgacX6YMrqn21Xu0eWnNJns5d.png",
-      "description": ""
-    },
-    {
-      "id": "tt9340526",
-      "type": "series",
-      "name": "P-Valley",
-      "poster": "https://resizing.flixster.com/ugdh9DkAdlKnp8Gm6GbwFXDqwNU=/164x246/v2/https://resizing.flixster.com/F9Qit-woKmho_OsEZ5FcIbpTtf8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzRhNzkwNWQtYWZlOS00YTFlLTlmZDMtNjViNjIxM2ExOTExLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/avxfLMaYaJkCHhTz6nRA3Ugp3Qj.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hG8MiKrDOxH2iBgeIAEGe59RPNz.png",
-      "description": "Tomatometer 95%"
     }
   ]
 }

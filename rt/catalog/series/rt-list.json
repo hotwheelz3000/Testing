@@ -25,7 +25,7 @@
       "type": "series",
       "name": "The Secret Lives of Mormon Wives: Orange County",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//rEcJkRhfs663zsjWCJhtsbRWv7g.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ztlemjhfgbj6wtYosghkUjBOj8o.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5EHptJkOkxSUu03F9bqMUXMI4Co.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/hQabjplPfQFGcjRdKzxbtrqGThC.png",
       "description": "A new group of dynamic young mothers in Orange County collide in a community where beliefs are not just their religion; they are their identity. While some defend their way of life, fighting against modernity, others embrace change, becoming a platform to disrupt the status quo. Scandals and secrets will be revealed, facades will crumble, and families and friendships will change forever on both sides of the battlefield as this group of strong, game-changing influencers comes together to build their answer to #MomTok.",
       "releaseInfo": "2026"
@@ -976,12 +976,12 @@
       "releaseInfo": "2024"
     },
     {
-      "id": "tt38642046",
+      "id": "tt26743760",
       "type": "series",
-      "name": "Next Level Baker",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p29607199_b_v12_ac.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zssSmaV1VF0l7GHiVCsRctMK50v.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt38642046/img",
+      "name": "The Apothecary Diaries",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25535878_b_v8_ad.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6JpmIe9cJcbG6hecyN6ml8AG6RC.png",
       "description": ""
     },
     {
@@ -994,21 +994,39 @@
       "description": ""
     },
     {
-      "id": "tt0072584",
-      "type": "series",
-      "name": "Wheel of Fortune",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184057_b_v12_aj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/A6Sp44grqCnvKs5Plhy3oQncUrq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5DK56vvQumUDylf4YHrQA3szIQe.png",
-      "description": ""
-    },
-    {
       "id": "tt0123366",
       "type": "series",
       "name": "The View",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184466_b_v12_ah.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tHZsAFdtNsKNxE58jopl9Eh4f7a.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/hGpt0llXFh5T3qDKxzeMNNh4TOB.png",
+      "description": ""
+    },
+    {
+      "id": "tt1020913",
+      "type": "series",
+      "name": "Diners, Drive-Ins and Dives",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185941_b_v12_cx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tKtxE1KzqKDg3HIXNnlr7VpuWzd.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4pvA2GF9ZZwlBLtrKcq9GUFmybP.png",
+      "description": ""
+    },
+    {
+      "id": "tt38642046",
+      "type": "series",
+      "name": "Next Level Baker",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p29607199_b_v12_ac.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zssSmaV1VF0l7GHiVCsRctMK50v.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt38642046/img",
+      "description": ""
+    },
+    {
+      "id": "tt0072584",
+      "type": "series",
+      "name": "Wheel of Fortune",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184057_b_v12_aj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A6Sp44grqCnvKs5Plhy3oQncUrq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5DK56vvQumUDylf4YHrQA3szIQe.png",
       "description": ""
     },
     {
@@ -1096,7 +1114,7 @@
       "type": "series",
       "name": "Expedition Unknown",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11308404_b_v12_de.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7pWfwtREzL47QvYbZxerGKwIUE9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9UIVlzVipr5tl7LKHmAi6ipJErM.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4R6qf5o5zAelBZPKzSzvDeIl9RY.png",
       "description": ""
     },
@@ -1183,7 +1201,7 @@
       "id": "tt33406367",
       "type": "series",
       "name": "Northwoods Survival: Uncharted",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34539028_b_v12_ad.jpg",
+      "poster": "https://resizing.flixster.com/0QPyWeX7UJK1bBjOzIhWe16QA88=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34539028_b_v12_ad.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zmOuER4hD6DC8mVe68TB8Wwg2nx.jpg",
       "description": ""
     },
@@ -1337,15 +1355,6 @@
       "description": ""
     },
     {
-      "id": "tt26743760",
-      "type": "series",
-      "name": "The Apothecary Diaries",
-      "poster": "https://resizing.flixster.com/dho0sld55YiT7Va6xjBQNTUbRJE=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25535878_b_v8_ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6JpmIe9cJcbG6hecyN6ml8AG6RC.png",
-      "description": ""
-    },
-    {
       "id": "tt27053309",
       "type": "series",
       "name": "The UnBelievable With Dan Aykroyd",
@@ -1361,15 +1370,6 @@
       "poster": "https://resizing.flixster.com/h85ZQfTELm2ymsjswixUPLqEY4w=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184299_b_v12_ac.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qi4Wdw3Bw0WZaJHjvx0N53jTPsL.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/maNLHl22li8gy3iaXQ3b5L3olHj.png",
-      "description": ""
-    },
-    {
-      "id": "tt1020913",
-      "type": "series",
-      "name": "Diners, Drive-Ins and Dives",
-      "poster": "https://resizing.flixster.com/TmwmzEAzNBY53lVoHowYJD7IJq0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185941_b_v12_cx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tKtxE1KzqKDg3HIXNnlr7VpuWzd.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4pvA2GF9ZZwlBLtrKcq9GUFmybP.png",
       "description": ""
     },
     {

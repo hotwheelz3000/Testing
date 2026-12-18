@@ -1,6 +1,55 @@
 {
   "metas": [
     {
+      "id": "tt51593681",
+      "type": "series",
+      "name": "Million Dollar Secret: Mexico",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//cN26jthgkprVTUOtoQsafuhnQQ7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2uZeCrSksjdlXjZXlVD9Ykabxx1.jpg",
+      "description": "In this fierce competition series, 12 guests must find the secret millionaire hiding among them and avoid elimination to keep the money and win the game.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt43098190",
+      "type": "series",
+      "name": "Raising the Cannons",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mV2TA67xkhYKTUvZiP75rCdWlJB.png",
+      "description": "Nick Cannon has spent decades entertaining the world. Now he’s letting cameras into the one role that matters most to him: fatherhood.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt50276390",
+      "type": "series",
+      "name": "Chiranjeevi's Megaverse",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//lFflaQ1IRzf4nmHrp6M6voqFXQt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/awgppub5KsEBjHfnFlw66nWM0Rs.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt50276390/img",
+      "description": "Megastar Chiranjeevi hosts icons across generations for candid conversations, then rewinds with AI companion Siru to the stories behind the headlines.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt43659288",
+      "type": "series",
+      "name": "Beyond Society",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//mI0LygMjn0ke4tZi3kpgJiqaxGW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/96clzkXNdugz3mkZ9qAZkW7dCMI.png",
+      "description": "The story of Flight 571 did not end on the day the survivors were rescued from the Andes. For them, and for the families of those who did not return, the hardest part was about to begin. Whilst silence reigned amongst those directly involved, the rest of the world continued to try to understand what had happened through books, films and documentaries. But how does one rebuild a life after such a tragedy?",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt38935871",
+      "type": "series",
+      "name": "Living the Dream",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//jbLrXQiw8HBZ7x3gzNWOZLPuY1v.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xHlfPW0TdTXUCdxyWIKs7lCJZ0l.png",
+      "description": "Best friends Des and Ray are a couple of guys from London who feel they should have made it big by now. Instead they’re stuck at a we’re-gonna-save-the-planet type company called Ecofood, working on its social media team for hardly any money. Now they must navigate awkward workplace romance, HR blunders, directives from the Los Angeles office and Ray’s dad’s disapproval.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tt50463687",
       "type": "series",
       "name": "Hide and See!",
@@ -23,7 +72,7 @@
       "id": "tt35609216",
       "type": "series",
       "name": "Quiztopia",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//3L8El6VH4CL1pdz9JgnGsHXeGra.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/yuPwSsctYMgT9bqiSpfNVFiEJjv.png",
       "description": "In an alternate Japan, a charismatic host runs a deadly quiz where winners get any wish and losers pay dearly. His world unravels when rebels target him.",
@@ -456,7 +505,7 @@
       "type": "series",
       "name": "Alicia's Law",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//7o9nY3GO97jyeVWdtWr12nR0Qpt.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yb58l4VGT687EbQAYjc6ecPRjmg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lLe33xZHo18XofkJqyBtJbsypXO.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/z7J804kq2XYAuKQSI9CaTd6pSPe.png",
       "description": "When her carefully built life comes undone, Alicia returns to practicing law and discovers that rebuilding her career also means redefining herself.",
       "releaseInfo": "2026"
@@ -476,7 +525,7 @@
       "type": "series",
       "name": "The Body",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/c7PCh5wDlXODksBXElQHiotV9M5.png",
       "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
       "releaseInfo": "2026"
@@ -683,7 +732,7 @@
       "id": "tmdb:339010",
       "type": "series",
       "name": "Madam Inspector",
-      "poster": "https://image.tmdb.org/t/p/w500/eJiNlxNETkObHmmQXOrN1ZkaNPx.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//eJiNlxNETkObHmmQXOrN1ZkaNPx.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7unZkzk9RKVtFetxvvrIAM94p32.jpg",
       "description": "When brides preparing to remarry begin dying in eerily similar ways, Inspector Chitra races to find the hidden link connecting their deaths.",
       "releaseInfo": "2026"
@@ -912,63 +961,13 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt36832679",
+      "id": "tt11041332",
       "type": "series",
-      "name": "The Final Problem",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//v7LQJ8GUvvvKhGRNp8F4hiRzwiI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m9QKL9smb61v1XSYJoHdl7p5yUd.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uQmgmmmTlGX6kXGtOnR7XEZWBqc.png",
-      "description": "In the spring of 1959, a retired actor, who previously played Sherlock Holmes, must investigate a murder at a small hotel on a tiny island near Mallorca.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt39749747",
-      "type": "series",
-      "name": "Delusion",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//9Z7Jsj6woszXLpXcs9TZtU4Fibr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cae4gjklRHnzQTmVCxpZnOdPw71.jpg",
-      "description": "When her father's worsening dementia makes him a prime suspect in a murder case, a small-town school teacher races to uncover the truth amid dark rumors.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt37158600",
-      "type": "series",
-      "name": "My Sad Dead",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//7FEUvXEgpsevAse8gNFk1h1RPRd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gvBZ7qSCsszgUX74y8VLNw2in03.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/baCiWISZB2rb0zjzmR16pb5RZNG.svg",
-      "description": "A reclusive doctor with supernatural abilities faces a disruption when her young niece visits, bringing a different and more intense approach to their shared gift of communicating with spirits.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt33081352",
-      "type": "series",
-      "name": "A Different World",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//mmE4RNbsPOwwRo5rnVRd1IXzgcZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1lVbKPOVjTV02FtLqiPk9F9z1Fh.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/btPU2DsXixzuZfvseRi1mYgcCPV.svg",
-      "description": "Deborah Wayne enters her freshman year at her parents' HBCU alma mater and finds their shadow difficult to escape. She sets out to build her own legacy – while having the time of her life – alongside a whole new generation of Hillman’s best and brightest.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt35929525",
-      "type": "series",
-      "name": "Shaque: Trust No One",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//xddc9KBcqffXjLEYLX8cZzRwYkS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uBk4ho8aHGnAG5zNX182mGMeAeZ.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt35929525/img",
-      "description": "A mother receives yearly photos of her missing child. After nine years of searching, she discovers the truth about the abduction lies not far away, but hidden among her closest circle.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt39369819",
-      "type": "series",
-      "name": "Habeas Corpus",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//cojcROwZe8681XzroVIOE9VK4zV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ssglI1XmPx5ks84jq1uGDwVZqD5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/f60R5ThzUTBiozmRZgYYrHSwlRO.png",
-      "description": "A renowned law professor and a team of students attempt to prove the innocence of a convicted man, but the brightest student is secretly connected to his past.",
-      "releaseInfo": "2026"
+      "name": "Yellowjackets",
+      "poster": "https://resizing.flixster.com/HFC3tGB1ElYpM9aHGWufgVMAmVw=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDJjOTcxMzUtYjE4YS00MDY2LWFmYWYtMTU2ODY1NWI1ODJlLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rNTY34G4jfaT7YUiSRFw8vtSOjG.png",
+      "description": "Tomatometer 91%"
     },
     {
       "id": "tt32125269",
@@ -978,6 +977,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
       "description": "Tomatometer 100%"
+    },
+    {
+      "id": "tt3121722",
+      "type": "series",
+      "name": "PAW Patrol",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10077400_b_v12_db.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fJqJEoKWozJIgPKiOCwcOFqwAIj.png",
+      "description": ""
     },
     {
       "id": "tt39123061",
@@ -1085,6 +1093,15 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34580379_b_v8_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yXkRoVxzXRl23nZcLABWfiAlTye.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/uOvxgYUV63Ow4ntdXiUhEVS2l2q.png",
+      "description": ""
+    },
+    {
+      "id": "tt16098700",
+      "type": "series",
+      "name": "Fire Country",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22213607_b_v12_an.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r6jUY6q3ObYOeFFWxM7jemS7IWE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/p3ERm7hTttnkOSb57Yq5xOZRlA3.png",
       "description": ""
     },
     {
@@ -1668,6 +1685,15 @@
       "description": ""
     },
     {
+      "id": "tt36832679",
+      "type": "series",
+      "name": "The Final Problem",
+      "poster": "https://resizing.flixster.com/6OK5aNO22ps93CoNZodwU7uE2Bg=/164x246/v2/https://resizing.flixster.com/TatVyjgSLGD36IlRUaefcv--dWM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZmJkMjBhNGQtYTBhZS00NmVkLWFjNjMtNDI1MjFiMzVkMWIwLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/m9QKL9smb61v1XSYJoHdl7p5yUd.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uQmgmmmTlGX6kXGtOnR7XEZWBqc.png",
+      "description": "Tomatometer 100%"
+    },
+    {
       "id": "tt33344252",
       "type": "series",
       "name": "Blood Legacy",
@@ -1683,15 +1709,6 @@
       "poster": "https://resizing.flixster.com/kfq-6wc1xiu8bI4ZF8CtUbbE8cg=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p16111914_b_v11_ah.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/eJOy7YWAHgOS3V477sdTsq4v9jp.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/nBd0dWeSmD08NsoBTkSLlHDZg4l.png",
-      "description": ""
-    },
-    {
-      "id": "tt43589481",
-      "type": "series",
-      "name": "Thunder 3",
-      "poster": "https://resizing.flixster.com/Zkwt0OoA6bFfWJNeNEN5xDjmgYo=/164x246/v2/https://resizing.flixster.com/O7pRc1bdnHLVYjks5rjQCd9g6fY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYzM5OTNmODgtMjdiMC00YjY3LTk3OWEtNGVmOTAyNmQxYjVhLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/7HTP5m1BTMMHhBpLqkjfGvHbVZJ.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt43589481/img",
       "description": ""
     }
   ]
