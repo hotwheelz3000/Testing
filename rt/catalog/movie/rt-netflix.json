@@ -566,7 +566,8 @@
       "releaseInfo": "",
       "description": "Public prosecutor Ujjwal Nikam takes on one of the most high-profile criminal cases in India’s history, leading the prosecution in the trial of Ajmal Kasab following the 26/11 Mumbai terror attacks. As he battles to uncover the truth and secure justice, Nikam must confront the immense personal and professional burden of a case that will define his legacy.",
       "poster": "https://image.tmdb.org/t/p/w500/xDmIlymL7XAmWQGlhppFlYhYGD8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tLhBTwfpQyQTGjR0UqWK6nLsp3k.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/tLhBTwfpQyQTGjR0UqWK6nLsp3k.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt28773062/img"
     },
     {
       "id": "tt37070354",
@@ -597,6 +598,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/1DbNbV9zWT29yAUr45qSbCGCtFz.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jfAvD40XLlFvDrvJx1yY2Bfkuyb.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/wMFHT374xAiSSeYKjjCvfZfA8ll.png"
+    },
+    {
+      "id": "tt48437216",
+      "type": "movie",
+      "name": "Instadocs: AI Gone Wild",
+      "releaseInfo": "",
+      "description": "Did AI just commit a felony? \"Instadocs\" investigates the Hugging Face hack and why this cyberattack may be a warning shot for humanity's future.",
+      "poster": "https://image.tmdb.org/t/p/w500/g2emP9oTYXzpNyxgti8GKhjOveB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9EfbnudTOAoiPVOEWL0vwhdbdBq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6p0s1tLdON7IdFzl3V3P2Uk7za6.png"
     },
     {
       "id": "tt39150035",

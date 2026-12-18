@@ -25,6 +25,7 @@
       "name": "Quiztopia",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//3L8El6VH4CL1pdz9JgnGsHXeGra.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yuPwSsctYMgT9bqiSpfNVFiEJjv.png",
       "description": "In an alternate Japan, a charismatic host runs a deadly quiz where winners get any wish and losers pay dearly. His world unravels when rebels target him.",
       "releaseInfo": "2026"
     },
@@ -979,6 +980,15 @@
       "description": "Tomatometer 100%"
     },
     {
+      "id": "tt39123061",
+      "type": "series",
+      "name": "The Ramparts of Ice",
+      "poster": "https://resizing.flixster.com/zrIumQUAXuYuW3WvM8vkBwPW5RM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTJjNTE5NmYtY2ViOC00NzNhLTg4MDUtYTFiNTg2MzljZDg2LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/a5okATkpmXxAClSnAjGP4ums77c.png",
+      "description": ""
+    },
+    {
       "id": "tt33995822",
       "type": "series",
       "name": "The Cage",
@@ -1078,30 +1088,12 @@
       "description": ""
     },
     {
-      "id": "tt16098700",
-      "type": "series",
-      "name": "Fire Country",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22213607_b_v12_an.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r6jUY6q3ObYOeFFWxM7jemS7IWE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/p3ERm7hTttnkOSb57Yq5xOZRlA3.png",
-      "description": ""
-    },
-    {
       "id": "tt32378211",
       "type": "series",
       "name": "Mistletoe Murders",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28243292_b_v12_ak.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9nOTLXRPFcjI8fpCebRTfy6TPJZ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6pw3u1e9LNN6iLp9YzG6ehyb0B9.png",
-      "description": ""
-    },
-    {
-      "id": "tt39123061",
-      "type": "series",
-      "name": "The Ramparts of Ice",
-      "poster": "https://resizing.flixster.com/zrIumQUAXuYuW3WvM8vkBwPW5RM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTJjNTE5NmYtY2ViOC00NzNhLTg4MDUtYTFiNTg2MzljZDg2LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/a5okATkpmXxAClSnAjGP4ums77c.png",
       "description": ""
     },
     {
@@ -1185,12 +1177,12 @@
       "description": ""
     },
     {
-      "id": "tt31106862",
+      "id": "tt1871731",
       "type": "series",
-      "name": "Happy's Place",
-      "poster": "https://resizing.flixster.com/5snUXKDuVfbUwkzztEAVYy3FRXI=/164x246/v2/https://resizing.flixster.com/Xdh3f_ZXA9oo_o-4qrqwd_aXXIY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYmIyZDU4NDgtMDFlNC00NjA1LTliNjEtZDc4MWI1Y2NlYzI2LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/lQ9Yun6lMNNcQWFM0r2iKReKQeO.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fBNWt5oFlZY3BSBsodGP7MOkpXn.png",
+      "name": "LEGO Ninjago: Masters of Spinjitzu",
+      "poster": "https://resizing.flixster.com/Jx0BHqoRUikWRFbrPOaHcSHTHYs=/164x246/v2/https://resizing.flixster.com/QoZvwvtqy0gWl84YbZDZFgxynug=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjU0NDMzLndlYnA=",
+      "background": "https://image.tmdb.org/t/p/w1280/ptEtIr3rVuAJpmbwaLJJqND6HVq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7MSskBZ9qhIthuhqCBiBLpIyo7h.png",
       "description": ""
     },
     {
@@ -1203,12 +1195,12 @@
       "description": ""
     },
     {
-      "id": "tt1871731",
+      "id": "tt31106862",
       "type": "series",
-      "name": "LEGO Ninjago: Masters of Spinjitzu",
-      "poster": "https://resizing.flixster.com/Jx0BHqoRUikWRFbrPOaHcSHTHYs=/164x246/v2/https://resizing.flixster.com/QoZvwvtqy0gWl84YbZDZFgxynug=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjU0NDMzLndlYnA=",
-      "background": "https://image.tmdb.org/t/p/w1280/ptEtIr3rVuAJpmbwaLJJqND6HVq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7MSskBZ9qhIthuhqCBiBLpIyo7h.png",
+      "name": "Happy's Place",
+      "poster": "https://resizing.flixster.com/5snUXKDuVfbUwkzztEAVYy3FRXI=/164x246/v2/https://resizing.flixster.com/Xdh3f_ZXA9oo_o-4qrqwd_aXXIY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYmIyZDU4NDgtMDFlNC00NjA1LTliNjEtZDc4MWI1Y2NlYzI2LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/lQ9Yun6lMNNcQWFM0r2iKReKQeO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fBNWt5oFlZY3BSBsodGP7MOkpXn.png",
       "description": ""
     },
     {

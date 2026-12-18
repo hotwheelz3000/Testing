@@ -430,6 +430,14 @@
       "logo": "https://image.tmdb.org/t/p/w500/iGOMhMPLJUEXiewep48JVTKb1d.png"
     },
     {
+      "id": "tt37957361",
+      "type": "movie",
+      "name": "Frostbite",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt37957361/img",
+      "background": "https://image.tmdb.org/t/p/w1280/fiMhHTj1BcYBdM15hRLbSNg3hBs.jpg"
+    },
+    {
       "id": "tt36948232",
       "type": "movie",
       "name": "Just Play Dead",
@@ -1186,24 +1194,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt34890499/img",
       "background": "https://image.tmdb.org/t/p/w1280/lyt86vxF8J8Nn37R2vi8ksCrUry.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt34890499/img"
-    },
-    {
-      "id": "tt32358025",
-      "type": "movie",
-      "name": "Beast Race",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt32358025/img",
-      "background": "https://image.tmdb.org/t/p/w1280/mGcCJvT8YYvf205kYvaTM3QzB8k.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gmpB2eNbz29ZBw5MAhpIg0mKXwb.png"
-    },
-    {
-      "id": "tt34685692",
-      "type": "movie",
-      "name": "Over Your Dead Body",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt34685692/img",
-      "background": "https://image.tmdb.org/t/p/w1280/sb76azrAXr9U13uEQxNP5e3fujY.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bhwcCPnOaWTH6M3hB2ozB73nowj.png"
     }
   ]
 }

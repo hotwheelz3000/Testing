@@ -207,6 +207,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/jvyG7hSjMWGRJ7QVKVHKXaKyKvj.png"
     },
     {
+      "id": "tt33044571",
+      "type": "movie",
+      "name": "Aakasamlo Oka Tara",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt33044571/img",
+      "background": "https://image.tmdb.org/t/p/w1280/lf616T7nIdAW5SCJCsySB1napfU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/silocQuvM0e8T0hLCNdtNTZ34Uq.png"
+    },
+    {
       "id": "tt6611324",
       "type": "movie",
       "name": "Guarding Stars",
@@ -512,6 +521,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/jaCu9Va5hru6UvYVymFofj3S7ul.png"
     },
     {
+      "id": "tt31806773",
+      "type": "movie",
+      "name": "Udta Teer",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt31806773/img",
+      "background": "https://image.tmdb.org/t/p/w1280/ncVecUcDZe1EOWtHaU2f8BFvbx4.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9gCpdllQQVi8GVyQRKQcaTXQJuc.png"
+    },
+    {
       "id": "tt33998222",
       "type": "movie",
       "name": "Love Language",
@@ -535,7 +553,7 @@
       "name": "Titans",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt37547793/img",
-      "background": "https://image.tmdb.org/t/p/w1280/5gyoabCIlU5SNToB3qO3SZTfG8P.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hbS3hWRtDIxRMk2wferLuuP9QZX.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt37547793/img"
     },
     {
@@ -1581,15 +1599,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt36304003/img",
       "background": "https://image.tmdb.org/t/p/w1280/hL5EIk48251OXlbIbRJq3yaBHk8.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/8lXCGyMGP5ZWDHMVM7NIYoYKLLf.png"
-    },
-    {
-      "id": "tt43123022",
-      "type": "movie",
-      "name": "Mister Middle Class",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt43123022/img",
-      "background": "https://image.tmdb.org/t/p/w1280/iInWVhzCKcGDLwcnhtvbtm9NOps.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt43123022/img"
     }
   ]
 }
