@@ -16,7 +16,7 @@
       "name": "Garfield",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/50tz6EJXTho7TFrGFg5gY6Qa5YV.png",
+      "logo": "https://image.tmdb.org/t/p/w500/4DrMco042uKtTt3jbgBysHC1JCh.png",
       "description": "Follows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
       "releaseInfo": "2026"
     },
@@ -353,7 +353,7 @@
       "id": "tt7983898",
       "type": "series",
       "name": "Lil Kev",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//bfoukSOkdywM7szLE0F4CPzJiye.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//jEcNDbU4rbPdDpbPlUzMpkTnQBc.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/fMCewQBoRlPQOZcSmGJOf3cWDMO.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/tx2JvZLo29mYM84b94Kap0kZbw7.png",
       "description": "Set in 1993 North Philadelphia, follow 12-year-old Kevin Hart, whose wild imagination and unshakable optimism constantly collide with his neighborhood's harsh realities. At the same time, his no-nonsense mother Nancy juggles night shifts as an E.R. nurse while waging a one-woman war to keep Kev on track – no easy feat with his mischievous older brother Robert blazing all the wrong trails, his trainwreck father Henry's outrageous attempts to win Nancy back, and his ex-con uncle Richard Jr.'s questionable life advice.",
@@ -979,6 +979,15 @@
       "releaseInfo": "2022"
     },
     {
+      "id": "tt33043892",
+      "type": "series",
+      "name": "Dexter: Resurrection",
+      "poster": "https://resizing.flixster.com/V3LduWMbAlkjqAUGqT_WXXcRNgY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTk3ODYyOWEtZDZiNi00NGIxLWE2YWEtZDdhM2JhMDliZjE1LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zmSrXguBz56KTnCR7Tvi5vLjjI1.png",
+      "description": "Tomatometer 90%"
+    },
+    {
       "id": "tt32268630",
       "type": "series",
       "name": "Sheriff Country",
@@ -995,6 +1004,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/lU3esiXkPlIccL8FUcrSE7LzOzy.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/pH5p7NcPc86pWd0zvu0t8Jg8cfl.png",
       "description": "Tomatometer 82%"
+    },
+    {
+      "id": "tt0068120",
+      "type": "series",
+      "name": "The Price Is Right",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183911_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/p0umYdTa7csDT9SkZX8DD52Sy4a.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/o6q4702ze6nvWJUn9nMWEkQZdWY.png",
+      "description": ""
     },
     {
       "id": "tt0069658",
@@ -1015,30 +1033,21 @@
       "description": ""
     },
     {
-      "id": "tt30292502",
-      "type": "series",
-      "name": "Aussie Shore",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28407528_b_v8_ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8gB9SRbr0XXxGUUbSD8VzTKsrxw.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uozRNiPMkcN04MOtXX4RELP6ja7.png",
-      "description": ""
-    },
-    {
-      "id": "tt0068120",
-      "type": "series",
-      "name": "The Price Is Right",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183911_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/p0umYdTa7csDT9SkZX8DD52Sy4a.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/o6q4702ze6nvWJUn9nMWEkQZdWY.png",
-      "description": ""
-    },
-    {
       "id": "tt1536749",
       "type": "series",
       "name": "Let's Make a Deal",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7805542_b_v12_ae.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ojZdqcOI3PjVfeNAAtLoruT4Fpl.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/aceBQl9zIFXWux50eKALeT3YtI2.png",
+      "description": ""
+    },
+    {
+      "id": "tt30292502",
+      "type": "series",
+      "name": "Aussie Shore",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28407528_b_v8_ad.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8gB9SRbr0XXxGUUbSD8VzTKsrxw.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uozRNiPMkcN04MOtXX4RELP6ja7.png",
       "description": ""
     },
     {
@@ -1241,6 +1250,7 @@
       "name": "Inside the Factory",
       "poster": "https://resizing.flixster.com/KE-IR_k2lxm7dpDAvyK6OyC-xrw=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11719910_b_v8_bk.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/x6oJ9xMFp9L8xqXwj26tSHocMnt.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8IRyZ0KlzXYaiRPL1Hlr4jx0zap.png",
       "description": ""
     },
     {

@@ -43,7 +43,7 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt39396318/img",
       "background": "https://image.tmdb.org/t/p/w1280/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cKCfSdeGx14XQU6Yh6hgmhbKHnq.png"
+      "logo": "https://image.tmdb.org/t/p/w500/z8yMHT2K3bbh9TtgTL0te0aMT4L.png"
     },
     {
       "id": "tt51012870",
@@ -207,15 +207,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/jvyG7hSjMWGRJ7QVKVHKXaKyKvj.png"
     },
     {
-      "id": "tt33044571",
-      "type": "movie",
-      "name": "Aakasamlo Oka Tara",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt33044571/img",
-      "background": "https://image.tmdb.org/t/p/w1280/lf616T7nIdAW5SCJCsySB1napfU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/silocQuvM0e8T0hLCNdtNTZ34Uq.png"
-    },
-    {
       "id": "tt6611324",
       "type": "movie",
       "name": "Guarding Stars",
@@ -347,7 +338,7 @@
       "name": "Summer Holidays",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt43089752/img",
-      "background": "https://image.tmdb.org/t/p/w1280/3ZXLQCJ8y85RVOa5XFMoPnWm3nX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sQAoKRO5v5HppUopvGq8Z52TFC4.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/syyldZ3INXe1vYNQNliaoMMKoKj.png"
     },
     {
@@ -1599,6 +1590,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt36304003/img",
       "background": "https://image.tmdb.org/t/p/w1280/hL5EIk48251OXlbIbRJq3yaBHk8.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/8lXCGyMGP5ZWDHMVM7NIYoYKLLf.png"
+    },
+    {
+      "id": "tt43123022",
+      "type": "movie",
+      "name": "Mister Middle Class",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt43123022/img",
+      "background": "https://image.tmdb.org/t/p/w1280/iInWVhzCKcGDLwcnhtvbtm9NOps.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt43123022/img"
     }
   ]
 }

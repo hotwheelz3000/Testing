@@ -936,13 +936,22 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt33043892",
+      "id": "tt0072562",
       "type": "series",
-      "name": "Dexter: Resurrection",
-      "poster": "https://resizing.flixster.com/V3LduWMbAlkjqAUGqT_WXXcRNgY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTk3ODYyOWEtZDZiNi00NGIxLWE2YWEtZDdhM2JhMDliZjE1LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zmSrXguBz56KTnCR7Tvi5vLjjI1.png",
-      "description": "Tomatometer 90%"
+      "name": "Saturday Night Live",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183890_b_v12_ax.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sSAX59Kf01lBRkBW4UcIL4kIoIm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4KQ5l62J6hgOXYGFd0hrWDh4TBb.png",
+      "description": ""
+    },
+    {
+      "id": "tt2169245",
+      "type": "series",
+      "name": "MeatEater",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9008313_b_v13_ac.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ejxWnm30XZh7Kq4xmoZR6i4ZelU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/lMNvGLOvDcp4ODbNhHDNKyfTKyB.png",
+      "description": ""
     },
     {
       "id": "tt9340526",
@@ -990,6 +999,15 @@
       "description": ""
     },
     {
+      "id": "tt5330088",
+      "type": "series",
+      "name": "The $100,000 Pyramid",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12504707_b_v12_ao.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eptaUIUYrbJEK7Nfwlw49RXclrd.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bI1eduL7nparzyM2z0i2hZkQ9eE.png",
+      "description": ""
+    },
+    {
       "id": "tt0924651",
       "type": "series",
       "name": "The Graham Norton Show",
@@ -1002,7 +1020,7 @@
       "id": "tt0424601",
       "type": "series",
       "name": "Animal Park",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p331116_b_v8_an.jpg",
+      "poster": "https://resizing.flixster.com/9UU1gZ7hCqfdw0pesDPqaJO2v0Q=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p331116_b_v8_an.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/v13tgwKr2OjsHQu4fatnQpaCR0L.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/mQjllix5d7pLNHInAs0MNc6GHxE.png",
       "description": ""
@@ -1011,16 +1029,25 @@
       "id": "tt0983334",
       "type": "series",
       "name": "Craft in America",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p223067_b_v12_ad.jpg",
+      "poster": "https://resizing.flixster.com/SuCdE1myt7sloEYfx9LSBcjFHkw=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p223067_b_v12_ad.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/k5EFVniNZa1xTC086XG1J1mTQRW.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/gNOmlAZVtqel1B5vqpSmSiZpsMX.png",
+      "description": ""
+    },
+    {
+      "id": "tt4317598",
+      "type": "series",
+      "name": "Kirstie's Handmade Christmas",
+      "poster": "https://resizing.flixster.com/eXOnWPUjDnVTh1KpVYNaprqsjH4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10376582_b_v12_as.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tmI5rUsLjPgt3jJl1y643Hu1tcG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rDZK5k3OexgMV0xFOP5fOHqFyfv.png",
       "description": ""
     },
     {
       "id": "tt33246591",
       "type": "series",
       "name": "The Assassin",
-      "poster": "https://resizing.flixster.com/OGWa5oP41XeR1OBA3QGc50n0mHw=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNjA1NDU1YzgtOGI1Ni00NjliLWFiY2MtZGRlYzZkMjkyNDJkLmpwZw==",
+      "poster": "https://resizing.flixster.com/6iaDGPZz-SzYAL8Kbq4LmByrQps=/164x246/v2/https://resizing.flixster.com/OGWa5oP41XeR1OBA3QGc50n0mHw=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNjA1NDU1YzgtOGI1Ni00NjliLWFiY2MtZGRlYzZkMjkyNDJkLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/7EB84rTBUmjY2tPhNpGjxnKJVeo.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ptMbRJPQ1dlpNEGIJyGGqUoGWZF.png",
       "description": "Tomatometer 72%"
@@ -1029,7 +1056,7 @@
       "id": "tt2396135",
       "type": "series",
       "name": "Shetland",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9809946_b_v8_as.jpg",
+      "poster": "https://resizing.flixster.com/_B9o1P7d7IFuyUszM9heEOpTyCA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9809946_b_v8_as.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/AdlDrgoNCDu3naYjZMwmiklBHnV.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/t3YeSQyOIrQquSBrEQfeWkAuaM0.png",
       "description": ""
@@ -1038,7 +1065,7 @@
       "id": "tt21908964",
       "type": "series",
       "name": "Call Me Bae",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28121997_b_v12_aa.jpg",
+      "poster": "https://resizing.flixster.com/jusviQ9WpsGdXJ28EHJVEkFukBA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28121997_b_v12_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/fZXW2QPESgq0nls3KI8KmpN94RI.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/rXyjC4x28gz1CSD8fm0Cu92KgEY.png",
       "description": "Tomatometer 64%"
@@ -1047,7 +1074,7 @@
       "id": "tt2815522",
       "type": "series",
       "name": "Southern Charm",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9897386_b_v12_am.jpg",
+      "poster": "https://resizing.flixster.com/JACpnz9_bbyF-_e28MW1QkdJma0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9897386_b_v12_am.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/m0uNha1CSBDxJmqvcNWm7fMgppe.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/b3UHjwZrTOjeJD03Etw4Ec4PcU8.png",
       "description": ""
@@ -1059,24 +1086,6 @@
       "poster": "https://resizing.flixster.com/7fnwVmYx1uQWdRK_IXY7sn7G11Y=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185817_b_v12_db.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/q0zY5AbqOhCghYWWwzpfT7dhcfb.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/3ClRDwDNP8OOID7MCbZOvcyYKpv.png",
-      "description": ""
-    },
-    {
-      "id": "tt5330088",
-      "type": "series",
-      "name": "The $100,000 Pyramid",
-      "poster": "https://resizing.flixster.com/fdBNfzHSfbMu6ulkRLyptNTcWC0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12504707_b_v12_ao.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eptaUIUYrbJEK7Nfwlw49RXclrd.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bI1eduL7nparzyM2z0i2hZkQ9eE.png",
-      "description": ""
-    },
-    {
-      "id": "tt4317598",
-      "type": "series",
-      "name": "Kirstie's Handmade Christmas",
-      "poster": "https://resizing.flixster.com/eXOnWPUjDnVTh1KpVYNaprqsjH4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10376582_b_v12_as.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tmI5rUsLjPgt3jJl1y643Hu1tcG.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rDZK5k3OexgMV0xFOP5fOHqFyfv.png",
       "description": ""
     },
     {
@@ -1395,94 +1404,6 @@
       "poster": "https://resizing.flixster.com/0bTlEvr9utp_1RDA7IsJUKXFgUA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12332017_b_v12_aq.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8PkQKCE8rTFTUmGrP47FgaXLTNQ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ou0EEKgRjWjjkEgpUK5LNWXCH3o.png",
-      "description": ""
-    },
-    {
-      "id": "tt43396977",
-      "type": "series",
-      "name": "Late Night Law",
-      "poster": "https://resizing.flixster.com/CLIUpxAFXkmzQaC5bUAbWMoZ2js=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33060555_b_v12_ac.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nNZcmKcDtR3pexbFIc8jhqoAyHh.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt43691418",
-      "type": "series",
-      "name": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
-      "poster": "https://resizing.flixster.com/-FMPV8D-0pP560fAUEZ48ykXKew=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33995668_i_v8_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6tdkrWkbHlNZ8ZGn5blye4KTm57.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vuetBPAN3TGi4XsRSsgiM6GV2F8.png",
-      "description": ""
-    },
-    {
-      "id": "tt41296506",
-      "type": "series",
-      "name": "Magical Explorer",
-      "poster": "https://resizing.flixster.com/cu03c1cg6mBs77D2J85JnwImMaM=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33996215_i_v8_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oxS6i62MRfIeXFKN2F3uEipKwt7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yjtn1dgaIsIQmLFo1Jm0fvocbBL.png",
-      "description": ""
-    },
-    {
-      "id": "tt44861829",
-      "type": "series",
-      "name": "Aerial Thailand",
-      "poster": "https://resizing.flixster.com/_cvFVyo978-vi3sEuWbEORrzpFI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34403653_b_v12_ab.jpg",
-      "background": "https://resizing.flixster.com/_cvFVyo978-vi3sEuWbEORrzpFI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34403653_b_v12_ab.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt0200325",
-      "type": "series",
-      "name": "Antiques Roadshow",
-      "poster": "https://resizing.flixster.com/VsAv_tejoXynlHovxcnD2zRl964=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p331749_b_v8_ba.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hJWZujq4YXsBMkQaOwK5JDP3cVz.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/i71n2zJev2xSb7bxdph78NcYEtD.png",
-      "description": ""
-    },
-    {
-      "id": "tt41298100",
-      "type": "series",
-      "name": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-      "poster": "https://images.metahub.space/poster/medium/tt41298100/img",
-      "background": "https://image.tmdb.org/t/p/w1280/k5G4ALskmO8GcSOO3fN8fePa9Ny.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2n7hXr6wbzFwwJ0rWLiEkQHZByy.png",
-      "description": ""
-    },
-    {
-      "id": "tt0072562",
-      "type": "series",
-      "name": "Saturday Night Live",
-      "poster": "https://resizing.flixster.com/1kyd4yZ7JPMj_xhcahC3T6akKFE=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183890_b_v12_ax.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sSAX59Kf01lBRkBW4UcIL4kIoIm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4KQ5l62J6hgOXYGFd0hrWDh4TBb.png",
-      "description": ""
-    },
-    {
-      "id": "tt9165512",
-      "type": "series",
-      "name": "Love and Marriage: Huntsville",
-      "poster": "https://resizing.flixster.com/Ihu1E7WnQUwXWM2OqzD_IYi0MME=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p16294758_b_v12_ak.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gkIqlGCSSBfg1fJarvsuA7qvS5g.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wBdenQQzc0wS2oUP5xSIFkCek7j.png",
-      "description": ""
-    },
-    {
-      "id": "tt29721305",
-      "type": "series",
-      "name": "Prosecuting Evil With Kelly Siegler",
-      "poster": "https://resizing.flixster.com/q5BmSYWPtCYvHfrXfe08N0rdWk0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25707765_b_v12_ac.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eo9OwD0QOmVV94qiwM5cyCZ3ODr.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gqZfeeoNcohRNAbbG5PM0tCpjHT.png",
-      "description": ""
-    },
-    {
-      "id": "tt2169245",
-      "type": "series",
-      "name": "MeatEater",
-      "poster": "https://resizing.flixster.com/L0k7ShTp63VOft-x7au7CeDAe6g=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9008313_b_v13_ac.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ejxWnm30XZh7Kq4xmoZR6i4ZelU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/lMNvGLOvDcp4ODbNhHDNKyfTKyB.png",
       "description": ""
     }
   ]

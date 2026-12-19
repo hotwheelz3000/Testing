@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tt37202166",
+      "type": "series",
+      "name": "Chasing Shadows",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//2jGg93yyvWmqTrBpDnULJiHkVQQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg",
+      "description": "Inspired by true events, the series follows Habib, a charismatic Kuwaiti con artist who operates behind multiple fake identities—and the relentless Detective Jasser and his partner Lieutenant Sami, who track his trail of deception in a high-stakes game of cat and mouse.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tt51593681",
       "type": "series",
       "name": "Million Dollar Secret: Mexico",
@@ -23,7 +32,7 @@
       "id": "tmdb:342320",
       "type": "series",
       "name": "Les caméras cachées de François Damiens",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//qxIp6KYNFreYaVQjT2oNNZQ9rzQ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//xkux17nmOc18QkkTbxwxyzyz7MT.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/taM3T5PGHTN997AesrA0K6Zj71Z.jpg",
       "description": "",
       "releaseInfo": "2026"
@@ -112,7 +121,7 @@
       "type": "series",
       "name": "Tantara",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ijYxv1GpYVpZpENQPgxacc2PpCC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fnjmiEQmZo23SNKWQq2ByFakhze.png",
       "description": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
       "releaseInfo": "2026"
@@ -959,15 +968,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/jO7ytK2xq1witeQ5DgU1p7fy0Q0.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/nQKhRv6FqYhNyaE48NXM4Zewosd.png",
       "description": "Going beyond the four walls, Outside is the latest spin-off from the Sidemen's smash-hit series Inside. A new group of content creators are thrown into the forest to battle for a prize of up to £1 million. With every comfort eating into the prize pot, they'll face brutal decisions, unpredictable challenges and plenty of Sidemen mischief as they fight to keep hold of the cash.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:334706",
-      "type": "series",
-      "name": "OUTLORE with Eleanor Neale",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//8tlYfhkJ3A3bxGeoC7nS9GF9i7v.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/63Hdhs4VFH7LI2sPQwc5SPIFlc9.jpg",
-      "description": "British storyteller Eleanor Neale unpacks the world’s most compelling true-crime cases, while raising awareness and building a community around the stories that matter.",
       "releaseInfo": "2026"
     },
     {

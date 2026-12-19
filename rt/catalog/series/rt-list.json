@@ -976,6 +976,24 @@
       "releaseInfo": "2024"
     },
     {
+      "id": "tt1785123",
+      "type": "series",
+      "name": "Storage Wars",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8354064_b_v12_ay.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wVuVvxpp1ljzlhBrFW22xktyaFL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7BQ9jDHrCmtRfeDYUQ98Ol1LTmF.png",
+      "description": ""
+    },
+    {
+      "id": "tt37232794",
+      "type": "series",
+      "name": "Disney Jr. Ariel - The Little Mermaid",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26861167_b_v12_ak.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4lZ3yCUa4Uum2bzbaF6EsCsXjl8.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jrEwlLg3KCBnirdnidwsr7jeSuz.png",
+      "description": ""
+    },
+    {
       "id": "tt26743760",
       "type": "series",
       "name": "The Apothecary Diaries",
@@ -1027,6 +1045,15 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184466_b_v12_ah.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tHZsAFdtNsKNxE58jopl9Eh4f7a.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/hGpt0llXFh5T3qDKxzeMNNh4TOB.png",
+      "description": ""
+    },
+    {
+      "id": "tt27053309",
+      "type": "series",
+      "name": "The UnBelievable With Dan Aykroyd",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26008905_b_v12_aw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AfIZmPmhqO1AX1ZopEDoCaNAVGO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mQAnpFQeQMpWWqkjXVzf2THUlrY.png",
       "description": ""
     },
     {
@@ -1166,7 +1193,7 @@
       "id": "tt11691774",
       "type": "series",
       "name": "Only Murders in the Building",
-      "poster": "https://resizing.flixster.com/xB1koLKX7TKIwGamPagWoBXWlg0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYjU3N2E2ZDctNzE5OC00OTdiLTlkYTktYmNhMzkzYjc1MTZiLmpwZw==",
+      "poster": "https://resizing.flixster.com/vgAxafeyXKxQ5YStxbMVKP8UrEw=/164x246/v2/https://resizing.flixster.com/xB1koLKX7TKIwGamPagWoBXWlg0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYjU3N2E2ZDctNzE5OC00OTdiLTlkYTktYmNhMzkzYjc1MTZiLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/bVS4hS5NZpunwBMzDBKNpMtdooS.png",
       "description": "Tomatometer 93%"
@@ -1175,7 +1202,7 @@
       "id": "tt3455408",
       "type": "series",
       "name": "The Curse of Oak Island",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10402125_b_v12_bu.jpg",
+      "poster": "https://resizing.flixster.com/el-t0cEO5jR9xUVUXJYQLjKKo5M=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10402125_b_v12_bu.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3dGIUAlrWUvPDMP7mk6GFvkQcSb.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/7QgLCBhUTTz9Zsb7RecevEKFm5W.png",
       "description": ""
@@ -1184,7 +1211,7 @@
       "id": "tt39602642",
       "type": "series",
       "name": "The Golden Life",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33642963_b_v12_ab.jpg",
+      "poster": "https://resizing.flixster.com/pNvUdNrNYkkDPNN4KN0oBBNPI6s=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33642963_b_v12_ab.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pnWDLePHuMROfNN0a13asDpUr7I.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/2nKQiCGVZ36EW0v3QB9nlI7vLzb.png",
       "description": ""
@@ -1313,15 +1340,6 @@
       "description": ""
     },
     {
-      "id": "tt1785123",
-      "type": "series",
-      "name": "Storage Wars",
-      "poster": "https://resizing.flixster.com/9n9jda94HuVHagqZabKNKwySgYo=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8354064_b_v12_ay.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wVuVvxpp1ljzlhBrFW22xktyaFL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7BQ9jDHrCmtRfeDYUQ98Ol1LTmF.png",
-      "description": ""
-    },
-    {
       "id": "tt0271894",
       "type": "series",
       "name": "48 Hours",
@@ -1362,15 +1380,6 @@
       "poster": "https://resizing.flixster.com/URs7C_QZKTYrLncxIeZ_H77XcDM=/164x246/v2/https://resizing.flixster.com/d0NUZz3qnkubb26E32olH85jkzw=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjQzNTg4OS53ZWJw",
       "background": "https://image.tmdb.org/t/p/w1280/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/j9ZZ7WV5pwLLXbbebyGdMUxbqrc.png",
-      "description": ""
-    },
-    {
-      "id": "tt27053309",
-      "type": "series",
-      "name": "The UnBelievable With Dan Aykroyd",
-      "poster": "https://resizing.flixster.com/KN--VSYk-l0aFl9Nv_HaPg-InYQ=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26008905_b_v12_aw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AfIZmPmhqO1AX1ZopEDoCaNAVGO.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mQAnpFQeQMpWWqkjXVzf2THUlrY.png",
       "description": ""
     },
     {
@@ -1481,15 +1490,6 @@
       "name": "Style Wars",
       "poster": "https://resizing.flixster.com/IlucVwL6PD5yb_rxVy6h2gm6UDM=/164x246/v2/https://resizing.flixster.com/PXJmQjpcttoNp05oqGPBB6BIrpE=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzVmZTc2OGMtMmI0OS00YWFlLWEwOTQtZTc4ODVkMTFiOWY2LmpwZw==",
       "background": "https://resizing.flixster.com/IlucVwL6PD5yb_rxVy6h2gm6UDM=/164x246/v2/https://resizing.flixster.com/PXJmQjpcttoNp05oqGPBB6BIrpE=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzVmZTc2OGMtMmI0OS00YWFlLWEwOTQtZTc4ODVkMTFiOWY2LmpwZw==",
-      "description": ""
-    },
-    {
-      "id": "tt37232794",
-      "type": "series",
-      "name": "Disney Jr. Ariel - The Little Mermaid",
-      "poster": "https://resizing.flixster.com/dGlzj-VAU6APQj2LCHiK9NV8RvU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26861167_b_v12_ak.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4lZ3yCUa4Uum2bzbaF6EsCsXjl8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jrEwlLg3KCBnirdnidwsr7jeSuz.png",
       "description": ""
     },
     {
