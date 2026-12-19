@@ -460,6 +460,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/sRjbOFvEJp4xCFnxWEtGtvu97Ri.png"
     },
     {
+      "id": "tt33245761",
+      "type": "movie",
+      "name": "Vaazha II",
+      "releaseInfo": "",
+      "description": "Four friends – Hashir, Alan, Ajin and Vinayak – are considered losers and troublemakers by parents, family and the school management. They face immense social pressure as they reach adulthood, embarking them on an emotional journey of self discovery and acceptance, where they finally learn to take up their responsibilities and find success.",
+      "poster": "https://image.tmdb.org/t/p/w500/1yLZ7kExd0UGGbaZW4LxmYD4OIf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uNA0OVk09Hbwflye3eBoOiGIKGc.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2TrLW5m15FDpph2u8jmwo70tpaX.png"
+    },
+    {
       "id": "tt34966562",
       "type": "movie",
       "name": "The Christophers",
@@ -776,6 +786,26 @@
       "poster": "https://image.tmdb.org/t/p/w500/nvK6gYa4diCnQkDVN42uoYXPrdT.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kCwmLYy9ZMto1eMH8BI9KcVVIH2.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/iWIHNtokUCsElhQIREB1EernmME.png"
+    },
+    {
+      "id": "tt39227311",
+      "type": "movie",
+      "name": "Cheetahs Up Close with Bertie Gregory",
+      "releaseInfo": "",
+      "description": "Bertie arrives in the Serengeti as the spectacular wildebeest migration kicks off. He’s here to film the fastest land animal on Earth: the cheetah. As he gets close to a mother caring for her tiny cubs and a young group of males executing phenomenal hunts as a team, he learns about the unexpected challenges the species endures.",
+      "poster": "https://image.tmdb.org/t/p/w500/pSmSgFb1cnRQep0OzcuKWMYWeqR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/snyThv9JMTLqyfNfnpGk6q356SB.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/olKw3EAMzmHZCWwsIt9YFnmrx7L.png"
+    },
+    {
+      "id": "tt29713093",
+      "type": "movie",
+      "name": "We Bury the Dead",
+      "releaseInfo": "",
+      "description": "After a catastrophic military disaster reanimates the dead, Ava searches for her missing husband amidst an increasingly hostile world.",
+      "poster": "https://image.tmdb.org/t/p/w500/xZqo0yPARmyF8TACVNyaOACkYWG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vbkW4KerpshPZnP84w9qwSfYrhu.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uXsQyxAbKtzNpNjY3PRyyrV2M2E.png"
     },
     {
       "id": "tt33295741",
@@ -1353,6 +1383,26 @@
       "logo": "https://image.tmdb.org/t/p/w500/ppK3jKMICzy5YkqDmV7vWVd1i9d.png"
     },
     {
+      "id": "tt36364038",
+      "type": "movie",
+      "name": "A Husband to Die For: The Lisa Aguilar Story",
+      "releaseInfo": "",
+      "description": "A pregnant woman learns her husband is cheating and doesn't want to be a father, pushing him to consider extreme actions to escape his obligations.",
+      "poster": "https://image.tmdb.org/t/p/w500/ly0h6GjrCDkbBhPdzGCX7DWX4VZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7meJ5Yim7yTxIzsyvFSyzB72E9O.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8twulMGNKtQpKAGYxtxlTv0YiFh.png"
+    },
+    {
+      "id": "tt32915874",
+      "type": "movie",
+      "name": "Lilith Fair: Building a Mystery",
+      "releaseInfo": "",
+      "description": "Behind the scenes of Sarah McLachlan’s legendary all-women music festival and features interviews with performers including Bonnie Raitt, Erykah Badu, Olivia Rodrigo, and Emmylou Harris.",
+      "poster": "https://image.tmdb.org/t/p/w500/PCI5HmNXRb9gx8BYTIUbThaymz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kJ9pyy4MuoJfhK9ec7RFKGRfmVF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mN1W2fmczn8EymiYOqkewT1Rmtz.png"
+    },
+    {
       "id": "tt30858568",
       "type": "movie",
       "name": "Mirai",
@@ -1491,16 +1541,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/j6M2odS1RqGEUPKirIvB1VZ9i6Y.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7HATFCB88pCbTyFytbUM48aZtpy.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/5vXs7oycjEg86tIeU4tDRSijloU.png"
-    },
-    {
-      "id": "tt1633359",
-      "type": "movie",
-      "name": "The Toxic Avenger Unrated",
-      "releaseInfo": "",
-      "description": "When a downtrodden janitor, Winston Gooze, is exposed to a catastrophic toxic accident, he’s transformed into a new kind of hero: The Toxic Avenger. Now, Toxie must rise from outcast to savior, taking on ruthless corporate overlords and corrupt forces who threaten his son, his friends, and his community.",
-      "poster": "https://image.tmdb.org/t/p/w500/cCWojb6N9UcTzNVtS4bOM3vQ30x.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qo7WRoSXkpgvmc9TgaklzrsukLW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kJox2SduMWacOItlrc0zPWMiimt.png"
     },
     {
       "id": "tt38043121",
@@ -1742,6 +1782,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/Igr1IIz52DTG25xru7pQcNycBj.png"
     },
     {
+      "id": "tt31184028",
+      "type": "movie",
+      "name": "Together",
+      "releaseInfo": "",
+      "description": "Years into their relationship, Tim and Millie find themselves at a crossroads as they move to the country, abandoning all that is familiar in their lives except each other. With tensions already flaring, a nightmarish encounter with a mysterious, unnatural force threatens to corrupt their lives, their love, and their flesh.",
+      "poster": "https://image.tmdb.org/t/p/w500/80slKYVM5teFH3kz6ouWrZXveqj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/39Niij05MXfibXBsHiUU0Ml0POX.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7I5LzoFNxhgPeZrN5yS1QcphN1j.png"
+    },
+    {
       "id": "tt14808764",
       "type": "movie",
       "name": "Abraham's Boys: A Dracula Story",
@@ -1927,15 +1977,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/oHmvjEHFqkGy9tCmxfYW9udvo9n.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hBi7KXBAo258ai6tOFPU526CWWE.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/3plurPSQctjXb2x9db9dqFPASPP.png"
-    },
-    {
-      "id": "tt32812105",
-      "type": "movie",
-      "name": "Trail of Vengeance",
-      "releaseInfo": "",
-      "description": "In 1875, Katherine's life is shattered when her beloved husband Caleb falls victim to a murder orchestrated by the nefarious Colonel Davis. Alone and overwhelmed, Katherine’s path crosses with John Scobell, a Black man with a troubled past as a former Pinkerton agent. Despite initial reluctance, John is drawn to Katherine’s determination and the injustice of Caleb’s death. Together, they form an unlikely alliance fueled by a shared desire for retribution.",
-      "poster": "https://image.tmdb.org/t/p/w500/y6P0tUlkDw8Jc4BiuNKKw6KFjHU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9efYsFniSuNieXj8Og97MBttEcF.jpg"
     }
   ]
 }

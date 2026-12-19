@@ -163,6 +163,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tt50731031",
+      "type": "series",
+      "name": "Nayi Manzil (TV Series)",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//zN8TgwPSUR39MPx3XmZrnRugSNx.jpg",
+      "background": "https://images.metahub.space/background/medium/tt50731031/img",
+      "description": "In Pakistan's fast-growing tech world, ambitious entrepreneurs pursue success through startups, innovation, and investment while facing fierce competition, financial risks, betrayal, and corporate rivalries.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:332683",
       "type": "series",
       "name": "Rock, Paper, Landmines",
@@ -348,16 +357,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/4FNexVx1UJTBEqanRHQnaQkk3bB.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/uwTWpdOmXqyNvsgs7LlNga2uUnk.png",
       "description": "Step inside the Vancouver Giants major junior hockey team, where celebrity owners Michael Bublé and Drew Scott set out to revive a franchise that hasn't won a championship since 2007. For the players, they're teenagers living away from home, finishing high school, and chasing NHL dreams they've built their lives around, even though only a few will ever make it.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt37180305",
-      "type": "series",
-      "name": "Friends Sex and Games",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//zijeb3WqqTIYJm3mmp1sb0uNGUj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/geSUajSeWBu14vLk0NyuR1OnrX7.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt37180305/img",
-      "description": "A group of friends starts a daring game. Everyone throws their keys into a bowl—whoever picks one spends the night with the owner of that key.",
       "releaseInfo": "2026"
     },
     {
@@ -917,25 +916,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/895xlNdRDISIOe0hxH1uueMXlL8.png"
     },
     {
-      "id": "tt39230035",
-      "type": "series",
-      "name": "Would You Rather: Decide to Survive",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//3prao5rbnwzaEIvyVzpj6hjNVQn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dWks7GPNW97w2uxQ4i0XhMezZGp.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/895xlNdRDISIOe0hxH1uueMXlL8.png",
-      "description": "Would You Rather be invisible or be able to fly? Fight one giant duck or 1000 tiny ducks? Eat a man-sized bean or a bean-sized man? This comedy game show will see two teams of some of Britain's funniest digital personalities compete in hilarious real-life challenges based on classic hypothetical Would You Rather decisions. These three simple words decide everything from what they eat to who they send home.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt40184737",
-      "type": "series",
-      "name": "Ab Hoga Hisaab",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//4QKn1CDbWnONAeBbZsyDM2mfp4k.jpg",
-      "background": "https://images.metahub.space/background/medium/tt40184737/img",
-      "description": "Recently-deported NRI Bobby's life shatters when brother Bunty vanishes. His search exposes a human-trafficking ring masked as a Canada immigration network. With Inspector Dosanjh's help, Bobby battles corruption to save his brother.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tt0072562",
       "type": "series",
       "name": "Saturday Night Live",
@@ -1011,7 +991,7 @@
       "id": "tt0924651",
       "type": "series",
       "name": "The Graham Norton Show",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186449_b_v11_an.jpg",
+      "poster": "https://resizing.flixster.com/GYKN0cgqs9oOXVFbA4dp9HrUpY0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186449_b_v11_an.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5UNcEz7Lc3OGilpPn1Tb9cd1xsc.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/xZkWYamzlT6nFu9MI2Rr6NkjedX.png",
       "description": ""
@@ -1020,7 +1000,7 @@
       "id": "tt0424601",
       "type": "series",
       "name": "Animal Park",
-      "poster": "https://resizing.flixster.com/9UU1gZ7hCqfdw0pesDPqaJO2v0Q=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p331116_b_v8_an.jpg",
+      "poster": "https://resizing.flixster.com/EsVQ1OpJvjUsveTP4QrjCedZL28=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p331116_b_v8_ao.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/v13tgwKr2OjsHQu4fatnQpaCR0L.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/mQjllix5d7pLNHInAs0MNc6GHxE.png",
       "description": ""

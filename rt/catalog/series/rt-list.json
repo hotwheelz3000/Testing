@@ -985,6 +985,15 @@
       "description": ""
     },
     {
+      "id": "tt0369117",
+      "type": "series",
+      "name": "House Hunters",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185405_b_v12_dg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ao8nyHyawWnuwRXdAnGUXBsjHRm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ZhBMa4VggywIhCawgozzrVrvPP.png",
+      "description": ""
+    },
+    {
       "id": "tt37232794",
       "type": "series",
       "name": "Disney Jr. Ariel - The Little Mermaid",
@@ -1027,15 +1036,6 @@
       "poster": "https://resizing.flixster.com/KlUdhnDFyolHV1_Xlm1MWRuH9OE=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYThmMThjNjEtN2QxNy00OGIwLWJlZDctMzk3ZjZlMTY1MTQ0LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/7CvmnHAVxhDbYE7jPp0PbKunqqs.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4cQRRcQJuAtCyFJJXzrea4QyEQ3.png",
-      "description": ""
-    },
-    {
-      "id": "tt0369117",
-      "type": "series",
-      "name": "House Hunters",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185405_b_v12_dg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ao8nyHyawWnuwRXdAnGUXBsjHRm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ZhBMa4VggywIhCawgozzrVrvPP.png",
       "description": ""
     },
     {
@@ -1361,7 +1361,7 @@
       "type": "series",
       "name": "Oceanfront Property Hunt",
       "poster": "https://resizing.flixster.com/u3oYDJv_C9C4t2Eb_l1nL5V73aU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p29074335_b_v12_ac.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8v4OsVt22L0CobdZ72XJh37Bc9Q.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dI0qi66V4bK2J0EAS7e02n2UdBq.jpg",
       "description": ""
     },
     {
