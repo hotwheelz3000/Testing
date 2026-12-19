@@ -988,6 +988,16 @@
       "logo": "https://images.metahub.space/logo/medium/tt36596965/img"
     },
     {
+      "id": "tt43700444",
+      "type": "movie",
+      "name": "Untold Mr. T: I Pity the Fool",
+      "releaseInfo": "",
+      "description": "Mr. T took the world by storm as an '80s icon. This documentary reveals the full story behind the mohawk, chains and catchphrase from the man himself.",
+      "poster": "https://image.tmdb.org/t/p/w500/bUWHsZqPiYl8GwxhXA1nCdKRZbn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/laiVx3X4J7GNUyWWNvwGpSgT7MX.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/w8UZhVeER1A22GDjgFtLPGQOQlb.png"
+    },
+    {
       "id": "tt41975820",
       "type": "movie",
       "name": "Stavros Halkias: Uncle Stav",
@@ -1372,6 +1382,16 @@
       "description": "Prediction markets let anyone bet on anything, from the World Cup to alien invasions. \"Instadocs\" investigates the explosive rise of global betting.",
       "poster": "https://image.tmdb.org/t/p/w500/cFy3ShFy7tJLOrjXRHetQEpTAO5.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hFKxAbTf5j3RJWFTuqCchn1vzsl.jpg"
+    },
+    {
+      "id": "tt43658408",
+      "type": "movie",
+      "name": "Heartstopper: Ending on a Hi",
+      "releaseInfo": "",
+      "description": "After the ending of the hit Netflix series “Heartstopper”, this special combines never-before-seen behind-the-scenes footage, cast and crew interviews, larger cultural commentary, and fan input.",
+      "poster": "https://image.tmdb.org/t/p/w500/sc786qffRbcmyu4NCtiSsg2J5ZJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tRMliSJgpzpunm8B1Jlhf6nuNZI.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2oowcXTAxwbQh8EZOgriFXoSpGh.png"
     },
     {
       "id": "tt41111628",
