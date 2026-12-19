@@ -21,6 +21,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/xS0JpHjhYf2mxsWYvDKDYF8yw5M.png"
     },
     {
+      "id": "tt38354266",
+      "type": "movie",
+      "name": "Chor Nikal Ke Bhaga 2",
+      "releaseInfo": "",
+      "description": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+      "poster": "https://image.tmdb.org/t/p/w500/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt38354266/img"
+    },
+    {
       "id": "tt39385923",
       "type": "movie",
       "name": "The Champs",
@@ -485,7 +495,7 @@
       "name": "Aadarsha Kutumbam House No 47",
       "releaseInfo": "",
       "description": "A tight-knit family faces an unexpected crisis that threatens their bond, forcing them to re-evaluate their values and fight to stay united.",
-      "poster": "https://image.tmdb.org/t/p/w500/uOo2T5pZmW4APO6o95yLycvTonU.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/4xyzmQj2SrocgWVlV1aCxeyCDsz.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/86tpN3ByXC3P5lK4GYhKym0rrwo.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/L3fVB1dWVgFwzjWmAxEiGzpdMi.png"
     },
@@ -588,6 +598,36 @@
       "poster": "https://image.tmdb.org/t/p/w500/sQw3m4hl1xyoT9zr7shnNCHDKI3.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hE90kqyiFm9apunHLQirvdO7KyR.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/uBYReWhXWWyMoOvv7s0XpAcFqxb.png"
+    },
+    {
+      "id": "tt28773062",
+      "type": "movie",
+      "name": "Prahaar: The Untold Story of Ujjwal Nikam",
+      "releaseInfo": "",
+      "description": "Public prosecutor Ujjwal Nikam takes on one of the most high-profile criminal cases in India’s history, leading the prosecution in the trial of Ajmal Kasab following the 26/11 Mumbai terror attacks. As he battles to uncover the truth and secure justice, Nikam must confront the immense personal and professional burden of a case that will define his legacy.",
+      "poster": "https://image.tmdb.org/t/p/w500/xDmIlymL7XAmWQGlhppFlYhYGD8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tLhBTwfpQyQTGjR0UqWK6nLsp3k.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt28773062/img"
+    },
+    {
+      "id": "tt37070354",
+      "type": "movie",
+      "name": "The Storm",
+      "releaseInfo": "",
+      "description": "When a storm traps old university pals at a luxury lodge, their civilized birthday bash spirals into a cyclone of betrayals, grudges and unfiltered chaos.",
+      "poster": "https://image.tmdb.org/t/p/w500/5YNjTi5AhbSM4hDOynJcgFfvKRn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zN5mRDu6jOYt5EJGYGjhWgOGwor.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mw2Pk4i34i1tc1IxAAB9Mc7nnjW.png"
+    },
+    {
+      "id": "tt32324552",
+      "type": "movie",
+      "name": "Ranabaali",
+      "releaseInfo": "",
+      "description": "Set in 19th-century British India, a fierce leader rises from a drought-stricken land to fight colonial oppression and atrocities.",
+      "poster": "https://image.tmdb.org/t/p/w500/cXaCyYYbafVyMrs8rwKmxezBYPJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xpImgnsxuqb3VOp0QRtXTS5uBRi.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/Tye5YzSoN0kZhH5bgRh8SgGUhm.png"
     },
     {
       "id": "tt47658621",
@@ -1868,7 +1908,7 @@
       "name": "Peddi",
       "releaseInfo": "",
       "description": "In a village that doesn't officially exist, a laborer's unmatched athletic talent becomes his weapon to fight for his people's right to be recognized.",
-      "poster": "https://image.tmdb.org/t/p/w500/kJAJNNBYlbqAcpTDxBNnaILSMTy.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/tQkUqSEj0z7t7gMwkxVHanI7JfP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/oPsRr7AfNLw6XaPuMpvkWK0bIUA.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/2WDyVZ2JJqMNWEUXewc0olRsguN.png"
     },
