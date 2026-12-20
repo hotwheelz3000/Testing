@@ -408,6 +408,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/7klexar4wcn1vgICYjgSaXOtZLa.png"
     },
     {
+      "id": "tt32743685",
+      "type": "movie",
+      "name": "Jaws @ 50: The Definitive Inside Story",
+      "releaseInfo": "",
+      "description": "The authorized documentary celebrating the film that redefined Hollywood, 50 years after its premiere. Featuring rare archival footage and interviews with acclaimed Hollywood directors alongside Steven Spielberg, top shark scientists, and conservationists, the film uncovers the behind-the-scenes chaos and how the film launched the summer blockbuster, inspired a new wave of filmmakers, and paved the way for shark conservation that continues today.",
+      "poster": "https://image.tmdb.org/t/p/w500/kCvCb548scfD0HhkCAwBMKHey5b.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/e4AyTx37zz9MhJEXKHTDlfseMzT.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3BgUhH1PhAQeu1gbjGwzcaTZZk1.png"
+    },
+    {
       "id": "tt4900148",
       "type": "movie",
       "name": "Elio",
@@ -1377,6 +1387,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/ct2Zv7eewDlk7kfBSxzSMTJBcMW.png"
     },
     {
+      "id": "tt10676048",
+      "type": "movie",
+      "name": "The Marvels",
+      "releaseInfo": "",
+      "description": "When her duties send her to an anomalous wormhole linked to a Kree revolutionary, Carol's powers become entangled with that of Jersey City super-fan Kamala Khan, aka Ms. Marvel, and Carol's estranged niece, now S.A.B.E.R. astronaut Captain Monica Rambeau. Together, this unlikely trio must team up and learn to work in concert to save the universe.",
+      "poster": "https://image.tmdb.org/t/p/w500/9GBhzXMFjgcZ3FdR9w3bUMMTps5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/feSiISwgEpVzR1v3zv2n2AU4ANJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fLiEU12qHCs2xP73OgLFVVObS1k.png"
+    },
+    {
       "id": "tt29691776",
       "type": "movie",
       "name": "Explorer: Lake of Fire",
@@ -1564,16 +1584,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/aNalqaUhdZjihHzDUn1kn1cPvvb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/v23NwAVTQ4GWrbJSQTzP4iNHhIp.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt28248430/img"
-    },
-    {
-      "id": "tt28094412",
-      "type": "movie",
-      "name": "The Wonderful World of Mickey Mouse: Steamboat Silly",
-      "releaseInfo": "",
-      "description": "Mickey and gang must stop hundreds of old film reel versions of Mickey from wreaking havoc all over town.",
-      "poster": "https://image.tmdb.org/t/p/w500/A9VIIks5Mw3mjWStOj7FvIOGtmW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bsesTngzYDZiHiYpsq12av3bkk2.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/m7wBCntCJluSknFNJGxu8XK8kqN.png"
     }
   ]
 }

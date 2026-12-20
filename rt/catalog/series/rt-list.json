@@ -985,12 +985,12 @@
       "description": ""
     },
     {
-      "id": "tt1785123",
+      "id": "tt21376524",
       "type": "series",
-      "name": "Storage Wars",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8354064_b_v12_ay.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wVuVvxpp1ljzlhBrFW22xktyaFL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7BQ9jDHrCmtRfeDYUQ98Ol1LTmF.png",
+      "name": "Animal Control",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p23199865_b_v12_ak.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xpUndYidC1kECwQ2JJZR3bdL2Et.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uGO1xGZNiNhBWMAIAwMAcijg3zJ.png",
       "description": ""
     },
     {
@@ -1000,6 +1000,42 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185405_b_v12_dg.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ao8nyHyawWnuwRXdAnGUXBsjHRm.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ZhBMa4VggywIhCawgozzrVrvPP.png",
+      "description": ""
+    },
+    {
+      "id": "tt9170070",
+      "type": "series",
+      "name": "90 Day Fiancé: The Other Way",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p16849332_b_v12_cc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9jmxvWOt5xTjrJ03FNmViZCuZ5f.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hL4QYq289eNRwMgRhNmkjhJrEmY.png",
+      "description": ""
+    },
+    {
+      "id": "tt15791752",
+      "type": "series",
+      "name": "Grimsburg",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22196707_b_v12_ad.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vuHpCqV8f08NNw6yu4Nyb0sDQOm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ovqmxPekAxzKI2lttRhw5f7fhKG.png",
+      "description": ""
+    },
+    {
+      "id": "tt31131310",
+      "type": "series",
+      "name": "Mission: Yozakura Family",
+      "poster": "https://resizing.flixster.com/rqDyf1GW59FyiXnmZlB4371KBYM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNjZmYjQ0MWQtZDY1NC00Y2JiLThhM2ItMjkyZDZkZDZmNjcwLnBuZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/r8mTtuEErutYLiyj7Cj9arOdNGD.png",
+      "description": ""
+    },
+    {
+      "id": "tt1785123",
+      "type": "series",
+      "name": "Storage Wars",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8354064_b_v12_ay.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wVuVvxpp1ljzlhBrFW22xktyaFL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7BQ9jDHrCmtRfeDYUQ98Ol1LTmF.png",
       "description": ""
     },
     {
@@ -1175,7 +1211,7 @@
       "id": "tt35257695",
       "type": "series",
       "name": "Ozark Law",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28998531_b_v12_ae.jpg",
+      "poster": "https://resizing.flixster.com/upF2ymiEkhpcKIv3YLMZ-H2VV70=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28998531_b_v12_ae.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gJinaXMDVPStjPthSReaMrptbZH.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/2qLZF8Kht9dQ3lGEMbg2FDTKWOj.png",
       "description": ""
@@ -1184,7 +1220,7 @@
       "id": "tt4305162",
       "type": "series",
       "name": "Expedition Unknown",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11308404_b_v12_de.jpg",
+      "poster": "https://resizing.flixster.com/fk6mFGYesAPaD2_lR35IK4N4RCc=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11308404_b_v12_de.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9UIVlzVipr5tl7LKHmAi6ipJErM.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4R6qf5o5zAelBZPKzSzvDeIl9RY.png",
       "description": ""
@@ -1193,7 +1229,7 @@
       "id": "tt50623990",
       "type": "series",
       "name": "True Tales of the Mob",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34316297_b_v12_ab.jpg",
+      "poster": "https://resizing.flixster.com/kac0mIACYGGhvf4Zo66zIziBP44=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34316297_b_v12_ab.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3CttqwZMPDICm4aheq1PrLnrV3W.jpg",
       "description": ""
     },
@@ -1201,7 +1237,7 @@
       "id": "tt1492088",
       "type": "series",
       "name": "Pawn Stars",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p3565439_b_v12_ax.jpg",
+      "poster": "https://resizing.flixster.com/H4dJetffV67sHXqGFtpuEwOYZ-g=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p3565439_b_v12_ax.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zzZzApaNDa2IxQUWo8x3Rbgs7iW.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/eNOtlAJX7ISkgy7ABJ9HtJH5OAk.png",
       "description": ""
@@ -1303,15 +1339,6 @@
       "description": ""
     },
     {
-      "id": "tt21376524",
-      "type": "series",
-      "name": "Animal Control",
-      "poster": "https://resizing.flixster.com/FFKj6KNq887A7-x5ZpMbHDsSl3g=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p23199865_b_v12_ak.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xpUndYidC1kECwQ2JJZR3bdL2Et.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uGO1xGZNiNhBWMAIAwMAcijg3zJ.png",
-      "description": ""
-    },
-    {
       "id": "tt23469464",
       "type": "series",
       "name": "Universal Basic Guys",
@@ -1321,39 +1348,12 @@
       "description": ""
     },
     {
-      "id": "tt9170070",
-      "type": "series",
-      "name": "90 Day Fiancé: The Other Way",
-      "poster": "https://resizing.flixster.com/Tp75vUG97ydh1Ajf71_QhYDGFH4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p16849332_b_v12_cc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9jmxvWOt5xTjrJ03FNmViZCuZ5f.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hL4QYq289eNRwMgRhNmkjhJrEmY.png",
-      "description": ""
-    },
-    {
       "id": "tt1721666",
       "type": "series",
       "name": "Sister Wives",
       "poster": "https://resizing.flixster.com/H7CxEC_0Iqd1LHTicx3nZcwRtIY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8261699_b_v12_as.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/bpD0l55NTyHzIGX0QdTdogTk1ro.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/pXjrIxIfWClX2LLtM8lK7yhqc8F.png",
-      "description": ""
-    },
-    {
-      "id": "tt15791752",
-      "type": "series",
-      "name": "Grimsburg",
-      "poster": "https://resizing.flixster.com/eBx5il1Bld-1EVepHFWAT7S3KLo=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22196707_b_v12_ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vuHpCqV8f08NNw6yu4Nyb0sDQOm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ovqmxPekAxzKI2lttRhw5f7fhKG.png",
-      "description": ""
-    },
-    {
-      "id": "tt31131310",
-      "type": "series",
-      "name": "Mission: Yozakura Family",
-      "poster": "https://resizing.flixster.com/EUsrCOTGJFh50GjfGCJWsOWL3xM=/164x246/v2/https://resizing.flixster.com/rqDyf1GW59FyiXnmZlB4371KBYM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNjZmYjQ0MWQtZDY1NC00Y2JiLThhM2ItMjkyZDZkZDZmNjcwLnBuZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/r8mTtuEErutYLiyj7Cj9arOdNGD.png",
       "description": ""
     },
     {

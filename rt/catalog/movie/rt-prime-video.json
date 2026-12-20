@@ -1,6 +1,16 @@
 {
   "metas": [
     {
+      "id": "tt37543981",
+      "type": "movie",
+      "name": "Ministry of Love",
+      "releaseInfo": "",
+      "description": "Aldo, an established parliamentary reporter, is going through a deep crisis. Inside him, a dysfunctional inner government made up of ministers and elections that embody his emotions and flaws makes disastrous decisions. When Aldo sees his love story with Claudia slipping away, in this great chaos where reality and imagination intertwine, he decides to fight to save it.",
+      "poster": "https://image.tmdb.org/t/p/w500/nALOboy8lInAzqG6vY9VIa8eCQl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AgoQV31gcHH7GSzCag8OHU6arP4.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt37543981/img"
+    },
+    {
       "id": "tt16995302",
       "type": "movie",
       "name": "The Man with the Bag",
@@ -385,16 +395,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/8V35iNRx9zVH5OHO0lH6IlfGfZY.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qrYsuB5kPCw0y7IVIuOyEAI1GXh.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt36300841/img"
-    },
-    {
-      "id": "tt18316986",
-      "type": "movie",
-      "name": "All Night Wrong",
-      "releaseInfo": "",
-      "description": "Gary and Ell (a married man with an inferiority complex, and a grieving young widow) meet on a blind date only to wind up stealing a killer's car along with a dead body and $40,000.",
-      "poster": "https://image.tmdb.org/t/p/w500/jFN9LcCG4a02wRWm2qfJ6nLY8BO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qmAcOMXT6oyzHntXvPM5jVUYX2n.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qLEIhXP5soL5NiGoAdUl57QoqSF.png"
     },
     {
       "id": "tt30505578",
@@ -979,16 +979,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/e52dAtz1nPPKEvsEXo9vDdeLPiy.png"
     },
     {
-      "id": "tt31193382",
-      "type": "movie",
-      "name": "She Dances",
-      "releaseInfo": "",
-      "description": "A father and his distant teenage daughter road-trip to a dance competition, confronting their shared grief over a family tragedy.",
-      "poster": "https://image.tmdb.org/t/p/w500/i2cNnJg1pkez7b4B1DUAjUdJ1FD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9ucKchrY3jc8kE0ejpf1H8rgyTy.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/d9lnWxZKFoX78ESdT5fSmi2GYlN.png"
-    },
-    {
       "id": "tt31728330",
       "type": "movie",
       "name": "They Will Kill You",
@@ -1559,16 +1549,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/zchqDgpHNOVe1sZmfRPuBxBnJKd.png"
     },
     {
-      "id": "tt33046197",
-      "type": "movie",
-      "name": "The Wrecking Crew",
-      "releaseInfo": "",
-      "description": "Estranged half-brothers Jonny and James reunite after their father's mysterious death. As they search for the truth, buried secrets reveal a conspiracy threatening to tear their family apart.",
-      "poster": "https://image.tmdb.org/t/p/w500/gbVwHl4YPSq6BcC92TQpe7qUTh6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cz4vLJrmaV1zJlRYbxqtvLzeLWB.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3WOYSGtzePQMpCICivJytQJeRBn.png"
-    },
-    {
       "id": "tt42369043",
       "type": "movie",
       "name": "Ignition",
@@ -1941,16 +1921,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/5lYkkKgZxuafkpHkyyRazyHldth.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/p3QVGwMKIrVhA2GpruG1VT00wpI.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/eNuRCNSRfOiDb3FD3m9CHlfj51G.png"
-    },
-    {
-      "id": "tt34434461",
-      "type": "movie",
-      "name": "Tell Me Softly",
-      "releaseInfo": "",
-      "description": "Kamila has everything under control: studies, social life, her image... Everything except the unexpected return of her neighbors, the Di Bianco brothers, after seven years of absence. Thiago stole her first kiss, and Taylor was her best friend, but now their return will turn Kami's world upside down. Can the three overcome the past that binds them? Or will everything explode into pieces once again?",
-      "poster": "https://image.tmdb.org/t/p/w500/6Z37lW0JfLdeFcgH9yaTyg6B9A6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rtv6da2U8poERiAZSAbCOePXzql.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nqrXkP9A9vJLHKVcnVyYiFA8Cia.png"
     }
   ]
 }
