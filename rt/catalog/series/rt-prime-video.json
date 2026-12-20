@@ -925,6 +925,15 @@
       "description": ""
     },
     {
+      "id": "tt1190931",
+      "type": "series",
+      "name": "American Greed",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185958_b_v12_am.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AqrHCKseQYMcdrMxFtCMYj56wUD.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wtNDQ8RlApxBDefa7r7Fzn8mHlw.png",
+      "description": ""
+    },
+    {
       "id": "tt2169245",
       "type": "series",
       "name": "MeatEater",
@@ -973,18 +982,9 @@
       "id": "tt0244912",
       "type": "series",
       "name": "MotorWeek",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186093_b_v10_ac.jpg",
+      "poster": "https://resizing.flixster.com/hivHgHCIp6qsFrT2cW5n1DH211g=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186093_b_v10_ac.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/t0t0TrDohzJt87BJipfgOsUKsYK.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/o5Cbo2gpS25D6f1vCRvL59DMO1w.png",
-      "description": ""
-    },
-    {
-      "id": "tt5330088",
-      "type": "series",
-      "name": "The $100,000 Pyramid",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12504707_b_v12_ao.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eptaUIUYrbJEK7Nfwlw49RXclrd.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bI1eduL7nparzyM2z0i2hZkQ9eE.png",
       "description": ""
     },
     {
@@ -994,6 +994,15 @@
       "poster": "https://resizing.flixster.com/GYKN0cgqs9oOXVFbA4dp9HrUpY0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186449_b_v11_an.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5UNcEz7Lc3OGilpPn1Tb9cd1xsc.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/xZkWYamzlT6nFu9MI2Rr6NkjedX.png",
+      "description": ""
+    },
+    {
+      "id": "tt5330088",
+      "type": "series",
+      "name": "The $100,000 Pyramid",
+      "poster": "https://resizing.flixster.com/fdBNfzHSfbMu6ulkRLyptNTcWC0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12504707_b_v12_ao.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eptaUIUYrbJEK7Nfwlw49RXclrd.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bI1eduL7nparzyM2z0i2hZkQ9eE.png",
       "description": ""
     },
     {
@@ -1140,6 +1149,24 @@
       "description": ""
     },
     {
+      "id": "tt27524116",
+      "type": "series",
+      "name": "Sasaki and Peeps",
+      "poster": "https://images.metahub.space/poster/medium/tt27524116/img",
+      "background": "https://image.tmdb.org/t/p/w1280/xljpEwFQF6Rl1rU1w7SEs1pk3YE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wtdVpvYlnwARmdJesDEk88IQh8M.png",
+      "description": ""
+    },
+    {
+      "id": "tt13884052",
+      "type": "series",
+      "name": "The Detective Is Already Dead",
+      "poster": "https://resizing.flixster.com/vgcgwcptq674vfDaTlcXE5G0Ccw=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p21777061_b_v8_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aqETSDXdeYqcD1PPd2WBfeWtoct.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xW9w2SwltKRfMHEfbor60RUQabj.png",
+      "description": ""
+    },
+    {
       "id": "tt33883905",
       "type": "series",
       "name": "Beat Bobby Flay: Holiday Throwdown",
@@ -1226,15 +1253,6 @@
       "description": ""
     },
     {
-      "id": "tt42281320",
-      "type": "series",
-      "name": "Love & Hip Hop: The Final Chapter",
-      "poster": "https://resizing.flixster.com/MavYadQSs3im5TuqTzJ51RcMOqY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34375969_b_v12_ab.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7hczGpm9C4TtOo5qDkeQ6Ebic00.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt42281320/img",
-      "description": ""
-    },
-    {
       "id": "tt43691412",
       "type": "series",
       "name": "The Laid-off Cheat-Granting Mage Enjoys a Second Lease on Life",
@@ -1244,21 +1262,30 @@
       "description": ""
     },
     {
-      "id": "tt49047699",
-      "type": "series",
-      "name": "Big Bargain Holiday Showdown",
-      "poster": "https://resizing.flixster.com/leVUWVRXp4tH_UV8wMIRr35z6Po=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34352434_b_v12_ab.jpg",
-      "background": "https://resizing.flixster.com/leVUWVRXp4tH_UV8wMIRr35z6Po=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34352434_b_v12_ab.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vvIf9NXZ8eNFcuMSwrT7ESib4ab.png",
-      "description": ""
-    },
-    {
       "id": "tt0133302",
       "type": "series",
       "name": "Frontline",
       "poster": "https://resizing.flixster.com/rKSOsTWHSzqHqRzZMzhc0PrGDO4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184043_b_v12_af.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4Nbq8ARdNjZsurfuPjnCBRRXKnA.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/3jkdZd4on9WASY3crXAXckSA06i.png",
+      "description": ""
+    },
+    {
+      "id": "tt42281320",
+      "type": "series",
+      "name": "Love & Hip Hop: The Final Chapter",
+      "poster": "https://resizing.flixster.com/MavYadQSs3im5TuqTzJ51RcMOqY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34375969_b_v12_ab.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7hczGpm9C4TtOo5qDkeQ6Ebic00.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt42281320/img",
+      "description": ""
+    },
+    {
+      "id": "tt49047699",
+      "type": "series",
+      "name": "Big Bargain Holiday Showdown",
+      "poster": "https://resizing.flixster.com/leVUWVRXp4tH_UV8wMIRr35z6Po=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34352434_b_v12_ab.jpg",
+      "background": "https://resizing.flixster.com/leVUWVRXp4tH_UV8wMIRr35z6Po=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34352434_b_v12_ab.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vvIf9NXZ8eNFcuMSwrT7ESib4ab.png",
       "description": ""
     },
     {
@@ -1366,24 +1393,6 @@
       "poster": "https://resizing.flixster.com/dRvLSrwLsYWbPmJTqsTySak9Udk=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28719250_b_v12_ab.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1Im1pO3zO0AIodTlqCB9aMxGgyt.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/hs5k5y15PRS8YrDyIYBc5WobcoW.png",
-      "description": ""
-    },
-    {
-      "id": "tt38866811",
-      "type": "series",
-      "name": "Tournament of Champions: All-Star Christmas",
-      "poster": "https://resizing.flixster.com/eYMbsthsIemEcmRfZxNlxkyvT6s=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31391291_b_v12_ac.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zvcDNLArN1LUGg9ip7vH5WAwki5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bXF0Vjk9AZwQJOd4VjzXt4fRXa1.png",
-      "description": ""
-    },
-    {
-      "id": "tt5327970",
-      "type": "series",
-      "name": "The Real Housewives of Potomac",
-      "poster": "https://resizing.flixster.com/0bTlEvr9utp_1RDA7IsJUKXFgUA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12332017_b_v12_aq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8PkQKCE8rTFTUmGrP47FgaXLTNQ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ou0EEKgRjWjjkEgpUK5LNWXCH3o.png",
       "description": ""
     }
   ]

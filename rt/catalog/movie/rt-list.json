@@ -350,6 +350,16 @@
       "logo": "https://images.metahub.space/logo/medium/tt34498111/img"
     },
     {
+      "id": "tt30827810",
+      "type": "movie",
+      "name": "I Love Boosters",
+      "releaseInfo": "",
+      "description": "A group of shoplifters take aim at a cutthroat fashion maven by stealing from her stores and reselling them at a lower price — what they call 'fashion-forward philanthropy'.",
+      "poster": "https://image.tmdb.org/t/p/w500/4pNKIUFy7tkZiBx0rnSmG9ysRy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2fuXHiUrCMp100jC6e4k2H222Jn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bffuNBl0nUHIoMo4nq7pFxuzUbB.png"
+    },
+    {
       "id": "tt35224721",
       "type": "movie",
       "name": "Neglected",
