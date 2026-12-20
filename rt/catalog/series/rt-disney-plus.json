@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:344555",
+      "type": "series",
+      "name": "Who Knew a Card Could Do This?",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//ySyOMpZZeJL4xuznFk5zdIPOxzM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2mIHTRYjrN6cNU47NcNHOzLZYGc.jpg",
+      "description": "All it takes is one card to put friendship to the test!  Pani Bottle and Orbit host this twelve-episode reality series, bringing together fifty guests to play thirty-six board games, from familiar favorites to quirky new finds.  Each episode features a different group of guests with something in common. Whether they are longtime friends, colleagues, or compete strangers, the players soon show their competitive sides. They tease, bluff, and try to outsmart one another, revealing surprising sides of themselves along the way.  When the games begin, even the closest friends become fierce rivals. With unexpected twists, playful rivalries, and plenty of laughs, every game is anyone's to win!",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:345386",
       "type": "series",
       "name": "The Mysterious Island",
@@ -278,16 +287,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/hCEJbnbhSliWgnq2USJhnOhdT2N.png",
       "description": "Glimpse the drama happening in the school hallways of Auradon Prep and discover the secret adventures that unfold.",
       "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:324434",
-      "type": "series",
-      "name": "Soy Luna: Let's Roll Again",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//bxVoTkGOLPYqjA4sAcxPMgspDSz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bATlRn3qaRgx49C6DkPCe8poU02.jpg",
-      "description": "After an accident that sidelined her, Luna returns to her beloved Jam & Roller. Putting on her skates again won't be easy, especially when a hidden villain's plan starts to complicate her life. She'll also face a dilemma, torn between old flames. Amidst songs, adventures, and reunions with friends, Luna will have to overcome many obstacles to fulfill her dream.",
-      "releaseInfo": "2026",
-      "logo": "https://image.tmdb.org/t/p/w500/uPyK1Vkh25NG9DUuZo0j4JZixFK.png"
     },
     {
       "id": "tmdb:328337",
@@ -802,16 +801,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/n62nM0utFaKQiKJPJd1B7ZLhswt.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/7rMcCTicpRfthH9xrFj52nv0qlH.png",
       "description": "By day, sisters Hitomi, Rui and Ai run the popular Cat's Eye Café; by night, they slip into the shadows, executing high-stakes art heists with precision and style.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tt31472425",
-      "type": "series",
-      "name": "The Murky Stream",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//gj1Qde71tlF5ylNCfOHuanWw48J.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nipbnsKUPLeylYhYdW0DwMtSmFt.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/87IN6qYxoMIZJSoTBtXcEAEZUVO.png",
-      "description": "The fates of a man with a hidden past, a wise and just woman, and an upright man intertwine.",
       "releaseInfo": "2025"
     },
     {

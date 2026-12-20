@@ -15,7 +15,7 @@
       "type": "series",
       "name": "LOL: Kto się śmieje ostatni. Święta, święta!",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//9wukIvreiCuiKJU4mV59WUQ8pTj.jpg",
-      "background": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//9wukIvreiCuiKJU4mV59WUQ8pTj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/87rbBsAKQnVczoXoOqfDMIxvvBq.jpg",
       "description": "Over the course of six hours, participants must try to make the others laugh, all while ensuring they do not laugh themselves. The prize is 100,000 PLN, and the entire amount is donated to a charity of the winner's choice.",
       "releaseInfo": "2026"
     },
@@ -160,15 +160,6 @@
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//1H7sjDOFTqGFwCB0w6IQG8Sp2r0.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rZRfFIMmaucoYMydwlQ1mVVu8W3.jpg",
       "description": "Through archive footage and accounts from people close to him, this documentary series follows French rapper Koba LaD from his beginnings in Évry to his breakthrough in music. It explores the contrasts between his public success, his personal life and the legal troubles that led to his imprisonment.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt50731031",
-      "type": "series",
-      "name": "Nayi Manzil (TV Series)",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//zN8TgwPSUR39MPx3XmZrnRugSNx.jpg",
-      "background": "https://images.metahub.space/background/medium/tt50731031/img",
-      "description": "In Pakistan's fast-growing tech world, ambitious entrepreneurs pursue success through startups, innovation, and investment while facing fierce competition, financial risks, betrayal, and corporate rivalries.",
       "releaseInfo": "2026"
     },
     {
@@ -935,6 +926,15 @@
       "description": "Tomatometer 91%"
     },
     {
+      "id": "tt31934325",
+      "type": "series",
+      "name": "Martin Scorsese Presents: The Saints",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28719250_b_v12_ab.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1Im1pO3zO0AIodTlqCB9aMxGgyt.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hs5k5y15PRS8YrDyIYBc5WobcoW.png",
+      "description": ""
+    },
+    {
       "id": "tt0200325",
       "type": "series",
       "name": "Antiques Roadshow",
@@ -1027,7 +1027,7 @@
       "id": "tt1800864",
       "type": "series",
       "name": "Gold Rush",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8825082_b_v12_bb.jpg",
+      "poster": "https://resizing.flixster.com/PpqPwnWfaC9RkjqA4T_Wm-QHH7w=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8825082_b_v12_bb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7phPrvswZeLQDc0n381q6xmgJGw.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/dhoW3tgHqolJ862K0xHpaylgGYm.png",
       "description": ""

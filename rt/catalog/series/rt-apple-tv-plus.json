@@ -11,6 +11,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tt50731031",
+      "type": "series",
+      "name": "Nayi Manzil (TV Series)",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//zN8TgwPSUR39MPx3XmZrnRugSNx.jpg",
+      "background": "https://images.metahub.space/background/medium/tt50731031/img",
+      "description": "In Pakistan's fast-growing tech world, ambitious entrepreneurs pursue success through startups, innovation, and investment while facing fierce competition, financial risks, betrayal, and corporate rivalries.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tt32375763",
       "type": "series",
       "name": "12 12 12",
@@ -589,16 +598,6 @@
       "releaseInfo": "2024"
     },
     {
-      "id": "tt32082949",
-      "type": "series",
-      "name": "Yo Gabba GabbaLand!",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//7r0X0z3DXIDCFI6I9JJ2gtq68Bb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dpgiAnV08bxWtugZfTwuKnuLEB7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/lnG7yNmDaDcybIaPQLHgd5P0mIB.png",
-      "description": "Step inside a fantastic land of fun and imagination with Kammy Kam and her beloved friends! Through music and magic, they learn about their world and unlock limitless wonder.",
-      "releaseInfo": "2024"
-    },
-    {
       "id": "tt33030134",
       "type": "series",
       "name": "Cowboy Cartel",
@@ -989,16 +988,6 @@
       "releaseInfo": "2023"
     },
     {
-      "id": "tt19854762",
-      "type": "series",
-      "name": "Hijack",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//2C51clnxQdiqPDeqQlXcUx70hse.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aRZ7k1M3AdjVv8n3Fi6cAkEdpYY.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6bd6s380VDuzNhdxWYAdBNVmdU6.png",
-      "description": "Expert negotiator Sam Nelson is in for the ride of his life—and so is everyone on board with him—after a group of hijackers take control. Sam will try every move in his playbook to take them down...as the stakes grow higher by the second.",
-      "releaseInfo": "2023"
-    },
-    {
       "id": "tt5875444",
       "type": "series",
       "name": "Slow Horses",
@@ -1089,6 +1078,15 @@
       "description": "Tomatometer 96%"
     },
     {
+      "id": "tt19854762",
+      "type": "series",
+      "name": "Hijack",
+      "poster": "https://resizing.flixster.com/nOzRosZ_TcSfnma32C0_LjPXR-o=/164x246/v2/https://resizing.flixster.com/bSBLMliav9rQyCu3f_Gscs1rnWE=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvY2E0NTU2MjktY2E3MS00ZDFhLTkzMmMtZWMzNzc1NDkzMjk3LnBuZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/aRZ7k1M3AdjVv8n3Fi6cAkEdpYY.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6bd6s380VDuzNhdxWYAdBNVmdU6.png",
+      "description": "Tomatometer 80%"
+    },
+    {
       "id": "tt10577736",
       "type": "series",
       "name": "Tehran",
@@ -1096,6 +1094,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/2hpvEPS5ckA00g0H55gsxLWynNt.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/b7oYZlwqaHWnVt0jmuHb89tcl8Q.png",
       "description": "Tomatometer 92%"
+    },
+    {
+      "id": "tt32082949",
+      "type": "series",
+      "name": "Yo Gabba GabbaLand!",
+      "poster": "https://resizing.flixster.com/prcuNUjRIuWfQ0UNahWOhwyg8EI=/164x246/v2/https://resizing.flixster.com/ffKQoyH2bd69axQH-q778VpxHHc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMGE5NGQzYWYtMzRiNC00M2VkLWFkYWEtYjExMWQ2MzQwYjRmLnBuZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/dpgiAnV08bxWtugZfTwuKnuLEB7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/lnG7yNmDaDcybIaPQLHgd5P0mIB.png",
+      "description": ""
     },
     {
       "id": "tt14271498",
@@ -1874,15 +1881,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/cjdaCA52l0Qekpvj2n6Cv1KfTdF.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fcrAgxUzam3oIz8erzNOaAg1KVB.png",
       "description": "Tomatometer 71%"
-    },
-    {
-      "id": "tt13820498",
-      "type": "series",
-      "name": "The Last Days of Ptolemy Grey",
-      "poster": "https://resizing.flixster.com/EGWpxMJ5AArglH1kbYr5GdiceEo=/164x246/v2/https://resizing.flixster.com/8HBN34XswZEKRUk-7HnmAXm-CJY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZmU0ZjE2ZTEtOGYzOC00YzNhLThlOTktOTBlMDZjM2I4YjNjLnBuZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/66fUE3qt8JmSimVIAnCKIzZ10n5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1U3ZR5lo8zV7QMh6IsURVvSKAVF.png",
-      "description": "Tomatometer 92%"
     }
   ]
 }
