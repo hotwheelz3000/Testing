@@ -815,21 +815,30 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "tt19868830",
+      "type": "series",
+      "name": "Pupstruction",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p24696928_b_v12_ba.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f9iKdNLMbL2VFKtMlIz3pkzjKcT.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eaOKv0AV9rEHLSTF2s9tsXaNZJs.png",
+      "description": ""
+    },
+    {
+      "id": "tt3008594",
+      "type": "series",
+      "name": "Minnie's Bow-Toons: Camp Minnie",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p24952673_b_v12_ac.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eZVDh4Pw1lVHavMgvdnmERJVWia.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4InzWtcSB4z5lr2yJbUSiGSWntp.png",
+      "description": ""
+    },
+    {
       "id": "tt9581768",
       "type": "series",
       "name": "The Circle",
       "poster": "https://resizing.flixster.com/p8WzCsYY4kgY6Vc1JMElljfXb60=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZmQyY2Q0YWUtNWJmMi00YWRjLWE5OTYtOTU3OGU0ZGM2ZDE1LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/9RvOSdK6oHbTZmGswApOziC0zc8.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/mgIcMlLLPJnhIOCBw9J32t3jdXk.svg",
-      "description": ""
-    },
-    {
-      "id": "tt3008594",
-      "type": "series",
-      "name": "Minnie's Bow-Toon's: Party Palace Pals",
-      "poster": "https://resizing.flixster.com/iuPutO638hT38OneYqoMh0XzYWE=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p19772893_b_v12_bf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eZVDh4Pw1lVHavMgvdnmERJVWia.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4InzWtcSB4z5lr2yJbUSiGSWntp.png",
       "description": ""
     },
     {
@@ -857,15 +866,6 @@
       "poster": "https://resizing.flixster.com/fkSHjYqx3cItyn9S8FfgK7-gbIk=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18896487_b_v12_ae.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yLsM5zTbhNrElQHvunRAm7ZNWHX.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/dC41DafET3iXw2sJH6rFe9CY19D.png",
-      "description": ""
-    },
-    {
-      "id": "tt19868830",
-      "type": "series",
-      "name": "Pupstruction",
-      "poster": "https://resizing.flixster.com/n4uK0kACoJyUM1yBXngZtgwG2Q8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p24696928_b_v12_ba.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f9iKdNLMbL2VFKtMlIz3pkzjKcT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/eaOKv0AV9rEHLSTF2s9tsXaNZJs.png",
       "description": ""
     },
     {

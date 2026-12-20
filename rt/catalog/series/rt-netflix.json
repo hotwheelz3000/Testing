@@ -100,7 +100,7 @@
       "id": "tt44230388",
       "type": "series",
       "name": "Sunshine Girls",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mb69g84NcQDeUCZi1twkas3XLi3.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/eu8sfTrZeaUxapYE1KrbhqK5meZ.png",
       "description": "A sudden move from NYC to California lands go-getter Olivia at Valley High, where influencer Riley and horse-loving Taylor shake up her freshman year.",
@@ -971,6 +971,24 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tt42498501",
+      "type": "series",
+      "name": "Gift",
+      "poster": "https://resizing.flixster.com/humDcOWWwvfiHM27uNktGbP4T54=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDM5NmQ1NzItMDhiMS00YjExLTk4Y2QtMWJlNGRkODE4OTE0LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/4C8nlqPrcZwwScTtdkPQKul4K8V.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9PDV6sJpjoPdTMAp5jUdfqcSdTp.png",
+      "description": ""
+    },
+    {
+      "id": "tt39044730",
+      "type": "series",
+      "name": "Oxytoxin",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34580379_b_v8_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yXkRoVxzXRl23nZcLABWfiAlTye.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uOvxgYUV63Ow4ntdXiUhEVS2l2q.png",
+      "description": ""
+    },
+    {
       "id": "tt0437700",
       "type": "series",
       "name": "America's Test Kitchen",
@@ -1114,30 +1132,12 @@
       "description": ""
     },
     {
-      "id": "tt42498501",
-      "type": "series",
-      "name": "Gift",
-      "poster": "https://resizing.flixster.com/humDcOWWwvfiHM27uNktGbP4T54=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDM5NmQ1NzItMDhiMS00YjExLTk4Y2QtMWJlNGRkODE4OTE0LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/4C8nlqPrcZwwScTtdkPQKul4K8V.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9PDV6sJpjoPdTMAp5jUdfqcSdTp.png",
-      "description": ""
-    },
-    {
       "id": "tt32344704",
       "type": "series",
       "name": "Tougen Anki",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30289253_b_v12_ag.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/k7h9p81H6X6TGV70TgOp4TmjXco.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/5KJjTVvl4ZDFJNHT5NV6etyBHCy.png",
-      "description": ""
-    },
-    {
-      "id": "tt39044730",
-      "type": "series",
-      "name": "Oxytoxin",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34580379_b_v8_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yXkRoVxzXRl23nZcLABWfiAlTye.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uOvxgYUV63Ow4ntdXiUhEVS2l2q.png",
       "description": ""
     },
     {

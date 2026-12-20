@@ -976,6 +976,15 @@
       "releaseInfo": "2024"
     },
     {
+      "id": "tt0096697",
+      "type": "series",
+      "name": "The Simpsons",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183872_b_v12_ap.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/heDwFJx51IiBSJtjA1JYcWOXy7M.png",
+      "description": ""
+    },
+    {
       "id": "tt1785123",
       "type": "series",
       "name": "Storage Wars",
@@ -1000,6 +1009,15 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26861167_b_v12_ak.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4lZ3yCUa4Uum2bzbaF6EsCsXjl8.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/jrEwlLg3KCBnirdnidwsr7jeSuz.png",
+      "description": ""
+    },
+    {
+      "id": "tt19872918",
+      "type": "series",
+      "name": "Robogobo",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26467040_b_v12_ad.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/a6ixPC7QmBLRp21VsYBi2dxwGra.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/lVNApzcxEQlHPuG5R23blIsUSss.png",
       "description": ""
     },
     {
@@ -1192,7 +1210,7 @@
       "id": "tt1531068",
       "type": "series",
       "name": "Alaska State Troopers",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7828643_b_v12_aq.jpg",
+      "poster": "https://resizing.flixster.com/OlyWmfB0T7g6vekukeZBQquvdqY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7828643_b_v12_aq.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/dGGZY62MaDv6jmYZZEGD7Q2myhn.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt1531068/img",
       "description": ""
@@ -1265,15 +1283,6 @@
       "name": "Live PD: Greatest Shifts",
       "poster": "https://resizing.flixster.com/drHKz2PwaQ4yfzL5LSkkynqtmyU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31189202_b_v12_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9me5jI3Sxlz3PF1EyU3Fyvsw1X7.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt0096697",
-      "type": "series",
-      "name": "The Simpsons",
-      "poster": "https://resizing.flixster.com/JWsWt2j7bVHpG-mVJLEctVQ56YU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183872_b_v12_ap.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/heDwFJx51IiBSJtjA1JYcWOXy7M.png",
       "description": ""
     },
     {
@@ -1838,15 +1847,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/hCUOckGQ4WnYRoCPFSTdxxErnr7.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/iaVERjHlMr58j4PfoLZhCiGDlwO.png",
       "description": ""
-    },
-    {
-      "id": "tt18069218",
-      "type": "series",
-      "name": "Pole to Pole With Will Smith",
-      "poster": "https://resizing.flixster.com/e5x6s7i_WHQ3vayqhN_2Q08Gapc=/164x246/v2/https://resizing.flixster.com/w7yTpKSEZPPRcA0sYO61UV-lI44=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZWFkYTI1ODEtYTNkZC00YzBjLWEzMWItOTRhYzY4NjdkNmNjLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/dF5w4FpM62F4wygVUJMiDhAGwX8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2sTyf5L00Axvj9SSflyb4GZvwBz.png",
-      "description": "Tomatometer 100%"
     }
   ]
 }
