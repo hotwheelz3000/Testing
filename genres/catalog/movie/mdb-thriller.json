@@ -10,6 +10,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/hGE4ePHPNUHPJBtBusDB0q1tzyN.png"
     },
     {
+      "id": "tt30057115",
+      "type": "movie",
+      "name": "Killing Castro",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt30057115/img",
+      "background": "https://image.tmdb.org/t/p/w1280/nsmQDtAYtpICyaTR7cglWXHL4eZ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1dN9pANrq4w6cGh8dUV03DiC1TN.png"
+    },
+    {
       "id": "tt34382912",
       "type": "movie",
       "name": "The Gallerist",
@@ -712,8 +721,8 @@
       "name": "Fjord",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt35410859/img",
-      "background": "https://image.tmdb.org/t/p/w1280/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xop85vQfKsDbQZg6jheC62RpXVO.png"
+      "background": "https://image.tmdb.org/t/p/w1280/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt35410859/img"
     },
     {
       "id": "tt1333644",

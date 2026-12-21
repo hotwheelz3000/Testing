@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Crappy Birthday to You",
       "releaseInfo": "",
-      "description": "A husband tries to salvage his marriage with a special birthday celebration for his wife. However, what begins as a perfect evening soon descends into chaos when the arrival of a psychic shatters the celebratory atmosphere and the guests become entangled in their deepest lies in a house that seems to have a life of its own.",
+      "description": "Amid marital turmoil and a canceled birthday celebration, a couple faces unexpected guests, including a medium, who force everyone's secrets out.",
       "poster": "https://image.tmdb.org/t/p/w500/avegSVrGQvMyHlD4Bh0q3n10Yks.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt39379537/img"
@@ -49,6 +49,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/aj1zNBceONIa1F2wSRZcbTj4iKe.png"
+    },
+    {
+      "id": "tt45862036",
+      "type": "movie",
+      "name": "Another Disaster Holiday",
+      "releaseInfo": "",
+      "description": "When his ex's new beau wins over his kids, jinxed dad Joseph hatches a chaotic plan to crash their vacation using his wife's babymoon as perfect cover.",
+      "poster": "https://image.tmdb.org/t/p/w500/y0kQOCIydocmtlJTNns83zEKPjv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/z5zZDTUQxcB1f0aJDlfFbLPTiFI.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vR9m2HeMrA36kkrFpr60rVOui7g.png"
     },
     {
       "id": "tt38973703",
@@ -1970,16 +1980,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/nANxmUdcF2cyBNjBMeG1LaXnw0n.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5bMDrznr5P9GcClJF0OeE4NxZn9.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6ps1iEJ89Ggzxn5MyWHNLrHUDj4.png"
-    },
-    {
-      "id": "tt37762750",
-      "type": "movie",
-      "name": "Susana and Elvira: No Plan B",
-      "releaseInfo": "",
-      "description": "Susana and Elvira, two former best friends, reunite after two years apart to organize the celebrity wedding of the year.",
-      "poster": "https://image.tmdb.org/t/p/w500/amqNq4a3cugpf48nfpZFJwnFzbb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sSwxsbLD5jpGadBi0pPMzm7rTNS.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt37762750/img"
     }
   ]
 }

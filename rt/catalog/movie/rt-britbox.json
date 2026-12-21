@@ -177,6 +177,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/dDnBmZhBtqgEYaNhBgIjynYUIyz.jpg"
     },
     {
+      "id": "tt4519836",
+      "type": "movie",
+      "name": "Mandela, My Dad and Me",
+      "releaseInfo": "",
+      "description": "While in the middle of preparing to play Nelson Mandela, Hollywood star Idris Elba embarks on a South African odyssey to record a studio album, connect, and open up about his roots.",
+      "poster": "https://image.tmdb.org/t/p/w500/o0XQUoI4LdKiSo2kICMEqNv2N1b.jpg",
+      "background": "https://image.tmdb.org/t/p/w500/o0XQUoI4LdKiSo2kICMEqNv2N1b.jpg"
+    },
+    {
       "id": "tt4271918",
       "type": "movie",
       "name": "An Inspector Calls",

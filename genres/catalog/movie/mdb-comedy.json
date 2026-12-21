@@ -10,6 +10,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/1K1mVHef4LIiuDQ3VdPcNS8Tk6G.png"
     },
     {
+      "id": "tt39379537",
+      "type": "movie",
+      "name": "Crappy Birthday to You",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt39379537/img",
+      "background": "https://image.tmdb.org/t/p/w1280/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt39379537/img"
+    },
+    {
       "id": "tt49892305",
       "type": "movie",
       "name": "Recep Ivedik 8 - Part 1: On Tab",
