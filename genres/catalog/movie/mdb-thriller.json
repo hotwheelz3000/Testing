@@ -108,6 +108,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/2vFxYs7C5FnEFPT5l9EfLUOZ86p.png"
     },
     {
+      "id": "tt17497130",
+      "type": "movie",
+      "name": "The Invisible Guest",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt17497130/img",
+      "background": "https://image.tmdb.org/t/p/w1280/thKVLeS5rgEJzT40FiYFBRl0r3t.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt17497130/img"
+    },
+    {
       "id": "tt38793125",
       "type": "movie",
       "name": "Collision Course",
@@ -1186,15 +1195,6 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt34625288/img",
       "background": "https://image.tmdb.org/t/p/w1280/eoZGgOb3zbTZXKPbOx5cS6DZYwV.jpg"
-    },
-    {
-      "id": "tt34890499",
-      "type": "movie",
-      "name": "The Price to Pay",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt34890499/img",
-      "background": "https://image.tmdb.org/t/p/w1280/lyt86vxF8J8Nn37R2vi8ksCrUry.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt34890499/img"
     }
   ]
 }

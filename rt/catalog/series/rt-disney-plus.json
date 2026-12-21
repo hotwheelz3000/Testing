@@ -289,6 +289,16 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:324434",
+      "type": "series",
+      "name": "Soy Luna: Let's Roll Again",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//bxVoTkGOLPYqjA4sAcxPMgspDSz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bATlRn3qaRgx49C6DkPCe8poU02.jpg",
+      "description": "After an accident that sidelined her, Luna returns to her beloved Jam & Roller. Putting on her skates again won't be easy, especially when a hidden villain's plan starts to complicate her life. She'll also face a dilemma, torn between old flames. Amidst songs, adventures, and reunions with friends, Luna will have to overcome many obstacles to fulfill her dream.",
+      "releaseInfo": "2026",
+      "logo": "https://image.tmdb.org/t/p/w500/uPyK1Vkh25NG9DUuZo0j4JZixFK.png"
+    },
+    {
       "id": "tmdb:328337",
       "type": "series",
       "name": "Bluey Compilations",
@@ -791,16 +801,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/5Bz1TDeFKM1SdkkIRjqVsuCts5v.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt23170480/img",
       "description": "38-year-old Sami navigates life with unparalleled optimism: by day, he works as a cleaner in a snack bar, but in the evening, he puts on a suit and pretends to his daughter, Isa, that he is still employed as a tax consultant. He lost that job due to a misstep—an incident that now also compels him to attend weekly group therapy sessions for anger management.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tt34710525",
-      "type": "series",
-      "name": "Cat's Eye",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//wg4LPYsGyEfQnCi9otmR41jRDRc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/n62nM0utFaKQiKJPJd1B7ZLhswt.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7rMcCTicpRfthH9xrFj52nv0qlH.png",
-      "description": "By day, sisters Hitomi, Rui and Ai run the popular Cat's Eye Café; by night, they slip into the shadows, executing high-stakes art heists with precision and style.",
       "releaseInfo": "2025"
     },
     {

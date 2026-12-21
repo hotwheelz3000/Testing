@@ -11,15 +11,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt50731031",
-      "type": "series",
-      "name": "Nayi Manzil (TV Series)",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//zN8TgwPSUR39MPx3XmZrnRugSNx.jpg",
-      "background": "https://images.metahub.space/background/medium/tt50731031/img",
-      "description": "In Pakistan's fast-growing tech world, ambitious entrepreneurs pursue success through startups, innovation, and investment while facing fierce competition, financial risks, betrayal, and corporate rivalries.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tt32375763",
       "type": "series",
       "name": "12 12 12",
@@ -1497,15 +1488,6 @@
       "description": "Tomatometer 94%"
     },
     {
-      "id": "tt15084142",
-      "type": "series",
-      "name": "The Problem With Jon Stewart",
-      "poster": "https://resizing.flixster.com/0dqUHeOi51znEQiIArT8Pf5fhZk=/164x246/v2/https://resizing.flixster.com/dMnu1JmVe2mOx8QCpYceOCR-Nz8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYTIxOGQwNTAtNzc0OC00NmI4LTllY2YtMjBhMTY5YzRhMDViLnBuZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/xTT4ZDKT0NAGoOj6d070523smae.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5NHx5Ip19ChDCL1De6l0rVGIsx5.png",
-      "description": "Tomatometer 71%"
-    },
-    {
       "id": "tt12916182",
       "type": "series",
       "name": "My Kind of Country",
@@ -1513,6 +1495,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/8KGaXMM86IJj8hmrTGQvy3ryE4v.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/cFBWfUXOmKI9FX0wdo6pPhkPngx.png",
       "description": "Tomatometer 100%"
+    },
+    {
+      "id": "tt15084142",
+      "type": "series",
+      "name": "The Problem With Jon Stewart",
+      "poster": "https://resizing.flixster.com/0dqUHeOi51znEQiIArT8Pf5fhZk=/164x246/v2/https://resizing.flixster.com/dMnu1JmVe2mOx8QCpYceOCR-Nz8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYTIxOGQwNTAtNzc0OC00NmI4LTllY2YtMjBhMTY5YzRhMDViLnBuZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/xTT4ZDKT0NAGoOj6d070523smae.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5NHx5Ip19ChDCL1De6l0rVGIsx5.png",
+      "description": "Tomatometer 71%"
     },
     {
       "id": "tt14792896",
@@ -1856,15 +1847,6 @@
       "description": "Tomatometer 65%"
     },
     {
-      "id": "tt14588348",
-      "type": "series",
-      "name": "The Long Game: Bigger Than Basketball",
-      "poster": "https://resizing.flixster.com/ULT-EmQQWEMBFfco9J2KI-Wu5Lk=/164x246/v2/https://resizing.flixster.com/2NLuO2dKw7_ymSp_Ztn1zq0k2Zk=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMjJjMjUyYTQtYjEyYS00YjQ4LWE4Y2YtMWZhMzYzYTIyNTRlLnBuZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/zeU4euz4wYAXoUZVlxhyLxWaSf8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/csyEZsQFiKOwngsV9EldHFO9Ql0.png",
-      "description": ""
-    },
-    {
       "id": "tt17736322",
       "type": "series",
       "name": "They Call Me Magic",
@@ -1872,6 +1854,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/yc6eAxADgKiVLZeHve9t4ElegXT.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/i0o3vsLU5ecmcaI588qmBEGP0hC.png",
       "description": "Tomatometer 69%"
+    },
+    {
+      "id": "tt14588348",
+      "type": "series",
+      "name": "The Long Game: Bigger Than Basketball",
+      "poster": "https://resizing.flixster.com/ULT-EmQQWEMBFfco9J2KI-Wu5Lk=/164x246/v2/https://resizing.flixster.com/2NLuO2dKw7_ymSp_Ztn1zq0k2Zk=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMjJjMjUyYTQtYjEyYS00YjQ4LWE4Y2YtMWZhMzYzYTIyNTRlLnBuZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/zeU4euz4wYAXoUZVlxhyLxWaSf8.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/csyEZsQFiKOwngsV9EldHFO9Ql0.png",
+      "description": ""
     },
     {
       "id": "tt9174600",

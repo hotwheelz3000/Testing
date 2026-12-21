@@ -14,7 +14,7 @@
       "id": "tmdb:343243",
       "type": "series",
       "name": "LOL: Kto się śmieje ostatni. Święta, święta!",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//9wukIvreiCuiKJU4mV59WUQ8pTj.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//vbW1L8NrB8jxUZsDidj3LdLmiu1.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/87rbBsAKQnVczoXoOqfDMIxvvBq.jpg",
       "description": "Over the course of six hours, participants must try to make the others laugh, all while ensuring they do not laugh themselves. The prize is 100,000 PLN, and the entire amount is donated to a charity of the winner's choice.",
       "releaseInfo": "2026"
@@ -987,21 +987,21 @@
       "description": ""
     },
     {
-      "id": "tt1190931",
-      "type": "series",
-      "name": "American Greed",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185958_b_v12_am.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AqrHCKseQYMcdrMxFtCMYj56wUD.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wtNDQ8RlApxBDefa7r7Fzn8mHlw.png",
-      "description": ""
-    },
-    {
       "id": "tt2169245",
       "type": "series",
       "name": "MeatEater",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9008313_b_v13_ac.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ejxWnm30XZh7Kq4xmoZR6i4ZelU.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/lMNvGLOvDcp4ODbNhHDNKyfTKyB.png",
+      "description": ""
+    },
+    {
+      "id": "tt1190931",
+      "type": "series",
+      "name": "American Greed",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185958_b_v12_am.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AqrHCKseQYMcdrMxFtCMYj56wUD.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wtNDQ8RlApxBDefa7r7Fzn8mHlw.png",
       "description": ""
     },
     {
@@ -1050,21 +1050,21 @@
       "description": ""
     },
     {
-      "id": "tt0244912",
-      "type": "series",
-      "name": "MotorWeek",
-      "poster": "https://resizing.flixster.com/hivHgHCIp6qsFrT2cW5n1DH211g=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186093_b_v10_ac.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/t0t0TrDohzJt87BJipfgOsUKsYK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/o5Cbo2gpS25D6f1vCRvL59DMO1w.png",
-      "description": ""
-    },
-    {
       "id": "tt0924651",
       "type": "series",
       "name": "The Graham Norton Show",
       "poster": "https://resizing.flixster.com/GYKN0cgqs9oOXVFbA4dp9HrUpY0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186449_b_v11_an.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5UNcEz7Lc3OGilpPn1Tb9cd1xsc.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/xZkWYamzlT6nFu9MI2Rr6NkjedX.png",
+      "description": ""
+    },
+    {
+      "id": "tt0244912",
+      "type": "series",
+      "name": "MotorWeek",
+      "poster": "https://resizing.flixster.com/hivHgHCIp6qsFrT2cW5n1DH211g=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186093_b_v10_ac.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/t0t0TrDohzJt87BJipfgOsUKsYK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/o5Cbo2gpS25D6f1vCRvL59DMO1w.png",
       "description": ""
     },
     {
@@ -1077,21 +1077,21 @@
       "description": ""
     },
     {
-      "id": "tt0424601",
-      "type": "series",
-      "name": "Animal Park",
-      "poster": "https://resizing.flixster.com/EsVQ1OpJvjUsveTP4QrjCedZL28=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p331116_b_v8_ao.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/v13tgwKr2OjsHQu4fatnQpaCR0L.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mQjllix5d7pLNHInAs0MNc6GHxE.png",
-      "description": ""
-    },
-    {
       "id": "tt0983334",
       "type": "series",
       "name": "Craft in America",
       "poster": "https://resizing.flixster.com/SuCdE1myt7sloEYfx9LSBcjFHkw=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p223067_b_v12_ad.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/k5EFVniNZa1xTC086XG1J1mTQRW.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/gNOmlAZVtqel1B5vqpSmSiZpsMX.png",
+      "description": ""
+    },
+    {
+      "id": "tt0424601",
+      "type": "series",
+      "name": "Animal Park",
+      "poster": "https://resizing.flixster.com/EsVQ1OpJvjUsveTP4QrjCedZL28=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p331116_b_v8_ao.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v13tgwKr2OjsHQu4fatnQpaCR0L.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mQjllix5d7pLNHInAs0MNc6GHxE.png",
       "description": ""
     },
     {
@@ -1113,15 +1113,6 @@
       "description": "Tomatometer 72%"
     },
     {
-      "id": "tt2396135",
-      "type": "series",
-      "name": "Shetland",
-      "poster": "https://resizing.flixster.com/_B9o1P7d7IFuyUszM9heEOpTyCA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9809946_b_v8_as.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AdlDrgoNCDu3naYjZMwmiklBHnV.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/t3YeSQyOIrQquSBrEQfeWkAuaM0.png",
-      "description": ""
-    },
-    {
       "id": "tt21908964",
       "type": "series",
       "name": "Call Me Bae",
@@ -1129,6 +1120,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/fZXW2QPESgq0nls3KI8KmpN94RI.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/rXyjC4x28gz1CSD8fm0Cu92KgEY.png",
       "description": "Tomatometer 64%"
+    },
+    {
+      "id": "tt2396135",
+      "type": "series",
+      "name": "Shetland",
+      "poster": "https://resizing.flixster.com/_B9o1P7d7IFuyUszM9heEOpTyCA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9809946_b_v8_as.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AdlDrgoNCDu3naYjZMwmiklBHnV.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/t3YeSQyOIrQquSBrEQfeWkAuaM0.png",
+      "description": ""
     },
     {
       "id": "tt2815522",
@@ -1202,21 +1202,21 @@
       "description": ""
     },
     {
-      "id": "tt1454824",
-      "type": "series",
-      "name": "Monsters Inside Me",
-      "poster": "https://resizing.flixster.com/errbogJWMKLk5A9tyuP9Sf5Ol3E=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p3542051_b_v12_ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zPwurtClWPxo5xlVOGnwzRsd4EI.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7kQlZCi1lecidc17ibHTHuBWQFK.png",
-      "description": ""
-    },
-    {
       "id": "tt0206501",
       "type": "series",
       "name": "NOVA",
       "poster": "https://resizing.flixster.com/Co-mSxa89EbKpqWxc3X11BqP-2E=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184159_b_v12_af.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6tIHF6spOHL5rQ5HoQ3EVyL5uag.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/zyWr7OFH5klMjsTRX3t4RPZsj3t.png",
+      "description": ""
+    },
+    {
+      "id": "tt1454824",
+      "type": "series",
+      "name": "Monsters Inside Me",
+      "poster": "https://resizing.flixster.com/errbogJWMKLk5A9tyuP9Sf5Ol3E=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p3542051_b_v12_ad.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zPwurtClWPxo5xlVOGnwzRsd4EI.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7kQlZCi1lecidc17ibHTHuBWQFK.png",
       "description": ""
     },
     {
@@ -1272,21 +1272,21 @@
       "description": ""
     },
     {
-      "id": "tt1191056",
-      "type": "series",
-      "name": "The Real Housewives of New York City",
-      "poster": "https://resizing.flixster.com/gfgKTrLlY3W32ataJJM6Y47rssU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186003_b_v12_ag.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kQ7i9d8c7egG0natUkycngBV6hJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/i04lsaW0a2qXWTtWFTCyzFfXbLT.png",
-      "description": ""
-    },
-    {
       "id": "tt36694933",
       "type": "series",
       "name": "90 Day: Hunt for Love",
       "poster": "https://resizing.flixster.com/W_5CruvjrxChLarJ3FGy98B9Tfk=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30136796_b_v12_ah.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/u33XkP4bARiOCW72AvrQU2MT6ls.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/aANislJBozR7nM7Y7yQlzlpODNK.png",
+      "description": ""
+    },
+    {
+      "id": "tt1191056",
+      "type": "series",
+      "name": "The Real Housewives of New York City",
+      "poster": "https://resizing.flixster.com/gfgKTrLlY3W32ataJJM6Y47rssU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186003_b_v12_ag.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kQ7i9d8c7egG0natUkycngBV6hJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/i04lsaW0a2qXWTtWFTCyzFfXbLT.png",
       "description": ""
     },
     {
@@ -1341,15 +1341,6 @@
       "description": ""
     },
     {
-      "id": "tt8337704",
-      "type": "series",
-      "name": "The Killer Beside Me",
-      "poster": "https://resizing.flixster.com/bs304Snyaum5pLNE1vDd7Grdoxc=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p15376890_b_v13_aj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dhQFH1GSar1SVxSAr5hYTT3MbbI.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt8337704/img",
-      "description": ""
-    },
-    {
       "id": "tt43691412",
       "type": "series",
       "name": "The Laid-off Cheat-Granting Mage Enjoys a Second Lease on Life",
@@ -1365,6 +1356,15 @@
       "poster": "https://resizing.flixster.com/rKSOsTWHSzqHqRzZMzhc0PrGDO4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184043_b_v12_af.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4Nbq8ARdNjZsurfuPjnCBRRXKnA.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/3jkdZd4on9WASY3crXAXckSA06i.png",
+      "description": ""
+    },
+    {
+      "id": "tt8337704",
+      "type": "series",
+      "name": "The Killer Beside Me",
+      "poster": "https://resizing.flixster.com/bs304Snyaum5pLNE1vDd7Grdoxc=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p15376890_b_v13_aj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dhQFH1GSar1SVxSAr5hYTT3MbbI.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt8337704/img",
       "description": ""
     },
     {

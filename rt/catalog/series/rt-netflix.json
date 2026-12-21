@@ -4,7 +4,7 @@
       "id": "tt37202166",
       "type": "series",
       "name": "Chasing Shadows",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//2jGg93yyvWmqTrBpDnULJiHkVQQ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/8XbLtFCvG6eVdVF56leSO9BU06X.png",
       "description": "Inspired by true events, the series follows Habib, a charismatic Kuwaiti con artist who operates behind multiple fake identities—and the relentless Detective Jasser and his partner Lieutenant Sami, who track his trail of deception in a high-stakes game of cat and mouse.",
@@ -42,7 +42,7 @@
       "id": "tt50276390",
       "type": "series",
       "name": "Chiranjeevi's Megaverse",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//lFflaQ1IRzf4nmHrp6M6voqFXQt.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//67MbrgXNABnxDLjlUnhuwZZ6sUJ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rWITTWzAFe71WanMicnz6tgdXaE.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt50276390/img",
       "description": "Megastar Chiranjeevi hosts icons across generations for candid conversations, then rewinds with AI companion Siru to the stories behind the headlines.",
@@ -329,7 +329,7 @@
       "type": "series",
       "name": "The Tupac Tapes with Angie Martinez",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//sCwts8VoLeFRJgTWFh7ByqGP05m.jpg",
-      "background": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//sCwts8VoLeFRJgTWFh7ByqGP05m.jpg",
+      "background": "https://images.metahub.space/background/medium/tt53366933/img",
       "logo": "https://images.metahub.space/logo/medium/tt53366933/img",
       "description": "For 30 years, Angie Martinez kept an unreleased Tupac Shakur interview she recorded months before his death. Now she's finally sharing it with the world.",
       "releaseInfo": "2026"
@@ -962,16 +962,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt44877899",
-      "type": "series",
-      "name": "Outside",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//rO739swp9hyYmtouNi9kNGhWtiu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jO7ytK2xq1witeQ5DgU1p7fy0Q0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nQKhRv6FqYhNyaE48NXM4Zewosd.png",
-      "description": "Going beyond the four walls, Outside is the latest spin-off from the Sidemen's smash-hit series Inside. A new group of content creators are thrown into the forest to battle for a prize of up to £1 million. With every comfort eating into the prize pot, they'll face brutal decisions, unpredictable challenges and plenty of Sidemen mischief as they fight to keep hold of the cash.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tt42498501",
       "type": "series",
       "name": "Gift",
@@ -1328,21 +1318,21 @@
       "description": ""
     },
     {
-      "id": "tt39053780",
-      "type": "series",
-      "name": "Mark Rober's CrunchLabs",
-      "poster": "https://resizing.flixster.com/1EiBI4dPXZ5PufnOTnncfoQcLX0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31790655_b_v8_ae.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uqcUOKfJviztoNhiKxNXq7SBdUa.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/f5261k7TXm7TupLaXE3ufvnaPBH.png",
-      "description": ""
-    },
-    {
       "id": "tt0063951",
       "type": "series",
       "name": "Sesame Street",
       "poster": "https://resizing.flixster.com/YhP9G7L3wRYoYmKfhkz6zNmk4UE=/164x246/v2/https://resizing.flixster.com/3q7dO1hzzA8Ly5_nAIZr6UGKTN0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNGIxODIwNjktZjYxOS00N2YzLTk1YmItYzA0ZmY1ZDBhZTM5LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/tNi2aJPdCKfielGYzIi3IKxStz9.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/b4ZhunEpCI8NsPP4UeUs3spN6U.svg",
+      "description": ""
+    },
+    {
+      "id": "tt39053780",
+      "type": "series",
+      "name": "Mark Rober's CrunchLabs",
+      "poster": "https://resizing.flixster.com/1EiBI4dPXZ5PufnOTnncfoQcLX0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31790655_b_v8_ae.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uqcUOKfJviztoNhiKxNXq7SBdUa.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/f5261k7TXm7TupLaXE3ufvnaPBH.png",
       "description": ""
     },
     {

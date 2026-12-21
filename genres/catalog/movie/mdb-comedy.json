@@ -548,6 +548,15 @@
       "logo": "https://images.metahub.space/logo/medium/tt37547793/img"
     },
     {
+      "id": "tt29611136",
+      "type": "movie",
+      "name": "Wicker",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
+      "background": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/edYXpYo4TgEirZuMeKTSkOkF96p.png"
+    },
+    {
       "id": "tt49317723",
       "type": "movie",
       "name": "Hot Wheels Let's Race: Attack of the T-Rex",
@@ -1590,15 +1599,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt36304003/img",
       "background": "https://image.tmdb.org/t/p/w1280/hL5EIk48251OXlbIbRJq3yaBHk8.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/8lXCGyMGP5ZWDHMVM7NIYoYKLLf.png"
-    },
-    {
-      "id": "tt43123022",
-      "type": "movie",
-      "name": "Mister Middle Class",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt43123022/img",
-      "background": "https://image.tmdb.org/t/p/w1280/iInWVhzCKcGDLwcnhtvbtm9NOps.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt43123022/img"
     }
   ]
 }
