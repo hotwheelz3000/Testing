@@ -459,7 +459,7 @@
     {
       "id": "tt36948232",
       "type": "movie",
-      "name": "Just Play Dead",
+      "name": "La disparition de Jack Wolfe",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt36948232/img",
       "background": "https://image.tmdb.org/t/p/w1280/lBWfbmUj9Jw0EM1OYtDXr0B5FPW.jpg",
@@ -563,6 +563,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt27165187/img",
       "background": "https://image.tmdb.org/t/p/w1280/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/jTJ8vWFYbHYCZobgjJEs44MOZN7.svg"
+    },
+    {
+      "id": "tt32677155",
+      "type": "movie",
+      "name": "Pure Scum",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt32677155/img",
+      "background": "https://image.tmdb.org/t/p/w1280/878s3In1KItejcNK58COhDZojqz.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5JtMaJTgQIWA6Wd0Dc3rxJ7c3B2.png"
     },
     {
       "id": "tt37603783",

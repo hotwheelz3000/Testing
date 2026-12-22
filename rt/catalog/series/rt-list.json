@@ -984,6 +984,33 @@
       "description": "Tomatometer 93%"
     },
     {
+      "id": "tt3455408",
+      "type": "series",
+      "name": "The Curse of Oak Island",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10402125_b_v12_bu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3dGIUAlrWUvPDMP7mk6GFvkQcSb.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7QgLCBhUTTz9Zsb7RecevEKFm5W.png",
+      "description": ""
+    },
+    {
+      "id": "tt39602642",
+      "type": "series",
+      "name": "The Golden Life",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33642963_b_v12_ab.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pnWDLePHuMROfNN0a13asDpUr7I.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2nKQiCGVZ36EW0v3QB9nlI7vLzb.png",
+      "description": ""
+    },
+    {
+      "id": "tt0409591",
+      "type": "series",
+      "name": "Naruto",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p194893_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mpsYIytXhDXjI9yYC1Fp1S3PxsS.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kaZ99sfclCKWnUgmW7AYrok03Am.png",
+      "description": ""
+    },
+    {
       "id": "tt0056758",
       "type": "series",
       "name": "General Hospital",
@@ -993,12 +1020,29 @@
       "description": ""
     },
     {
+      "id": "tt3746948",
+      "type": "series",
+      "name": "7 Little Johnstons",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11388853_b_v12_cb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zAKM6hRSA4gigcrseamge38kVCX.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/j5LRap6bFlj5ScAuq4iOpMNAbaB.png",
+      "description": ""
+    },
+    {
       "id": "tt0159881",
       "type": "series",
       "name": "Jeopardy!",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184056_b_v12_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/55tcKzl0gZ0lR1q7TrVJm0h9lkT.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/hXubFnO5leCpSielP3s6yt4x3t5.png",
+      "description": ""
+    },
+    {
+      "id": "tt33406367",
+      "type": "series",
+      "name": "Northwoods Survival: Uncharted",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34539028_b_v12_ad.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zmOuER4hD6DC8mVe68TB8Wwg2nx.jpg",
       "description": ""
     },
     {
@@ -1165,7 +1209,7 @@
       "id": "tt27053309",
       "type": "series",
       "name": "The UnBelievable With Dan Aykroyd",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26008905_b_v12_aw.jpg",
+      "poster": "https://resizing.flixster.com/KN--VSYk-l0aFl9Nv_HaPg-InYQ=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26008905_b_v12_aw.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/AfIZmPmhqO1AX1ZopEDoCaNAVGO.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/mQAnpFQeQMpWWqkjXVzf2THUlrY.png",
       "description": ""
@@ -1174,7 +1218,7 @@
       "id": "tt0123366",
       "type": "series",
       "name": "The View",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184466_b_v12_ah.jpg",
+      "poster": "https://resizing.flixster.com/Af78TWCL2GnQhNQTn_ga3ifJnhw=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184466_b_v12_ah.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tHZsAFdtNsKNxE58jopl9Eh4f7a.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/hGpt0llXFh5T3qDKxzeMNNh4TOB.png",
       "description": ""
@@ -1183,7 +1227,7 @@
       "id": "tt0124932",
       "type": "series",
       "name": "20/20",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184299_b_v12_ac.jpg",
+      "poster": "https://resizing.flixster.com/h85ZQfTELm2ymsjswixUPLqEY4w=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184299_b_v12_ac.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qi4Wdw3Bw0WZaJHjvx0N53jTPsL.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/maNLHl22li8gy3iaXQ3b5L3olHj.png",
       "description": ""
@@ -1192,7 +1236,7 @@
       "id": "tt1020913",
       "type": "series",
       "name": "Diners, Drive-Ins and Dives",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185941_b_v12_cx.jpg",
+      "poster": "https://resizing.flixster.com/TmwmzEAzNBY53lVoHowYJD7IJq0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185941_b_v12_cx.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tKtxE1KzqKDg3HIXNnlr7VpuWzd.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4pvA2GF9ZZwlBLtrKcq9GUFmybP.png",
       "description": ""
@@ -1201,7 +1245,7 @@
       "id": "tt38642046",
       "type": "series",
       "name": "Next Level Baker",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p29607199_b_v12_ac.jpg",
+      "poster": "https://resizing.flixster.com/WLzy-Cu_arp9Z8NDRTid6pPqVdg=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p29607199_b_v12_ac.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6oKCM7LO23QWTQ6RdSsCEprqKR0.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt38642046/img",
       "description": ""
@@ -1312,24 +1356,6 @@
       "description": ""
     },
     {
-      "id": "tt3455408",
-      "type": "series",
-      "name": "The Curse of Oak Island",
-      "poster": "https://resizing.flixster.com/el-t0cEO5jR9xUVUXJYQLjKKo5M=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10402125_b_v12_bu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3dGIUAlrWUvPDMP7mk6GFvkQcSb.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7QgLCBhUTTz9Zsb7RecevEKFm5W.png",
-      "description": ""
-    },
-    {
-      "id": "tt39602642",
-      "type": "series",
-      "name": "The Golden Life",
-      "poster": "https://resizing.flixster.com/pNvUdNrNYkkDPNN4KN0oBBNPI6s=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33642963_b_v12_ab.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pnWDLePHuMROfNN0a13asDpUr7I.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2nKQiCGVZ36EW0v3QB9nlI7vLzb.png",
-      "description": ""
-    },
-    {
       "id": "tt23709380",
       "type": "series",
       "name": "Customer Wars",
@@ -1348,11 +1374,12 @@
       "description": ""
     },
     {
-      "id": "tt33406367",
+      "id": "tt6594882",
       "type": "series",
-      "name": "Northwoods Survival: Uncharted",
-      "poster": "https://resizing.flixster.com/0QPyWeX7UJK1bBjOzIhWe16QA88=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34539028_b_v12_ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zmOuER4hD6DC8mVe68TB8Wwg2nx.jpg",
+      "name": "Blippi",
+      "poster": "https://resizing.flixster.com/Gzb4yUxinMFa8B97uZGEYzoUHVg=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34328176_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2LHDsO6R64yy7CeC7LgKznyS0F6.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/q4qyDpjPsnssYjK1sTzc83ekkTs.png",
       "description": ""
     },
     {
@@ -1533,15 +1560,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/LdlhYdSZmp34pBlxPJ2mfPS9Ew.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/eZCBWuvGRxBkq06gafLUJVGB63.png",
       "description": "Tomatometer 75%"
-    },
-    {
-      "id": "tt3746948",
-      "type": "series",
-      "name": "7 Little Johnstons",
-      "poster": "https://resizing.flixster.com/Ex_p3aTxOJiXteOz-I2MG1NYv1g=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11388853_b_v12_cb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zAKM6hRSA4gigcrseamge38kVCX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/j5LRap6bFlj5ScAuq4iOpMNAbaB.png",
-      "description": ""
     },
     {
       "id": "tt13491734",
@@ -1827,24 +1845,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/keAZqhg9lmOHEhmG5njqIsuxf0f.png",
       "description": "Tomatometer 84%"
-    },
-    {
-      "id": "tt7235466",
-      "type": "series",
-      "name": "9-1-1",
-      "poster": "https://resizing.flixster.com/rUpnraBpZK0KgsLh_CTfwej-4MY=/164x246/v2/https://resizing.flixster.com/kLwMOMo9dhSaXqqymZQUT2EJ0vk=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDY0OGM3N2YtMTA3Zi00Zjk4LWJlYjYtNTg0MjU2ZjU3NjA2LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/5QJtEzMR7NxRxBBEdB7JfM1l7Oj.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/twD0R1O15sPKDzUoJafwkm7fxCC.png",
-      "description": "Tomatometer 86%"
-    },
-    {
-      "id": "tt33550053",
-      "type": "series",
-      "name": "9-1-1: Nashville",
-      "poster": "https://resizing.flixster.com/I8fS6W7U03-AUtU1oQI8qFFvQ7c=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30219830_b_v12_ag.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ubqZEVCDp86myrZwJpyNwocLrce.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/afEZuBUbQS1ujZl1q43mR2xGn42.png",
-      "description": ""
     }
   ]
 }

@@ -1,6 +1,16 @@
 {
   "metas": [
     {
+      "id": "tt50289081",
+      "type": "movie",
+      "name": "True to the Game: Quadir's Redemption",
+      "releaseInfo": "",
+      "description": "Gena and Quadir continue to establish their life together amid Quadir's complicated ties to the drug world. Questions surrounding Gena's baby threaten to permanently change their relationship.",
+      "poster": "https://image.tmdb.org/t/p/w500/fKJcYjSWRZUgPhkgO5Tx5qwKJr2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/b0HcSDZk8c5spezk1Y515Rqr5m7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/88WV0RmvSsjbqyBsxCY2Xaikl9A.png"
+    },
+    {
       "id": "tt46076014",
       "type": "movie",
       "name": "The JLO Show",
@@ -1972,16 +1982,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/768OBP28OA4mjavOUAIRlVo14Xu.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gK9kQNHmq271E7Gx5FAet9CQHLI.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/bKCTKnpWwSKv9aiUNgnC3ViydVS.png"
-    },
-    {
-      "id": "tt15275256",
-      "type": "movie",
-      "name": "The Infernal Machine",
-      "releaseInfo": "",
-      "description": "Reclusive and controversial author Bruce Cogburn is drawn out of hiding by an obsessive fan, forcing the novelist to confront a past that he thought he could escape, and to account for events set in motion by his bestseller decades earlier. Cogburn's search for who is behind the manipulation and mental torment he encounters leads to an emotional roller-coaster ride full of fear and danger, where things are not always as clear as they seem to be, and where past deeds can have dire consequences.",
-      "poster": "https://image.tmdb.org/t/p/w500/bSqpOGzaKBdGkBLmcm1JJIVryYy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/68t9YraLbv4BHikPmjcw7SOPJi3.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3oP8w4JXciY2Sy4TUF3xUfqVLEP.png"
     }
   ]
 }

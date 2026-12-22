@@ -142,7 +142,7 @@
     {
       "id": "tt36948232",
       "type": "movie",
-      "name": "Just Play Dead",
+      "name": "La disparition de Jack Wolfe",
       "releaseInfo": "",
       "description": "A criminal mastermind plans to fake his death for insurance money while framing his wife's lover. His wife plots to kill him for real and take it all. Both race to outmanoeuvre each other in a deadly battle of wits.",
       "poster": "https://image.tmdb.org/t/p/w500/e0WaDBrrBAMcq2stAXCR7rXEsiw.jpg",
@@ -218,6 +218,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/wCUD4k1EYhFwuTpsUwKfY3fvWOT.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8gg1n99c3LC0SEq99FLIDDXVSa.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt43063916/img"
+    },
+    {
+      "id": "tt36629665",
+      "type": "movie",
+      "name": "Her Private Hell",
+      "releaseInfo": "",
+      "description": "When a mysterious mist engulfs a futuristic metropolis, unleashing a deadly and elusive entity, a troubled young woman searches for her father. Her quest collides with an American GI on a harrowing odyssey to rescue his daughter from Hell.",
+      "poster": "https://image.tmdb.org/t/p/w500/kiFacg75KVjy0AM3S4QmbPas8zL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hS4FcOM5y71FurkBQgDLTBxmWZh.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6EnT8apJKN1KOcS1UMJPj9XjSxV.png"
     },
     {
       "id": "tt43660866",
@@ -338,6 +348,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/1hksIYHtsHCG70nZKbnrYBPk600.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yPQA2LHKOzLb4e2iu5M0vj7F5H8.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/3FkbinoxE3dLP6pwGUKMfnkGKCw.png"
+    },
+    {
+      "id": "tt38551209",
+      "type": "movie",
+      "name": "Sheep in the Box",
+      "releaseInfo": "",
+      "description": "In the near future, architect Otone Komoto is married to Kensuke, who runs a construction company. The married couple decide to welcome a humanoid robot into their home as their son.",
+      "poster": "https://image.tmdb.org/t/p/w500/sxAwnj01pLfDBTA4WobJtJw7y9q.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/amb1K8scReOvlUjRAyntKoZ7MLJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yLZ4M8cToOXU8g4VtdFXRka8Zag.png"
     },
     {
       "id": "tt34498111",
@@ -1966,26 +1986,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/reMosvnsgjXk1fU40KYx5vKjzGS.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1SgD8XMa6dDSBKbPU4TDe2cmfGK.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/3FUIEtcE2x8fsRBJMeDFE5QmYha.png"
-    },
-    {
-      "id": "tt27721490",
-      "type": "movie",
-      "name": "Tornado",
-      "releaseInfo": "",
-      "description": "When her father's puppet samurai show gets ambushed by a notorious gang, Tornado vows to seek vengeance and forge her own destiny by stealing their ill-gotten gold.",
-      "poster": "https://image.tmdb.org/t/p/w500/iow3KuKBJN2Hfqi7i7Tq3pZUbAa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nrguj6MAEjyncue0Oeu2xGvtxBO.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/m9Kxa1GiQDRyWWb4OvlK2G7hH3y.png"
-    },
-    {
-      "id": "tt14177202",
-      "type": "movie",
-      "name": "Moonwalk",
-      "releaseInfo": "",
-      "description": "It's the year 1987. Youngsters living in the outskirts of Thiruvananthapuram start exploring breakdancing.",
-      "poster": "https://image.tmdb.org/t/p/w500/72UnYskIKh9LTVIIV9wmDjTsB6d.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yb6BBgvHJp6Q3JYuSEeckm1uWZE.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt14177202/img"
     }
   ]
 }

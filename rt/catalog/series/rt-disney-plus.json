@@ -836,7 +836,7 @@
       "id": "tt9581768",
       "type": "series",
       "name": "The Circle",
-      "poster": "https://resizing.flixster.com/p8WzCsYY4kgY6Vc1JMElljfXb60=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZmQyY2Q0YWUtNWJmMi00YWRjLWE5OTYtOTU3OGU0ZGM2ZDE1LmpwZw==",
+      "poster": "https://resizing.flixster.com/R9VveV-QJzBL3qnII4PVXMa_ROk=/164x246/v2/https://resizing.flixster.com/p8WzCsYY4kgY6Vc1JMElljfXb60=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZmQyY2Q0YWUtNWJmMi00YWRjLWE5OTYtOTU3OGU0ZGM2ZDE1LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/9RvOSdK6oHbTZmGswApOziC0zc8.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/mgIcMlLLPJnhIOCBw9J32t3jdXk.svg",
       "description": ""
@@ -885,15 +885,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/5MWFjQ3NuNtNeOE9FdrVLeNMNPs.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/8dpyx3AKsmwZXCz4xrJKYcYPhuW.png",
       "description": "Tomatometer 100%"
-    },
-    {
-      "id": "tt23731346",
-      "type": "series",
-      "name": "Sofia the First: Royal Magic",
-      "poster": "https://resizing.flixster.com/162DFmEep9toiczRnKTZSwH1HC8=/164x246/v2/https://resizing.flixster.com/HPn4KARdpRRv-s4X3QgOArjSGJg=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMjU1YWNlMzItMDllMy00NzFjLTk4OGMtNzMyYzBiNmZhOGQ0LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/wGeYd7lVxOzZsbJV7iipK8298hT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yXImlppxBEV2eNArJnD2OX5WMZU.png",
-      "description": ""
     }
   ]
 }

@@ -1535,16 +1535,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/2nsvwHArhggYxztpAO47KkF3262.jpg"
     },
     {
-      "id": "tt28599808",
-      "type": "movie",
-      "name": "When Frank Met Carlitos",
-      "releaseInfo": "",
-      "description": "According to an anecdote that has been going around the Internet for several years, in 1934 Gardel was performing on NBC in New York when he was introduced to a young admirer who was eager to meet him. As it turns out, he was none other than 19-year-old Frank Sinatra. Nobody is certain about whether that meeting happened or not but rumor has it that during the night, Gardel and Sinatra were locked in a dressing room together.",
-      "poster": "https://image.tmdb.org/t/p/w500/qQt9OfVrERXj0TNHflKLoStsD9Q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/odltrridndxcqMpw7vI47vX9QU5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/h5QafAts0W3WzGhAH69LereitXA.png"
-    },
-    {
       "id": "tt28477869",
       "type": "movie",
       "name": "Lego Disney Princess: The Castle Quest",
@@ -1583,6 +1573,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/A9VIIks5Mw3mjWStOj7FvIOGtmW.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/bsesTngzYDZiHiYpsq12av3bkk2.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/m7wBCntCJluSknFNJGxu8XK8kqN.png"
+    },
+    {
+      "id": "tt21376900",
+      "type": "movie",
+      "name": "Bobi Wine: The People's President",
+      "releaseInfo": "",
+      "description": "Uganda has one the youngest populations in the world and one of its most flagrantly anti-democratic governments. These are ingredients for revolution, and Bobi Wine and his wife Barbie Kyagulanyi are stirring the pot. When the charismatic Bobi, a musician and member of parliament, announces his campaign for president, Uganda’s youth are ecstatic, filling parks and streets for every speech, and singing Bobi’s anthems of peace and freedom. But then comes the crackdown, orchestrated by Yoweri Museveni, a brutal dictator who has ruled Uganda for 36 years. Bobi and his crew survive arrests, beatings, torture, riots and raids.",
+      "poster": "https://image.tmdb.org/t/p/w500/gehzAC8zE85Qiyn5HcXgiky7W1W.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eBWByfYdAY4Gcch07TIJ0WjpTbB.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/685AqOrB4yPpldKfV8iqUzb64cX.png"
     }
   ]
 }

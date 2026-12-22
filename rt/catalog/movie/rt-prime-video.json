@@ -21,6 +21,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/cxNapqIxbpCRssRJckLb9YnQ4LA.png"
     },
     {
+      "id": "tt42669145",
+      "type": "movie",
+      "name": "An Unexpected Christmas Plan",
+      "releaseInfo": "",
+      "description": "When Christmas-averse business executive Jen is reluctantly tasked with looking after her sister’s two kids, handsome neighbor Adam helps her navigate holiday disasters, rediscover family, and open her heart to an unexpected romance this holiday season.",
+      "poster": "https://image.tmdb.org/t/p/w500/k7T7oASsetNEfjDac9IYfaEEJOd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jIkHqDc4jWKfDaf1T6YHmNqhKoG.jpg"
+    },
+    {
       "id": "tt18351090",
       "type": "movie",
       "name": "Perfect Liars",
@@ -346,6 +355,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/k0L5ZQP4PjdNziVGvcOeaihXyCc.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3xiLFw1af1NtAxIcgLaGNVCJtFJ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/lpz2s32fiYwe9OVv5BmdjSC8BTF.png"
+    },
+    {
+      "id": "tt41087656",
+      "type": "movie",
+      "name": "Shark Thrash",
+      "releaseInfo": "",
+      "description": "A small and touristy beachside town is hit by a storm the size of which nobody could have predicted. A family who just arrived tries to escape, but gets stuck in the quickly rising waters. They try to figure a way out with the help of some locals, but any progress is shut down when the sharks make their way onto the flooded streets. The family and locals must now find a way to survive as the waters rise.",
+      "poster": "https://image.tmdb.org/t/p/w500/gpTdAjPljkSn0XUD3iA3wqKG2YO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6yVZPdk4rWa9Kqn7c4fDY0s0BlB.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3g7tIHsxspCyVyQDnrirvXhnoWO.png"
     },
     {
       "id": "tt37654096",
@@ -1323,6 +1342,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/kk3ZriYehlZ173mZPiyjhU1BVfh.png"
     },
     {
+      "id": "tt34888646",
+      "type": "movie",
+      "name": "I Can Only Imagine 2",
+      "releaseInfo": "",
+      "description": "Following the breakout success of the song 'I Can Only Imagine', MercyMe's Bart Millard is living the dream—sold-out arenas, a devoted fanbase, and a thriving career. But behind the spotlight, Bart's past threatens the family he's built, especially the fragile bond with his son Sam. When hopeful newcomer Tim Timmons joins the band for their biggest tour yet, he unknowingly brings a renewed gratitude to Bart's life through their unlikely friendship. Bart soon discovers that Tim carries hardships—and secrets—of his own, forcing him to face his past and repair his relationships with Sam and his wife Shannon before fame costs him what matters most.",
+      "poster": "https://image.tmdb.org/t/p/w500/qYBCs9nBmdNCLduw5BTlendq89z.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/50m1PB4KGV4PPjIZjuw2BG5Fayw.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8QWf1ISNXQuM0A9gHTmyVg9WIVG.png"
+    },
+    {
       "id": "tt26931594",
       "type": "movie",
       "name": "Man on the Run",
@@ -1912,45 +1941,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/53p7jzq79wwb8e0E5e99IDypwqS.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/aqIBmVNMLtENBgDppcnIdrQLOt4.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt37344163/img"
-    },
-    {
-      "id": "tt38492786",
-      "type": "movie",
-      "name": "Have We Met This Christmas?",
-      "releaseInfo": "",
-      "description": "After a car accident leaves ambitious real estate executive Katie Sloan (McKellar) with amnesia at a cozy mountain inn, she unexpectedly falls for the innkeeper’s son (Hutch) from her forgotten past – while helping his family fight to save their beloved lodge before her memory returns and threatens their second chance at love.",
-      "poster": "https://image.tmdb.org/t/p/w500/8zmJbO0UmWWnM2KL5QAorRskYvi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6FdzOGQFh72iv0TwUBo1hSfH1zN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1Qy0swzdhgQVdRHICAdJZRwPaNK.png"
-    },
-    {
-      "id": "tt32244794",
-      "type": "movie",
-      "name": "Lone Samurai",
-      "releaseInfo": "",
-      "description": "A violent and reckless samurai is shipwrecked on a remote island left without an avenue for his rage. After undertaking a spiritual journey to appease his aggressive thoughts, he finds himself abducted by external demons taking the form of cannibals, putting his sense of reality and deadly talents to the test.",
-      "poster": "https://image.tmdb.org/t/p/w500/lwKD20JbeZAX4BswSlWKpmB8Qke.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/a3Q2QZ1QPYVXJEVO8mKoCC1VNzt.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/sOXAYA0PuD9i5mFiNZA2bI6Zgil.png"
-    },
-    {
-      "id": "tt35839924",
-      "type": "movie",
-      "name": "Wizard of Oz: Dead Walk",
-      "releaseInfo": "",
-      "description": "Dorothy is tricked into unleashing Tinman and Scarecrow into the real world only to learn their blood thirsty cravings.",
-      "poster": "https://image.tmdb.org/t/p/w500/8Ow0Jg1GOLQSK4zIVwSRD8mAM0I.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mc9rn4pabcTA1KQh5rennAU8NHR.jpg"
-    },
-    {
-      "id": "tt9425856",
-      "type": "movie",
-      "name": "One More Shot",
-      "releaseInfo": "",
-      "description": "New Years Eve. 1999. Minnie discovers a bottle of time travelling tequila. Each shot takes her back to the start of the night - giving her a bottle’s worth of shots to win back her old flame Joe, and change the course of her millennium.",
-      "poster": "https://image.tmdb.org/t/p/w500/5lYkkKgZxuafkpHkyyRazyHldth.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/p3QVGwMKIrVhA2GpruG1VT00wpI.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/eNuRCNSRfOiDb3FD3m9CHlfj51G.png"
     }
   ]
 }
