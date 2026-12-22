@@ -414,6 +414,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/wB59idjaxEQsIGf0H0A0p3uBlSS.png"
     },
     {
+      "id": "tt38058097",
+      "type": "movie",
+      "name": "Club Kid",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt38058097/img",
+      "background": "https://image.tmdb.org/t/p/w1280/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2pYUl5wWyQnOuHe6opDtYRGKNN.png"
+    },
+    {
       "id": "tt39750664",
       "type": "movie",
       "name": "Overacting",
@@ -439,6 +448,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt46066911/img",
       "background": "https://image.tmdb.org/t/p/w1280/v9Fl90gwiw1OoQlyXpoaAMULyik.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/jM5WMPdNOi12YNQw23jQieeH8KQ.png"
+    },
+    {
+      "id": "tt2321555",
+      "type": "movie",
+      "name": "The Cat in the Hat",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt2321555/img",
+      "background": "https://image.tmdb.org/t/p/w1280/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/f6uRbYmnEl4XGW2P4WGbnQcl6iT.png"
     },
     {
       "id": "tt39536070",
@@ -1590,24 +1608,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt43617119/img",
       "background": "https://image.tmdb.org/t/p/w1280/u017fKh6C7nhOyBeYdRPY8EdhMv.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/1fplqIKdKxsBattNSuliB3ZiAoi.png"
-    },
-    {
-      "id": "tt29356163",
-      "type": "movie",
-      "name": "PAW Patrol: The Dino Movie",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt29356163/img",
-      "background": "https://image.tmdb.org/t/p/w1280/6TSxLmwT7j1ugtKi8NyMmdzWAGj.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/Bw024JsfPIsxp26W4tZlUtAtU.png"
-    },
-    {
-      "id": "tt36304003",
-      "type": "movie",
-      "name": "72 HOURS",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36304003/img",
-      "background": "https://image.tmdb.org/t/p/w1280/hL5EIk48251OXlbIbRJq3yaBHk8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8lXCGyMGP5ZWDHMVM7NIYoYKLLf.png"
     }
   ]
 }

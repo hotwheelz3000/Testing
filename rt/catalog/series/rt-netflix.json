@@ -355,14 +355,14 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt39741417",
+      "id": "tmdb:313701",
       "type": "series",
-      "name": "A Filipino Christmas",
+      "name": "Paskong Pinoy",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//zYUsYASG6gLiSnddKEj2fNRS4R3.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ywHXePiLGUXcUgRDHxiHaaXQLDN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ee6UmVBMyI3aSQxRK3d76mU2sh2.png",
       "description": "Discover the true meaning of the season in this touching anthology featuring estranged friends, a snowy Christmas, office rivals, and clashing sisters.",
-      "releaseInfo": "2026"
+      "releaseInfo": "2026",
+      "logo": "https://image.tmdb.org/t/p/w500/ee6UmVBMyI3aSQxRK3d76mU2sh2.png"
     },
     {
       "id": "tt38681811",
@@ -962,12 +962,12 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt32125269",
+      "id": "tt21433690",
       "type": "series",
-      "name": "Beyond the Gates",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28339808_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
+      "name": "St. Denis Medical",
+      "poster": "https://resizing.flixster.com/PB4NqlSz8zwBXpVDgu8Jk1K__kc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNTM1Yjg1MDctMjU2Mi00ZTEyLWJjZWEtOTZjZGNjYzVmMzA5LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/u698B6dIpdoPz1CXmESuELHS9wr.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/n4NK2M3mvQfMjIYeTv67liQg6ZQ.png",
       "description": ""
     },
     {
@@ -1328,6 +1328,15 @@
       "description": "Tomatometer 91%"
     },
     {
+      "id": "tt39741417",
+      "type": "series",
+      "name": "A Filipino Christmas",
+      "poster": "https://resizing.flixster.com/IeFbrdDLSewbnoTKM-Rvh28E5nQ=/164x246/v2/https://resizing.flixster.com/uMbqRxEF14yOhjkFeoO5tyOYNYU=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZjJjOTMxYTItZWU5MS00NTE0LWEwZDUtMGIwNzEzYjUwYWM1LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/ywHXePiLGUXcUgRDHxiHaaXQLDN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ee6UmVBMyI3aSQxRK3d76mU2sh2.png",
+      "description": ""
+    },
+    {
       "id": "tt27995115",
       "type": "series",
       "name": "The Devil's Plan",
@@ -1390,21 +1399,21 @@
       "description": ""
     },
     {
-      "id": "tt31408266",
-      "type": "series",
-      "name": "Love Is Blind: Habibi",
-      "poster": "https://resizing.flixster.com/dkxxy0ZLsqdG1GZtXUPTjNRFw8c=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28469444_b_v8_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/csmPiAn5MJ0Y8qPDLCBsPbSADEG.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gDscO1lQ7zubp30D4X7qLYp3PIn.png",
-      "description": ""
-    },
-    {
       "id": "tt29382583",
       "type": "series",
       "name": "Bros",
       "poster": "https://resizing.flixster.com/SI77be-2hNTIofs47mctgenjSQM=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25999448_b_v8_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/o1ak41zRPYCQ6WCWSsUfuq26jdB.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/9v8hgnxKy0AV3QwqAho3hsgdRDH.png",
+      "description": ""
+    },
+    {
+      "id": "tt31408266",
+      "type": "series",
+      "name": "Love Is Blind: Habibi",
+      "poster": "https://resizing.flixster.com/dkxxy0ZLsqdG1GZtXUPTjNRFw8c=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28469444_b_v8_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/csmPiAn5MJ0Y8qPDLCBsPbSADEG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/gDscO1lQ7zubp30D4X7qLYp3PIn.png",
       "description": ""
     },
     {
@@ -1672,7 +1681,7 @@
       "name": "Mushoku Tensei: Jobless Reincarnation",
       "poster": "https://resizing.flixster.com/_E9GwpdDzWXeDJtT8U65HrACUyQ=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p19354913_b_v8_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4n254E5RVKprQbJNV86Kr5WuZaI.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8GxsDBWNSH7yMbXMWTq9HtTGORO.png",
+      "logo": "https://image.tmdb.org/t/p/w500/x20IyZ5tgkQxU5iioSsEJBN1lXq.png",
       "description": ""
     },
     {
@@ -1692,15 +1701,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/fx5JyhFvPn1GSm5ITtNNM6hmpUa.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/KHWtztbgwrmFfw9nChveLfIIIH.png",
       "description": ""
-    },
-    {
-      "id": "tt36832679",
-      "type": "series",
-      "name": "The Final Problem",
-      "poster": "https://resizing.flixster.com/6OK5aNO22ps93CoNZodwU7uE2Bg=/164x246/v2/https://resizing.flixster.com/TatVyjgSLGD36IlRUaefcv--dWM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZmJkMjBhNGQtYTBhZS00NmVkLWFjNjMtNDI1MjFiMzVkMWIwLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/m9QKL9smb61v1XSYJoHdl7p5yUd.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uQmgmmmTlGX6kXGtOnR7XEZWBqc.png",
-      "description": "Tomatometer 100%"
     }
   ]
 }

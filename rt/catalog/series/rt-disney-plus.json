@@ -1,15 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:344555",
-      "type": "series",
-      "name": "Who Knew a Card Could Do This?",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//ySyOMpZZeJL4xuznFk5zdIPOxzM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2mIHTRYjrN6cNU47NcNHOzLZYGc.jpg",
-      "description": "All it takes is one card to put friendship to the test!  Pani Bottle and Orbit host this twelve-episode reality series, bringing together fifty guests to play thirty-six board games, from familiar favorites to quirky new finds.  Each episode features a different group of guests with something in common. Whether they are longtime friends, colleagues, or compete strangers, the players soon show their competitive sides. They tease, bluff, and try to outsmart one another, revealing surprising sides of themselves along the way.  When the games begin, even the closest friends become fierce rivals. With unexpected twists, playful rivalries, and plenty of laughs, every game is anyone's to win!",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:345386",
       "type": "series",
       "name": "The Mysterious Island",
@@ -64,6 +55,16 @@
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//p9dfUH3jSgdpVzrwdGZtBG1TADS.jpg",
       "background": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//p9dfUH3jSgdpVzrwdGZtBG1TADS.jpg",
       "description": "Five friends navigate crises and complications as they face the challenges of adult life.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt31844371",
+      "type": "series",
+      "name": "Vienna Game",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//eX6E7u6AicwNsMAZ2lm8zFM8lz2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hQ7pzPFt7HiwAnsTwTsUadwHu6A.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt31844371/img",
+      "description": "While Napoleon Bonaparte is exiled on Elba, kings and crown princes, ministers and spies, noblewomen and mistresses, adventurers, inventors, artists, and concubines gather in Vienna to celebrate and negotiate. Here, the fate of Europe is decided on the dance floor and in the boudoir.",
       "releaseInfo": "2026"
     },
     {
@@ -150,6 +151,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/1ePEvUMA7yBMqRUolh4dgLWVC2s.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/dR7Vb0IjXPccKZ4yA5xC4KLD10b.png",
       "description": "Ambitious sales talents compete in Monaco for a life-changing job in the world of luxury yachts. Under the guidance of yacht broker Cornelius Kistler and yacht consultant Marcela de Kern Royer, they face demanding tasks, high-end clients, and intense eliminations.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt42152894",
+      "type": "series",
+      "name": "Food Samouraï",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//rABJz1w9sIIPbFE9rPJsC4leaZt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/14pV0JE1Rp6WV7NfArY4Qq1fkZc.jpg",
+      "description": "Sacko Mory immerses himself in Japanese culture and gastronomy to unlock how to prepare the perfect bento.",
       "releaseInfo": "2026"
     },
     {
