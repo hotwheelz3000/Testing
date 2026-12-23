@@ -24,8 +24,17 @@
       "type": "series",
       "name": "Eshref Tek",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5cVCYkEhGyRCO7VuBttPY1q8BVl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
       "description": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:340420",
+      "type": "series",
+      "name": "Niels & Martijn Leren Vrouwen Begrijpen",
+      "poster": "https://image.tmdb.org/t/p/w500/AeAxEq2MwakgI1C48EO7eAKyVC8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dImuD2oea6UqR7aDpBTypHL5ZFv.jpg",
+      "description": "",
       "releaseInfo": "2026"
     },
     {
@@ -944,6 +953,15 @@
       "description": ""
     },
     {
+      "id": "tt1454824",
+      "type": "series",
+      "name": "Monsters Inside Me",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p3542051_b_v12_ad.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zPwurtClWPxo5xlVOGnwzRsd4EI.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7kQlZCi1lecidc17ibHTHuBWQFK.png",
+      "description": ""
+    },
+    {
       "id": "tt33883905",
       "type": "series",
       "name": "Beat Bobby Flay: Holiday Throwdown",
@@ -1012,6 +1030,15 @@
       "description": ""
     },
     {
+      "id": "tt43691412",
+      "type": "series",
+      "name": "The Laid-off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34188885_i_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/icq6GuO0cxICLRiL6RYlen7h3UW.png",
+      "description": ""
+    },
+    {
       "id": "tt6289132",
       "type": "series",
       "name": "The Boulet Brothers' Dragula",
@@ -1033,7 +1060,7 @@
       "id": "tt36153709",
       "type": "series",
       "name": "The Fall and Rise of Reggie Dinkins",
-      "poster": "https://resizing.flixster.com/3kn1vLedc8j84RPlEx6CI5IvVBQ=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMmE0MzliN2YtYmY4Yi00Yzk3LThhOTItMjIwNTZkMjVjMTZkLmpwZw==",
+      "poster": "https://resizing.flixster.com/QRwXjSumkLxlUixyABIt6Dl5zwM=/164x246/v2/https://resizing.flixster.com/3kn1vLedc8j84RPlEx6CI5IvVBQ=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMmE0MzliN2YtYmY4Yi00Yzk3LThhOTItMjIwNTZkMjVjMTZkLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/sxgF5j8ZCzDzRr6H7qalL8u7TyR.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/zyBEXQXIEY9O2n3NLWBKzIuxLpN.png",
       "description": "Tomatometer 97%"
@@ -1042,7 +1069,7 @@
       "id": "tt2342499",
       "type": "series",
       "name": "Below Deck",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9194492_b_v12_ca.jpg",
+      "poster": "https://resizing.flixster.com/gn2bIywlIengWlAYfjlECfCsIJI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9194492_b_v12_ca.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yL3g0vf5938of5GHQrfClzuLC15.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/qJNw1XKBOag3VHraa2SW304PMzJ.png",
       "description": ""
@@ -1051,7 +1078,7 @@
       "id": "tt5330088",
       "type": "series",
       "name": "The $100,000 Pyramid",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12504707_b_v12_ao.jpg",
+      "poster": "https://resizing.flixster.com/fdBNfzHSfbMu6ulkRLyptNTcWC0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12504707_b_v12_ao.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/eptaUIUYrbJEK7Nfwlw49RXclrd.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/bI1eduL7nparzyM2z0i2hZkQ9eE.png",
       "description": ""
@@ -1063,6 +1090,15 @@
       "poster": "https://resizing.flixster.com/fRJh_BOE11haJeWX6KtTwXt5k-c=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14396903_b_v13_ab.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/um9TdBKpzZ2Ficcev22ZUuRKfrq.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/woH9izquIMnHWThf6rtiVd7fRxU.png",
+      "description": ""
+    },
+    {
+      "id": "tt0088512",
+      "type": "series",
+      "name": "EastEnders",
+      "poster": "https://resizing.flixster.com/R4_FPmwXljT6qT-cqFHs5LFryQA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p372238_b_v7_ae.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2jzrUm0vGW2TqJPds1PfZVRYrh7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5OAuQ8fbLBNQIJicUgHFkXLzE56.png",
       "description": ""
     },
     {
@@ -1341,47 +1377,12 @@
       "description": ""
     },
     {
-      "id": "tt0088512",
-      "type": "series",
-      "name": "EastEnders",
-      "poster": "https://resizing.flixster.com/R4_FPmwXljT6qT-cqFHs5LFryQA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p372238_b_v7_ae.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2jzrUm0vGW2TqJPds1PfZVRYrh7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5OAuQ8fbLBNQIJicUgHFkXLzE56.png",
-      "description": ""
-    },
-    {
       "id": "tt32374361",
       "type": "series",
       "name": "Harry Potter: Wizards of Baking",
       "poster": "https://resizing.flixster.com/QuaPGPabJ4T9Q1a_DazMF2ZfPE4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28440858_b_v12_bd.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9mDlwBdCu501924dXnzz2Gtc8XI.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6UyNPkN149yMyLANdSnYTvvIczI.png",
-      "description": ""
-    },
-    {
-      "id": "tt49909449",
-      "type": "series",
-      "name": "Small Town Trouble: Texas",
-      "poster": "https://resizing.flixster.com/Zu65FwS_TDx6zyTbDopcHmpF8ww=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33949506_b_v12_ac.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/54OIzxOag4gmFdhXz4GIerPfcuq.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt0206501",
-      "type": "series",
-      "name": "NOVA",
-      "poster": "https://resizing.flixster.com/Co-mSxa89EbKpqWxc3X11BqP-2E=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184159_b_v12_af.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6tIHF6spOHL5rQ5HoQ3EVyL5uag.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zyWr7OFH5klMjsTRX3t4RPZsj3t.png",
-      "description": ""
-    },
-    {
-      "id": "tt1454824",
-      "type": "series",
-      "name": "Monsters Inside Me",
-      "poster": "https://resizing.flixster.com/errbogJWMKLk5A9tyuP9Sf5Ol3E=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p3542051_b_v12_ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zPwurtClWPxo5xlVOGnwzRsd4EI.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7kQlZCi1lecidc17ibHTHuBWQFK.png",
       "description": ""
     }
   ]

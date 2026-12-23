@@ -102,7 +102,7 @@
       "type": "series",
       "name": "Sunshine Girls",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mb69g84NcQDeUCZi1twkas3XLi3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9WHs8YAT8qxlyUVSvDWCOdMEe4L.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/eu8sfTrZeaUxapYE1KrbhqK5meZ.png",
       "description": "A sudden move from NYC to California lands go-getter Olivia at Valley High, where influencer Riley and horse-loving Taylor shake up her freshman year.",
       "releaseInfo": "2026"
@@ -971,21 +971,21 @@
       "description": ""
     },
     {
-      "id": "tt21433690",
-      "type": "series",
-      "name": "St. Denis Medical",
-      "poster": "https://resizing.flixster.com/PB4NqlSz8zwBXpVDgu8Jk1K__kc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNTM1Yjg1MDctMjU2Mi00ZTEyLWJjZWEtOTZjZGNjYzVmMzA5LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/u698B6dIpdoPz1CXmESuELHS9wr.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/n4NK2M3mvQfMjIYeTv67liQg6ZQ.png",
-      "description": ""
-    },
-    {
       "id": "tt13292830",
       "type": "series",
       "name": "Batwheels",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22854028_b_v12_as.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tRo9pMhE2OOrePz4Pw3eirPBnxr.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/aBZ5mKd2q76V2jK30epONCFvE16.png",
+      "description": ""
+    },
+    {
+      "id": "tt21433690",
+      "type": "series",
+      "name": "St. Denis Medical",
+      "poster": "https://resizing.flixster.com/PB4NqlSz8zwBXpVDgu8Jk1K__kc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNTM1Yjg1MDctMjU2Mi00ZTEyLWJjZWEtOTZjZGNjYzVmMzA5LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/u698B6dIpdoPz1CXmESuELHS9wr.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/n4NK2M3mvQfMjIYeTv67liQg6ZQ.png",
       "description": ""
     },
     {
@@ -1004,6 +1004,15 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28175579_b_v8_ab.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xvD9urN8lUtWw5fm4a87Rl3dCZn.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ajJxeM5CIDV8fMQZU3sHSfTIVKb.png",
+      "description": ""
+    },
+    {
+      "id": "tt32639706",
+      "type": "series",
+      "name": "Blue Box",
+      "poster": "https://resizing.flixster.com/NN9iiRQDCMcY9OtIWwdJBGNrjWk=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZmJmMzQxNTctN2RhNi00MTY4LTk5NzQtODIxMjdmZjMzNjk2LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eFKYUsGePMFLrwmvnnLfh96Yjdc.png",
       "description": ""
     },
     {
@@ -1043,15 +1052,6 @@
       "description": ""
     },
     {
-      "id": "tt11041332",
-      "type": "series",
-      "name": "Yellowjackets",
-      "poster": "https://resizing.flixster.com/HFC3tGB1ElYpM9aHGWufgVMAmVw=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDJjOTcxMzUtYjE4YS00MDY2LWFmYWYtMTU2ODY1NWI1ODJlLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rNTY34G4jfaT7YUiSRFw8vtSOjG.png",
-      "description": "Tomatometer 91%"
-    },
-    {
       "id": "tt16447750",
       "type": "series",
       "name": "Maestro in Blue",
@@ -1061,30 +1061,12 @@
       "description": ""
     },
     {
-      "id": "tt16098700",
-      "type": "series",
-      "name": "Fire Country",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22213607_b_v12_an.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r6jUY6q3ObYOeFFWxM7jemS7IWE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/p3ERm7hTttnkOSb57Yq5xOZRlA3.png",
-      "description": ""
-    },
-    {
       "id": "tt39123061",
       "type": "series",
       "name": "The Ramparts of Ice",
       "poster": "https://resizing.flixster.com/zrIumQUAXuYuW3WvM8vkBwPW5RM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTJjNTE5NmYtY2ViOC00NzNhLTg4MDUtYTFiNTg2MzljZDg2LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/a5okATkpmXxAClSnAjGP4ums77c.png",
-      "description": ""
-    },
-    {
-      "id": "tt3121722",
-      "type": "series",
-      "name": "PAW Patrol",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10077400_b_v12_db.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fJqJEoKWozJIgPKiOCwcOFqwAIj.png",
       "description": ""
     },
     {
@@ -1129,15 +1111,6 @@
       "poster": "https://resizing.flixster.com/0PXkLi7NYLQvBFy_13u0jTNaDD4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25790299_b_v7_as.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2lzsmQw7IQFuhngIRIp3aocEwyC.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/akGWX6nzG5NhxTJsWRzZL5fkm77.png",
-      "description": ""
-    },
-    {
-      "id": "tt32639706",
-      "type": "series",
-      "name": "Blue Box",
-      "poster": "https://resizing.flixster.com/pgUwTR_5wY0VhmIiPnk2lPZE19A=/164x246/v2/https://resizing.flixster.com/NN9iiRQDCMcY9OtIWwdJBGNrjWk=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZmJmMzQxNTctN2RhNi00MTY4LTk5NzQtODIxMjdmZjMzNjk2LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/eFKYUsGePMFLrwmvnnLfh96Yjdc.png",
       "description": ""
     },
     {
@@ -1691,15 +1664,6 @@
       "poster": "https://resizing.flixster.com/IEX6SDhF6v0hS1UBB_ibOBzv0E8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14491493_b_v8_ad.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/dfvbteFQiK6e7PPajb6khojI2ko.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6o1mywj1JShxHa8vgEMgFj5ucHp.png",
-      "description": ""
-    },
-    {
-      "id": "tt38939446",
-      "type": "series",
-      "name": "Sparks of Tomorrow",
-      "poster": "https://resizing.flixster.com/MpVlJD6xI-Ci5lOam0Mp8-HtVqI=/164x246/v2/https://resizing.flixster.com/qVWB3cFmZT9xMPpp4kbvjvUD7fQ=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOWZkMzg2M2UtNThhYS00OTczLWI3M2MtMzNkYzQzNWM4MjIyLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/fx5JyhFvPn1GSm5ITtNNM6hmpUa.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/KHWtztbgwrmFfw9nChveLfIIIH.png",
       "description": ""
     }
   ]

@@ -142,7 +142,7 @@
     {
       "id": "tt36948232",
       "type": "movie",
-      "name": "La disparition de Jack Wolfe",
+      "name": "Just Play Dead",
       "releaseInfo": "",
       "description": "A criminal mastermind plans to fake his death for insurance money while framing his wife's lover. His wife plots to kill him for real and take it all. Both race to outmanoeuvre each other in a deadly battle of wits.",
       "poster": "https://image.tmdb.org/t/p/w500/e0WaDBrrBAMcq2stAXCR7rXEsiw.jpg",
@@ -1403,16 +1403,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/4LpZihOA0FEeRVTBki5BzDlyHV7.png"
     },
     {
-      "id": "tt30425872",
-      "type": "movie",
-      "name": "London Calling",
-      "releaseInfo": "",
-      "description": "After fleeing the UK from a job gone wrong, a down on his luck hitman is forced to babysit the son of his new crime boss and show him how to become a man.",
-      "poster": "https://image.tmdb.org/t/p/w500/cpQ4VxBJO7vGV3IUdKzSNf4tH9V.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1dqFuNiutgBdNF9d5QOQBWHHvft.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ppK3jKMICzy5YkqDmV7vWVd1i9d.png"
-    },
-    {
       "id": "tt36364038",
       "type": "movie",
       "name": "A Husband to Die For: The Lisa Aguilar Story",
@@ -1986,6 +1976,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/reMosvnsgjXk1fU40KYx5vKjzGS.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1SgD8XMa6dDSBKbPU4TDe2cmfGK.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/3FUIEtcE2x8fsRBJMeDFE5QmYha.png"
+    },
+    {
+      "id": "tt27721490",
+      "type": "movie",
+      "name": "Tornado",
+      "releaseInfo": "",
+      "description": "When her father's puppet samurai show gets ambushed by a notorious gang, Tornado vows to seek vengeance and forge her own destiny by stealing their ill-gotten gold.",
+      "poster": "https://image.tmdb.org/t/p/w500/iow3KuKBJN2Hfqi7i7Tq3pZUbAa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nrguj6MAEjyncue0Oeu2xGvtxBO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/m9Kxa1GiQDRyWWb4OvlK2G7hH3y.png"
     }
   ]
 }

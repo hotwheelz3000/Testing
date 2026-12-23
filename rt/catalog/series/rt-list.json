@@ -975,12 +975,39 @@
       "releaseInfo": "2024"
     },
     {
+      "id": "tt0409591",
+      "type": "series",
+      "name": "Naruto",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p194893_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mpsYIytXhDXjI9yYC1Fp1S3PxsS.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kaZ99sfclCKWnUgmW7AYrok03Am.png",
+      "description": ""
+    },
+    {
       "id": "tt0056758",
       "type": "series",
       "name": "General Hospital",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183893_b_v8_ao.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ljS3auI8tPDYyLw6CnNpLcr2kjT.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/wIldHi49Sm5sj8W8BqasYTqcyWj.png",
+      "description": ""
+    },
+    {
+      "id": "tt35257695",
+      "type": "series",
+      "name": "Ozark Law",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28998531_b_v12_ae.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gJinaXMDVPStjPthSReaMrptbZH.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2qLZF8Kht9dQ3lGEMbg2FDTKWOj.png",
+      "description": ""
+    },
+    {
+      "id": "tt0369117",
+      "type": "series",
+      "name": "House Hunters",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185405_b_v12_dg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ao8nyHyawWnuwRXdAnGUXBsjHRm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ZhBMa4VggywIhCawgozzrVrvPP.png",
       "description": ""
     },
     {
@@ -993,12 +1020,47 @@
       "description": ""
     },
     {
+      "id": "tt4305162",
+      "type": "series",
+      "name": "Expedition Unknown",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11308404_b_v12_de.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9UIVlzVipr5tl7LKHmAi6ipJErM.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4R6qf5o5zAelBZPKzSzvDeIl9RY.png",
+      "description": ""
+    },
+    {
+      "id": "tt50623990",
+      "type": "series",
+      "name": "True Tales of the Mob",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34316297_b_v12_ab.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3CttqwZMPDICm4aheq1PrLnrV3W.jpg",
+      "description": ""
+    },
+    {
       "id": "tt0159881",
       "type": "series",
       "name": "Jeopardy!",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184056_b_v12_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/55tcKzl0gZ0lR1q7TrVJm0h9lkT.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/hXubFnO5leCpSielP3s6yt4x3t5.png",
+      "description": ""
+    },
+    {
+      "id": "tt1531068",
+      "type": "series",
+      "name": "Alaska State Troopers",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7828643_b_v12_aq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dGGZY62MaDv6jmYZZEGD7Q2myhn.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt1531068/img",
+      "description": ""
+    },
+    {
+      "id": "tt3205302",
+      "type": "series",
+      "name": "Beat Bobby Flay",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10148064_b_v12_bz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kSFEIZS3HplqY1uN9U1GR0aEKlP.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ts1m58v0iJ7T9VVK93DspGlbXki.png",
       "description": ""
     },
     {
@@ -1038,12 +1100,12 @@
       "description": ""
     },
     {
-      "id": "tt0409591",
+      "id": "tt0123366",
       "type": "series",
-      "name": "Naruto",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p194893_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mpsYIytXhDXjI9yYC1Fp1S3PxsS.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kaZ99sfclCKWnUgmW7AYrok03Am.png",
+      "name": "The View",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184466_b_v12_ah.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tHZsAFdtNsKNxE58jopl9Eh4f7a.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hGpt0llXFh5T3qDKxzeMNNh4TOB.png",
       "description": ""
     },
     {
@@ -1126,15 +1188,6 @@
       "description": ""
     },
     {
-      "id": "tt0369117",
-      "type": "series",
-      "name": "House Hunters",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185405_b_v12_dg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ao8nyHyawWnuwRXdAnGUXBsjHRm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ZhBMa4VggywIhCawgozzrVrvPP.png",
-      "description": ""
-    },
-    {
       "id": "tt1721666",
       "type": "series",
       "name": "Sister Wives",
@@ -1165,7 +1218,7 @@
       "id": "tt37232794",
       "type": "series",
       "name": "Disney Jr. Ariel - The Little Mermaid",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26861167_b_v12_ak.jpg",
+      "poster": "https://resizing.flixster.com/dGlzj-VAU6APQj2LCHiK9NV8RvU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26861167_b_v12_ak.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4lZ3yCUa4Uum2bzbaF6EsCsXjl8.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/jrEwlLg3KCBnirdnidwsr7jeSuz.png",
       "description": ""
@@ -1174,7 +1227,7 @@
       "id": "tt37179448",
       "type": "series",
       "name": "Oceanfront Property Hunt",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p29074335_b_v12_ac.jpg",
+      "poster": "https://resizing.flixster.com/u3oYDJv_C9C4t2Eb_l1nL5V73aU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p29074335_b_v12_ac.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/dI0qi66V4bK2J0EAS7e02n2UdBq.jpg",
       "description": ""
     },
@@ -1182,7 +1235,7 @@
       "id": "tt19872918",
       "type": "series",
       "name": "Robogobo",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26467040_b_v12_ad.jpg",
+      "poster": "https://resizing.flixster.com/fOzC1iYzHxp6XRJkKs7mzsjznEQ=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26467040_b_v12_ad.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/a6ixPC7QmBLRp21VsYBi2dxwGra.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/lVNApzcxEQlHPuG5R23blIsUSss.png",
       "description": ""
@@ -1191,7 +1244,7 @@
       "id": "tt7441658",
       "type": "series",
       "name": "Black Clover",
-      "poster": "https://resizing.flixster.com/d0NUZz3qnkubb26E32olH85jkzw=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjQzNTg4OS53ZWJw",
+      "poster": "https://resizing.flixster.com/URs7C_QZKTYrLncxIeZ_H77XcDM=/164x246/v2/https://resizing.flixster.com/d0NUZz3qnkubb26E32olH85jkzw=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjQzNTg4OS53ZWJw",
       "background": "https://image.tmdb.org/t/p/w1280/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/j9ZZ7WV5pwLLXbbebyGdMUxbqrc.png",
       "description": ""
@@ -1200,7 +1253,7 @@
       "id": "tt26743760",
       "type": "series",
       "name": "The Apothecary Diaries",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25535878_b_v8_ad.jpg",
+      "poster": "https://resizing.flixster.com/dho0sld55YiT7Va6xjBQNTUbRJE=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25535878_b_v8_ad.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6JpmIe9cJcbG6hecyN6ml8AG6RC.png",
       "description": ""
@@ -1221,15 +1274,6 @@
       "poster": "https://resizing.flixster.com/KN--VSYk-l0aFl9Nv_HaPg-InYQ=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26008905_b_v12_aw.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/AfIZmPmhqO1AX1ZopEDoCaNAVGO.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/mQAnpFQeQMpWWqkjXVzf2THUlrY.png",
-      "description": ""
-    },
-    {
-      "id": "tt0123366",
-      "type": "series",
-      "name": "The View",
-      "poster": "https://resizing.flixster.com/Af78TWCL2GnQhNQTn_ga3ifJnhw=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184466_b_v12_ah.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tHZsAFdtNsKNxE58jopl9Eh4f7a.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hGpt0llXFh5T3qDKxzeMNNh4TOB.png",
       "description": ""
     },
     {
@@ -1321,47 +1365,12 @@
       "description": ""
     },
     {
-      "id": "tt35257695",
-      "type": "series",
-      "name": "Ozark Law",
-      "poster": "https://resizing.flixster.com/upF2ymiEkhpcKIv3YLMZ-H2VV70=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28998531_b_v12_ae.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gJinaXMDVPStjPthSReaMrptbZH.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2qLZF8Kht9dQ3lGEMbg2FDTKWOj.png",
-      "description": ""
-    },
-    {
-      "id": "tt4305162",
-      "type": "series",
-      "name": "Expedition Unknown",
-      "poster": "https://resizing.flixster.com/fk6mFGYesAPaD2_lR35IK4N4RCc=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11308404_b_v12_de.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9UIVlzVipr5tl7LKHmAi6ipJErM.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4R6qf5o5zAelBZPKzSzvDeIl9RY.png",
-      "description": ""
-    },
-    {
-      "id": "tt50623990",
-      "type": "series",
-      "name": "True Tales of the Mob",
-      "poster": "https://resizing.flixster.com/kac0mIACYGGhvf4Zo66zIziBP44=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34316297_b_v12_ab.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3CttqwZMPDICm4aheq1PrLnrV3W.jpg",
-      "description": ""
-    },
-    {
       "id": "tt1492088",
       "type": "series",
       "name": "Pawn Stars",
       "poster": "https://resizing.flixster.com/H4dJetffV67sHXqGFtpuEwOYZ-g=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p3565439_b_v12_ax.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zzZzApaNDa2IxQUWo8x3Rbgs7iW.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/eNOtlAJX7ISkgy7ABJ9HtJH5OAk.png",
-      "description": ""
-    },
-    {
-      "id": "tt1531068",
-      "type": "series",
-      "name": "Alaska State Troopers",
-      "poster": "https://resizing.flixster.com/OlyWmfB0T7g6vekukeZBQquvdqY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7828643_b_v12_aq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dGGZY62MaDv6jmYZZEGD7Q2myhn.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt1531068/img",
       "description": ""
     },
     {
@@ -1835,15 +1844,6 @@
       "poster": "https://resizing.flixster.com/zMRvjets6FIMi6YW886uP_zbBZU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11547416_b_v12_bw.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9CuJKEBva4zIYByxGUOproULZyr.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/mvXfPSzWlOIwabxiPVtj2vAKqmK.png",
-      "description": ""
-    },
-    {
-      "id": "tt13438882",
-      "type": "series",
-      "name": "Celebrity Wheel of Fortune",
-      "poster": "https://resizing.flixster.com/RyPZKjKb4FIwgDCBOz5uLPJ9hq0=/164x246/v2/https://resizing.flixster.com/oSKjDqj41gnshtfLJ5wCATuK3ao=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjgxNzE0Ni53ZWJw",
-      "background": "https://image.tmdb.org/t/p/w1280/vKk3womxcGLqOZLiGZ2aXA2PtOV.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jdGzw5XOa9iHrDCo6DlUaQPQnkA.png",
       "description": ""
     }
   ]
