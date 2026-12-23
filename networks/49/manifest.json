@@ -1,0 +1,19 @@
+{
+  "id": "com.hotwheelz3000.network.49",
+  "version": "1.0.0",
+  "name": "HBO - Recent TV Shows",
+  "description": "Newest shows on this network, from TMDB",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "network"
+  ],
+  "catalogs": [
+    {
+      "type": "network",
+      "id": "49",
+      "name": "HBO - Recent TV Shows"
+    }
+  ]
+}

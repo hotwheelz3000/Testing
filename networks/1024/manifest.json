@@ -1,0 +1,19 @@
+{
+  "id": "com.hotwheelz3000.network.1024",
+  "version": "1.0.0",
+  "name": "Amazon Prime - Recent TV Shows",
+  "description": "Newest shows on this network, from TMDB",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "network"
+  ],
+  "catalogs": [
+    {
+      "type": "network",
+      "id": "1024",
+      "name": "Amazon Prime - Recent TV Shows"
+    }
+  ]
+}

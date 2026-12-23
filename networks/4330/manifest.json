@@ -1,0 +1,19 @@
+{
+  "id": "com.hotwheelz3000.network.4330",
+  "version": "1.0.0",
+  "name": "Paramount - Recent TV Shows",
+  "description": "Newest shows on this network, from TMDB",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "network"
+  ],
+  "catalogs": [
+    {
+      "type": "network",
+      "id": "4330",
+      "name": "Paramount - Recent TV Shows"
+    }
+  ]
+}

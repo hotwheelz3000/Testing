@@ -1,0 +1,804 @@
+{
+  "metas": [
+    {
+      "id": "tmdb:296244",
+      "name": "Frisco King",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "type": "series",
+      "releaseInfo": "18-12-2026",
+      "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners."
+    },
+    {
+      "id": "tmdb:255834",
+      "name": "Garfield",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
+      "type": "series",
+      "releaseInfo": "11-12-2026",
+      "description": "Follows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures."
+    },
+    {
+      "id": "tmdb:331480",
+      "name": "Who the Hell Is Hamish?",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
+      "type": "series",
+      "releaseInfo": "10-12-2026",
+      "description": "Inspired by an industrious fraudster, and the group of victims who eventually decided they had had enough of him, the charming and cultured Hamish sets his sights on Bec, a recently divorced single mother with three sons and access to a significant family trust. When Bec notices gaps in his story and some odd behaviour, what starts as private unease widens into something far larger: a pattern of deception spanning continents and suspected of leaving more than $70 million in its wake."
+    },
+    {
+      "id": "tmdb:341792",
+      "name": "The Elite: Army Rangers",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lTLD2orOkHUOKNBbMPvITib1e7k.jpg",
+      "type": "series",
+      "releaseInfo": "08-12-2026",
+      "description": "An unprecedented look inside U.S. Army Ranger School, one of the world's most demanding leadership courses. Over 62 grueling days, a class of soldiers pushes through extreme physical and mental challenges to prove they have what it takes to earn one of the military's highest honors: the coveted Ranger Tab"
+    },
+    {
+      "id": "tmdb:339407",
+      "name": "He Said, She Said: Till Death Do Us Part",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/steeGJML8VlognYJLS6KSnNvc9l.jpg",
+      "type": "series",
+      "releaseInfo": "17-11-2026",
+      "description": "Follows a no-holds-barred custody battle between two high-powered lawyers, which extends beyond the courtroom into social media and the court of public opinion."
+    },
+    {
+      "id": "tmdb:345698",
+      "name": "Nayi Manzil (TV Series)",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zN8TgwPSUR39MPx3XmZrnRugSNx.jpg",
+      "type": "series",
+      "releaseInfo": "13-11-2026",
+      "description": "In Pakistan's fast-growing tech world, ambitious entrepreneurs pursue success through startups, innovation, and investment while facing fierce competition, financial risks, betrayal, and corporate rivalries."
+    },
+    {
+      "id": "tmdb:284833",
+      "name": "Avatar: Seven Havens",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/u62d0BPqsdv2TUDifcMmoePbHPL.jpg",
+      "type": "series",
+      "releaseInfo": "09-10-2026",
+      "description": "In a world shattered by a devastating cataclysm, a young Earthbender discovers she's the new Avatar after Korra. But in this dangerous era, that title marks her as humanity's destroyer, not its savior. Hunted by both human and spirit enemies, she and her long-lost twin must uncover their mysterious origins and save the Seven Havens before civilization's last strongholds collapse."
+    },
+    {
+      "id": "tmdb:332118",
+      "name": "Team Moms: Baseball",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4uVnnhJ6z0bNN6c1UzcCp1zGIe7.jpg",
+      "type": "series",
+      "releaseInfo": "24-09-2026",
+      "description": "Follow a group of parents whose sons attend Legendary Prep Academy: a premier baseball training school in Scottsdale, Arizona, dedicated to molding the next generation of star athletes."
+    },
+    {
+      "id": "tmdb:332657",
+      "name": "Route 187",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/yfP9A3IaKE00U1ap1y7wAoZRzeC.jpg",
+      "type": "series",
+      "releaseInfo": "16-09-2026",
+      "description": "Citizens combat urban violence until a bus driver and student's murders by thugs spark outrage, leading authorities to hunt the culprits captured on video."
+    },
+    {
+      "id": "tmdb:252105",
+      "name": "Golden Axe",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/toEwR5VTFzHmxW1pX1HjtTXH6QH.jpg",
+      "type": "series",
+      "releaseInfo": "16-09-2026",
+      "description": "Legendary warriors Ax Battler, Tyris Flare, and Gilius Thunderhead reunite to save Yuria from the evil giant Death Adder, who just won't seem to stay dead. Their quest is complicated by Hampton Squib, an inexperienced and wildly underprepared adventurer whose dream of heroism far exceeds his abilities. Forced to work together despite their flaws, they must find a way to stop Death Adder once and for all."
+    },
+    {
+      "id": "tmdb:334000",
+      "name": "The Program: Texas Tech",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/63hHW508oSxBFP0hDccI0eAruxV.jpg",
+      "type": "series",
+      "releaseInfo": "04-09-2026",
+      "description": "The Program: Texas Tech gives unprecedented access into the Texas Tech University Red Raiders College Football Program - including exclusive interviews with head coach Joey McGuire, former quarterback Brendan Sorsby, Chairman of the Texas Tech University System Board of Regents Cody Campbell, and more - through one of the most consequential off-seasons in the history of the sport."
+    },
+    {
+      "id": "tmdb:330912",
+      "name": "The Varnell Hill Show",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/y4RwEycIVf5us1xmN5zlnYSTSWw.jpg",
+      "type": "series",
+      "releaseInfo": "01-09-2026",
+      "description": "Follow Varnell Hill as he fights to stay relevant in a rapidly changing entertainment landscape. Between network executives eager to modernize the show, a chaotic writers' room, celebrity guests, family drama, and his own outsized ego, Varnell quickly discovers that keeping a television empire together may be harder than building one in the first place."
+    },
+    {
+      "id": "tmdb:313808",
+      "name": "The Real Wolf of Wall Street",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9xuzQwRAqIpMGi4404BjYjjhxAn.jpg",
+      "type": "series",
+      "releaseInfo": "14-07-2026",
+      "description": "A three-part docuseries, revealing the true story of Jordan Belfort and his boiler room brokers at Stratton Oakmont, which is even darker and more debauched than previously known."
+    },
+    {
+      "id": "tmdb:229544",
+      "name": "Among Us",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ourBbG4B1dAjfFUCzuUYEZpR101.jpg",
+      "type": "series",
+      "releaseInfo": "05-06-2026",
+      "description": "Eccentric, monochromatic crewmates of a ship transporting junk across the galaxy must root out an Impostor in their midst before they fall victim to its villainous designs."
+    },
+    {
+      "id": "tmdb:322992",
+      "name": "Devotion: Obedience or Betrayal",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wp0M1y8DTcw01lrokRmLdg6MLiW.jpg",
+      "type": "series",
+      "releaseInfo": "02-06-2026",
+      "description": "For over 50 years, daily life in Gloriavale has been governed by rigid beliefs and hierarchies as men rule over their wives. When shocking allegations of sexual abuse and a cover-up threaten their way of life, former members speak out while others fiercely defend their way of life."
+    },
+    {
+      "id": "tmdb:299167",
+      "name": "Dutton Ranch",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xsiecCxd8lkcAluw0wWwbW5CwSv.jpg",
+      "type": "series",
+      "releaseInfo": "15-05-2026",
+      "description": "Rip Wheeler and Beth Dutton gamble everything on a new life in South Texas, but the promise of building a future far from the ghosts of Yellowstone quickly collides with brutal new realities and a rival ranch that will stop at nothing to protect its empire."
+    },
+    {
+      "id": "tmdb:318179",
+      "name": "My Killer Father: The Green Hollow Murders",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/350LaXzJFxol6nx0nHvOAkpfisY.jpg",
+      "type": "series",
+      "releaseInfo": "28-04-2026",
+      "description": "Small-town rumors of a local serial killer become national news when a woman alleges her father killed dozens of women, including three of his wives, and forced her and her siblings to help bury bodies in an old well when they were children."
+    },
+    {
+      "id": "tmdb:318175",
+      "name": "You Don't Know Where I'm From, Dawg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7gSOnAECD2ZzUGbYaJYh88K2hhZ.jpg",
+      "type": "series",
+      "releaseInfo": "14-04-2026",
+      "description": "A comprehensive look at the life and career of American soccer legend Clint Dempsey."
+    },
+    {
+      "id": "tmdb:313854",
+      "name": "Made for March",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2WZlW2KAhJjGYermnzG3bFUBIwx.jpg",
+      "type": "series",
+      "releaseInfo": "04-04-2026",
+      "description": "Follows the University of Michigan Wolverines and the University of Kansas Jayhawks basketball teams across the entire season as they bid for a national championship."
+    },
+    {
+      "id": "tmdb:317773",
+      "name": "Miles That Matter",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9eYbASJtrsFbJwgYJlt81PyMyxy.jpg",
+      "type": "series",
+      "releaseInfo": "16-03-2026",
+      "description": "Hit the road with three of basketball's brightest stars at different stages of their careers: Azzi Fudd, Trey McKenney, and Napheesa Collier. Each episode offers an intimate look at the athlete's life beyond the arena as they navigate their hometowns alongside the family and coaches who helped pave their way. From the school gyms of Flint and Arlington to the farm roads of Missouri, we explore the legacy, the community, and the miles that made them into champions."
+    },
+    {
+      "id": "tmdb:225891",
+      "name": "The Madison",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/nZVRyqVbDqfLSOrLcsGGTUHccZ8.jpg",
+      "type": "series",
+      "releaseInfo": "14-03-2026",
+      "description": "The Clyburns uproot their comfortable New York City lives to the wild, untamed beauty of Montana's Madison River Valley on a search for connection."
+    },
+    {
+      "id": "tmdb:312722",
+      "name": "Wild Boys: Strangers in Town",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5NfboHvK3Pb5U9RZYq1v0husWYI.jpg",
+      "type": "series",
+      "releaseInfo": "18-02-2026",
+      "description": "In 2003, two young men emerge from the forests of British Columbia claiming to have been raised entirely off the grid. As a small town tries to help them, a mystery unfolds, testing how far people will go to believe the unbelievable."
+    },
+    {
+      "id": "tmdb:308767",
+      "name": "Handsome Devil: Charming Killer",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eMYeeDy7xj22JnatwxVT8wHTujI.jpg",
+      "type": "series",
+      "releaseInfo": "20-01-2026",
+      "description": "A three-part docuseries that unravels how Wade Wilson — a 25-year-old Florida man arrested for the brutal murders of two women — unexpectedly became a social media fixation."
+    },
+    {
+      "id": "tmdb:223530",
+      "name": "Star Trek: Starfleet Academy",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/m4JnADIJkF5ck6jq7GUEcPBKxd0.jpg",
+      "type": "series",
+      "releaseInfo": "15-01-2026",
+      "description": "A young group of cadets come together to pursue a common dream of hope and optimism. Under the watchful and demanding eyes of their instructors, they will discover what it takes to become Starfleet officers as they navigate blossoming friendships, explosive rivalries, first loves and a new enemy that threatens both the Academy and the Federation itself."
+    },
+    {
+      "id": "tmdb:306153",
+      "name": "5-Star",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/98gZRQ65T7xGEJte7dOyMn0kiEp.jpg",
+      "type": "series",
+      "releaseInfo": "02-12-2025",
+      "description": "As these athletes chase their dreams under the spotlight, they must learn how to navigate playing in the Big Ten Conference while growing up in a pressure-cooker environment. When every mistake can risk everything and the fall from grace is devastatingly real, this isn't just about competing anymore; it's about fighting for a future where glory is within reach."
+    },
+    {
+      "id": "tmdb:303740",
+      "name": "My Nightmare Stalker: The Eva LaRue Story",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/m0blmOsaaBsYPgwQTMh9rgRaBaS.jpg",
+      "type": "series",
+      "releaseInfo": "13-11-2025",
+      "description": "The harrowing true story of how actress Eva LaRue and her daughter Kaya endured 12 years of terror at the hands of a relentless stalker. Operating from the shadows, he taunted and terrorized their lives while his identity remained a mystery, even to the FBI. In this gripping account, Eva reveals the constant fear, emotional toll, and the resolve, courage and resilience it took to protect her family."
+    },
+    {
+      "id": "tmdb:253750",
+      "name": "Crutch",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9tDDG9mLfhJmqOyvolWneeF6Y1g.jpg",
+      "type": "series",
+      "releaseInfo": "03-11-2025",
+      "description": "Francois 'Frank' Crutchfield or 'Crutch' to those who know him well, is a Harlem widower whose empty-nest plans are put on hold after his millennial son and free-spirited daughter move back home."
+    },
+    {
+      "id": "tmdb:298846",
+      "name": "Don't Date Brandon",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5D1y0RqzeXdSc2kmT8cdJCwezDi.jpg",
+      "type": "series",
+      "releaseInfo": "28-10-2025",
+      "description": "Follow a modern romance that spiraled into a dangerous game of deception. When Amber starts dating Brandon after meeting him online, he seems like the perfect boyfriend. But when she connects with his ex-wife, Athena, everything is turned upside-down as they learn the truth together: Brandon is a manipulative liar with dark secrets."
+    },
+    {
+      "id": "tmdb:298844",
+      "name": "Thirst Trap: The Fame. The Fantasy. The Fallout.",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/nDjWGDTbrdyA6a2nnUEMFf2nUET.jpg",
+      "type": "series",
+      "releaseInfo": "09-09-2025",
+      "description": "When 21-year-old William White posted a lip-synching video to TikTok, he hardly expected to become an internet sensation overnight. Sparking a \"thirst trap\" obsession with lovesick fans, the line between real connection and online fantasy was blurred as gained millions of fans. What first seemed like innocent interactions with self-formed fan-clubs for White, turned into jealousy, blackmail and betrayal by the fans who were determined to watch his every move online."
+    },
+    {
+      "id": "tmdb:247732",
+      "name": "NCIS: Tony & Ziva",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zNIANQsAs2kbxbzbTTe5dTBzhKe.jpg",
+      "type": "series",
+      "releaseInfo": "04-09-2025",
+      "description": "When his security company is attacked, Tony and Ziva must go on the run across Europe, try to figure out who is after them and maybe even learn to trust each other again so that they can finally have their unconventional happily ever after."
+    },
+    {
+      "id": "tmdb:296198",
+      "name": "Murder 360",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/fn04IxBlpR8r8SzR6NowBTGg3LG.jpg",
+      "type": "series",
+      "releaseInfo": "05-08-2025",
+      "description": "True crime from every angle. Murder 360 dives deep into motive, method, and psychology with expert analysis, intimate interviews, and gripping cases—from thrill killings to deadly vows."
+    },
+    {
+      "id": "tmdb:294876",
+      "name": "Hip Hop Was Born Here",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aStCmjI0JEflLbPgVTcrelGOltx.jpg",
+      "type": "series",
+      "releaseInfo": "22-07-2025",
+      "description": "Hosted by legendary rapper LL COOL J, the series will chart the creation, evolution and ongoing legacy of hip-hop not just as a genre but as a culture."
+    },
+    {
+      "id": "tmdb:319426",
+      "name": "SPECIAL OPS TRUE",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/oaMzRlGmgPVzdNgBhhudWo6V7QC.jpg",
+      "type": "series",
+      "releaseInfo": "20-06-2025",
+      "description": "The world remembers these missions. The people who lived them remember every second. Through firsthand testimony and never-before-seen footage, this series reveals what it felt like from the inside."
+    },
+    {
+      "id": "tmdb:292462",
+      "name": "Tyler Perry's Divorced Sistas",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dBowsOrmRk3RXGyDpYGdVPbdcX0.jpg",
+      "type": "series",
+      "releaseInfo": "10-06-2025",
+      "description": "Five friends - Rasheda, Geneva, Naomi, Tiffany, and Bridgette - support each other through divorce, marriage, dating, healing, and friendship struggles while their loyalty and sisterhood bonds are tested."
+    },
+    {
+      "id": "tmdb:282886",
+      "name": "The Carters: Hurts to Love You",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/t8SizJ3I5ye5Bh1Y6FD5jggXRvF.jpg",
+      "type": "series",
+      "releaseInfo": "15-04-2025",
+      "description": "Unravel a deeply disturbing path told by Angel Conrad, Nick and Aaron Carter's sister, along with first-time interviews with friends Melissa Joan Hart and Scout Willis. Never-before-seen home movies that detail the brothers' rise to fame and the devastating toll it took on their family also help tell the Carters’ story."
+    },
+    {
+      "id": "tmdb:247718",
+      "name": "MobLand",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
+      "type": "series",
+      "releaseInfo": "30-03-2025",
+      "description": "Two mob families clash in a war that threatens to topple empires and lives."
+    },
+    {
+      "id": "tmdb:243217",
+      "name": "Happy Face",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sGHZrYxOU2U2JLrmYO12qGl1VK4.jpg",
+      "type": "series",
+      "releaseInfo": "20-03-2025",
+      "description": "The story of Melissa Reed, daughter of Keith Jesperson, aka the Happy Face Killer. After decades of no contact, Keith forces his way back into his daughter’s life, and Melissa must find out if an innocent man is going to be put to death for a crime her father committed. In the process, she must face a reckoning of her own identity."
+    },
+    {
+      "id": "tmdb:283141",
+      "name": "Lil Kev",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jEcNDbU4rbPdDpbPlUzMpkTnQBc.jpg",
+      "type": "series",
+      "releaseInfo": "06-03-2025",
+      "description": "Set in 1993 North Philadelphia, follow 12-year-old Kevin Hart, whose wild imagination and unshakable optimism constantly collide with his neighborhood's harsh realities. At the same time, his no-nonsense mother Nancy juggles night shifts as an E.R. nurse while waging a one-woman war to keep Kev on track – no easy feat with his mischievous older brother Robert blazing all the wrong trails, his trainwreck father Henry's outrageous attempts to win Nancy back, and his ex-con uncle Richard Jr.'s questionable life advice."
+    },
+    {
+      "id": "tmdb:284412",
+      "name": "Sin City Gigolo: A Murder in Las Vegas",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2VXzaD47ObkbNwKzDzzc24JeDjw.jpg",
+      "type": "series",
+      "releaseInfo": "04-03-2025",
+      "description": "Follow the criminal investigation of a former Gigolos cast member who was arrested for killing a young female client."
+    },
+    {
+      "id": "tmdb:282885",
+      "name": "Burden of Guilt",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7QBX8P8YShfOxK0ac07UUeMnQ0v.jpg",
+      "type": "series",
+      "releaseInfo": "04-02-2025",
+      "description": "Follow Tracyraquel Berns' emotional journey to unravel the convoluted excuses that were given about her baby brother Matthew's sudden death when she was just two years old."
+    },
+    {
+      "id": "tmdb:278172",
+      "name": "PULISIC",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/i2xMS76mgYGS8A5T1FoXAhPFzmy.jpg",
+      "type": "series",
+      "releaseInfo": "09-12-2024",
+      "description": "A behind-the-scenes look at American soccer's biggest star Christian Pulisic, providing unprecedented access to his life and growing celebrity in Italy as he competes in UEFA Champions League and Serie A competitions. Cameras capture Pulisic's journey in meeting the demands of global stardom while he prepares for the biggest moment of his career – the 2026 FIFA Men's World Cup on home soil."
+    },
+    {
+      "id": "tmdb:277020",
+      "name": "as1one: The Israeli-Palestinian Pop Music Journey",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sXKLlo0Cr3gotPeRe1IdbrQYfaF.jpg",
+      "type": "series",
+      "releaseInfo": "03-12-2024",
+      "description": "A coming-of-age series based on the lives of six young men - the world's first mixed Israeli-Palestinian pop group - that came together to form the next global hit pop group, as1one."
+    },
+    {
+      "id": "tmdb:219971",
+      "name": "The Agency",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zoLZbm5gtTQurjMxp5VOdHIpMmz.jpg",
+      "type": "series",
+      "releaseInfo": "01-12-2024",
+      "description": "Covert CIA agent Martian is ordered to abandon his undercover life and return to London Station. When the love he left behind unexpectedly reappears, their romance reignites, pitting his career, his real identity and his mission against his heart while hurling them both into a deadly game of international intrigue and espionage."
+    },
+    {
+      "id": "tmdb:157741",
+      "name": "Landman",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hYthRgS1nvQkGILn9YmqsF8kSk6.jpg",
+      "type": "series",
+      "releaseInfo": "17-11-2024",
+      "description": "Set in the proverbial boomtowns of West-Texas and a modern-day tale of fortune-seeking in the world of oil rigs, the series is an upstairs/downstairs story of roughnecks and wildcat billionaires that are fueling a boom so big it’s reshaping our climate, our economy and our geopolitics."
+    },
+    {
+      "id": "tmdb:262193",
+      "name": "Nöthin' But a Good Time: The Uncensored Story of '80s Hair Metal",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/q1F5H91Y1RPTFBmR9idZB4MZaKM.jpg",
+      "type": "series",
+      "releaseInfo": "17-09-2024",
+      "description": "A fresh and shockingly candid behind-the-scenes look at one of music's most iconic eras. Each episode showcases the insanity and blazing ambition that has enthralled generations of music lovers and continues to influence culture to this day."
+    },
+    {
+      "id": "tmdb:232821",
+      "name": "RuPaul's Drag Race Global All Stars",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbtW0zyr2fwo6SEOLK9jbq7ihZZ.jpg",
+      "type": "series",
+      "releaseInfo": "16-08-2024",
+      "description": "Twelve fan favorites drag queens from around the world will each represent their countries as they compete for the title of \"Queen of the Mothertucking World,\" a grand prize of $200,000, and a spot in the international pavilion at the Drag Race Hall of Fame."
+    },
+    {
+      "id": "tmdb:231394",
+      "name": "Tales of the Teenage Mutant Ninja Turtles",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/o0ZlpvK0Ewd3iJYUyYPfwAAeR88.jpg",
+      "type": "series",
+      "releaseInfo": "08-08-2024",
+      "description": "The Turtles — Leo, Raph, Donnie and Mikey — each will go it alone for the first time. Faced with new threats and teaming up with old allies, the Turtles will discover who they really are when they don’t have their brothers at their sides."
+    },
+    {
+      "id": "tmdb:258314",
+      "name": "PD True",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4ufsTHProqIpMGCUk8UG7DnGWUP.jpg",
+      "type": "series",
+      "releaseInfo": "06-08-2024",
+      "description": "The crimes are real, and the stakes are high. You've read the harrowing headlines. But now, for the first time, the men and women who faced the unthinkable give us the details. The stories are shared officer to officer, elbows on the bar with the grit left in, taking viewers into moments of crisis in some of the biggest cases of our time as told by the police officers who worked them."
+    },
+    {
+      "id": "tmdb:258734",
+      "name": "Mafia Spies",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ve7YEWcaPFTAT5EkAmXwKQWY7Hs.jpg",
+      "type": "series",
+      "releaseInfo": "16-07-2024",
+      "description": "Relying heavily on recently declassified material and premium cinematic recreations, this series charts a Cold War game of cat and mouse from Vegas to Miami to Havana that pitted Washington's strongest players against the 20th century's most notorious gangsters and exploring the secret connections among the CIA, the mob and Sinatra's Rat Pack that still resonate today."
+    },
+    {
+      "id": "tmdb:252549",
+      "name": "Melissa Etheridge: I'm Not Broken",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/iRUtH82LtWlmaEc7mgNw8p6s7yt.jpg",
+      "type": "series",
+      "releaseInfo": "09-07-2024",
+      "description": "An inspiring story of healing and transcendence through the power of music. When five female residents from the Topeka Correctional Facility, a women's prison in Kansas, write letters to Etheridge, she then uses as inspiration to create and perform an original song for them. Having recently lost her son to opioids, Etheridge works to understand and interrupt the cycle of addiction while connecting with these women who, so often, are forgotten by society."
+    },
+    {
+      "id": "tmdb:255137",
+      "name": "Chopper Cops",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/rgHDoomMYvy1ZDlENDFARHyFvH2.jpg",
+      "type": "series",
+      "releaseInfo": "18-06-2024",
+      "description": "They're just north of Disney World, but to the men and women of the Marion County Sheriff's Department, the 1,600 square-mile area they patrol is no fantasy. Marion County's highways, forests and suburban neighborhoods are crime scenes to more than 7,000 felonies a year. But with a jurisdiction larger than the state of Rhode Island, ground units find it impossible to have eyes everywhere."
+    },
+    {
+      "id": "tmdb:255124",
+      "name": "How Music Got Free",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7v6hPstl6PJFKYwQiysxbMSBRQr.jpg",
+      "type": "series",
+      "releaseInfo": "11-06-2024",
+      "description": "Details the fascinating, and often funny, inside story of the technology-driven disruption that changed music during the late-90s and early-2000s. File sharing technology, combined with the insatiable demand for new music, created both the means and the motive for millions of young people to participate in outright theft – and be celebrated for it."
+    },
+    {
+      "id": "tmdb:241771",
+      "name": "Lolla: The Story of Lollapalooza",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zbYCJfDHGHvpOiVyH2rbfLdNde1.jpg",
+      "type": "series",
+      "releaseInfo": "21-05-2024",
+      "description": "Explore the iconic festival, Lollapalooza, which started as a traveling circus of bands including Jane's Addiction, Nine Inch Nails, Butthole Surfers, Rollins Band and Violent Femmes in 1991."
+    },
+    {
+      "id": "tmdb:253259",
+      "name": "Pillowcase Murders",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zmDpUn5HQ759Ax5qPB8JoZIKPpu.jpg",
+      "type": "series",
+      "releaseInfo": "14-05-2024",
+      "description": "When dozens of women enjoying their golden years unexpectedly died at Senior Living Communities across the Dallas area, authorities classified the deaths as natural causes. No one suspected that a cold-blooded, serial killer, posing as a maintenance man, was targeting one of the most vulnerable populations: elderly women."
+    },
+    {
+      "id": "tmdb:158300",
+      "name": "Knuckles",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sK6Nr6KNUA4WlAHyNBTioz9FK87.jpg",
+      "type": "series",
+      "releaseInfo": "26-04-2024",
+      "description": "Knuckles embarks on a hilarious and action-packed journey of self-discovery as he agrees to train Wade as his protégé and teach him the ways of the Echidna warrior."
+    },
+    {
+      "id": "tmdb:249582",
+      "name": "CTRL+ALT+DESIRE",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wALAs5agJcT1PtPVNFNBaCYQKIP.jpg",
+      "type": "series",
+      "releaseInfo": "16-04-2024",
+      "description": "Learn the haunting case of Grant Amato, a 29-year-old Florida man accused of murdering his own family execution style for the love of a cam girl."
+    },
+    {
+      "id": "tmdb:236234",
+      "name": "DORA",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jga8v6e4S5ZPJRpMuEwiyXbTJuf.jpg",
+      "type": "series",
+      "releaseInfo": "12-04-2024",
+      "description": "With courage and confidence, Dora takes on bigger-than-ever challenges, overcomes obstacles, and helps friends old and new, all while facing the rainforest's sneakiest fox, Swiper. Together, Dora and her preschool helpers explore friendship, community, kindness, and epic adventures in a magical rainforest where anything can happen – and usually does!"
+    },
+    {
+      "id": "tmdb:247796",
+      "name": "Diarra from Detroit",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ljiBWwDIWcQxEjRPNsB3fusv34n.jpg",
+      "type": "series",
+      "releaseInfo": "21-03-2024",
+      "description": "A divorcing, overworked teacher finds herself drawn into a cold case after a dating app matches her with a man she suspects is the adult version of a boy abducted in the 90s."
+    },
+    {
+      "id": "tmdb:123625",
+      "name": "ARK: The Animated Series",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3qzBCXJLifxund1QMa8BiXmH3xp.jpg",
+      "type": "series",
+      "releaseInfo": "21-03-2024",
+      "description": "In a mysterious primeval land populated by dinosaurs and other extinct creatures, people from throughout human history have been resurrected. When 21st century Australian paleontologist Helena Walker awakes there after tragedy, she must learn to survive and find new allies, or die again at the hands of ruthless warlords, all while trying to uncover the true nature of their strange new world."
+    },
+    {
+      "id": "tmdb:204024",
+      "name": "Rock, Paper, Scissors",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2DZI8fK4eFlKqAsroe3YlPCaXEo.jpg",
+      "type": "series",
+      "releaseInfo": "12-02-2024",
+      "description": "Rock, Paper, and Scissors are best friends and roommates who compete over everything, but it’s (mostly) all love. They each bring something different to the friendship - Rock is the moral compass, Paper is the practical one, and Scissors is the right amount of chaos. Together, they get into the wildest adventures."
+    },
+    {
+      "id": "tmdb:244442",
+      "name": "#CyberSleuths: The Idaho Murders",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/IT2dEVHbMBenmDouyHSebkuNjr.jpg",
+      "type": "series",
+      "releaseInfo": "06-02-2024",
+      "description": "Four college students are murdered in Idaho. A group of amateur detectives obsessed with true crime try to solve the case by examining evidence and pursuing leads."
+    },
+    {
+      "id": "tmdb:242757",
+      "name": "The Changemakers",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7Gm8LdRYtXxxXuG4FLssumOEcZw.jpg",
+      "type": "series",
+      "releaseInfo": "01-01-2024",
+      "description": "An 8-part series that illuminates amazing stories from across the globe, where communities are working together for a better future."
+    },
+    {
+      "id": "tmdb:216637",
+      "name": "Willie Nelson & Family",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gYyIb8EmMNcXIAwlCXSCgYL0up3.jpg",
+      "type": "series",
+      "releaseInfo": "21-12-2023",
+      "description": "The first authorized work exploring the extraordinary life of Willie Nelson traverses the personal and career ups, downs, and in-betweens of one of the world’s most beloved musicians."
+    },
+    {
+      "id": "tmdb:239679",
+      "name": "Born in Synanon",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hS2kywwiykNXjxjKMtY16JQbUTs.jpg",
+      "type": "series",
+      "releaseInfo": "12-12-2023",
+      "description": "One woman's journey to discover the truth about Synanon, the experimental community that turned into a full-blown cult."
+    },
+    {
+      "id": "tmdb:241358",
+      "name": "The Billion Dollar Goal",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/llNSsriaFuyUqDk2NJOsDCtE3eR.jpg",
+      "type": "series",
+      "releaseInfo": "10-12-2023",
+      "description": "The emotional story of soccer in the USA: resilience, redemption and a bright future. Passion, success and the iconic billion-dollar goal."
+    },
+    {
+      "id": "tmdb:238127",
+      "name": "Geddy Lee Asks: Are Bass Players Human Too?",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/nr1hbm2cWbXJ0X7e1fSzJBXj1r.jpg",
+      "type": "series",
+      "releaseInfo": "05-12-2023",
+      "description": "Famed Rush bassist Geddy Lee travels to the homes of some of music’s most renowned bass players and digs into the stories that make these musicians stand out. A follow-up to his recent book, “Geddy Lee’s Big Beautiful Book of Bass,” the new 4-part series features episodes with Krist Novoselic (Nirvana), Les Claypool (Primus), Melissa Auf der Maur (Hole, Smashing Pumpkins) and Rob Trujillo (Metallica)."
+    },
+    {
+      "id": "tmdb:236608",
+      "name": "De La Calle",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pYuYTHAArZmdT5KinpGIzK4tQxo.jpg",
+      "type": "series",
+      "releaseInfo": "07-11-2023",
+      "description": "During the course of the series, Barili unites Latino urban music from the U.S. to Panama, Puerto Rico, Cuba, Mexico, Colombia, Argentina, Spain and beyond. The series takes a journey into the Latine diaspora to explore and map the evolution of Urbano music and cultures that ignited the musical revolution of Rap, Reggaeton, Bachata, Latin trap, Cumbia and other sounds that influence music and culture worldwide. From perreo to political issues to the stories of rebellion, Barili engages with musicians, cultural icons and fascinating characters who will reveal the story of Urbano music, its history and its significance today."
+    },
+    {
+      "id": "tmdb:157732",
+      "name": "Lawmen: Bass Reeves",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/94OpFcIZ3ZExqyJgrYafo41tZSt.jpg",
+      "type": "series",
+      "releaseInfo": "05-11-2023",
+      "description": "The story of Bass Reeves, the legendary lawman of the wild West, is brought to life. Reeves worked in the post-Reconstruction era as a federal peace officer in the Indian Territory, capturing over 3,000 of the most dangerous criminals without ever being wounded—and is believed to be the inspiration for The Lone Ranger."
+    },
+    {
+      "id": "tmdb:226336",
+      "name": "Crush",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/iEYPy2QOoKGKr8PwQQaKp3yII8h.jpg",
+      "type": "series",
+      "releaseInfo": "17-10-2023",
+      "description": "A spine-tingling account of what happened when a Halloween night of celebration turned into a nightmare. More than 100,000 young revelers, who were packed into the narrow bar-lined alleyways of Seoul's trendy Itaewon neighborhood, became trapped in a mass panic. The toll was astonishing: 159 people, including two American students studying abroad, had suffocated and died that night. Nearly all those who perished were in their twenties."
+    },
+    {
+      "id": "tmdb:195241",
+      "name": "Frasier",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gQAjtgjgb5VAQXJog1bZgY5cjL2.jpg",
+      "type": "series",
+      "releaseInfo": "12-10-2023",
+      "description": "Follow Frasier Crane in the next chapter of his life as he returns to Boston, Mass., with new challenges to face, new relationships to forge and an old dream or two to finally fulfill."
+    },
+    {
+      "id": "tmdb:236098",
+      "name": "Painkiller: The Tylenol Murders",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/26podJuwKYLAIFitUlQ7Y3ZBKQ.jpg",
+      "type": "series",
+      "releaseInfo": "10-10-2023",
+      "description": "In 1982 seven people, mostly in and around Chicago, died suddenly and without explanation. The victims included three people from one family and a child from another. Eventually, a nurse quickly saw a common thread between the deaths; the victims all took the common pain reliever Tylenol, but their capsules were laced with cyanide. The deaths were soon dubbed the \"Tylenol Murders\" and started a frenzy to find the person responsible as fear spread across the country and store owners pulled Tylenol from their shelves."
+    },
+    {
+      "id": "tmdb:235840",
+      "name": "72 Seconds in Rittenhouse Square",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9m7OwS0MQluF4nUcrVTlNoWTIWv.jpg",
+      "type": "series",
+      "releaseInfo": "26-09-2023",
+      "description": "Two men, a chance meeting, and nothing would ever be the same. A city teeters on a knife's edge as this provocative documentary challenges us to reconsider a case that seemed like a no-brainer at first glance. Stream the new docuseries exclusively on Paramount+."
+    },
+    {
+      "id": "tmdb:234620",
+      "name": "Football Must Go On",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hF2Xc5Jlxls1UfCxHhaV2WCGA66.jpg",
+      "type": "series",
+      "releaseInfo": "12-09-2023",
+      "description": "The captivating journey of Shakhtar Donetsk, a Ukrainian football club, as they compete in the 2022-23 UEFA Champions League season against the constant backdrop of war."
+    },
+    {
+      "id": "tmdb:113962",
+      "name": "Lioness",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/rzpHPSEgPTpRs8EHbygwsOw7jC0.jpg",
+      "type": "series",
+      "releaseInfo": "23-07-2023",
+      "description": "Cruz Manuelos, a rough-around-the-edges but passionate young Marine, is recruited to join the CIA's Lioness Engagement Team to help bring down a terrorist organization from within. Joe, the station chief of the Lioness program, is tasked with training, managing and leading her female undercover operatives."
+    },
+    {
+      "id": "tmdb:230271",
+      "name": "I Wanna Rock: The '80s Metal Dream",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/oLROksPg8fCwQQeqMxPIX6JXPNy.jpg",
+      "type": "series",
+      "releaseInfo": "18-07-2023",
+      "description": "While '80s metal is sweeping the U.S., five metal rockers aim to succeed in the world of hairspray and spandex."
+    },
+    {
+      "id": "tmdb:228421",
+      "name": "Average Joe",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gZOvsaKla8PrZ9MXOzJFPLXNl6z.jpg",
+      "type": "series",
+      "releaseInfo": "26-06-2023",
+      "description": "A clue that can save Joe’s family forces Joe and his friends to Africa. From the moment they land chaos erupts and loyalties crumble."
+    },
+    {
+      "id": "tmdb:226712",
+      "name": "Destination: European Nights",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/fP1GdBhf6lcZQg73g8QWOdJ2rr.jpg",
+      "type": "series",
+      "releaseInfo": "06-06-2023",
+      "description": "Through his months-long travels crisscrossing Europe, award-winning soccer journalist and CBS Sports analyst Guillem Balagué offers an exclusive and intimate look at the world’s most prestigious annual soccer tournament, the UEFA Champions League."
+    },
+    {
+      "id": "tmdb:226563",
+      "name": "Love ALLways",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aaJLY3pkewokwPbyBRgO9Vgu2ZY.jpg",
+      "type": "series",
+      "releaseInfo": "02-06-2023",
+      "description": "One pansexual bachelorette is given the chance of a lifetime to find her perfect match."
+    },
+    {
+      "id": "tmdb:222236",
+      "name": "The Family Stallone",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ixyT8oYgT7tcuq4FLo4skZGhdpH.jpg",
+      "type": "series",
+      "releaseInfo": "17-05-2023",
+      "description": "Follow legendary actor Sylvester Stallone with his wife and daughters in a direct access to their daily life."
+    },
+    {
+      "id": "tmdb:224482",
+      "name": "Thalia's Mixtape: El Soundtrack de Mi Vida",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pUiyEwFFCPwKYRXSo85oYDcqUv1.jpg",
+      "type": "series",
+      "releaseInfo": "02-05-2023",
+      "description": "Thalia takes audiences on a musical journey, uncovering the classics that inspired generations of artists and created the current Latin music landscape seen today. Through a combination of interviews, found footage and modern renditions of classic hits by today’s biggest stars, the series revisits the history of Latin music and uncovers the future of the genre in an intimate way not yet seen before."
+    },
+    {
+      "id": "tmdb:138455",
+      "name": "Fatal Attraction",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gXxY9JQOXFBmedggz2fu5YKjIm.jpg",
+      "type": "series",
+      "releaseInfo": "30-04-2023",
+      "description": "An affair threatens the lives of Dan Gallagher and his wife, Beth,  in this deep-dive reimagining of the classic psychosexual thriller which explores fatal attraction and the timeless themes of marriage and infidelity through the lens of modern attitudes toward strong women, personality disorders and coercive control."
+    },
+    {
+      "id": "tmdb:223628",
+      "name": "MTV's Family Legacy",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/afCCTrDWwk0puim56k5HR57C3Pe.jpg",
+      "type": "series",
+      "releaseInfo": "25-04-2023",
+      "description": "A brand new music series that looks back on the most celebrated moments of legendary artists -- from Diddy to *NSYNC -- through the eyes of their kids."
+    },
+    {
+      "id": "tmdb:94617",
+      "name": "Grease: Rise of the Pink Ladies",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dGu8u5F9Cjn9Ij2aMYtGmKHp5m1.jpg",
+      "type": "series",
+      "releaseInfo": "06-04-2023",
+      "description": "In 1954, a time before rock ‘n’ roll ruled, before the T-Birds were the coolest in the school, four fed-up outcasts dare to have fun on their own terms, sparking a moral panic that will change Rydell High forever."
+    },
+    {
+      "id": "tmdb:156819",
+      "name": "Rabbit Hole",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zb5MArsrMxK4mSSLzUmbfcXAc60.jpg",
+      "type": "series",
+      "releaseInfo": "26-03-2023",
+      "description": "Nothing is what it seems when John Weir, a master of deception in the world of corporate espionage, is framed for murder by powerful forces with the ability to influence and control populations."
+    },
+    {
+      "id": "tmdb:208397",
+      "name": "School Spirits",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bcIsJ06LptDahicANKK5XTqobd3.jpg",
+      "type": "series",
+      "releaseInfo": "09-03-2023",
+      "description": "Maddie, a teen stuck in the afterlife investigating her own mysterious disappearance, goes on a crime-solving journey as she adjusts to high school purgatory, but the closer she gets to discovering the truth, the more secrets and lies she uncovers."
+    },
+    {
+      "id": "tmdb:219077",
+      "name": "The Challenge: World Championship",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zinFp4mOzxN1NTj8f2W1BWsQxhR.jpg",
+      "type": "series",
+      "releaseInfo": "08-03-2023",
+      "description": "Champions and MVPs from the various versions of MTV's \"The Challenge\" are brought together to represent their countries and battle for the coveted title of “Challenge World Champion.”"
+    },
+    {
+      "id": "tmdb:221122",
+      "name": "FBI TRUE",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hIahZlyTz6wDtaw3OwaogQlBLqH.jpg",
+      "type": "series",
+      "releaseInfo": "28-02-2023",
+      "description": "A real-life look into FBI agents’ high-pressure world with never-before-seen surveillance video, interrogations with hostage takers and terrorists, and personal photos from the agents’ collections."
+    },
+    {
+      "id": "tmdb:134865",
+      "name": "Wolf Pack",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/rbCANmS1ogweUkIBghP03EHtdHB.jpg",
+      "type": "series",
+      "releaseInfo": "26-01-2023",
+      "description": "When a raging wildfire releases a supernatural creature, four young adults find themselves drawn together under a full moon."
+    },
+    {
+      "id": "tmdb:216316",
+      "name": "Sometimes When We Touch",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sIa1ow0l2CIMe9hqh9EpZ9PNzfi.jpg",
+      "type": "series",
+      "releaseInfo": "03-01-2023",
+      "description": "The untold story of soft rock, whose artists dominated pop music worldwide in the '70s, only to crash and burn in the '80s, eventually experiencing one of the most unlikely comebacks in music history."
+    },
+    {
+      "id": "tmdb:157744",
+      "name": "1923",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zgZRJZvZn5cpsWAB0zMUdad3iZd.jpg",
+      "type": "series",
+      "releaseInfo": "18-12-2022",
+      "description": "Follow a new generation of the Dutton family during the early twentieth century when pandemics, historic drought, the end of Prohibition and the Great Depression all plague the mountain west, and the Duttons who call it home."
+    },
+    {
+      "id": "tmdb:215456",
+      "name": "Sampled",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/f94Il1IDjCe29EyOF0j83x0ERy8.jpg",
+      "type": "series",
+      "releaseInfo": "13-12-2022",
+      "description": "Sampled takes you on tour with world famous musicians as they explore a new city in the days leading up to their show. See the raw, exclusive and unfiltered side to these cities through their eyes, as they're guided by local artists and creatives."
+    },
+    {
+      "id": "tmdb:215460",
+      "name": "The Checkup with Dr. David Agus",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cc3AcaRXQTqEimVSZWabprAeeFa.jpg",
+      "type": "series",
+      "releaseInfo": "06-12-2022",
+      "description": "A-list celebrities share their personal health issues in a series of intimate conversations with Dr. David Agus, a world-renowned medical authority and cancer specialist. With their deeply honest and thoughtful conversations serving as the narrative spine of the show, Dr. Agus will take viewers on an eye-opening and inspirational journey that sheds new light on the most important medical topics from today’s headlines. Full of personal revelations, cutting-edge breakthroughs, game-changing technologies and accessible take-aways, The Checkup with Dr. David Agus will not only change lives, it will save lives."
+    },
+    {
+      "id": "tmdb:153312",
+      "name": "Tulsa King",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+      "type": "series",
+      "releaseInfo": "13-11-2022",
+      "description": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew."
+    },
+    {
+      "id": "tmdb:157747",
+      "name": "Transformers: EarthSpark",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jLwU37QusZDkkOuFNb1TA6NQZNT.jpg",
+      "type": "series",
+      "releaseInfo": "11-11-2022",
+      "description": "The Malto Family’s world turns upside down when the Terrans, the first Earthborn Transformers robots, spark to life. The Terrans will forge an alliance between the human Malto family and the legendary Autobots, uniting them in a shared mission."
+    },
+    {
+      "id": "tmdb:195879",
+      "name": "The Real Love Boat",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tbxa4IiDgDVVPRmbq42OujHkRrY.jpg",
+      "type": "series",
+      "releaseInfo": "05-10-2022",
+      "description": "Inspired by the long-running scripted classic about vacationers aboard a luxury Princess Cruises ship, it’s full-steam ahead on CBS for The Real Love Boat. And it’s all about romance, chronicling the adventures of real-life singles brought together for a Mediterranean voyage in search of The One. Assuming they navigate the compatibility and chemistry challenges along the way, only one lucky couple will win a cash bounty and ultimate luxury Princess Cruise. The Real Love Boat —come aboard, they’re expecting you."
+    },
+    {
+      "id": "tmdb:210091",
+      "name": "11 Minutes",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6tGsPlNcqDlduY267EP5jMRFnff.jpg",
+      "type": "series",
+      "releaseInfo": "27-09-2022",
+      "description": "A four-part documentary that takes viewers inside the heart-stopping stories of terror and survival experienced by those who were at the 2017 Route 91 Harvest Music Festival in Las Vegas."
+    },
+    {
+      "id": "tmdb:210805",
+      "name": "Tyler Perry's Zatima",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/mccoy3vzuTHucJXkBL27SqcyAvv.jpg",
+      "type": "series",
+      "releaseInfo": "21-09-2022",
+      "description": "Zac and Fatima take a huge step to strengthen their bond, but new friends and past actions interfere with their blossoming relationship."
+    },
+    {
+      "id": "tmdb:208804",
+      "name": "My Dream Quinceañera",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4UHdgwsRU4WIGYyF8KaNNeMXmyh.jpg",
+      "type": "series",
+      "releaseInfo": "16-09-2022",
+      "description": "Three Southern Californian teens – Bayle Delgado, Romi Herrada and Angelica Luna – go through simultaneous fun and drama-filled journeys to celebrate the coming-of-age birthday parties of their dreams while expert quinceañera planner Maria Perez helps make all their quince wishes come true."
+    },
+    {
+      "id": "tmdb:203489",
+      "name": "Mike Judge's Beavis and Butt-Head",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/75am8jsmRHHcpIPkm4RyrMn851A.jpg",
+      "type": "series",
+      "releaseInfo": "04-08-2022",
+      "description": "Two teenage heavy-metal music fans occasionally do idiotic things because they're bored. For them, everything is \"cool\" or \"sucks.\""
+    },
+    {
+      "id": "tmdb:157742",
+      "name": "All Star Shore",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eT8BpxEIJqbBRztWBloHMKfO0bv.jpg",
+      "type": "series",
+      "releaseInfo": "29-06-2022",
+      "description": "14 of the world’s biggest reality superstars from some of television’s most iconic series – “Jersey Shore,” “Love Is Blind,” “RuPaul’s Drag Race,” “Geordie Shore,” “Acapulco Shore,” “Rio Shore,” and “Bachelor in Paradise” – come together for an epic vacation at the ultimate shore house in the Canary Islands, to battle it out for a cash prize and global bragging rights."
+    }
+  ]
+}

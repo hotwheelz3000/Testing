@@ -1,0 +1,19 @@
+{
+  "id": "com.hotwheelz3000.network.2552",
+  "version": "1.0.0",
+  "name": "Apple TV - Recent TV Shows",
+  "description": "Newest shows on this network, from TMDB",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "network"
+  ],
+  "catalogs": [
+    {
+      "type": "network",
+      "id": "2552",
+      "name": "Apple TV - Recent TV Shows"
+    }
+  ]
+}

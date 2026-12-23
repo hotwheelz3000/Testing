@@ -1,0 +1,800 @@
+{
+  "metas": [
+    {
+      "id": "tmdb:345210",
+      "name": "Overkill: What Happened to Todd Stermer?",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zccrDxyGI2Jb2iVNXRk3wzXHdSm.jpg",
+      "type": "series",
+      "releaseInfo": "09-12-2026",
+      "description": "A family in turmoil. Suspicion at every turn. And a house divided. When a beloved husband is burned alive, his wife swears it’s an accident, and the family is left bitterly torn apart over who’s to blame."
+    },
+    {
+      "id": "tmdb:339503",
+      "name": "The Circle",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2y0LB12EE1QMu6nuFVgGjj6dVAb.jpg",
+      "type": "series",
+      "releaseInfo": "17-11-2026",
+      "description": "This social experiment brings together everyday players and celebrities to compete side by side in a game of popularity where identity is ever-changing, and anyone can be anyone. Filmed in real time, the series gives viewers exclusive access as twists and player ratings unfold, with audience votes shaping the game. This fresh take supercharges the original's signature mix of strategy and deception into an addictive experience built for today's always-on audience."
+    },
+    {
+      "id": "tmdb:345698",
+      "name": "Nayi Manzil (TV Series)",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zN8TgwPSUR39MPx3XmZrnRugSNx.jpg",
+      "type": "series",
+      "releaseInfo": "13-11-2026",
+      "description": "In Pakistan's fast-growing tech world, ambitious entrepreneurs pursue success through startups, innovation, and investment while facing fierce competition, financial risks, betrayal, and corporate rivalries."
+    },
+    {
+      "id": "tmdb:320507",
+      "name": "The Secret Lives of Mormon Wives: Orange County",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/rEcJkRhfs663zsjWCJhtsbRWv7g.jpg",
+      "type": "series",
+      "releaseInfo": "12-11-2026",
+      "description": "A new group of dynamic young mothers in Orange County collide in a community where beliefs are not just their religion; they are their identity. While some defend their way of life, fighting against modernity, others embrace change, becoming a platform to disrupt the status quo. Scandals and secrets will be revealed, facades will crumble, and families and friendships will change forever on both sides of the battlefield as this group of strong, game-changing influencers comes together to build their answer to #MomTok."
+    },
+    {
+      "id": "tmdb:344244",
+      "name": "Mother Knows Murder with Niecy Nash-Betts & Dia La Ren",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/blOAThUGMLYPjkSgTh2hT2z0PrK.jpg",
+      "type": "series",
+      "releaseInfo": "10-11-2026",
+      "description": "A true-crime series and podcast hosted by actress Niecy Nash-Betts and her daughter, Dia La Ren Nash."
+    },
+    {
+      "id": "tmdb:340053",
+      "name": "Get Huge: Looksmaxxing to Death",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9qODvXSjoQmRKU9Xp24Oiucv9aZ.jpg",
+      "type": "series",
+      "releaseInfo": "10-11-2026",
+      "description": "An unflinching portrait of masculinity in the influencer age, where extreme biohacking, online performance and a series of suspicious deaths converge."
+    },
+    {
+      "id": "tmdb:341813",
+      "name": "The Well",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kJxlDirpnTUnmVpqGAgl0dxM4VQ.jpg",
+      "type": "series",
+      "releaseInfo": "09-11-2026",
+      "description": "Before an aging serial killer on death row takes his secrets to the grave, a team of detectives in California's rural Central Valley are thrust back into the decades-old \"Speed Freak Killers\" mystery. Guided by one of the killers himself, the female-led team hunts for undiscovered victims and seeks atonement for their department's past mistakes."
+    },
+    {
+      "id": "tmdb:345281",
+      "name": "All's Fair Official Podcast",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6ttzTqp1VcZLN99gf0iW7M3ndmR.jpg",
+      "type": "series",
+      "releaseInfo": "04-11-2026",
+      "description": "Katz talks with cast and crew about season 2's plots, clothes, and set stories"
+    },
+    {
+      "id": "tmdb:334708",
+      "name": "Desperately Devoted",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/oxYZkiHFTSvSecYcJU03tTJ1uuD.jpg",
+      "type": "series",
+      "releaseInfo": "02-11-2026",
+      "description": "Teri Hatcher reunites with her former on-screen daughter Andrea Bowen and her real-life daughter Emerson Tenney to revisit Desperate Housewives, reflecting on its most memorable storylines, characters and behind-the-scenes moments."
+    },
+    {
+      "id": "tmdb:334887",
+      "name": "The Mob",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/p7Z3iK7g3ZEOm60h121fvtDmA3f.jpg",
+      "type": "series",
+      "releaseInfo": "26-10-2026",
+      "description": "Celebrities compete in mob-themed challenges at an Italian villa for $250,000. They elect a don who controls eliminations and prize money. As power demands loyalty, contestants must decide whether to support the don or overthrow them."
+    },
+    {
+      "id": "tmdb:337609",
+      "name": "Swipe Right on the Devil",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/oW8Bz7jYpJ6Z7IktvXMym9hdgci.jpg",
+      "type": "series",
+      "releaseInfo": "22-10-2026",
+      "description": "Revisits the 2017 murder of 24-year-old Sydney Loofe, who disappeared and was later found dead after going on a Tinder date with Bailey Boswell."
+    },
+    {
+      "id": "tmdb:275139",
+      "name": "Phony",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/iCyQc8cSSHkxUHbkvzbC77owALt.jpg",
+      "type": "series",
+      "releaseInfo": "20-10-2026",
+      "description": "After waking up from a freak car accident, Sonny discovers that his mother has been replaced by an impostor."
+    },
+    {
+      "id": "tmdb:338577",
+      "name": "Cold Case Files: Murder in Paradise",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hKmfZM9QoAEKCfRZxmYQ2FOEEZy.jpg",
+      "type": "series",
+      "releaseInfo": "14-10-2026",
+      "description": "From the beaches of Puerto Rico, the islands of Florida, and the coastal playgrounds of California and Mexico, this series uncovers cases where relationships turn deadly, fortunes are at stake, and the truth is often buried beneath money, influence, and silence."
+    },
+    {
+      "id": "tmdb:334709",
+      "name": "Fake Doctors, Real Friends with Zach and Donald",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/rBL04exdInHWTlcoqCVIrXcCm2a.jpg",
+      "type": "series",
+      "releaseInfo": "01-10-2026",
+      "description": "Scrubs stars and longtime friends Zach Braff and Donald Faison revisit the beloved hospital comedy episode by episode, sharing behind-the-scenes stories, memories from the set and conversations with cast members and fans."
+    },
+    {
+      "id": "tmdb:334707",
+      "name": "American Horror Story Official Podcast",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8ustmzB6e36Frm3X3skX0iN2Q85.jpg",
+      "type": "series",
+      "releaseInfo": "24-09-2026",
+      "description": "Go deeper into the terrifying world of American Horror Story: 13 as each new episode is unpacked through discussions of its biggest twists, returning characters, hidden details and the stories behind the season’s latest nightmares."
+    },
+    {
+      "id": "tmdb:334715",
+      "name": "Thanks Dad with Ego Nwodim",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/yAwVbaFO4HsfQDm0kgoKIU8yVn8.jpg",
+      "type": "series",
+      "releaseInfo": "07-09-2026",
+      "description": "Ego Nwodim sits down with comedians, actors, musicians, athletes and other guests for funny and heartfelt conversations about fathers, family, mentorship and the people who helped shape their lives."
+    },
+    {
+      "id": "tmdb:334710",
+      "name": "StraightioLab",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3l8Irngoc6kk3ysViPbDEZsqByr.jpg",
+      "type": "series",
+      "releaseInfo": "07-09-2026",
+      "description": "Comedians George Civeris and Sam Taggart hilariously examine the strange universe of “straight culture,” treating everything from gender reveals and fraternities to the military and themed restaurants like mysterious sociological phenomena."
+    },
+    {
+      "id": "tmdb:334054",
+      "name": "The Scream Murder: A True Teen Horror Story Podcast",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/c1dCQ9ge4Kj9z8LSjLms7KC5AYc.jpg",
+      "type": "series",
+      "releaseInfo": "04-09-2026",
+      "description": "Scream Murder: A True Teen Horror Story producers Pat Rogers and Conor McCarthy take a deeper look at the killing of 16-year-old Cassie Stoddart. On a Friday, she went to her aunt’s house to dogsit. Sunday, she was found dead, stabbed 30 times. A murder plot too shocking to believe, except it was all recorded. With exclusive access, and never-before-seen interviews, Pat and Conor take an unprecedented deep dive into the search for Cassie's killer as teenage insecurities and horror movies contort into something terrible."
+    },
+    {
+      "id": "tmdb:335912",
+      "name": "The UnBelievable:  Encounters with Dan Aykroyd",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8NF55AAaXUMEj8pQxffyHopoXWW.jpg",
+      "type": "series",
+      "releaseInfo": "01-09-2026",
+      "description": "What happens when an ordinary day takes a truly extraordinary turn? Dan Aykroyd dives into history's strangest brushes with the unexplained—from alleged alien abductions and cryptid sightings to haunted houses, ghostly visitors, and demonic possessions. Whether you call them impossible, paranormal, or just plain weird, these are the encounters that left witnesses rattled, investigators scratching their heads, and skeptics wondering if there might be more out there than we can explain."
+    },
+    {
+      "id": "tmdb:333058",
+      "name": "Welcome to the Family: The Murder of Dan Markel",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5EtHGrVmuFmfaVdRJbvpjkqN4vd.jpg",
+      "type": "series",
+      "releaseInfo": "01-09-2026",
+      "description": "How far would you go for your family? The brutal murder of a prominent law professor in Tallahassee, Florida reveals the dark secrets of a wealthy family. A series of larger-than-life suspects leads to a mind-bending story of a murder-for-hire-plot, a messy custody battle, ex-lovers – and family dentistry. With exclusive access to those at the center of this extraordinary story, many of whom have never spoken before, this is the definitive telling of a case which took 11 years to solve."
+    },
+    {
+      "id": "tmdb:330438",
+      "name": "The Girls: A Khloé Kardashian Project",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8P12ytuz41DKCBSpjX3Ntev177Z.jpg",
+      "type": "series",
+      "releaseInfo": "21-08-2026",
+      "description": "They're building empires. They're building families. They're always unfiltered. Welcome to The Girls, where Khloé Kardashian's inner circle of real-life besties are raising babies, running businesses, and surviving brutally honest group chats. From surprise proposals to solo parenting, glam getaways to growing pains, this is the new era of reality TV where the chaos is couture — and the bonds are unbreakable."
+    },
+    {
+      "id": "tmdb:331877",
+      "name": "Disney+ Hulu Throwbacks Podcast",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/b0shItpkSRFstofksn6WLLGsryn.jpg",
+      "type": "series",
+      "releaseInfo": "06-08-2026",
+      "description": "A nostalgic deep dive into the iconic movies and shows that defined a generation. In each episode, hosts Sherry Cola and Cierra Ramirez are joined by special guests who were on the sets where the magic first happened. They answer burning questions, play games, and finally spill the behind-the-scenes stories."
+    },
+    {
+      "id": "tmdb:289324",
+      "name": "Star Wars: Visions Presents - The Ninth Jedi",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/AthqHRKJFOIbLa459I3D5yHdrQL.jpg",
+      "type": "series",
+      "releaseInfo": "05-08-2026",
+      "description": "Kara and her ragtag Jedi crew seek out to find worthy Jedi to fight against an increasingly powerful warlord."
+    },
+    {
+      "id": "tmdb:320399",
+      "name": "ESPN Jeopardy!",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6eSrLFFehma3rB9EJf7uFPD6m5B.jpg",
+      "type": "series",
+      "releaseInfo": "31-07-2026",
+      "description": "In this ESPN-themed spin-off of America's Favorite Quiz Show, ESPN talent faces off to experience the thrill of victory and the agony of defeat in a new arena: the Alex Trebek Stage."
+    },
+    {
+      "id": "tmdb:330292",
+      "name": "20/20 Britain's Most Notorious Crime Investigations",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xvJXaJbpsLLe0fHSrRBwt81ZuH5.jpg",
+      "type": "series",
+      "releaseInfo": "30-07-2026",
+      "description": "Each film revisits a renowned British case with exclusive interviews and fresh revelations taking viewers beyond the headlines into the heart of the story."
+    },
+    {
+      "id": "tmdb:287238",
+      "name": "Furious",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xnxxrEKtBaIcI1ewq50pLkOMU6u.jpg",
+      "type": "series",
+      "releaseInfo": "27-07-2026",
+      "description": "FBI agent Alice Black is on the hunt for a mysterious and calculating female serial killer. Both walk their own paths toward justice, and as their lives start to intertwine, the line between right and wrong begins to blur."
+    },
+    {
+      "id": "tmdb:328710",
+      "name": "Rabbit Hole",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4IoMXdraN4SZsxr9mzuwGQbj080.jpg",
+      "type": "series",
+      "releaseInfo": "13-07-2026",
+      "description": "The first-of-its-kind variety show packed with epic challenges and chaos. High-stakes, high-key hilarious, we're going down the Rabbit Hole with your favorite creators like Topper Guild, Jesser, Dan Rhodes, Papa Jake, Matthew Beem, Mackenzie Turner, ExtraEmily, and so many more!"
+    },
+    {
+      "id": "tmdb:256694",
+      "name": "Adventure Time: Side Quests",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9CzcOB5J2ld2mIRMzHIwYGYx1Cn.jpg",
+      "type": "series",
+      "releaseInfo": "29-06-2026",
+      "description": "Young hero Finn and his magical dog best friend Jake embark on adventures across the fantastical land of Ooo — partying with cloud people and punching evil in the butt along the way."
+    },
+    {
+      "id": "tmdb:321623",
+      "name": "The Season",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kPz9M2hbZVRue9bbZAHKB9RrXox.jpg",
+      "type": "series",
+      "releaseInfo": "17-06-2026",
+      "description": "A group of friends in Hong Kong's elite boating scene find their summer getaway descending into betrayal and power plays as hidden agendas surface."
+    },
+    {
+      "id": "tmdb:325394",
+      "name": "This Was SportsCenter: Stories from the Set",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/PpZxvOQxUMfLhvIceYFOtLt6KO.jpg",
+      "type": "series",
+      "releaseInfo": "05-06-2026",
+      "description": "Go behind the scenes of the iconic SportsCenter set and newsroom during the late 1990s and early 2000s with firsthand stories and memories from many of the personalities who helped define the show's cultural impact."
+    },
+    {
+      "id": "tmdb:324562",
+      "name": "Squatters: Get the F*** Out of My House",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/yIhz2K69CdyyP5gxskI2L7AQW89.jpg",
+      "type": "series",
+      "releaseInfo": "04-06-2026",
+      "description": "Experienced squatters are exploiting legal loopholes to live rent-free while homeowners across America fight impossible battles to evict them. From con artists to an extremist, these manipulators weaponize the law and devastate lives."
+    },
+    {
+      "id": "tmdb:284725",
+      "name": "Not Suitable for Work",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hpucDFIvWwcn6sXk8EOEX0dbY0C.jpg",
+      "type": "series",
+      "releaseInfo": "02-06-2026",
+      "description": "Follow five work-obsessed twenty-somethings striving for professional success and, if they have time, personal happiness in Manhattan's most glamorous neighborhood, Murray Hill."
+    },
+    {
+      "id": "tmdb:323010",
+      "name": "Hey Jonas!",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cQy7WtYl0Oj1OdefrUj7h1ITpTy.jpg",
+      "type": "series",
+      "releaseInfo": "19-05-2026",
+      "description": "It's the Jonas Brothers you know... music, music, music, yes, brothers. Now, it is a fact that we have been given another form of distraction, it is disrespectful, and the thing is, we are not bothered by it. Continue at the pace at which the Jonas Brothers were conducting in-depth conversations for a while, like they are doing now."
+    },
+    {
+      "id": "tmdb:321960",
+      "name": "The Nightmare Upstairs: What Happened to Ty and Bryn?",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ijUqXJ8SpOyZo3BvfXqooHyQb7S.jpg",
+      "type": "series",
+      "releaseInfo": "19-05-2026",
+      "description": "When allegations of abuse irrevocably fracture a Utah family, a bitter custody battle ensues. After the court orders the children into a controversial reunification program, Ty and Bryn take matters into their own hands by barricading themselves in a bedroom for 54 days, livestreaming their protest, and turning an intimate family crisis into a national viral reckoning."
+    },
+    {
+      "id": "tmdb:321564",
+      "name": "Star Wars: The Mandalorian and Grogu | A Special Look",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2YI9C4Ynr952BQj0e9qe6V5P6p8.jpg",
+      "type": "series",
+      "releaseInfo": "04-05-2026",
+      "description": "Get ready for \"Star Wars: The Mandalorian and Grogu | A Special Look,\" only in theaters."
+    },
+    {
+      "id": "tmdb:320579",
+      "name": "The Cult of NatureBoy",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9I5vN4vTEA8NWjr9J6iVrFnqo99.jpg",
+      "type": "series",
+      "releaseInfo": "28-04-2026",
+      "description": "In 2016, a rising social media star named Eligio Bishop, also known as “NatureBoy,” used his platforms to recruit followers into a group he called Carbon Nation, encouraging them to abandon their families and join his vision of a self-proclaimed Black utopia. What began as an alternative lifestyle community quickly evolved into something far more sinister."
+    },
+    {
+      "id": "tmdb:334812",
+      "name": "Get Real",
+      "type": "series",
+      "releaseInfo": "23-04-2026",
+      "description": "Familiar reality-TV personalities sit down for unfiltered conversations about fame, relationships, scandals and what really happens when the cameras stop rolling."
+    },
+    {
+      "id": "tmdb:334809",
+      "name": "We're Here to Help",
+      "type": "series",
+      "releaseInfo": "20-04-2026",
+      "description": "Jake Johnson and Gareth Reynolds attempt to solve real callers’ strange, awkward and sometimes surprisingly complicated problems with questionable but very enthusiastic advice."
+    },
+    {
+      "id": "tmdb:319039",
+      "name": "4x20: Quick Hits",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6DgGaWPAv3VIlfOVoJbrYfaNYOu.jpg",
+      "type": "series",
+      "releaseInfo": "20-04-2026",
+      "description": "This anthology series made up of four, twenty-minute films highlights what is arguably the world’s most beloved plant and the people who love it."
+    },
+    {
+      "id": "tmdb:279471",
+      "name": "Malcolm in the Middle: Life's Still Unfair",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4uXAZRYtcMfoX2XtY1gcUxLHhjj.jpg",
+      "type": "series",
+      "releaseInfo": "10-04-2026",
+      "description": "After shielding himself and his daughter from his family for over a decade, Malcolm is dragged back into their orbit when Hal and Lois demand his presence at their 40th anniversary party."
+    },
+    {
+      "id": "tmdb:287527",
+      "name": "The Testaments",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xVsFopLisBoiKdXXecaNTN4pJ9A.jpg",
+      "type": "series",
+      "releaseInfo": "08-04-2026",
+      "description": "Growing up in Gilead is all they have ever known. As a new generation of young women grapple with the bleak future that awaits them, they will be forced to search for allies, new and old, to help in their fight for freedom."
+    },
+    {
+      "id": "tmdb:318466",
+      "name": "American Idol Official Podcast",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6nLgwEeBbyhWHXoZOGxjp2hVPJB.jpg",
+      "type": "series",
+      "releaseInfo": "01-04-2026",
+      "description": "This podcast, hosted by Danielle Fishel, dives deeper into America’s most iconic music competition series, exploring the performances everyone’s talking about, and offering exclusive interviews, behind-the-scenes insights, and expert analysis of the judges’ critiques."
+    },
+    {
+      "id": "tmdb:313721",
+      "name": "Dear Killer Nannies",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bGRezoCqNtiKwNDB9hszImOs6ut.jpg",
+      "type": "series",
+      "releaseInfo": "01-04-2026",
+      "description": "Juan Pablo, Pablo Escobar's son, has an atypical childhood and lives surrounded by hitmen who work as his nannies. He idealizes his father, considering him a benefactor, but as he grows up, he learns that his father is, in fact, a criminal."
+    },
+    {
+      "id": "tmdb:296052",
+      "name": "Love Overboard",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/n0g77r75qL6NpEh2TXZGiOiUTVP.jpg",
+      "type": "series",
+      "releaseInfo": "26-03-2026",
+      "description": "Step aboard the ultimate luxury yacht, where sexy singles are ready to mix and mingle ... and find love. But there's a twist ... gaining access to the yacht's extravagant amenities won't be so simple. As the journey unfolds, romance ignites; alliances form; and hearts are shattered. In the end, only one couple will reign supreme. Who will rise to the top, and who will be left stranded?"
+    },
+    {
+      "id": "tmdb:312508",
+      "name": "Girl on the Run: The Hunt for America's Most Wanted Woman",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/mIulwU6WSgMDyhq1hXBHu1Pliqp.jpg",
+      "type": "series",
+      "releaseInfo": "19-02-2026",
+      "description": "When convicted double murderer Sarah Pender escapes from a maximum-security prison in Indiana, a nationwide manhunt is immediately launched. Charged alongside her former boyfriend, who pled guilty, for the murder of a young couple, Pender has vanished, igniting fear, fascination, and a relentless pursuit that stretches across state lines."
+    },
+    {
+      "id": "tmdb:318419",
+      "name": "Paradise: Official Podcast",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3btPk5vUs9waWKSPTYwGefmKMKg.jpg",
+      "type": "series",
+      "releaseInfo": "16-02-2026",
+      "description": "Paradise actor, superfan and family member Ryan Michelle Bathé talks to the cast and crew that brought the spellbinding second season to life, from the show's biggest stars, like her husband Sterling K. Brown, to creator Dan Fogelman, and beyond."
+    },
+    {
+      "id": "tmdb:318418",
+      "name": "Love Story: John F. Kennedy Jr. & Carolyn Bessette Official Podcast",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7kCQaBaeNPu00pl3loRQMtPd9ll.jpg",
+      "type": "series",
+      "releaseInfo": "12-02-2026",
+      "description": "Join host Evan Ross Katz on FX’s Love Story: John F. Kennedy Jr. & Carolyn Bessette Official Podcast featuring Sarah Pidgeon, Paul Anthony Kelly, Grace Gummer and Naomi Watts with Creator, EP, Writer Connor Hines, Alex DiGerlando, and Rudy Mance."
+    },
+    {
+      "id": "tmdb:131142",
+      "name": "Love Story",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qp67ixTkVd4MEhMZhGorFoOXRxl.jpg",
+      "type": "series",
+      "releaseInfo": "12-02-2026",
+      "description": "An anthology of sweeping true love stories that captured the world’s attention."
+    },
+    {
+      "id": "tmdb:319475",
+      "name": "NFL Draft Daily",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/x549RfO7SFeqnJzKX6pD1nRZlEe.jpg",
+      "type": "series",
+      "releaseInfo": "11-02-2026",
+      "description": "A daily draft-focused show covering prospects, mock drafts, and analysis."
+    },
+    {
+      "id": "tmdb:312506",
+      "name": "The Scream Murder: A True Teen Horror Story",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pIC0ekeWk1KKVN7j5eEGC8AIV8n.jpg",
+      "type": "series",
+      "releaseInfo": "11-02-2026",
+      "description": "When high school student Cassie Stoddart is found stabbed to death in a house on the outskirts of Pocatello, Idaho, the community is gripped by fear that a random killer is on the loose. Police retrace Cassie's final hours and focus on three classmates that were the last people to see her alive. As the investigation narrows, detectives uncover a shocking buried video tape that reframes the case, raising the unthinkable question of whether 16-year-olds could have committed such a brutal crime."
+    },
+    {
+      "id": "tmdb:318652",
+      "name": "The Beauty: Official Podcast",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbEkBLwtL0XX7ANzVD2VCclQLGM.jpg",
+      "type": "series",
+      "releaseInfo": "21-01-2026",
+      "description": "Join host Evan Ross Katz on the Official Podcast for FX’s hottest new series The Beauty, taking you behind the scenes with its amazing stars - Evan Peters, Anthony Ramos, Jeremy Pope, Ashton Kutcher, Rebecca Hall, Bella Hadid, Meghan Trainor, Isabella Rossellini, Jessica Alexander, and Ari Graynor as they discuss the show’s most jaw dropping moments."
+    },
+    {
+      "id": "tmdb:273160",
+      "name": "The Beauty",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tZTG2PPAukzksPkiQV9c4suIQXk.jpg",
+      "type": "series",
+      "releaseInfo": "21-01-2026",
+      "description": "The world of high fashion turns dark when international supermodels begin dying in gruesome and mysterious ways. FBI Agents Cooper Madsen and Jordan Bennett are sent to Paris to uncover the truth. As they delve deeper into the case, they uncover a sexually transmitted virus that transforms ordinary people into visions of physical perfection, but with terrifying consequences."
+    },
+    {
+      "id": "tmdb:318651",
+      "name": "Tell Me Lies: Official Podcast",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dKBHB275ZbSGpTbWKrRChfsz14U.jpg",
+      "type": "series",
+      "releaseInfo": "05-01-2026",
+      "description": "Host Stassi Schroeder digs into the drama with the cast, crew, and fans of Tell Me Lies through piercing recaps, behind-the-scenes buzz, and insider deep dives into the characters, music, costumes, and stories behind the show’s most unforgettable moments."
+    },
+    {
+      "id": "tmdb:305875",
+      "name": "Sex, Money, Murder",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3jieiz0Gktuf3KQEYDqxsvV49ZO.jpg",
+      "type": "series",
+      "releaseInfo": "17-11-2025",
+      "description": "A riveting true crime series that chronicles some of the most shocking stories of murder, deceit and scandal hidden within the fabric of America’s most notorious strip clubs. Each episode uncovers the true accounts of jaw-dropping homicides within these sanctuaries of seduction."
+    },
+    {
+      "id": "tmdb:258742",
+      "name": "All's Fair",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/igHpitLtbzBG7EyNZhF9vPYm6PK.jpg",
+      "type": "series",
+      "releaseInfo": "04-11-2025",
+      "description": "A team of female divorce attorneys leave a male-dominated firm to open their own powerhouse practice. Fierce, brilliant, and emotionally complicated, they navigate high-stakes breakups, scandalous secrets, and shifting allegiances—both in the courtroom and within their own ranks. In a world where money talks and love is a battleground, these women don't just play the game—they change it."
+    },
+    {
+      "id": "tmdb:318512",
+      "name": "Murdaugh: Death in the Family Official Podcast",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2FYKfpvqbOoz05ZydJ43ebASNPL.jpg",
+      "type": "series",
+      "releaseInfo": "15-10-2025",
+      "description": "Go behind the scenes with the creators, cast and crew of the Hulu Original series Murdaugh: Death in the Family.  Investigative journalist and host of the hit podcast True Sunlight, Mandy Matney provides a unique perspective on the stranger than fiction story and how it went from true crime podcast to television inspiration."
+    },
+    {
+      "id": "tmdb:270734",
+      "name": "Murdaugh: Death in the Family",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/fqNT4hsPdA0999NEMuLVeja4Cm2.jpg",
+      "type": "series",
+      "releaseInfo": "15-10-2025",
+      "description": "Maggie and Alex enjoy a lavish life of privilege as members of one of South Carolina's most powerful legal dynasties. But when their son Paul is involved in a deadly boat crash, the family is faced with a test unlike any they've ever encountered. As details come to light and new challenges emerge, the family's connections to several mysterious deaths raise questions which threaten everything Maggie and Alex hold dear."
+    },
+    {
+      "id": "tmdb:247168",
+      "name": "Chad Powers",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aXetUcD4wfalCj90QmT6kSvwO6D.jpg",
+      "type": "series",
+      "releaseInfo": "30-09-2025",
+      "description": "Eight years after an unforgivable mistake nukes his promising college football career, hotshot quarterback Russ Holliday tries to resurrect his dreams by disguising himself as Chad Powers - a talented oddball who walks on to the struggling South Georgia Catfish."
+    },
+    {
+      "id": "tmdb:295755",
+      "name": "Death in Apartment 603: What Happened to Ellen Greenberg?",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/l8WXZDUihRDJuEMUCue6VUEx2gt.jpg",
+      "type": "series",
+      "releaseInfo": "29-09-2025",
+      "description": "Ellen Greenberg was found dead with 20 stab wounds. Philadelphia ruled it suicide. This three-part series follows her family's quest to find the truth."
+    },
+    {
+      "id": "tmdb:300417",
+      "name": "Into the Void: Life, Death and Heavy Metal",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kCy8anrdjQHjdveW9M9bf7qRx57.jpg",
+      "type": "series",
+      "releaseInfo": "22-09-2025",
+      "description": "Explore the epic struggles and the cultural impacts made by Heavy Metal's most compelling artists. Their intensely personal stories about finding success offer an intoxicating combo of volume and distortion delivered via pulsating tales of murder, addiction, rebellion and redemption."
+    },
+    {
+      "id": "tmdb:318468",
+      "name": "Dancing with the Stars Official Podcast",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hgAA36tV6L9DkfNLEo4ruZPKxIs.jpg",
+      "type": "series",
+      "releaseInfo": "18-09-2025",
+      "description": "Step behind the curtain of America's favorite dance competition with this podcast. Each week, join Joey Graziadei as he brings exclusive cast interviews, special guests, behind-the-scenes insights, and expert breakdowns of the performances. Whether a longtime fan or new to the ballroom, this is the all-access pass to the magic."
+    },
+    {
+      "id": "tmdb:223326",
+      "name": "Tempest",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cCSOw482P0el3ioDnZEDhggrQoj.jpg",
+      "type": "series",
+      "releaseInfo": "10-09-2025",
+      "description": "Seo Munju, a highly accomplished diplomat and former ambassador to the United Nations, and Sanho, an international special agent shrouded in a veil of secrets, race to uncover the truth behind an attack that threatens the future stability of the Korean peninsula."
+    },
+    {
+      "id": "tmdb:318497",
+      "name": "Only Murders in the Building: Official Podcast",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6FUCSYJwvXAdFVh4kN5poChdCpv.jpg",
+      "type": "series",
+      "releaseInfo": "09-09-2025",
+      "description": "A witty and revealing video and audio podcast hosted by Michael Cyril Creighton that takes fans behind the scenes of Only Murders in the Building season five—unpacking each episode with the cast and crew through never-before-heard stories, hidden details, and playful on-set moments that celebrate the mystery, comedy, and charm of the Arconia."
+    },
+    {
+      "id": "tmdb:298616",
+      "name": "Memphis to the Mountain",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lglVpVZ8QtkH4QNtB9OMbeHljnS.jpg",
+      "type": "series",
+      "releaseInfo": "05-09-2025",
+      "description": "From the grit of South Memphis, a group of young climbers set out to scale a 16,000-ft rock tower on Mt. Kenya—defying the limits of their world and themselves, and confronting thin air, raw fear, and the climb toward self-discovery."
+    },
+    {
+      "id": "tmdb:248416",
+      "name": "The Twisted Tale of Amanda Knox",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/udxkpbqBsVS4Hnrfn4HabDKKxb5.jpg",
+      "type": "series",
+      "releaseInfo": "20-08-2025",
+      "description": "Amanda Knox arrives in Italy for her study abroad only to be wrongfully imprisoned for murder weeks later. Follow Knox's relentless fight to prove her innocence and reclaim her freedom and examines why authorities and the world stood so firmly in judgment."
+    },
+    {
+      "id": "tmdb:297203",
+      "name": "Stalking Samantha: 13 Years of Terror",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/oAgWqCUgKMJ7C6vU0Fuvkb9iLHg.jpg",
+      "type": "series",
+      "releaseInfo": "19-08-2025",
+      "description": "Chained in a soundproof box by the man who stalked her for over a decade, Samantha must rely on her mind to survive. As she escapes, she faces a brutal choice: put Christopher behind bars on lesser charges or risk everything in pursuit of justice."
+    },
+    {
+      "id": "tmdb:296509",
+      "name": "Are You My First?",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lzRj1QstbBESUvjQD3f29uSPBmy.jpg",
+      "type": "series",
+      "releaseInfo": "18-08-2025",
+      "description": "In this ground-breaking new dating experiment, the largest, hottest group of virgins ever assembled search for intimacy, love– and maybe their first–in a tropical paradise designed just for them."
+    },
+    {
+      "id": "tmdb:296258",
+      "name": "Limitless: Live Better Now",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7hrSPQvKigaYoAE35zeOkqARc8X.jpg",
+      "type": "series",
+      "releaseInfo": "15-08-2025",
+      "description": "Chris Hemsworth takes on epic challenges to reveal ways we can all live better today."
+    },
+    {
+      "id": "tmdb:157239",
+      "name": "Alien: Earth",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/yueXS3q8BtoWekcHOATFHicLl3e.jpg",
+      "type": "series",
+      "releaseInfo": "12-08-2025",
+      "description": "When the mysterious deep space research vessel USCSS Maginot crash-lands on Earth, Wendy and a ragtag group of tactical soldiers make a fateful discovery that puts them face-to-face with the planet's greatest threat."
+    },
+    {
+      "id": "tmdb:296939",
+      "name": "Ted Bundy: Dialogue with the Devil",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1TOKFnxholmpKhZypUehL076R9l.jpg",
+      "type": "series",
+      "releaseInfo": "07-08-2025",
+      "description": "In 1984, Ted Bundy offers to help catch the Green River Killer--launching a chilling game of cat and mouse with detective Robert Keppel. Featuring never-before-heard tapes, this is a gripping descent into one of history's darkest minds."
+    },
+    {
+      "id": "tmdb:297132",
+      "name": "Capturing Their Killer: The Girls on the High Bridge",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3zt70vdSOmTGxbduzDPPFhlD0iS.jpg",
+      "type": "series",
+      "releaseInfo": "05-08-2025",
+      "description": "In the bucolic town of Delphi, Indiana, 13-year-old Abigail Williams and 14-year-old Liberty German set out for a walk on a warm February afternoon in 2017 - and never came home. Their bodies were discovered the next day in a wooded area not far from the trail, setting off a five-year-long search that gripped the nation and haunted this close-knit community."
+    },
+    {
+      "id": "tmdb:294835",
+      "name": "Mr. & Mrs. Murder",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tLeT49hi75R4pj8wgvPJkVq2MMF.jpg",
+      "type": "series",
+      "releaseInfo": "30-07-2025",
+      "description": "Four close friends' seemingly perfect lives unravel after one vanishes on a hunting trip. Nearly 20 years later, the truth emerges with devastating consequences."
+    },
+    {
+      "id": "tmdb:156390",
+      "name": "Washington Black",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJfZI4pXQQBQutHT15y0evJNGZv.jpg",
+      "type": "series",
+      "releaseInfo": "23-07-2025",
+      "description": "11-year-old George Washington \"Wash\" Black embarks on a globe-trotting journey of identity after fleeing a Barbados sugar plantation aboard a flying machine in the company of his master’s eccentric inventor brother."
+    },
+    {
+      "id": "tmdb:294834",
+      "name": "Trophy Wife: Murder on Safari",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2BTHRda0fQAk8DqVX9NE6CF8iOV.jpg",
+      "type": "series",
+      "releaseInfo": "21-07-2025",
+      "description": "Explores the mysterious death of Bianca Rudolph on an African hunting trip."
+    },
+    {
+      "id": "tmdb:295309",
+      "name": "Her Last Broadcast: The Abduction of Jodi Huisentruit",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dA1MfnJezhhpL9VDh0sx0LD0XaU.jpg",
+      "type": "series",
+      "releaseInfo": "15-07-2025",
+      "description": "In 1995, rising TV news anchor Jodi Huisentruit disappeared from her Iowa apartment just before dawn, leaving behind signs of a violent abduction. Her case quickly became one of the nation’s most haunting unsolved mysteries. Now, 30 years later, “Her Last Broadcast: The Abduction of Jodi Huisentruit” follows a major break that reenergized the case."
+    },
+    {
+      "id": "tmdb:292664",
+      "name": "The Kollective",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qqCDLvhm7czEf739tiwganFK23t.jpg",
+      "type": "series",
+      "releaseInfo": "10-06-2025",
+      "description": "After a sudden tragedy,  a group of intrepid young citizen journalists find themselves sucked into a web of government lies and corruption."
+    },
+    {
+      "id": "tmdb:290251",
+      "name": "Call Her Alex",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dJdLZWBV8NM0MBYOPLrnBLshluE.jpg",
+      "type": "series",
+      "releaseInfo": "10-06-2025",
+      "description": "\"Call Her Daddy\" creator, host and executive producer Alex Cooper is at the top of her game, signing one of the biggest deals in podcast history. This revealing two-part series gives audiences a behind-the-scenes, intimate look at her journey and the defining moments that shaped her influential voice."
+    },
+    {
+      "id": "tmdb:292255",
+      "name": "Diddy on Trial: As It Happened",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eCFO3rRtkMmve6e9VnoPfKJdrR3.jpg",
+      "type": "series",
+      "releaseInfo": "25-05-2025",
+      "description": "The trial of Sean \"Diddy\" Combs has begun, and prosecutors allege he engaged in an extensive list of criminal activities, including federal racketeering, sex trafficking and more. Combs denies all accusations, maintaining his innocence. In this new weekly series, viewers can witness it all unfold in real time."
+    },
+    {
+      "id": "tmdb:291945",
+      "name": "Hey Beautiful: Anatomy of a Romance Scam",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/fAO0oevQZS8Ts7sBULZAkIFN6qh.jpg",
+      "type": "series",
+      "releaseInfo": "20-05-2025",
+      "description": "Three women from around the world fall in love with the same handsome man, but their online boyfriend is not who he seems, and it could cost them everything."
+    },
+    {
+      "id": "tmdb:290297",
+      "name": "Murder Has Two Faces",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cvJ2hJh0UBnYF16P8B0d69gKc5g.jpg",
+      "type": "series",
+      "releaseInfo": "06-05-2025",
+      "description": "In the shadow of a highly publicized tragedy, an eerily similar crime is overlooked. GMA's Robin Roberts shines new light on the victims largely ignored."
+    },
+    {
+      "id": "tmdb:236004",
+      "name": "Got to Get Out",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dWrjukQp60iY60VyJjahA801LMO.jpg",
+      "type": "series",
+      "releaseInfo": "11-04-2025",
+      "description": "Participants living in a mansion for 10 days vie for a cash prize that increases by $1 each second they’re in the game. As contestants compete in physical and mental challenges, more money will be added to “the pot,” with up to $1 million at stake."
+    },
+    {
+      "id": "tmdb:287291",
+      "name": "Secrets Declassified with David Duchovny",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6NjOcMCbzSqCCFhqrkoejMjONmz.jpg",
+      "type": "series",
+      "releaseInfo": "04-04-2025",
+      "description": "From black ops and bizarre experiments to deadly cover-ups and nefarious gadgets, David Duchovny pulls the curtain back on all the government secrets in modern history we always suspected, but were never given the answers to."
+    },
+    {
+      "id": "tmdb:241405",
+      "name": "Dying for Sex",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xaKb3cTh8mT6fgLSXuqo4JoS0dU.jpg",
+      "type": "series",
+      "releaseInfo": "04-04-2025",
+      "description": "After Molly Kochan receives a diagnosis of Stage IV metastatic breast cancer, she leaves her husband and explores the full breadth and complexity of her sexual desires for the first time in her life."
+    },
+    {
+      "id": "tmdb:261363",
+      "name": "Mid-Century Modern",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tiOqjhKjaxXlkKs5IPlmvR02ELv.jpg",
+      "type": "series",
+      "releaseInfo": "28-03-2025",
+      "description": "Three best friends — gay gentlemen of a certain age – decide after an unexpected death to spend their golden years living together in Palm Springs where the wealthiest one lives with his mother. As a chosen family, they prove that no matter how hard things get, there’s always someone around to remind you it would be better if you got your neck done."
+    },
+    {
+      "id": "tmdb:207411",
+      "name": "Good American Family",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/fzznLJmBzU5tTxFzklepKifE16o.jpg",
+      "type": "series",
+      "releaseInfo": "19-03-2025",
+      "description": "A Midwestern couple adopts who they believe to be a little girl with dwarfism, but gradually start to believe she may not be who she says she is."
+    },
+    {
+      "id": "tmdb:226346",
+      "name": "Deli Boys",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zsjiNaXqbWUCKFyU72N5HpALcUu.jpg",
+      "type": "series",
+      "releaseInfo": "06-03-2025",
+      "description": "When their convenience store-magnate father suddenly dies, a pair of pampered Pakistani American brothers lose everything and are forced to reckon with their Baba's secret life of crime as they attempt to take up his mantle in the underworld."
+    },
+    {
+      "id": "tmdb:283272",
+      "name": "The Fox Hollow Murders: Playground of a Serial Killer",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ag4ryAskmt4637kLR6XVeE5tpaU.jpg",
+      "type": "series",
+      "releaseInfo": "18-02-2025",
+      "description": "Hamilton County coroner Jeff Jellison launches a new investigation into Herb Baumeister decades after thousands of bones were found in the woods behind Fox Hollow Farms, Baumeister's stately home. Using new DNA technology, Jellison and his team work to identify the human remains, bringing long-deferred closure to victims' families and unearthing unsettling questions about potential accomplices, missing evidence, and a key witness whose story keeps changing."
+    },
+    {
+      "id": "tmdb:261790",
+      "name": "Muslim Matchmaker",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/q7AlGvMxmUKZSF1HTbGuddRI8l4.jpg",
+      "type": "series",
+      "releaseInfo": "11-02-2025",
+      "description": "From cringey first dates to moments of profound connection, matchmakers Hoda Abrahim and Yasmin Elhady support their clients in navigating the complexities of dating with the intention of marriage while staying true to their values and beliefs."
+    },
+    {
+      "id": "tmdb:282537",
+      "name": "Wicked Game: Devil in the Desert",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cQeV41TT7x23VEXGHXXjmwCnZhB.jpg",
+      "type": "series",
+      "releaseInfo": "04-02-2025",
+      "description": "Hunting the mastermind of a violent abduction, authorities unravel a twisted tale of obsession during the early days of legalized pot."
+    },
+    {
+      "id": "tmdb:245927",
+      "name": "Paradise",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/l8RqfhqEk04W5sSOjQ9zeWU1DyM.jpg",
+      "type": "series",
+      "releaseInfo": "26-01-2025",
+      "description": "The tranquility in a serene, wealthy community inhabited by some of the world's most prominent individuals explodes when a shocking murder occurs and a high stakes investigation unfolds."
+    },
+    {
+      "id": "tmdb:282721",
+      "name": "Faces of Music",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ApyiomJgpG4tpbYUgnYnsqyrmV5.jpg",
+      "type": "series",
+      "releaseInfo": "22-01-2025",
+      "description": "Examines the most exciting musicians today through the lens of beauty and makeup."
+    },
+    {
+      "id": "tmdb:311081",
+      "name": "On the Run",
+      "type": "series",
+      "releaseInfo": "13-01-2025",
+      "description": "An adrenaline-driven, heart-pounding, half-hour series covering America’s extreme police chases, featuring unprecedented access to news footage and exclusive interviews with cops, critics, reporters and those who almost got away."
+    },
+    {
+      "id": "tmdb:281666",
+      "name": "Goosebumps: The Vanishing",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ajghauMTZ4RKVeISDUzxcMWjXnI.jpg",
+      "type": "series",
+      "releaseInfo": "10-01-2025",
+      "description": "When twins Devin and Cece are sent to spend a summer in Gravesend, Brooklyn with their divorced dad, scientist Anthony Brewer, they must band together with new friends to save the neighborhood from a long-dormant threat."
+    },
+    {
+      "id": "tmdb:278343",
+      "name": "Buddy's Holiday Recipe Rumble",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zf1CEYqbrzlSEN2rIp4c1i7t3oQ.jpg",
+      "type": "series",
+      "releaseInfo": "06-12-2024",
+      "description": "Buddy Valastro hosts two families who battle by showcasing their most delicious, crowd-pleasing holiday dishes."
+    },
+    {
+      "id": "tmdb:207517",
+      "name": "Vow of Silence: The Assassination of Annie Mae",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/763MzoY4NPYk09p6SbSEv8r3Kru.jpg",
+      "type": "series",
+      "releaseInfo": "26-11-2024",
+      "description": "This true crime docuseries examines the murder of Annie Mae Aquash – a Mi'kmaq woman from Nova Scotia, Canada, a mother of two daughters, a teacher, and a revolutionary who fought for Indigenous rights in the 1970s whose death went unsolved for almost 30 years."
+    },
+    {
+      "id": "tmdb:212246",
+      "name": "Interior Chinatown",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7lyvgPGYNNBt9EPyBotS7U1i1Kp.jpg",
+      "type": "series",
+      "releaseInfo": "19-11-2024",
+      "description": "Willis Wu, a background character trapped in a police procedural, tries to find his way into the larger story–and along the way discovers secrets about the strange world he inhabits and his family's buried history."
+    },
+    {
+      "id": "tmdb:277500",
+      "name": "Cookie Cupcake Cake",
+      "type": "series",
+      "releaseInfo": "18-11-2024",
+      "description": "Which of America’s best bakers can master mind-blowingly inventive, visually stunning, decadently delicious desserts in three top sweets categories? Every standalone episode of this totally fresh, utterly appealing dessert competition series challenges pro baker-decorators to conquer the three “C’s” of sweets in escalating rounds of detail, flavor complexity, and grandeur. Welcome to Cookie Cupcake Cake!"
+    },
+    {
+      "id": "tmdb:277498",
+      "name": "Cake Toppers",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4It9fOujEodLL0MVwa0Ia7ZUsaB.jpg",
+      "type": "series",
+      "releaseInfo": "18-11-2024",
+      "description": "Buddy Valastro hosts a cake competition with a wicked twist! Round one, artists create detailed cakes; round two the final teams must swap cakes and elevate designs! It's a game of artistry, strategy, and cake engineering asking, can you top that?"
+    },
+    {
+      "id": "tmdb:234647",
+      "name": "It's All Country",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6rAjBgDjTLz1tZU54DtSiE7icEo.jpg",
+      "type": "series",
+      "releaseInfo": "15-11-2024",
+      "description": "Behind every country song is an untold story. Country music super star Luke Bryan explores the hidden depths of Nashville in search of those stories. The series features never-before-seen performances by some of the biggest stars of country music as Luke uncovers the secrets, the hidden inspirations and the personal moments that shaped the music you love."
+    },
+    {
+      "id": "tmdb:245256",
+      "name": "Say Nothing",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bAF3gTGuFNDdzGUIAnDqi5nbFf3.jpg",
+      "type": "series",
+      "releaseInfo": "14-11-2024",
+      "description": "Through the eyes of various Irish Republican Army (IRA) members, explore the extremes some people will go to in the name of their beliefs, the way a deeply divided society can suddenly tip over into armed conflict, the long shadow of radical violence for both victims and perpetrators, and the emotional and psychological costs of a code of silence."
+    }
+  ]
+}

@@ -1,0 +1,803 @@
+{
+  "metas": [
+    {
+      "id": "tmdb:342075",
+      "name": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/62yzhQbEABzWWXeXitW0ZQBr1UV.jpg",
+      "type": "series",
+      "releaseInfo": "23-12-2026",
+      "description": "With Night Raven College buzzing with excitement about the upcoming Interdorm Spelldrive Tournament, and Leona Kingscholar, housewarden of Savanaclaw House, fiercely determined to win, a series of mysterious accidents begin to plague the students. At the headmage's request, Yu and Grim begin to investigate, only to uncover a shocking truth."
+    },
+    {
+      "id": "tmdb:345386",
+      "name": "The Mysterious Island",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJ5f4t3F0kubGL9HIBzTrlAAyuY.jpg",
+      "type": "series",
+      "releaseInfo": "16-12-2026",
+      "description": "Diego, Pedro, Ana, Pompilio, and Claudio's balloon lands on an island that is quickly sinking. As they get separated, they encounter creatures, pirates, and face hallucinations in which their worst fears come to life. Diego thinks he has found Jules Verne, but it's a farce staged by Nadar. Pola, Martín, and Gemma fight to save the children before the island goes completely underwater."
+    },
+    {
+      "id": "tmdb:342897",
+      "name": "Ozzy Fox",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/q7xP1R89fH00YcjhCSAXvJtdTHq.jpg",
+      "type": "series",
+      "releaseInfo": "05-12-2026",
+      "description": "Ozzy, a 5-year-old fox with big feelings, an even bigger imagination, and his own ideas about how things should go. He'd always rather keep playing than stop to do the things he has to do. But with the help of Mama and Papa Fox, everyday moments like brushing teeth, getting dressed or tidying up become playful missions filled with original music, imagination and family fun."
+    },
+    {
+      "id": "tmdb:345257",
+      "name": "Disney Storytime",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lO2UQVrWswBFTHNmpEnl0X4i8gp.jpg",
+      "type": "series",
+      "releaseInfo": "02-12-2026",
+      "description": "An animated read-along series that brings Disney, Pixar and Disney Jr. picture books to life with narration, sound effects and music. Episodes are grouped into themed seasons, beginning with bedtime-focused Sleepytime Stories."
+    },
+    {
+      "id": "tmdb:322961",
+      "name": "Caldas: El último barco",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vwLbBGwSaSOCBrQPJesd4gocn3i.jpg",
+      "type": "series",
+      "releaseInfo": "02-12-2026",
+      "description": "Inspector Leo Caldas and his new assistant, Estévez, are in charge of the investigation into the disappearance of Mónica Andrade, the daughter of a prominent surgeon from Vigo."
+    },
+    {
+      "id": "tmdb:275486",
+      "name": "Mejores Enemigas",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7xiCt0NpBORiR4v6EGPXmJnjX53.jpg",
+      "type": "series",
+      "releaseInfo": "02-12-2026",
+      "description": "Río and Olivia are aunt and niece, but they get along like cats and dogs. The two teenagers must learn to share their home, their school, and something else: together, they discover the world of urban dance and join a crew that dreams of competing in Free Five, a one-of-a-kind street dance event. At the same time, they team up to uncover a secret hidden by Miralagos School that is connected to their family."
+    },
+    {
+      "id": "tmdb:316752",
+      "name": "About Us",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/p9dfUH3jSgdpVzrwdGZtBG1TADS.jpg",
+      "type": "series",
+      "releaseInfo": "18-11-2026",
+      "description": "Five friends navigate crises and complications as they face the challenges of adult life."
+    },
+    {
+      "id": "tmdb:288120",
+      "name": "Vienna Game",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eX6E7u6AicwNsMAZ2lm8zFM8lz2.jpg",
+      "type": "series",
+      "releaseInfo": "18-11-2026",
+      "description": "While Napoleon Bonaparte is exiled on Elba, kings and crown princes, ministers and spies, noblewomen and mistresses, adventurers, inventors, artists, and concubines gather in Vienna to celebrate and negotiate. Here, the fate of Europe is decided on the dance floor and in the boudoir."
+    },
+    {
+      "id": "tmdb:345698",
+      "name": "Nayi Manzil (TV Series)",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zN8TgwPSUR39MPx3XmZrnRugSNx.jpg",
+      "type": "series",
+      "releaseInfo": "13-11-2026",
+      "description": "In Pakistan's fast-growing tech world, ambitious entrepreneurs pursue success through startups, innovation, and investment while facing fierce competition, financial risks, betrayal, and corporate rivalries."
+    },
+    {
+      "id": "tmdb:340321",
+      "name": "Style Wars",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/huoiVrSJAd5TqqRYKCCMVbyvxQe.jpg",
+      "type": "series",
+      "releaseInfo": "11-11-2026",
+      "description": "72 fashion fanatics face off on a stage where looks, age, profession, experience, and fame mean absolutely nothing compared to the fit. Who will rise to the top? Let the fashion survival games begin!"
+    },
+    {
+      "id": "tmdb:344244",
+      "name": "Mother Knows Murder with Niecy Nash-Betts & Dia La Ren",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/blOAThUGMLYPjkSgTh2hT2z0PrK.jpg",
+      "type": "series",
+      "releaseInfo": "10-11-2026",
+      "description": "A true-crime series and podcast hosted by actress Niecy Nash-Betts and her daughter, Dia La Ren Nash."
+    },
+    {
+      "id": "tmdb:341667",
+      "name": "Lilas Dreams & Memories",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bJiiC6sbazrnlZJNnewOjg1ofQP.jpg",
+      "type": "series",
+      "releaseInfo": "07-11-2026",
+      "description": "Singer-songwriter Rira Ikuta travels to Salt Lake City—the iconic setting of *High School Musical*, a film that significantly influenced her artistic career—and then to Los Angeles, home to the world’s very first Disneyland. This travel and music documentary follows her as she pursues new dreams as an artist."
+    },
+    {
+      "id": "tmdb:279246",
+      "name": "The Remarried Empress",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3x6c9ybt0762idyzIifUZeTD5MZ.jpg",
+      "type": "series",
+      "releaseInfo": "03-11-2026",
+      "description": "Beloved Empress Navier rules the Eastern Empire alongside Emperor Sovieshu. But when Sovieshu falls for a runaway slave and demands a divorce, Navier will agree on one condition: that she's given approval to remarry rival Prince Heinrey of the Western Kingdom."
+    },
+    {
+      "id": "tmdb:337189",
+      "name": "Via Miljuschka",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1yBkz3c2RvHDqcpjMOQHuYiiJCV.jpg",
+      "type": "series",
+      "releaseInfo": "17-10-2026",
+      "description": ""
+    },
+    {
+      "id": "tmdb:329896",
+      "name": "Locker Diaries: Coven Academy",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/v5BziDsE1ZFRYNWR72iPz4aWjkI.jpg",
+      "type": "series",
+      "releaseInfo": "17-10-2026",
+      "description": "Peer inside the halls of Coven Academy and discover the supernatural secrets that unfold in the lives of its students."
+    },
+    {
+      "id": "tmdb:324693",
+      "name": "Marrakech Comedy Festival",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qrajZs4PNYxPLmuYZ38ZJ7rGWf9.jpg",
+      "type": "series",
+      "releaseInfo": "16-10-2026",
+      "description": "Conceived and hosted by Malik Bentalha, this new comedy event will bring together a mix of established stand-up comedians and up-and-coming talent on the stage of the Palais des Congrès!"
+    },
+    {
+      "id": "tmdb:340473",
+      "name": "PodDelas no Walt Disney World Resort",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/yUb0QzN3cemvIhiBOiXvWETvG17.jpg",
+      "type": "series",
+      "releaseInfo": "13-10-2026",
+      "description": ""
+    },
+    {
+      "id": "tmdb:213375",
+      "name": "VisionQuest",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
+      "type": "series",
+      "releaseInfo": "13-10-2026",
+      "description": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive."
+    },
+    {
+      "id": "tmdb:324637",
+      "name": "Locker Diaries: Camp Rock",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7Qeu5k49xGgzrNBwKVhcnbeV0t3.jpg",
+      "type": "series",
+      "releaseInfo": "03-10-2026",
+      "description": "‪Glimpse the drama unfolding across Camp Rock.‬"
+    },
+    {
+      "id": "tmdb:336246",
+      "name": "Yacht Deals Monaco",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hr0E8dfySajqrfQDUz0Eqf2h4or.jpg",
+      "type": "series",
+      "releaseInfo": "30-09-2026",
+      "description": "Ambitious sales talents compete in Monaco for a life-changing job in the world of luxury yachts. Under the guidance of yacht broker Cornelius Kistler and yacht consultant Marcela de Kern Royer, they face demanding tasks, high-end clients, and intense eliminations."
+    },
+    {
+      "id": "tmdb:334385",
+      "name": "Food Samouraï",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/rABJz1w9sIIPbFE9rPJsC4leaZt.jpg",
+      "type": "series",
+      "releaseInfo": "30-09-2026",
+      "description": "Sacko Mory immerses himself in Japanese culture and gastronomy to unlock how to prepare the perfect bento."
+    },
+    {
+      "id": "tmdb:330932",
+      "name": "Deadly Tag",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/rH1t2pkgi3607o2THj09vYz4Iz5.jpg",
+      "type": "series",
+      "releaseInfo": "30-09-2026",
+      "description": "A brutal chase for survival across a vast battlefield where no one can be trusted and only the last one standing wins."
+    },
+    {
+      "id": "tmdb:272130",
+      "name": "Addicted",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/89uZ2R7XQ0oZbHVBPySRjWkHUzi.jpg",
+      "type": "series",
+      "releaseInfo": "30-09-2026",
+      "description": "Each character’s unbreakable addiction stems from unresolved life issues. To avenge herself against the scumbag WANG Fei-Peng, Casey ZHANG quietly approaches his alcohol-addicted wife, YANG Man-ru. Unexpectedly, they become close friends despite their age difference and embark on a path of drug abuse. Anti-narcotics officer CHEN Qi-ming, while investigating the case, reunites with his first love, YANG Man-ru. Their unresolved feelings lead to his guilt and struggle. Their obsessive attachments, akin to addiction, drag them into their own abysses."
+    },
+    {
+      "id": "tmdb:335571",
+      "name": "The Real Rooneys",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/yIu8AuGmtUKQRdKGGCq6SgLYvl2.jpg",
+      "type": "series",
+      "releaseInfo": "24-09-2026",
+      "description": "A candid glimpse into the Rooneys' world as soccer legend Wayne juggles dad duties and former England captain's wife Coleen balances motherhood with business ambitions."
+    },
+    {
+      "id": "tmdb:332401",
+      "name": "City of Blood",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/Njr0Rlb4CobAfrGE8NVffYDGqx.jpg",
+      "type": "series",
+      "releaseInfo": "16-09-2026",
+      "description": "Berlin — a city-state on the brink. While a privileged few live beneath a climate-controlled dome, those outside struggle to survive in a world ravaged by heat, corruption, and crime. After years apart, sisters Bea and Phoebe are reunited and uncover a dark secret: Vampires are determined to seize political power — and blood has become the city's new currency."
+    },
+    {
+      "id": "tmdb:316488",
+      "name": "Unexpected Loves",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eE5LFEUMn142REBsyrUU7IVqYbm.jpg",
+      "type": "series",
+      "releaseInfo": "16-09-2026",
+      "description": "What do a thief, a tennis coach, a nurse, and a tollbooth worker all have in common? Coming from unique plots and a variety of characters, in each episode Martín Bossi plays a different protagonist, someone in search of an unexpected love story."
+    },
+    {
+      "id": "tmdb:299255",
+      "name": "Minimum Security",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/c0vJ8YFq7mUwdA8z16OtW9peTWd.jpg",
+      "type": "series",
+      "releaseInfo": "16-09-2026",
+      "description": "Corinne runs Chénoise prison with her unlikely team: By-the-book Jeff, JP who's always been closer to inmates than colleagues, and rookie Stéphanie."
+    },
+    {
+      "id": "tmdb:334054",
+      "name": "The Scream Murder: A True Teen Horror Story Podcast",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/c1dCQ9ge4Kj9z8LSjLms7KC5AYc.jpg",
+      "type": "series",
+      "releaseInfo": "04-09-2026",
+      "description": "Scream Murder: A True Teen Horror Story producers Pat Rogers and Conor McCarthy take a deeper look at the killing of 16-year-old Cassie Stoddart. On a Friday, she went to her aunt’s house to dogsit. Sunday, she was found dead, stabbed 30 times. A murder plot too shocking to believe, except it was all recorded. With exclusive access, and never-before-seen interviews, Pat and Conor take an unprecedented deep dive into the search for Cassie's killer as teenage insecurities and horror movies contort into something terrible."
+    },
+    {
+      "id": "tmdb:333058",
+      "name": "Welcome to the Family: The Murder of Dan Markel",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5EtHGrVmuFmfaVdRJbvpjkqN4vd.jpg",
+      "type": "series",
+      "releaseInfo": "01-09-2026",
+      "description": "How far would you go for your family? The brutal murder of a prominent law professor in Tallahassee, Florida reveals the dark secrets of a wealthy family. A series of larger-than-life suspects leads to a mind-bending story of a murder-for-hire-plot, a messy custody battle, ex-lovers – and family dentistry. With exclusive access to those at the center of this extraordinary story, many of whom have never spoken before, this is the definitive telling of a case which took 11 years to solve."
+    },
+    {
+      "id": "tmdb:332379",
+      "name": "Countdown to Avengers: Doomsday Official Podcast",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jQKt9R0LRWGXYF4TfhyrIrqqvv3.jpg",
+      "type": "series",
+      "releaseInfo": "27-08-2026",
+      "description": "Iman Vellani and Frank Alvarez host a rewatch of films from Marvel Studios' The Infinity Saga, working their way to Avengers: Doomsday. Together, they revisit each film with a recap and a conversation about which themes and characters may continue to have future implications."
+    },
+    {
+      "id": "tmdb:275224",
+      "name": "My Name Is Gutierrez",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7zT7FbS0mwJdjKoPPX7xOhySlNN.jpg",
+      "type": "series",
+      "releaseInfo": "26-08-2026",
+      "description": "Deputy Commissioner Gutierrez competes with the CIA to solve the murder of the Russian Ambassador with his unique style."
+    },
+    {
+      "id": "tmdb:333146",
+      "name": "Pod Meets World",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/mcdqb8WwqwBXXMv179TZ6ngSaa3.jpg",
+      "type": "series",
+      "releaseInfo": "24-08-2026",
+      "description": "Danielle Fishel, Will Friedle and Rider Strong are back for a new era on Pod Meets World!"
+    },
+    {
+      "id": "tmdb:331524",
+      "name": "THE ONE SHOT",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/w2XsAQUdsu80CAvfbaP7iAYE7Ka.jpg",
+      "type": "series",
+      "releaseInfo": "12-08-2026",
+      "description": "Eight of Japan's top comedians selected by Daigo, including M-1 finalists and King of Conte champions, must each write and direct a short film with just one rule: include a single, hilarious gag. In this unprecedented competition, skilled comedians have just \"one shot\" to prove their true talent."
+    },
+    {
+      "id": "tmdb:331877",
+      "name": "Disney+ Hulu Throwbacks Podcast",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/b0shItpkSRFstofksn6WLLGsryn.jpg",
+      "type": "series",
+      "releaseInfo": "06-08-2026",
+      "description": "A nostalgic deep dive into the iconic movies and shows that defined a generation. In each episode, hosts Sherry Cola and Cierra Ramirez are joined by special guests who were on the sets where the magic first happened. They answer burning questions, play games, and finally spill the behind-the-scenes stories."
+    },
+    {
+      "id": "tmdb:289324",
+      "name": "Star Wars: Visions Presents - The Ninth Jedi",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/AthqHRKJFOIbLa459I3D5yHdrQL.jpg",
+      "type": "series",
+      "releaseInfo": "05-08-2026",
+      "description": "Kara and her ragtag Jedi crew seek out to find worthy Jedi to fight against an increasingly powerful warlord."
+    },
+    {
+      "id": "tmdb:320399",
+      "name": "ESPN Jeopardy!",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6eSrLFFehma3rB9EJf7uFPD6m5B.jpg",
+      "type": "series",
+      "releaseInfo": "31-07-2026",
+      "description": "In this ESPN-themed spin-off of America's Favorite Quiz Show, ESPN talent faces off to experience the thrill of victory and the agony of defeat in a new arena: the Alex Trebek Stage."
+    },
+    {
+      "id": "tmdb:330292",
+      "name": "20/20 Britain's Most Notorious Crime Investigations",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xvJXaJbpsLLe0fHSrRBwt81ZuH5.jpg",
+      "type": "series",
+      "releaseInfo": "30-07-2026",
+      "description": "Each film revisits a renowned British case with exclusive interviews and fresh revelations taking viewers beyond the headlines into the heart of the story."
+    },
+    {
+      "id": "tmdb:329903",
+      "name": "Mickey Mouse Clubhouse+: Mickey's Country Farm Songs",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/m6cTSUUlKExn5EPbPglAvg17IoS.jpg",
+      "type": "series",
+      "releaseInfo": "30-07-2026",
+      "description": "Join Mickey and his friends for brand-new adventures filled with songs, fun, togetherness, and funny surprises."
+    },
+    {
+      "id": "tmdb:330160",
+      "name": "Murder Club: Liar's Table",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8GrVOoXDa7QPgaxyZTKYWQGp23a.jpg",
+      "type": "series",
+      "releaseInfo": "29-07-2026",
+      "description": "A competitive mystery-variety series fusing deduction, role-play, and entertainment. Each episode drops the cast into a murder case as characters who gather clues, hold secret talks, and complete the story themselves—from the opening crime through character intros, clue rounds, interviews, a final vote, and the ending."
+    },
+    {
+      "id": "tmdb:317374",
+      "name": "Locker Diaries: Descendants",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2gqUrmVrgmmbghymywdpzPFw2as.jpg",
+      "type": "series",
+      "releaseInfo": "25-07-2026",
+      "description": "Glimpse the drama happening in the school hallways of Auradon Prep and discover the secret adventures that unfold."
+    },
+    {
+      "id": "tmdb:324434",
+      "name": "Soy Luna: Let's Roll Again",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bxVoTkGOLPYqjA4sAcxPMgspDSz.jpg",
+      "type": "series",
+      "releaseInfo": "24-07-2026",
+      "description": "After an accident that sidelined her, Luna returns to her beloved Jam & Roller. Putting on her skates again won't be easy, especially when a hidden villain's plan starts to complicate her life. She'll also face a dilemma, torn between old flames. Amidst songs, adventures, and reunions with friends, Luna will have to overcome many obstacles to fulfill her dream."
+    },
+    {
+      "id": "tmdb:328337",
+      "name": "Bluey Compilations",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gt5MDinPvpqLcMf6EjYLyUxyXfI.jpg",
+      "type": "series",
+      "releaseInfo": "02-07-2026",
+      "description": "In this series of compilations, Bluey uses her limitless energy to play games that unfold in hilarious ways, bringing her family and the whole neighborhood into her world of fun."
+    },
+    {
+      "id": "tmdb:325313",
+      "name": "Olivia",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cKSZ0HotUro3pUYOcy7xq3CDER6.jpg",
+      "type": "series",
+      "releaseInfo": "01-07-2026",
+      "description": "The country's most famous weatherman must seek refuge from a media storm with his daughter Olivia in his father's olive grove. But having not spoken to him for 30 years won't make returning to his roots easy."
+    },
+    {
+      "id": "tmdb:256694",
+      "name": "Adventure Time: Side Quests",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9CzcOB5J2ld2mIRMzHIwYGYx1Cn.jpg",
+      "type": "series",
+      "releaseInfo": "29-06-2026",
+      "description": "Young hero Finn and his magical dog best friend Jake embark on adventures across the fantastical land of Ooo — partying with cloud people and punching evil in the butt along the way."
+    },
+    {
+      "id": "tmdb:204137",
+      "name": "The Doomies",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zTUuiutD2Kj8lwd552uX8dzxA24.jpg",
+      "type": "series",
+      "releaseInfo": "26-06-2026",
+      "description": "When best friends Bobby and Romy mistakenly open up a gateway to another world, they turn their sleepy coastal town into a hotspot for terrifying creatures of doom. Roped into an epic supernatural mystery, they will cross paths with the so-called “Chosen One” and do battle with both literal and inner monsters."
+    },
+    {
+      "id": "tmdb:325035",
+      "name": "King & Prince: Our Meet-Up in LA",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qKCfHUzIO4thnG4czU4hTfA4f7E.jpg",
+      "type": "series",
+      "releaseInfo": "17-06-2026",
+      "description": "Ren Nagase and Kaito Takahashi of King & Prince have always been by each other's side. In Los Angeles, they celebrate their bond with a uniquely themed adventure. The once inseparable pair must now part ways to complete a series of challenges before finding their way back to each other. This is the real Ren and Kaito, off-duty and offstage. Join them on their heartfelt journey across the United States and experience the simple joy of finally meeting up again."
+    },
+    {
+      "id": "tmdb:318203",
+      "name": "Alice and Steve",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gPou8wNiTz1uleLKllclrqanXXf.jpg",
+      "type": "series",
+      "releaseInfo": "08-06-2026",
+      "description": "Alice is devastated when her best friend Steve starts dating her 26-year-old daughter Izzy. She's going to lose her best friend and her daughter in one fell swoop. Alice tries everything she can to end the relationship. Unfortunately for her, Steve's more than ready for the attack, and what begins as a perfect friendship, devolves into an all-out feud."
+    },
+    {
+      "id": "tmdb:325394",
+      "name": "This Was SportsCenter: Stories from the Set",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/PpZxvOQxUMfLhvIceYFOtLt6KO.jpg",
+      "type": "series",
+      "releaseInfo": "05-06-2026",
+      "description": "Go behind the scenes of the iconic SportsCenter set and newsroom during the late 1990s and early 2000s with firsthand stories and memories from many of the personalities who helped define the show's cultural impact."
+    },
+    {
+      "id": "tmdb:324050",
+      "name": "Abandoned",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/u5it96IIWGZjOFDUGbheeFmLAR9.jpg",
+      "type": "series",
+      "releaseInfo": "29-05-2026",
+      "description": "In 1984, three children were abandoned at a Barcelona train station with no memory of their identity or past. Unclaimed, they were adopted into loving homes. As adults, they now search for their biological parents."
+    },
+    {
+      "id": "tmdb:322126",
+      "name": "World Wide Mafia, 'Ndrangheta",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/on88qvkBtZH3YUELMNW0MYc9XwF.jpg",
+      "type": "series",
+      "releaseInfo": "20-05-2026",
+      "description": "Prosecutor Nicola Gratteri fights against the ’Ndrangheta, the world’s most powerful mafia, in this true story. From the Rinascita Scott operation to the historic Maxi-Trial, the series unveils courage, justice, and sacrifice in a relentless fight against organized crime."
+    },
+    {
+      "id": "tmdb:323010",
+      "name": "Hey Jonas!",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cQy7WtYl0Oj1OdefrUj7h1ITpTy.jpg",
+      "type": "series",
+      "releaseInfo": "19-05-2026",
+      "description": "It's the Jonas Brothers you know... music, music, music, yes, brothers. Now, it is a fact that we have been given another form of distraction, it is disrespectful, and the thing is, we are not bothered by it. Continue at the pace at which the Jonas Brothers were conducting in-depth conversations for a while, like they are doing now."
+    },
+    {
+      "id": "tmdb:323560",
+      "name": "Rivals: The Official Podcast",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wZ4XNgbPzdOV99iZmvOJJnXDDfJ.jpg",
+      "type": "series",
+      "releaseInfo": "15-05-2026",
+      "description": "Hosted by Pandora Sykes, this podcast brings listeners inside the world of “Rivals” through conversations with its onscreen stars, including David Tennant, Aidan Turner, and Emily Atack, alongside the executive producers and creative team. Joined by celebrity guests and Dame Jilly Cooper superfans, the podcast explores the rivalries, scandals, and drama that define Rutshire."
+    },
+    {
+      "id": "tmdb:321657",
+      "name": "Sofia the First: Magical Friends",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lMCnZii1pYTknbzJ40DezOyeP7h.jpg",
+      "type": "series",
+      "releaseInfo": "05-05-2026",
+      "description": "Welcome to the Charmswell School for Royal Magic! Spend time with Sofia and her Royal Friends, where she takes you on a sparkling tour of her brand-new royal school, where every castle shines with its own special kind of magic. Along the way, she'll introduce you to her old and new friends - Pepper, Clover, Layla, Zane, and Camila - each with amazing talents and magical gifts of their own. With Sofia as your guide, there's no better way to discover the magic of Charmswell!"
+    },
+    {
+      "id": "tmdb:321564",
+      "name": "Star Wars: The Mandalorian and Grogu | A Special Look",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2YI9C4Ynr952BQj0e9qe6V5P6p8.jpg",
+      "type": "series",
+      "releaseInfo": "04-05-2026",
+      "description": "Get ready for \"Star Wars: The Mandalorian and Grogu | A Special Look,\" only in theaters."
+    },
+    {
+      "id": "tmdb:319338",
+      "name": "Travis Japan Summer Vacation!! in the USA",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bXFpjyG0X8c8QlRiBvrIVt92yTG.jpg",
+      "type": "series",
+      "releaseInfo": "01-05-2026",
+      "description": "Travis Japan embarks on a summer road trip through the Rocky Mountains in North America. Divided into teams, one hits the road by RV, the other dives into local culture. With new horizons to explore and heartfelt connections to make, this road trip promises to be unlike any other."
+    },
+    {
+      "id": "tmdb:278113",
+      "name": "Gold Land",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qhbwTTeSnIGctR4CEmHc9RQBwtT.jpg",
+      "type": "series",
+      "releaseInfo": "29-04-2026",
+      "description": "A young woman working as an airport security agent accidentally comes into possession of a smuggling ring’s gold bars. Caught in a chaotic whirlwind of greed and betrayal among various parties vying for the gold, she becomes consumed by the desire to claim it all for herself."
+    },
+    {
+      "id": "tmdb:304017",
+      "name": "Casa do Patrão",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/o7qewxkzfZqRiM9JGDO7tWOA0BS.jpg",
+      "type": "series",
+      "releaseInfo": "27-04-2026",
+      "description": "The new reality show follows the daily coexistence of anonymous participants inside three houses: the Boss’s House, the Work House, and the Coexistence House. In this dynamic, decisions, privileges, and responsibilities constantly reshape the group. Hosted by Leandro Hassum, the show promises to answer the question: does power change people, or does it simply reveal who they have always been?"
+    },
+    {
+      "id": "tmdb:334809",
+      "name": "We're Here to Help",
+      "type": "series",
+      "releaseInfo": "20-04-2026",
+      "description": "Jake Johnson and Gareth Reynolds attempt to solve real callers’ strange, awkward and sometimes surprisingly complicated problems with questionable but very enthusiastic advice."
+    },
+    {
+      "id": "tmdb:281041",
+      "name": "La nena",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/v0dOqOT7XlHcPEoZ99lYz1D235D.jpg",
+      "type": "series",
+      "releaseInfo": "12-04-2026",
+      "description": "Months after the events of The Purple Network, the hunt is not over yet. Following Lucas's death, Elena Blanco has disappeared. Only Mariajo knows where she is, but she keeps it a secret, even from the rest of the team. The fight against The Network has taken too much of a toll on her, and in a desperate attempt to get her life back on track, she has left the BAC."
+    },
+    {
+      "id": "tmdb:289219",
+      "name": "Star Wars: Maul - Shadow Lord",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/fTfLd3s9yBNOzbFHD2aXvwEs93H.jpg",
+      "type": "series",
+      "releaseInfo": "06-04-2026",
+      "description": "After the Clone Wars, Maul plots to rebuild his criminal syndicate on a planet untouched by the Empire."
+    },
+    {
+      "id": "tmdb:317771",
+      "name": "Raising Chelsea",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hSGIC2obS67qRXqu2a0ODiVOu8V.jpg",
+      "type": "series",
+      "releaseInfo": "02-04-2026",
+      "description": "An intimate three-part series following the former Made in Chelsea stars, Jamie Laing and Sophie Habboo, as they face the messy, scary and hilarious reality of becoming parents."
+    },
+    {
+      "id": "tmdb:318466",
+      "name": "American Idol Official Podcast",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6nLgwEeBbyhWHXoZOGxjp2hVPJB.jpg",
+      "type": "series",
+      "releaseInfo": "01-04-2026",
+      "description": "This podcast, hosted by Danielle Fishel, dives deeper into America’s most iconic music competition series, exploring the performances everyone’s talking about, and offering exclusive interviews, behind-the-scenes insights, and expert analysis of the judges’ critiques."
+    },
+    {
+      "id": "tmdb:316525",
+      "name": "Donna Hay Coastal Celebrations",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/i6Blz6CVEvltrO1TZIHrXOGXWp5.jpg",
+      "type": "series",
+      "releaseInfo": "01-04-2026",
+      "description": "Best-selling Australian cookbook author, Donna Hay hosts a series of sunny celebrations by the sea, where she styles and cooks delicious food in beautiful locations. With Sydney’s harbour as the backdrop, Donna uses fresh produce to create simple and stunning food."
+    },
+    {
+      "id": "tmdb:313721",
+      "name": "Dear Killer Nannies",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bGRezoCqNtiKwNDB9hszImOs6ut.jpg",
+      "type": "series",
+      "releaseInfo": "01-04-2026",
+      "description": "Juan Pablo, Pablo Escobar's son, has an atypical childhood and lives surrounded by hitmen who work as his nannies. He idealizes his father, considering him a benefactor, but as he grows up, he learns that his father is, in fact, a criminal."
+    },
+    {
+      "id": "tmdb:255522",
+      "name": "If It's Tuesday, It's Murder",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/abWa2F4O0WNAh6xVVwWID7BIDd1.jpg",
+      "type": "series",
+      "releaseInfo": "31-03-2026",
+      "description": "A diverse group of tourists on an organized trip to Lisbon find themselves investigating a murder after one of them is killed on the first morning."
+    },
+    {
+      "id": "tmdb:314172",
+      "name": "We'll Be Fine",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tVNvaGS607lH5jTi1VLvWYV23sp.jpg",
+      "type": "series",
+      "releaseInfo": "25-03-2026",
+      "description": "Aktan and Lal, two polar opposites who meet at a party, find themselves caught up in a grand love story. Their fairytale romance spirals into chaos as they change everything in their lives to be together."
+    },
+    {
+      "id": "tmdb:259405",
+      "name": "Lucky Luke",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bmJkUhtQ3kkHZK7nucm1JZHW9nC.jpg",
+      "type": "series",
+      "releaseInfo": "23-03-2026",
+      "description": "Lucky Luke, the legendary lone cowboy, must team up with Louise, a fearless young woman searching for her missing mother. Together, they face the dangers of the Wild West, ally with old enemies like the Daltons or Billy the Kid - and learn to get along. This quest may reveal a far greater threat and lead Luke back to the origins of his legend."
+    },
+    {
+      "id": "tmdb:316881",
+      "name": "IC - Investigação Criminal",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/474agBUft3bxR50ipnAV6q8Vur7.jpg",
+      "type": "series",
+      "releaseInfo": "18-03-2026",
+      "description": "In this series, you'll delve into the behind-the-scenes stories of cases that shocked and divided the country, following the reconstruction of the truth from the perspective of those who lived through the events firsthand. Prepare to revisit emblematic crimes and understand how every detail, every piece of evidence, and every contradiction helps transform suspicions into answers."
+    },
+    {
+      "id": "tmdb:315939",
+      "name": "O11CE: New Generation",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/noguKCrUu1SqLlA5Ktrbl7W8op.jpg",
+      "type": "series",
+      "releaseInfo": "18-03-2026",
+      "description": "After six years of success in European soccer, Gabo, Dedé, and Ricky decide to visit IAD, the Academic Sports Institute, which saw them grow up, and surprise them. But they are the ones who get the surprise: the IAD is not as it used to be and the Golden Hawks, the soccer team they were part of, is aimless, unmotivated, and on the verge of being relegates. Now they must restore the IAD’s glory and the pride of being an Hawk: a new chapter begins, full of passion and plenty of soccer!"
+    },
+    {
+      "id": "tmdb:318417",
+      "name": "Daredevil: Born Again Official Podcast",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pXr32DqmkiEJTQbpf9u6JRgPPzB.jpg",
+      "type": "series",
+      "releaseInfo": "17-03-2026",
+      "description": "The \"Daredevil: Born Again\" cast and crew sit down to discuss Season 2's thrilling twists and turns."
+    },
+    {
+      "id": "tmdb:315213",
+      "name": "Friends Like These: The Murder of Skylar Neese",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lEgIuAeU6eUaLSBtYLewE73gZaI.jpg",
+      "type": "series",
+      "releaseInfo": "06-03-2026",
+      "description": "Follows the investigation into the 2012 murder of West Virginia teen Skylar Neese, whose closest friends were implicated in her death, examining friendship and betrayal in the digital age."
+    },
+    {
+      "id": "tmdb:300239",
+      "name": "The Zoo",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9VdgDtCNfIRKURWfx6yo3KJ9M5x.jpg",
+      "type": "series",
+      "releaseInfo": "20-02-2026",
+      "description": "Sunny Chu, a Group Creative Director at a global ad agency, is a master of high-pressure environments—until everything starts falling apart. She loses a major client, gets sidelined at work, and her relationship takes a hit. Her last shot at redemption comes in the form of rebranding a zoo. But there’s a catch: she must first work as a zookeeper intern. Thrown into a world of demanding animals, endless cleaning, and eccentric coworkers—especially the aloof senior keeper Shaun Su—Sunny must forget everything she knows about office politics and learn to survive by the rules of the wild."
+    },
+    {
+      "id": "tmdb:313973",
+      "name": "Locker Diaries: ZOMBIES",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ysK8HjNiZkkopYyLuFMiqCtQyse.jpg",
+      "type": "series",
+      "releaseInfo": "14-02-2026",
+      "description": "Glimpse the drama happening in the school hallways of Shadyside & Sunnyside and discover the secret adventures that unfold."
+    },
+    {
+      "id": "tmdb:319475",
+      "name": "NFL Draft Daily",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/x549RfO7SFeqnJzKX6pD1nRZlEe.jpg",
+      "type": "series",
+      "releaseInfo": "11-02-2026",
+      "description": "A daily draft-focused show covering prospects, mock drafts, and analysis."
+    },
+    {
+      "id": "tmdb:313289",
+      "name": "Battle of Fates",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/o4DOGStruvyfrfKhazBO9UbxRhR.jpg",
+      "type": "series",
+      "releaseInfo": "11-02-2026",
+      "description": "Is our fate predetermined? And can anyone truly read it? A groundbreaking competition dares to find out. Korea's top 49 top Fate Readers—masters of shamanism, saju, tarot, and face reading—put their pride on the line. Only those who can genuinely read fate will survive. Who will be the winner?"
+    },
+    {
+      "id": "tmdb:310024",
+      "name": "Bloody Flower",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bDoAdJLEAiCRj8B0QRAz2wt2xfv.jpg",
+      "type": "series",
+      "releaseInfo": "04-02-2026",
+      "description": "A former medical school dropout claiming to be able to cure terminal illnesses is sentenced to death for the murder of 17 people. Is he a monstrous killer, or a savior holding the cure for humanity?"
+    },
+    {
+      "id": "tmdb:198178",
+      "name": "Wonder Man",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2XSHwBHIvIDPpbcH4ntQIItlThG.jpg",
+      "type": "series",
+      "releaseInfo": "27-01-2026",
+      "description": "Simon and Trevor, two actors at opposite ends of their careers, chase life-changing roles."
+    },
+    {
+      "id": "tmdb:312226",
+      "name": "Dipeul-ui Ibpeul-i",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xflczASlmE5u1yTO5ymPgVS4bW9.jpg",
+      "type": "series",
+      "releaseInfo": "22-01-2026",
+      "description": "Catch all the juicy spills, secrets, and stories behind the shows and films on Disney+."
+    },
+    {
+      "id": "tmdb:309792",
+      "name": "Agent P Under C",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sCwhaa1h1Q85548mcJrSNtkUpdU.jpg",
+      "type": "series",
+      "releaseInfo": "16-01-2026",
+      "description": "Perry the Platypus battles an evil animal agent working for ANATHEMA (the Alliance of Nefarious Animals That Has an Exceptionally Memorable Acronym)."
+    },
+    {
+      "id": "tmdb:252161",
+      "name": "Haunted House Secrets",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/n6Uo05D6wO64zazA9GUo6eGQliH.jpg",
+      "type": "series",
+      "releaseInfo": "16-01-2026",
+      "description": "What kind of story lies behind each wounded soul?” Follow the “Haunted House Specialty Shop” as they visit haunted houses and explore the stories behind them. The emotions left behind in these houses—anger, sadness, reluctance, regret—reflect the challenges faced by A-Ze and his companions. As they resolve each soul’s lingering obsession, they also overcome their own obstacles and continue moving forward."
+    },
+    {
+      "id": "tmdb:246473",
+      "name": "Made in Korea",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2yEXTvaCPUe9In5MZJBLFwiq0NL.jpg",
+      "type": "series",
+      "releaseInfo": "24-12-2025",
+      "description": "In 1970s South Korea, follow two men on opposite sides of power — one driven by ambition, the other by justice. As their worlds collide, greed, loyalty, and survival intertwine in a battle that will shape a nation."
+    },
+    {
+      "id": "tmdb:302919",
+      "name": "The End of an Era",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8qEyRXQMC3L77fjY924qcoxaaVs.jpg",
+      "type": "series",
+      "releaseInfo": "12-12-2025",
+      "description": "A behind-the-scenes docuseries event chronicling the development, impact, and inner workings that created the phenomenon that was Taylor Swift | The Eras Tour, as well as providing an intimate look at Taylor's life as her tour made headlines and thrilled fans around the world. The series also spotlights performers, family members, and friends — including Gracie Abrams, Sabrina Carpenter, Ed Sheeran, and Florence Welch — offering never-before-seen insight into what it took to create a phenomenon."
+    },
+    {
+      "id": "tmdb:318458",
+      "name": "Percy Jackson and the Olympians Official Podcast",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1Rc3LlbRqrQTzhipeewXimffjLJ.jpg",
+      "type": "series",
+      "releaseInfo": "10-12-2025",
+      "description": "Hosted by Aryan Simhadri, it features behind-the-scenes stories, cast and crew interviews (including Rick Riordan), and fun insights that celebrate the world and fandom of Percy Jackson."
+    },
+    {
+      "id": "tmdb:304790",
+      "name": "Daughter of Fire",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9LiLf7qwO6IrmZq8zgN3IdTURnO.jpg",
+      "type": "series",
+      "releaseInfo": "19-11-2025",
+      "description": "A foreign woman returns to her hometown with another identity. Her presence raises suspicions, but no one imagines the truth: she is the key piece of a bloody revenge. Having everyone's trust, she puts her plan into action and commits the most brutal crimes in a town that hides more secrets than it seems."
+    },
+    {
+      "id": "tmdb:304774",
+      "name": "The Eighth Family",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/y8NmGRfD3GuhhR8bTj7rXWkOMqk.jpg",
+      "type": "series",
+      "releaseInfo": "19-11-2025",
+      "description": "With their invention of bulletproof thermal underwear, the Basmacıgil Family earns the title of the Eighth Family, one of the ruling forces of the world. Yet, as six very different siblings attempt to run the family business, their well-meaning but ineffective efforts leave their father Erol convinced that “no outside enemy is necessary.\""
+    },
+    {
+      "id": "tmdb:305165",
+      "name": "LEGO Marvel Avengers: Strange Tails",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/AkjaZgQWiXlLbgMR2ofT0b57VFh.jpg",
+      "type": "series",
+      "releaseInfo": "14-11-2025",
+      "description": "Hawkeye and The Avengers have made saving the world look easy. But now they face their wildest threat yet: SOCIAL MEDIA. To save the world, a new team must be recruited to help our heroes contend with an influencer bent on cataclysmic destruction."
+    },
+    {
+      "id": "tmdb:303649",
+      "name": "Caroline Flack: Search for the Truth",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/libvyWPKCL1OI0A5LsGIqSXNs3f.jpg",
+      "type": "series",
+      "releaseInfo": "10-11-2025",
+      "description": "Follow Caroline's mother, Christine, as she investigates the truth about her daughter's final months - uncovering new shocking details, asking difficult questions, and exposing the misrepresentations, pressures, and failures from institutions and decision makers that shaped Caroline's final days."
+    },
+    {
+      "id": "tmdb:304354",
+      "name": "The Worst Trip Around the World",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/a2M1Lw4jIEyHmUfQusD7OTEYK9M.jpg",
+      "type": "series",
+      "releaseInfo": "07-11-2025",
+      "description": "Having no clue about what traveling around the world entails, Juanpa Zurita convinces Disney+ that he can do it with just a small plane and legendary pilot Matt Guthmiller. Traveling to eight destinations across four continents, with eight celebrity guests to make sure he wouldn’t fail alone, and a small budget he managed to get from Disney, it was inevitable this would turn into a complete disaster."
+    },
+    {
+      "id": "tmdb:303109",
+      "name": "Fire and Water: Making the Avatar Films",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1Jv4WlLRA659DdZIXOR2f6hZGz8.jpg",
+      "type": "series",
+      "releaseInfo": "07-11-2025",
+      "description": "This two-part documentary provides a fascinating glimpse into the making of the Oscar-winning box office phenomenon \"Avatar: The Way of Water\" and features exclusive behind-the-scenes footage, concept art, and interviews with cast and filmmakers."
+    },
+    {
+      "id": "tmdb:303077",
+      "name": "SEVENTEEN: OUR CHAPTER",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qZq7MP7XihLElGzkVLdJu5JrD0B.jpg",
+      "type": "series",
+      "releaseInfo": "07-11-2025",
+      "description": "Answers discovered through endless questioning, never-ending challenges and performances, and the stories shared with CARATs. This 10th-anniversary documentary series captures SEVENTEEN's candid stories."
+    },
+    {
+      "id": "tmdb:239385",
+      "name": "The Manipulated",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/nOj4nsomFyAVJgpp68L0xq3cREc.jpg",
+      "type": "series",
+      "releaseInfo": "05-11-2025",
+      "description": "Taejoong's life is torn apart when he's framed for a heinous crime and imprisoned. Discovering it was all orchestrated by someone on the outside, he embarks on a rage-fueled quest for revenge."
+    },
+    {
+      "id": "tmdb:304530",
+      "name": "Fortnite x The Simpsons",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lr3gn5BN80kc2vkmTOlPuHZlLP.jpg",
+      "type": "series",
+      "releaseInfo": "01-11-2025",
+      "description": "Springfield and Fortnite universes converge. Chaos ensues as Homer sets out to transform the world, wielding a powerful alien energy."
+    },
+    {
+      "id": "tmdb:285889",
+      "name": "Playback: Together We Are One",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zY115hZIOJ7O1KW2L6nva2x3AjM.jpg",
+      "type": "series",
+      "releaseInfo": "29-10-2025",
+      "description": "Best friends Emma and Camila dream of becoming musicians despite family burdens—Emma can’t sing after her father’s death, and Camila’s family forbids her from singing due to a hidden secret. When they fake a performance for a talent show, their success sparks fame, rivalry, and the risk of exposing Camila’s secret and their friendship."
+    },
+    {
+      "id": "tmdb:136342",
+      "name": "Disney Twisted-Wonderland: The Animation",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4hT2pA7J7uvdlNZzYIHQzapXCY6.jpg",
+      "type": "series",
+      "releaseInfo": "29-10-2025",
+      "description": "High school student Yuken is suddenly transported to Twisted Wonderland, a world of magic and wonder. Now, he must face monsters, whimsical magicians-in-training, and mysterious incidents, all without any magic of his own. Will Yu ever find a way back to his own world?"
+    },
+    {
+      "id": "tmdb:278274",
+      "name": "Entrepreneurs",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dk0cSgzkceAyNKtgfhAbKULlnps.jpg",
+      "type": "series",
+      "releaseInfo": "23-10-2025",
+      "description": "Gonzalo, a bar owner's son, keeps failing at nightlife ventures funded by his father. Given one last chance with a new space, he partners with a self-proclaimed guru to open a coworking space, supervised by his sister Julia."
+    },
+    {
+      "id": "tmdb:304400",
+      "name": "\"Couch\" by Lena Situations",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jevdk7IPviQkUKOQJMSHnUkwr5X.jpg",
+      "type": "series",
+      "releaseInfo": "22-10-2025",
+      "description": "On her iconic pink couch, Lena Situations welcomes artists, creators, and personalities from all over the world for genuine, funny, and inspiring conversations."
+    },
+    {
+      "id": "tmdb:281555",
+      "name": "To Cook a Bear",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/71dqddtGqtCWLJApvZuznxvIzvj.jpg",
+      "type": "series",
+      "releaseInfo": "15-10-2025",
+      "description": "In Northern Sweden, 1852, a new pastor and his family arrive in Kengis, a village riddled with disorder."
+    },
+    {
+      "id": "tmdb:242907",
+      "name": "Fate",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/k9ibdbWVF0qptcQQN6nqz4NlRhC.jpg",
+      "type": "series",
+      "releaseInfo": "08-10-2025",
+      "description": "Taxi driver David becomes the chauffeur for a famous bullfighter known as El Maestro, who is attempting a comeback after years away from the ring. El Maestro's perspective changes, and he starts seeing David as a good luck charm."
+    },
+    {
+      "id": "tmdb:237052",
+      "name": "The Lost Station Girls",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/282rRZ3wKntv82FPZ3qMnAsNMkV.jpg",
+      "type": "series",
+      "releaseInfo": "08-10-2025",
+      "description": "Between 1995 and 2001 in southern France, a teenage girl vanishes and three young women are murdered—sparking a relentless manhunt that will haunt detective Flore Robin and the Perpignan police for years."
+    },
+    {
+      "id": "tmdb:224699",
+      "name": "Habibi Baba Boom",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/msWp7FYxHoNfZOKW1oVz5tAtYkO.jpg",
+      "type": "series",
+      "releaseInfo": "01-10-2025",
+      "description": "38-year-old Sami navigates life with unparalleled optimism: by day, he works as a cleaner in a snack bar, but in the evening, he puts on a suit and pretends to his daughter, Isa, that he is still employed as a tax consultant. He lost that job due to a misstep—an incident that now also compels him to attend weekly group therapy sessions for anger management."
+    }
+  ]
+}

@@ -1,0 +1,803 @@
+{
+  "metas": [
+    {
+      "id": "tmdb:346145",
+      "name": "Chasing Shadows",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
+      "type": "series",
+      "releaseInfo": "18-12-2026",
+      "description": "Inspired by true events, the series follows Habib, a charismatic Kuwaiti con artist who operates behind multiple fake identities—and the relentless Detective Jasser and his partner Lieutenant Sami, who track his trail of deception in a high-stakes game of cat and mouse."
+    },
+    {
+      "id": "tmdb:344510",
+      "name": "Million Dollar Secret: Mexico",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cN26jthgkprVTUOtoQsafuhnQQ7.jpg",
+      "type": "series",
+      "releaseInfo": "18-12-2026",
+      "description": "In this fierce competition series, 12 guests must find the secret millionaire hiding among them and avoid elimination to keep the money and win the game."
+    },
+    {
+      "id": "tmdb:342511",
+      "name": "Raising the Cannons",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
+      "type": "series",
+      "releaseInfo": "18-12-2026",
+      "description": "Nick Cannon has spent decades entertaining the world. Now he’s letting cameras into the one role that matters most to him: fatherhood."
+    },
+    {
+      "id": "tmdb:342320",
+      "name": "Les caméras cachées de François Damiens",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xkux17nmOc18QkkTbxwxyzyz7MT.jpg",
+      "type": "series",
+      "releaseInfo": "18-12-2026",
+      "description": ""
+    },
+    {
+      "id": "tmdb:340391",
+      "name": "Chiranjeevi's Megaverse",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/67MbrgXNABnxDLjlUnhuwZZ6sUJ.jpg",
+      "type": "series",
+      "releaseInfo": "18-12-2026",
+      "description": "Megastar Chiranjeevi hosts icons across generations for candid conversations, then rewinds with AI companion Siru to the stories behind the headlines."
+    },
+    {
+      "id": "tmdb:330808",
+      "name": "Beyond Society",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/mI0LygMjn0ke4tZi3kpgJiqaxGW.jpg",
+      "type": "series",
+      "releaseInfo": "18-12-2026",
+      "description": "The story of Flight 571 did not end on the day the survivors were rescued from the Andes. For them, and for the families of those who did not return, the hardest part was about to begin. Whilst silence reigned amongst those directly involved, the rest of the world continued to try to understand what had happened through books, films and documentaries. But how does one rebuild a life after such a tragedy?"
+    },
+    {
+      "id": "tmdb:305520",
+      "name": "Living the Dream",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
+      "type": "series",
+      "releaseInfo": "18-12-2026",
+      "description": "Best friends Des and Ray are a couple of guys from London who feel they should have made it big by now. Instead they’re stuck at a we’re-gonna-save-the-planet type company called Ecofood, working on its social media team for hardly any money. Now they must navigate awkward workplace romance, HR blunders, directives from the Los Angeles office and Ray’s dad’s disapproval."
+    },
+    {
+      "id": "tmdb:320759",
+      "name": "Hide and See!",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+      "type": "series",
+      "releaseInfo": "17-12-2026",
+      "description": "When a murder lands on a fearless journalist's desk, a sleepy small town's tangled bonds and buried secrets come undone, one devastating truth at a time."
+    },
+    {
+      "id": "tmdb:289729",
+      "name": "Unaccustomed Earth",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+      "type": "series",
+      "releaseInfo": "17-12-2026",
+      "description": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community."
+    },
+    {
+      "id": "tmdb:283220",
+      "name": "Quiztopia",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
+      "type": "series",
+      "releaseInfo": "17-12-2026",
+      "description": "In an alternate Japan, a charismatic host runs a deadly quiz where winners get any wish and losers pay dearly. His world unravels when rebels target him."
+    },
+    {
+      "id": "tmdb:331822",
+      "name": "Sunshine Girls",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
+      "type": "series",
+      "releaseInfo": "15-12-2026",
+      "description": "A sudden move from NYC to California lands go-getter Olivia at Valley High, where influencer Riley and horse-loving Taylor shake up her freshman year."
+    },
+    {
+      "id": "tmdb:344150",
+      "name": "Good Morning STARTO",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
+      "type": "series",
+      "releaseInfo": "14-12-2026",
+      "description": "Every day brings a new roster of STARTO artists to the breakfast table, sharing untold Countdown Concert stories in a countdown to New Year's Eve 2026."
+    },
+    {
+      "id": "tmdb:256726",
+      "name": "Tantara",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+      "type": "series",
+      "releaseInfo": "11-12-2026",
+      "description": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory."
+    },
+    {
+      "id": "tmdb:270596",
+      "name": "The Murder of JonBenét Ramsey",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+      "type": "series",
+      "releaseInfo": "10-12-2026",
+      "description": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy."
+    },
+    {
+      "id": "tmdb:338215",
+      "name": "The Riot",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
+      "type": "series",
+      "releaseInfo": "09-12-2026",
+      "description": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard."
+    },
+    {
+      "id": "tmdb:336605",
+      "name": "Gabby's Dollhouse: Makers and Bakers Holiday",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+      "type": "series",
+      "releaseInfo": "09-12-2026",
+      "description": "Follow talented young baker-and-maker duos as they compete in whimsical baking and crafting challenges that bring the creativity of the Dollhouse to life, one challenge at a time."
+    },
+    {
+      "id": "tmdb:336108",
+      "name": "Grifters",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dAO64bg4b45GArNWUwQn9NtEQ41.jpg",
+      "type": "series",
+      "releaseInfo": "09-12-2026",
+      "description": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life."
+    },
+    {
+      "id": "tmdb:344658",
+      "name": "Yabik: Az Demli Ekip",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tlyj5zYK60EjgtI8qB6NIiiY14n.jpg",
+      "type": "series",
+      "releaseInfo": "04-12-2026",
+      "description": ""
+    },
+    {
+      "id": "tmdb:340516",
+      "name": "The December Breeze",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+      "type": "series",
+      "releaseInfo": "04-12-2026",
+      "description": "This is a love story: the love between friends. Four women from Colombian high society defy norms and discover that to desire is to shape their destiny."
+    },
+    {
+      "id": "tmdb:334629",
+      "name": "Love Is Blind: South Africa",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5vxweLB8xLb6QaQ2IUgH48gXOD4.jpg",
+      "type": "series",
+      "releaseInfo": "04-12-2026",
+      "description": "Is love blind in Mzansi? Dineo and Solo Langa host this love experiment where South African singles date and connect sight unseen, hoping to find forever."
+    },
+    {
+      "id": "tmdb:281722",
+      "name": "O Saathi Re",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
+      "type": "series",
+      "releaseInfo": "04-12-2026",
+      "description": "When Karan finds out his wife Roshni is having an affair, he devotes himself to helping her thrive — even as it destroys him."
+    },
+    {
+      "id": "tmdb:233732",
+      "name": "All the Love Our Hearts Carry",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
+      "type": "series",
+      "releaseInfo": "04-12-2026",
+      "description": "Story follows a group of interconnected people whose lives are shaped by love, friendship, family ties, and past wounds. As their stories come together, they face emotional struggles, difficult choices, and unexpected challenges—without revealing what lies ahead."
+    },
+    {
+      "id": "tmdb:342322",
+      "name": "Literally! With Rob Lowe",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vNaYu6wdCt3Po3DONp9ocQPf7YS.jpg",
+      "type": "series",
+      "releaseInfo": "03-12-2026",
+      "description": "Actor Rob Lowe invites celebrities, entertainers, musicians and influential personalities for candid, funny and wide-ranging conversations about their careers, personal lives and experiences. From behind-the-scenes Hollywood stories to unexpected revelations and everyday topics, each episode offers a relaxed and entertaining look at the people behind the fame."
+    },
+    {
+      "id": "tmdb:335339",
+      "name": "Our Blues",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/nwyAslOZFTrrvHyEYcJljGwmNkB.jpg",
+      "type": "series",
+      "releaseInfo": "03-12-2026",
+      "description": "Twenty-five years after growing up together in Penghu, a group of classmates reunite, each carrying the scars of adulthood. Old feelings resurface, bitter rivalries are tested, and estranged families confront long-buried wounds. As new relationships emerge and hidden pasts come to light, the summer fireworks festival brings their unresolved conflicts to a head, forcing them to reckon with love, family, regret, and the possibility of moving forward."
+    },
+    {
+      "id": "tmdb:334379",
+      "name": "Empress of Flames",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/uisfifX5MFwLIGdlG5mP3wTuZFr.jpg",
+      "type": "series",
+      "releaseInfo": "03-12-2026",
+      "description": "Born of royal blood, a fallen princess weaves through treachery and betrayal, trading her virtue for vengeance in a bid to reclaim her throne."
+    },
+    {
+      "id": "tmdb:288672",
+      "name": "Pride and Prejudice",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
+      "type": "series",
+      "releaseInfo": "03-12-2026",
+      "description": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love."
+    },
+    {
+      "id": "tmdb:343798",
+      "name": "World War II: Behind Enemy Lines",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gzLIWGxiZmK5QmNdUu4kg55wJT4.jpg",
+      "type": "series",
+      "releaseInfo": "02-12-2026",
+      "description": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage."
+    },
+    {
+      "id": "tmdb:341091",
+      "name": "The Good Boss",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1DS9nmLoAslzvUdHeQ3sMoKEqCt.jpg",
+      "type": "series",
+      "releaseInfo": "02-12-2026",
+      "description": "In the Motor Valley, the stubborn manager of a steering-wheel factory struggles to maintain control of his family business—and his own life."
+    },
+    {
+      "id": "tmdb:344318",
+      "name": "HONEY TRAP",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vhH8lY3BTCt8r4QhsfIZSmGIct2.jpg",
+      "type": "series",
+      "releaseInfo": "01-12-2026",
+      "description": "A group of friends simultaneously stage romantic 'honey traps' on people close to them while hidden cameras roll. In the studio, a panel of comedians reacts as the separate pranks collide."
+    },
+    {
+      "id": "tmdb:340862",
+      "name": "Collect & Praise",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sv6XxYblK99shoVkPI3uMa3bA4.jpg",
+      "type": "series",
+      "releaseInfo": "01-12-2026",
+      "description": "Faith comes second to fortune as a money-hungry pastor and his unpredictable deacon scheme their way through scandal, chaos and controversy."
+    },
+    {
+      "id": "tmdb:294607",
+      "name": "Trinity",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "type": "series",
+      "releaseInfo": "01-12-2026",
+      "description": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat."
+    },
+    {
+      "id": "tmdb:344186",
+      "name": "Melbourne Mates",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/nk6rU7Nn0UjEsioAV8zh2O5MGgY.jpg",
+      "type": "series",
+      "releaseInfo": "30-11-2026",
+      "description": "When two couples become housemates in Melbourne, their personalities clash as they navigate the ups and downs of relationships, money and their dreams."
+    },
+    {
+      "id": "tmdb:341600",
+      "name": "Salish's 12 Games of Christmas",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qDasTvECXJIDtfTG45s7caEKYGG.jpg",
+      "type": "series",
+      "releaseInfo": "28-11-2026",
+      "description": "Salish Matter and seven of her closest friends compete in 12 epic holiday challenges for a mountain of Christmas presents, hosted by her dad, Jordan. But there's a twist: a Christmas imposter is hiding among them, out to sabotage the games and swipe the gifts. Can they unwrap the culprit before it’s too late?"
+    },
+    {
+      "id": "tmdb:343955",
+      "name": "The Tupac Tapes with Angie Martinez",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sCwts8VoLeFRJgTWFh7ByqGP05m.jpg",
+      "type": "series",
+      "releaseInfo": "27-11-2026",
+      "description": "For 30 years, Angie Martinez kept an unreleased Tupac Shakur interview she recorded months before his death. Now she's finally sharing it with the world."
+    },
+    {
+      "id": "tmdb:338930",
+      "name": "Always on Call",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/oQUJId55qF6YZ3bhPZ12WP1c5m4.jpg",
+      "type": "series",
+      "releaseInfo": "26-11-2026",
+      "description": "A devoted team of medical professionals navigate personal struggles, political pressure and a risky new hire at an overwhelmed emergency room in Oslo."
+    },
+    {
+      "id": "tmdb:326247",
+      "name": "Fool Night",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
+      "type": "series",
+      "releaseInfo": "26-11-2026",
+      "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy."
+    },
+    {
+      "id": "tmdb:313701",
+      "name": "Paskong Pinoy",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zYUsYASG6gLiSnddKEj2fNRS4R3.jpg",
+      "type": "series",
+      "releaseInfo": "26-11-2026",
+      "description": "Discover the true meaning of the season in this touching anthology featuring estranged friends, a snowy Christmas, office rivals, and clashing sisters."
+    },
+    {
+      "id": "tmdb:302837",
+      "name": "Toos: The Van der Valk Kidnapping",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/rewkMAsPWi7VzCKTWtadA0IidSY.jpg",
+      "type": "series",
+      "releaseInfo": "26-11-2026",
+      "description": "1982. When the matriarch of a Dutch hotel empire is kidnapped for ransom, her family launches a desperate effort to free her."
+    },
+    {
+      "id": "tmdb:343634",
+      "name": "Picturelogue ～Escape From Oogiri Labyrinth～",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg",
+      "type": "series",
+      "releaseInfo": "25-11-2026",
+      "description": "Contestants race to escape a mind-bending maze in 90 minutes, using their wit to caption photos and teaming up with partners for physical challenges."
+    },
+    {
+      "id": "tmdb:340615",
+      "name": "The Trials of Karen Read",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
+      "type": "series",
+      "releaseInfo": "23-11-2026",
+      "description": "An accident, a deadly fight or an elaborate cover-up? This true-crime series digs into the murder trials of Karen Read that sparked viral conspiracies."
+    },
+    {
+      "id": "tmdb:341297",
+      "name": "The Detox Project",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xA7HNek9f6PXOk8J1pCBaLX1qJR.jpg",
+      "type": "series",
+      "releaseInfo": "20-11-2026",
+      "description": "A group of celebrities embarks on an intense wilderness adventure to detox from urban life. Facing rugged terrain and extreme physical challenges, they push their limits while discovering the healing power of nature and the thrill of competition."
+    },
+    {
+      "id": "tmdb:300523",
+      "name": "The Blue Road",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cVbilrgtgKi7gN74KK4voyV7iDR.jpg",
+      "type": "series",
+      "releaseInfo": "20-11-2026",
+      "description": "Two detectives join forces when brutal murders and cryptic messages surface across borders — but the deadly truth lurks dangerously close."
+    },
+    {
+      "id": "tmdb:308007",
+      "name": "The Altruists",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
+      "type": "series",
+      "releaseInfo": "19-11-2026",
+      "description": "The story of Sam Bankman-Fried and Caroline Ellison, two hyper-smart, ambitious young idealists who tried to remake the global financial system in the blink of an eye - before they were accused of stealing $8 billion and became Gen Z's own Bonnie & Clyde."
+    },
+    {
+      "id": "tmdb:340280",
+      "name": "Gordon",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dEykwTpRHnjr8pmIznShs2YIBTC.jpg",
+      "type": "series",
+      "releaseInfo": "18-11-2026",
+      "description": "Aníbal Gordon rises from a small-time thief to a convicted murderer in Argentina during the '70s."
+    },
+    {
+      "id": "tmdb:336592",
+      "name": "Win the Mall",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/awZejt5KgmNzqlQIReQa4vJelx4.jpg",
+      "type": "series",
+      "releaseInfo": "18-11-2026",
+      "description": "Ten teams move into a mall where they must conquer storefronts, forge alliances and outsmart rivals to win $1 million in this reality competition series."
+    },
+    {
+      "id": "tmdb:332839",
+      "name": "The Law of Beasts",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jnftYgGREN8IN1SgbYRdvHTUkJC.jpg",
+      "type": "series",
+      "releaseInfo": "18-11-2026",
+      "description": "When the case of a child serial killer resurfaces after 25 years as an unresolved legal and social problem, two former friends are forced to confront the choices that broke their friendship and shaped their lives."
+    },
+    {
+      "id": "tmdb:318420",
+      "name": "Valentina and the 12 Signs",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ihjonCRR5gEUEH8RG2Qbk4Fy3HB.jpg",
+      "type": "series",
+      "releaseInfo": "18-11-2026",
+      "description": "After a devastating breakup, Valentina decides to date one man from every zodiac sign. But the universe has other plans."
+    },
+    {
+      "id": "tmdb:342270",
+      "name": "The Devil's Plan B",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/uKmUjxTaiNSMsIZBsGymWGhYHza.jpg",
+      "type": "series",
+      "releaseInfo": "16-11-2026",
+      "description": "Contestants from “The Devil’s Plan: Dead Again” reunite to reveal their true feelings, dissect fan theories and relive the intense competition."
+    },
+    {
+      "id": "tmdb:341602",
+      "name": "Alan's Universe",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sjDSfy47Hafgt8qxj9ebfJtl5AG.jpg",
+      "type": "series",
+      "releaseInfo": "14-11-2026",
+      "description": "Alan and his friends navigate a world of friendship, romance, rivalry, and extraordinary adventures. From high school bullies and secret pop star identities to supernatural encounters and unexpected love stories, every episode transports the group into a new universe where they discover that love and friendship can overcome even the wildest challenges."
+    },
+    {
+      "id": "tmdb:345698",
+      "name": "Nayi Manzil (TV Series)",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zN8TgwPSUR39MPx3XmZrnRugSNx.jpg",
+      "type": "series",
+      "releaseInfo": "13-11-2026",
+      "description": "In Pakistan's fast-growing tech world, ambitious entrepreneurs pursue success through startups, innovation, and investment while facing fierce competition, financial risks, betrayal, and corporate rivalries."
+    },
+    {
+      "id": "tmdb:341603",
+      "name": "Stars and Vows: Anele & Buzza",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lcCadlmIDtTdYbYfM2UlkCXhxEO.jpg",
+      "type": "series",
+      "releaseInfo": "13-11-2026",
+      "description": "Follow media darling Anele Mdoda and her royal fiance Buzza James from pre-wedding celebrations and tense family moments to their long-awaited \"I do.\""
+    },
+    {
+      "id": "tmdb:303182",
+      "name": "Murder in Galicia",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/raqUffUyblJJBmWyVasUwv24bqP.jpg",
+      "type": "series",
+      "releaseInfo": "13-11-2026",
+      "description": "In Pazos, Irene is brutally attacked, and Civil Guard sergeant Elías suspects her husband Aniceto, racing against time to uncover the truth before it’s too late."
+    },
+    {
+      "id": "tmdb:312661",
+      "name": "Miracles of the ER",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/AaeU5NdIyoRl3qXy1z2sT5hDyio.jpg",
+      "type": "series",
+      "releaseInfo": "12-11-2026",
+      "description": "A bold decision brings an average med student to an elite ER team, where he encounters medical crises, ethical dilemmas, and personal growth."
+    },
+    {
+      "id": "tmdb:342323",
+      "name": "The goop Guide with Gwyneth Paltrow",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/23NYIFT4qlReCE24eVTpp08lAHB.jpg",
+      "type": "series",
+      "releaseInfo": "11-11-2026",
+      "description": "Gwyneth Paltrow welcomes celebrities, artists, entrepreneurs and experts for candid conversations about wellness, relationships, personal growth and everyday life, exploring fresh perspectives and the experiences that shape us."
+    },
+    {
+      "id": "tmdb:338562",
+      "name": "Alicia's Law",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7o9nY3GO97jyeVWdtWr12nR0Qpt.jpg",
+      "type": "series",
+      "releaseInfo": "11-11-2026",
+      "description": "When her carefully built life comes undone, Alicia returns to practicing law and discovers that rebuilding her career also means redefining herself."
+    },
+    {
+      "id": "tmdb:336243",
+      "name": "ChiaroScuro",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/h4dM4FjqSJihwGpo3x0llMvNSfg.jpg",
+      "type": "series",
+      "releaseInfo": "11-11-2026",
+      "description": "After a body is found in a Roman museum, an art expert must apply his instincts and skills to help police solve a mystery connected to his own past."
+    },
+    {
+      "id": "tmdb:291507",
+      "name": "The Body",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
+      "type": "series",
+      "releaseInfo": "11-11-2026",
+      "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell."
+    },
+    {
+      "id": "tmdb:336478",
+      "name": "Doozie's Doghouse",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bhFbiSXg7KrwfXkpZfiLDq4QFCt.jpg",
+      "type": "series",
+      "releaseInfo": "09-11-2026",
+      "description": "Dog-loving Doozie uses her creativity and imagination during playtime with her puppy pals."
+    },
+    {
+      "id": "tmdb:297491",
+      "name": "Under Siege",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ikJ62NkEVyCwwar4UFrdyc0gMlq.jpg",
+      "type": "series",
+      "releaseInfo": "06-11-2026",
+      "description": "Caught in the crossfire, hostages, militaries and guerrillas are swept into a tragedy that brings turmoil to Colombia."
+    },
+    {
+      "id": "tmdb:338684",
+      "name": "Taken: Natalee Holloway",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/rKyjcuSbsDDDcIisa6cx5k5yQNa.jpg",
+      "type": "series",
+      "releaseInfo": "04-11-2026",
+      "description": "Beth Holloway, Natalee's mother, tells the full, definitive story of the case that's haunted her for the past 20 years - from the day of Natalee's disappearance to the dramatic confession two decades later."
+    },
+    {
+      "id": "tmdb:312006",
+      "name": "Anaesthesia",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/78tzKjQPyZEjOSL0THlWRxH5IAj.jpg",
+      "type": "series",
+      "releaseInfo": "04-11-2026",
+      "description": "After a bold but unsuccessful surgery, a talented doctor swaps a prestigious clinic for a local hospital as he tries to get his life back on track."
+    },
+    {
+      "id": "tmdb:314271",
+      "name": "Bass X Machina",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/q7eWmFOfdHqm15YrKiYmR8XEVRx.jpg",
+      "type": "series",
+      "releaseInfo": "03-11-2026",
+      "description": "In a steampunk West overrun by outlaws, machines and supernatural forces, a father is forced to become judge, jury and executioner to protect his family."
+    },
+    {
+      "id": "tmdb:340915",
+      "name": "KPop Demon Hunters PLAYlist",
+      "type": "series",
+      "releaseInfo": "02-11-2026",
+      "description": "Play along with your favorite \"KPop Demon Hunters\" characters in this imaginative series of short-form stories, stop-motion fun and hands-on adventures."
+    },
+    {
+      "id": "tmdb:336241",
+      "name": "How to Ruin Diwali: Meet the Parents",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hReYRgLBRGqPw9qsYsBs908hEbO.jpg",
+      "type": "series",
+      "releaseInfo": "30-10-2026",
+      "description": "When overachieving perfectionist Mmabatho Nkomo meets her fiancé’s traditional Indian family for the first time, her desperate attempt to make a good impression goes badly wrong. She accidentally exposes her future father-in-law’s secret affair. With Diwali only days away, Mmabatho must navigate unfamiliar cultural territory and try to reunite the family she has torn apart — without creating even more chaos."
+    },
+    {
+      "id": "tmdb:336240",
+      "name": "A Couple of Lies",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1k8bldCgOvWk9IDaMqokUE78qaX.jpg",
+      "type": "series",
+      "releaseInfo": "30-10-2026",
+      "description": "A seemingly idyllic home swap between Sicily and Stockholm turns toxic as two wealthy couples go to extremes to protect themselves — and their secrets."
+    },
+    {
+      "id": "tmdb:311853",
+      "name": "Obsess",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/evZ32lniPdFD2US6McKn0Rj5dG8.jpg",
+      "type": "series",
+      "releaseInfo": "30-10-2026",
+      "description": "After returning home, Talal is pulled into a dark psychological journey where the lines between guilt, desire and his own disturbing impulses begin to blur. As buried feelings connected to a past love resurface, the darkness inside him grows stronger. Talal is forced to confront a terrifying question: can he free himself from his past, or will it consume him completely?"
+    },
+    {
+      "id": "tmdb:289517",
+      "name": "Dead-End Job",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wUvzMC7EToPgci31ZZRCeqCmQ6d.jpg",
+      "type": "series",
+      "releaseInfo": "30-10-2026",
+      "description": "Drowning in debt, a young man takes lucrative part-time jobs from a mysterious agency — only to find his hustle for more money turning nightmarish."
+    },
+    {
+      "id": "tmdb:243555",
+      "name": "Akka",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tdnHaR0vlKMQbjmaCs2V3LDmzSd.jpg",
+      "type": "series",
+      "releaseInfo": "30-10-2026",
+      "description": "In a kingdom ruled by women, matriarch Bhavani faces her biggest threat in Rudra, a ruthless rebel eyeing her land and legacy."
+    },
+    {
+      "id": "tmdb:338689",
+      "name": "The Fall of El Mayo",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zp5lT15wR0cfCYcR12DXcVNsrnh.jpg",
+      "type": "series",
+      "releaseInfo": "29-10-2026",
+      "description": "Co-founder of the Sinaloa Cartel, longtime partner of \"El Chapo\", and a ghost to authorities for over three decades. The documentary that tells the story of his downfall."
+    },
+    {
+      "id": "tmdb:313699",
+      "name": "Balaraw: Blood Island",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qgXCl86fh4EgaQlMpGQYSes1n2u.jpg",
+      "type": "series",
+      "releaseInfo": "29-10-2026",
+      "description": "Years after her mother vanished, Sabina follows a mysterious clue to an uncharted island, where she confronts hidden dark secrets within her own family."
+    },
+    {
+      "id": "tmdb:334700",
+      "name": "The Gift of Deceit",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/mAfYj5ZtR2V5ad6uham1PwAh0mc.jpg",
+      "type": "series",
+      "releaseInfo": "28-10-2026",
+      "description": "Desperate to find a cure for the unknown illness affecting her daughter, art collector Lúcia Rossetti turns to a spiritual healer. When Lúcia falls victim to a scam, a series of secrets is revealed, intertwining two families marked by love, control, resentment, and guilt."
+    },
+    {
+      "id": "tmdb:333533",
+      "name": "The One About Matthew Perry",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zDSjGvywwyWUqnMIpYYwFDyA7Az.jpg",
+      "type": "series",
+      "releaseInfo": "27-10-2026",
+      "description": "Told through intimate testimonies from close family and friends, this documentary event reveals the real Matthew Perry—generous, funny, vulnerable, larger than life—and the battles he fought to become the man behind the icon. A raw record of a life lived in full, and the honesty that became his greatest legacy."
+    },
+    {
+      "id": "tmdb:321221",
+      "name": "Minimum Wage",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/iTVhDUbzUFUJ18jrcYM4rw7qGk.jpg",
+      "type": "series",
+      "releaseInfo": "26-10-2026",
+      "description": "Teens struggle to run a local pizzeria while juggling school, a manic boss and minimum wage in this series based on the hit social media shorts."
+    },
+    {
+      "id": "tmdb:335535",
+      "name": "Fading Grandeur",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/iVqzrj93LTa29MGk609yegoMpzS.jpg",
+      "type": "series",
+      "releaseInfo": "23-10-2026",
+      "description": "Desperate to sell his crumbling mansion, a fallen marquis tries to make a quick deal with a charming yet mysterious millionaire who has her own agenda."
+    },
+    {
+      "id": "tmdb:334703",
+      "name": "Couldn't Agree Less with Allison & Isaac",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bm5X8IbXWEfxtYFUEOazKTJ1UhG.jpg",
+      "type": "series",
+      "releaseInfo": "22-10-2026",
+      "description": "Real-life couple Allison Kuch and Isaac Rochell invite viewers into their messiest, most honest disagreements — tackling everything from money and parenting to jealousy and in-laws through audience submissions, guest perspectives, and pop culture debates."
+    },
+    {
+      "id": "tmdb:300527",
+      "name": "Did Someone Happen to Mention Me?",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wC91d4hwTv4fqeUzXy8RzE9nGQD.jpg",
+      "type": "series",
+      "releaseInfo": "22-10-2026",
+      "description": "Once Japan's most renowned actor, Gen is suddenly forgotten. Fueled by a need for recognition, he claws his way back from zero in this comedy."
+    },
+    {
+      "id": "tmdb:335319",
+      "name": "The New Stanford Prison Experiment",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/uQGScYnHfK4HsCYRstYpPDtj6ZL.jpg",
+      "type": "series",
+      "releaseInfo": "21-10-2026",
+      "description": "In this modern reimagining of the infamous study, 30 people enter a real prison for two weeks and shifting power dynamics expose what they're capable of."
+    },
+    {
+      "id": "tmdb:298546",
+      "name": "Driving Mom Crazy",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7x7WFz4sCyKDNGdGugKxv0CJqlO.jpg",
+      "type": "series",
+      "releaseInfo": "18-10-2026",
+      "description": "After criminals kidnap her baby, overwhelmed new mom Ruyi Zhang joins an unlikely crew of gangsters, ghosts and deities for a frantic rescue mission."
+    },
+    {
+      "id": "tmdb:339010",
+      "name": "Madam Inspector",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eJiNlxNETkObHmmQXOrN1ZkaNPx.jpg",
+      "type": "series",
+      "releaseInfo": "17-10-2026",
+      "description": "When brides preparing to remarry begin dying in eerily similar ways, Inspector Chitra races to find the hidden link connecting their deaths."
+    },
+    {
+      "id": "tmdb:338770",
+      "name": "Socorro",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/rpB5uM8s95jlWfCVZuhExuSvxCW.jpg",
+      "type": "series",
+      "releaseInfo": "16-10-2026",
+      "description": ""
+    },
+    {
+      "id": "tmdb:320754",
+      "name": "Money Trap",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7KnFHnuHjeOMkrE5zfw0G7e9daC.jpg",
+      "type": "series",
+      "releaseInfo": "16-10-2026",
+      "description": "When a mythical map falls into the hands of a legendary scam artist, he decides to pull one last con before leaving it all behind for good."
+    },
+    {
+      "id": "tmdb:338678",
+      "name": "The Great Hang-jun",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/v3pow3iUzvW4WFk2du4qEbgdJNv.jpg",
+      "type": "series",
+      "releaseInfo": "15-10-2026",
+      "description": "Acclaimed director Jang Hang-jun secretly auditions top Korean actors for a film about his own life in this cheeky cinematic talk show."
+    },
+    {
+      "id": "tmdb:286183",
+      "name": "Hollywood Arts",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xsL1ig6Tyi0j9AZPt23yZprslGS.jpg",
+      "type": "series",
+      "releaseInfo": "15-10-2026",
+      "description": "Class is in session at Hollywood Arts! Self-proclaimed icon Trina Vega returns to steer gifted teens toward stardom, status and hilarious havoc."
+    },
+    {
+      "id": "tmdb:338973",
+      "name": "Alas Roban: The Series",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ml4U8jtoxHAVkBGa44xL5eNixVx.jpg",
+      "type": "series",
+      "releaseInfo": "14-10-2026",
+      "description": "When her husband vanishes on a perilous road, a mortuary worker uncovers a sinister pattern of deaths while working to secure her daughter's eye surgery."
+    },
+    {
+      "id": "tmdb:335536",
+      "name": "TYSON",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/mdtpJEWW1j5Ns7bIcbw1UeIdvhp.jpg",
+      "type": "series",
+      "releaseInfo": "13-10-2026",
+      "description": "This gripping four-part documentary series explores the explosive life of Mike Tyson — one of the most feared and fascinating figures in sports history."
+    },
+    {
+      "id": "tmdb:283371",
+      "name": "The Trap",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dkLTaC44QqnCAgzCf180TxMmmG5.jpg",
+      "type": "series",
+      "releaseInfo": "13-10-2026",
+      "description": "Follow famous author Lisa Konrad, who has not left her house for a decade after witnessing the murder of her sister. One night she sees who she believes was the murdered on television, and decides to use herself as bait to catch them."
+    },
+    {
+      "id": "tmdb:337806",
+      "name": "Least Eligible Bachelor",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/92JTzrsDpqPlXCv6O1u3DIxDAso.jpg",
+      "type": "series",
+      "releaseInfo": "09-10-2026",
+      "description": "A bachelor struggling to find a bride because of his looks moves to Hyderabad for a fresh start, only to discover that his potential match is his colleague at work."
+    },
+    {
+      "id": "tmdb:295684",
+      "name": "A Day Like No Other",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jjFBXF8HNKAEoWNQ6Nm6YDWIdrH.jpg",
+      "type": "series",
+      "releaseInfo": "09-10-2026",
+      "description": "The origins, career and music of Spanish singer Raphael inspire this intimate biopic series about his remarkable journey to 60 years of global success."
+    },
+    {
+      "id": "tmdb:289423",
+      "name": "Take Charge of My Heart",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ecRrKGXfflZmDZBD4irdkybClT.jpg",
+      "type": "series",
+      "releaseInfo": "09-10-2026",
+      "description": "A corporate heir with an artificial heart meets a woman who's literally electric. They strike a deal that makes his heart beat — in more ways than one."
+    },
+    {
+      "id": "tmdb:285322",
+      "name": "Below",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vgLqqhMUbljp585qPp1EFCyJtcz.jpg",
+      "type": "series",
+      "releaseInfo": "08-10-2026",
+      "description": "When a mysterious sea creature terrorizes a small Newfoundland town, a hard-bitten fisherman and his family fight to protect their close-knit community."
+    },
+    {
+      "id": "tmdb:290233",
+      "name": "Inside the Circle",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/u2PDaI3BYtGg0YO0rOKnycDwxld.jpg",
+      "type": "series",
+      "releaseInfo": "07-10-2026",
+      "description": "Four lifelong friends are caught in a web of blackmail when a leaked video threatens to expose the secrets that could destroy their friendship."
+    },
+    {
+      "id": "tmdb:302882",
+      "name": "#Love",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cyJKP6Fsg8ds4O4g1Q1SCOKJQdn.jpg",
+      "type": "series",
+      "releaseInfo": "02-10-2026",
+      "description": "The pragmatic creator of a dating app and her adventurous competitor test their theories about love in a 60-day challenge to find their ideal partner."
+    },
+    {
+      "id": "tmdb:337188",
+      "name": "Sam and Colby: Paranormal Investigators",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/htpwxP4F3Zi3eHRHugWCz1KkKIO.jpg",
+      "type": "series",
+      "releaseInfo": "01-10-2026",
+      "description": "Best friends Sam and Colby visit some of the world’s most haunted locations in search of paranormal evidence, trying to answer one question: Are ghosts real?"
+    },
+    {
+      "id": "tmdb:333484",
+      "name": "Your Personal Taxi",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/600463FEirm57sAsFcD55iGbVrE.jpg",
+      "type": "series",
+      "releaseInfo": "01-10-2026",
+      "description": "In an unusual taxi, passengers open up about their lives, sharing personal stories alongside songs that hold special meaning to them."
+    },
+    {
+      "id": "tmdb:258165",
+      "name": "East of Eden",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/axdUor6gLMTrrB1UF4Qfy0TTSyX.jpg",
+      "type": "series",
+      "releaseInfo": "01-10-2026",
+      "description": "In the early 1900s, a fiercely independent woman drives a rift between two brothers, igniting a saga that unfolds across two generations."
+    },
+    {
+      "id": "tmdb:331669",
+      "name": "The Arena",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/j4vVFsUJMeCNewBipXsxshrvxS3.jpg",
+      "type": "series",
+      "releaseInfo": "30-09-2026",
+      "description": "Ciryl Gane, Cédric Doumbè and Benoît Saint Denis put 38 amateur fighters through brutal trials and cage fights to win €100,000 and a professional MMA contract."
+    },
+    {
+      "id": "tmdb:290750",
+      "name": "Love Is Blind: Netherlands",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6zRBZpedwwbXmmPZbINZjVIyqBi.jpg",
+      "type": "series",
+      "releaseInfo": "30-09-2026",
+      "description": "The hit dating experiment lands in the Netherlands, where a group of Dutch singles date, fall in love and get engaged, all before meeting face-to-face."
+    },
+    {
+      "id": "tmdb:332911",
+      "name": "The Other Side",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bgKWL3S8AyzUsoEERkOSIz6CRmr.jpg",
+      "type": "series",
+      "releaseInfo": "29-09-2026",
+      "description": "Three years after her son mysteriously disappeared, a grieving mother begins experiencing disturbing visions that seem impossible to explain. When mirrors appear to reveal cracks between her reality and another parallel world, she becomes convinced that the truth about her son's disappearance may exist on the other side. As memories, hallucinations and reality begin to overlap, she is drawn into a dangerous mystery that also exposes hidden fractures within her marriage and family."
+    },
+    {
+      "id": "tmdb:318918",
+      "name": "LEGO ONE PIECE",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hTUHZ337JzqPvRXBQ3lu0GBkOvz.jpg",
+      "type": "series",
+      "releaseInfo": "29-09-2026",
+      "description": "The Straw Hats hit the high seas in a two-part LEGO special! Join Luffy, Nami, Usopp and the crew on their epic journey, fully reimagined brick by brick."
+    },
+    {
+      "id": "tmdb:334702",
+      "name": "Last Trace with Kaelyn Moore",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/a8hgF7UAoshScIhzc6aoaAQpxkc.jpg",
+      "type": "series",
+      "releaseInfo": "28-09-2026",
+      "description": "Every case leaves something behind: a grainy frame, a timestamp, a witness who swears they saw something. Last Trace is a weekly show that follows the record to the precise point where it goes cold, and asks what got missed the first time."
+    }
+  ]
+}

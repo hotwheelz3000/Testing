@@ -1,0 +1,804 @@
+{
+  "metas": [
+    {
+      "id": "tmdb:342644",
+      "name": "My Favorite Murder",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sgeJMIcgMsvo1AHc0YMZwcKxz8C.jpg",
+      "type": "series",
+      "releaseInfo": "03-12-2026",
+      "description": "Karen Kilgariff and Georgia Hardstark take their wildly popular podcast on tour across the United States, blending true crime, comedy, and deeply personal storytelling from their passionate community of Murderinos."
+    },
+    {
+      "id": "tmdb:341164",
+      "name": "OOBAH: Scams for a Better Tomorrow",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sMpn6t1NDcBDaEyRmenfl8w85Jg.jpg",
+      "type": "series",
+      "releaseInfo": "22-11-2026",
+      "description": "Oobah Butler sets his sights on the world’s biggest industries and most powerful institutions. To infiltrate the worlds of wine, wellness, royalty, and more, Oobah hatches elaborate and increasingly audacious schemes by gaming online reviews, assuming made-up personas, and launching fake companies with entirely bogus backstories."
+    },
+    {
+      "id": "tmdb:336418",
+      "name": "The Pet Cemetery Murders: A Ghost Story",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6g4KLwY6jt4iICk3zDsGX2nrc6y.jpg",
+      "type": "series",
+      "releaseInfo": "11-10-2026",
+      "description": "The re-opening of a mysterious 1985 cold case murder in Louisiana unearths a haunting history of bloodshed and long-buried trauma."
+    },
+    {
+      "id": "tmdb:326440",
+      "name": "JAŸ-Z in 8",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kt9CY69axln0gWuwb63aFn9Yh86.jpg",
+      "type": "series",
+      "releaseInfo": "18-09-2026",
+      "description": "Thirty years after his landmark debut album, artist, icon, philanthropist, and entrepreneur JAŸ-Z sits down with longtime friend, producer, and director Rick Rubin for an intimate reflection on his storied career."
+    },
+    {
+      "id": "tmdb:332910",
+      "name": "A Killer Story",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aq9m0ZiiNVquFFrTMeL9dCDstkJ.jpg",
+      "type": "series",
+      "releaseInfo": "10-09-2026",
+      "description": "Investigative journalist Joe Sexton looks into a 2002 double homicide case in Kansas after receiving thousands of emails from Eileen Umbehr, a homemaker turned citizen sleuth. Eileen and her husband Keen are convinced that Dana Chandler, the woman accused of killing her ex-husband and his girlfriend, did not commit the crime and devote their lives to fighting for Chandler's innocence."
+    },
+    {
+      "id": "tmdb:95350",
+      "name": "Lanterns",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/23JHczmoLS41U760uaBNKZ3mLst.jpg",
+      "type": "series",
+      "releaseInfo": "16-08-2026",
+      "description": "Two intergalactic cops, new recruit John Stewart and Lantern legend Hal Jordan, are drawn into a dark, Earth-based mystery as they investigate a murder in the American heartland."
+    },
+    {
+      "id": "tmdb:311731",
+      "name": "Monsters of God",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jmwdx7qsfiXUZP2C22DkGpcjd1o.jpg",
+      "type": "series",
+      "releaseInfo": "06-08-2026",
+      "description": "Filmmaker Eric Goode follows his first love — reptiles — into the dark underworld of exotic animal smuggling. In this billion-dollar global network, everyone is chasing the ultimate prize, whether it be owning the rarest of species, claiming the biggest fortunes, or taking down the most elusive criminals. As he digs deeper, Goode uncovers a labyrinth of outlaw traffickers, bombastic collectors, and the dogged law enforcement agents on their tails."
+    },
+    {
+      "id": "tmdb:252884",
+      "name": "The Man Will Burn",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xhQSWQBAn5fFGXBIEq22NvUhV8s.jpg",
+      "type": "series",
+      "releaseInfo": "09-07-2026",
+      "description": "Explores the definitive story of the Burning Man festival, filmed over three years with the co-operation of the Burning Man Project, the non-profit behind it, and featuring archive from the last 30 years."
+    },
+    {
+      "id": "tmdb:295780",
+      "name": "Life, Larry and the Pursuit of Unhappiness: An Almost History of America",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eA8lwlHAuFQrZzek25xgGZCgImu.jpg",
+      "type": "series",
+      "releaseInfo": "26-06-2026",
+      "description": "An improvised, comedic approach to major events in American history in celebration of the 250th anniversary of the founding of the United States."
+    },
+    {
+      "id": "tmdb:322974",
+      "name": "Bring Me the Beauties: A Model Cult",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/afRnu3R75wLHyYdwlieK86BiV5d.jpg",
+      "type": "series",
+      "releaseInfo": "01-06-2026",
+      "description": "Learn how Hoyt Richards was drawn into the spiritual group Eternal Values by its enigmatic leader Frederick von Mierers."
+    },
+    {
+      "id": "tmdb:318449",
+      "name": "U.S. Against the World: Four Years with the Men's National Soccer Team",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jd2gGLAbNQdal9lKxY3pAItkBYU.jpg",
+      "type": "series",
+      "releaseInfo": "12-05-2026",
+      "description": "A look inside the United States Men’s National Soccer Team in the leadup to the 2026 FIFA World Cup in North America in June. Filmed over the course of four years, the series follows Christian Pulisic, Tyler Adams, Tim Weah, Weston McKennie, and an array of U.S. players on their personal and collective journeys toward their sport’s biggest stage."
+    },
+    {
+      "id": "tmdb:316527",
+      "name": "The Dark Wizard",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/f86vPmXa2kmDW6fzkSEqY4ke69W.jpg",
+      "type": "series",
+      "releaseInfo": "14-04-2026",
+      "description": "An unflinching portrait of Dean Potter, the world's most influential and controversial climber, base jumper and highline walker, who achieves jaw-dropping feats while battling his inner demons."
+    },
+    {
+      "id": "tmdb:314922",
+      "name": "Born to Bowl",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2f6C30dnz8de2KX5NeHfZOImg81.jpg",
+      "type": "series",
+      "releaseInfo": "16-03-2026",
+      "description": "Go inside the colorful world of professional bowling and follow five stars of the sport as they chase glory, respect, and much-needed prize money on the Professional Bowlers Association (PBA) Tour."
+    },
+    {
+      "id": "tmdb:254953",
+      "name": "Rooster",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aikvD4Nu7N6ekbrXNua8vJlO8JU.jpg",
+      "type": "series",
+      "releaseInfo": "08-03-2026",
+      "description": "On a college campus, an author navigates a complicated relationship with his daughter."
+    },
+    {
+      "id": "tmdb:206828",
+      "name": "DTF St. Louis",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xHfafw9UmomDc7jO25s9MpiL4Zs.jpg",
+      "type": "series",
+      "releaseInfo": "01-03-2026",
+      "description": "A love triangle among three adults experiencing middle-age malaise leads to one of them ending up dead."
+    },
+    {
+      "id": "tmdb:312530",
+      "name": "Murder in Glitterball City",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/47vLjLQi3tIspWLs0vdgIxzXeE0.jpg",
+      "type": "series",
+      "releaseInfo": "19-02-2026",
+      "description": "The city of Louisville, Kentucky, known for its historic Victorian architecture and birthplace of the mirrored glitterball, proves to be an unlikely backdrop for a dark tale of murder. This documentary explores the shifting landscape of a mysterious killing, a toxic relationship, a vulnerable victim and the unreliable accounts of two ex-lovers on trial for their lives."
+    },
+    {
+      "id": "tmdb:312428",
+      "name": "Neighbors",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/z2dwKGbLgvGDj3j9NYQuubWOvmr.jpg",
+      "type": "series",
+      "releaseInfo": "13-02-2026",
+      "description": "Examines stories of absurd, outrageous, and dramatic real-life residential conflicts from a wide range of larger-than-life characters across the United States, opening a verité portal into the lives of contemporary American."
+    },
+    {
+      "id": "tmdb:308112",
+      "name": "Mel Brooks: The 99 Year Old Man!",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/htSwFYOyepCbLUUuyCtvC0uCQ3b.jpg",
+      "type": "series",
+      "releaseInfo": "22-01-2026",
+      "description": "Directors Judd Apatow and Michael Bonfiglio explore the life and legacy of Mel Brooks, one of the most enduring comedic voices of our time."
+    },
+    {
+      "id": "tmdb:224372",
+      "name": "A Knight of the Seven Kingdoms",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/k8yARbD9iYn2nRX2HvsopfKDN2r.jpg",
+      "type": "series",
+      "releaseInfo": "18-01-2026",
+      "description": "A century before the events of Game of Thrones, two unlikely heroes wandered Westeros: a young, naive but courageous knight, Ser Duncan the Tall, and his diminutive squire, Egg. Set in an age when the Targaryen line still holds the Iron Throne and the last dragon has not yet passed from living memory, great destinies, powerful foes, and dangerous exploits await these improbable and incomparable friends."
+    },
+    {
+      "id": "tmdb:303175",
+      "name": "Alex vs ARod",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qZyWiRLcD2uuiyVKE2TukxLVMY.jpg",
+      "type": "series",
+      "releaseInfo": "06-11-2025",
+      "description": "From the pinnacle of athletic success to the depths of scandal, Alex Rodriguez saw his prolific baseball career marred by a high-profile suspension for performance-enhancing drug use. Told through a series of intimate interviews with Rodriguez, explore the dualities of one of the most polarizing figures in sports."
+    },
+    {
+      "id": "tmdb:271053",
+      "name": "I Love LA",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6xrLXEQABvoVwGka9KDDAOt4lFs.jpg",
+      "type": "series",
+      "releaseInfo": "02-11-2025",
+      "description": "A codependent friend group navigates life and love in Los Angeles. With aspirations of becoming a talent manager, Maia is stalled out as an assistant while living with her boyfriend...until her longtime best friend and frenzied influencer Tallulah returns."
+    },
+    {
+      "id": "tmdb:200875",
+      "name": "IT: Welcome to Derry",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/nyy3BITeIjviv6PFIXtqvc8i6xi.jpg",
+      "type": "series",
+      "releaseInfo": "26-10-2025",
+      "description": "In 1962, amid a spate of unexplained disappearances of local children, a group of misfit friends begin to suspect a long-buried ancient evil lurking. As the kids set out to determine what's really going on, a rising unease prompts several townspeople to work together to restore peace – all while a U.S. military operation seeks to exploit Derry for its own objectives."
+    },
+    {
+      "id": "tmdb:271267",
+      "name": "The Chair Company",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2VktdoGvR0Pv6qj9P7vDsTIfw1l.jpg",
+      "type": "series",
+      "releaseInfo": "12-10-2025",
+      "description": "After an embarrassing incident at work, suburban family man William Ronald Trosper finds himself investigating a far-reaching conspiracy."
+    },
+    {
+      "id": "tmdb:299126",
+      "name": "Seen & Heard: The History of Black Television",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ier0S5KokLWZkS4ynqxKK0IaeTZ.jpg",
+      "type": "series",
+      "releaseInfo": "09-09-2025",
+      "description": "Journey through the history of black representation on television, showcasing how black artists and creators both shaped and revolutionized the medium while confronting the systemic challenges that have often undermined their contributions."
+    },
+    {
+      "id": "tmdb:228305",
+      "name": "Task",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9JdL1aQdAQiyYYQ2xCqbHaEcZt8.jpg",
+      "type": "series",
+      "releaseInfo": "07-09-2025",
+      "description": "In the working-class suburbs of Philadelphia, an FBI agent heads a task force assembled to put an end to a string of violent robberies led by an unsuspecting family man."
+    },
+    {
+      "id": "tmdb:277831",
+      "name": "The Yogurt Shop Murders",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/r25wcu2RZcWzq6GtR8MPD7i25OS.jpg",
+      "type": "series",
+      "releaseInfo": "03-08-2025",
+      "description": "In 1991, four teenage girls were brutally murdered at a frozen yogurt shop in Austin, Texas. What happened that night forever shook the Austin community and continues to mystify the police and haunt the families left in the wake of unthinkable loss."
+    },
+    {
+      "id": "tmdb:287967",
+      "name": "Billy Joel: And So It Goes",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xxXyWzAMNanhgiBzvfpRZJ5RdMU.jpg",
+      "type": "series",
+      "releaseInfo": "18-07-2025",
+      "description": "An expansive portrait of the life and music of Billy Joel, exploring the love, loss, and personal struggles that fuel his songwriting. With unprecedented access to never-before-seen performances, home movies, and personal photographs, along with extensive, in-depth one-on-one interviews, the documentary intimately explores the life and work of Joel, whose music has endured across generations."
+    },
+    {
+      "id": "tmdb:291926",
+      "name": "The Mortician",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vhJ3FFCtL5I3FKJmJ75WL5xdQgy.jpg",
+      "type": "series",
+      "releaseInfo": "01-06-2025",
+      "description": "A trusted family-owned funeral home hides behind a façade of decency and propriety to take advantage of loved ones at their most vulnerable moments."
+    },
+    {
+      "id": "tmdb:277685",
+      "name": "Pee-wee as Himself",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bWRo8dCVtkt1mMTXXaPkO3HKf0t.jpg",
+      "type": "series",
+      "releaseInfo": "23-05-2025",
+      "description": "A kaleidoscopic portrait told in two parts tracing the life of the imaginative artist."
+    },
+    {
+      "id": "tmdb:288377",
+      "name": "The Dark Money Game",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/juNPjycMnjazImnPZzizH5wKQCz.jpg",
+      "type": "series",
+      "releaseInfo": "15-04-2025",
+      "description": "Discover the shadowy world of political donations and fundraising 15 years after the Supreme Court's decision in the Citizen’s United case, which enabled unlimited spending by hidden sources on many political campaigns."
+    },
+    {
+      "id": "tmdb:276553",
+      "name": "Celtics City",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sPwE7NtveUK0lMUgr3g3ZygIsqB.jpg",
+      "type": "series",
+      "releaseInfo": "03-03-2025",
+      "description": "Containing extensive, never-before-seen archives and more than 80 interviews of past and present Boston Celtics legends, this series chronicles the history, cultural impact, and extraordinary tale of the NBA's winningest and most storied franchise, the Boston Celtics,"
+    },
+    {
+      "id": "tmdb:282670",
+      "name": "Eyes on the Prize III: We Who Believe in Freedom Cannot Rest 1977-2015",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/r1acHeg4fXyIBu7BSLKYEpUnhys.jpg",
+      "type": "series",
+      "releaseInfo": "25-02-2025",
+      "description": "This new installment of the landmark 1987 documentary series Eyes on the Prize illuminates the bold stories of people and communities who continue to work for equity and racial justice in the years since the birth of the American Civil Rights movement."
+    },
+    {
+      "id": "tmdb:252174",
+      "name": "An Update on Our Family",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eWnju8bJhB6peZgDdGCLGjCPvrq.jpg",
+      "type": "series",
+      "releaseInfo": "15-01-2025",
+      "description": "Myka and James Stauffer were the picture of the 21st century American Dream: happy marriage, beautiful kids, and a self-built YouTube vlogging empire. At the center of it all was Huxley, an adorable young boy they adopted from China. Huxley was more than just their star — he was their son. Until one day, he wasn’t."
+    },
+    {
+      "id": "tmdb:201646",
+      "name": "Get Millie Black",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ytXuD2ZP9Q82OzalMaGYoKUUPCG.jpg",
+      "type": "series",
+      "releaseInfo": "25-11-2024",
+      "description": "Ex Scotland Yard detective Millie-Jean Black returns to Kingston to work missing persons; soon finding herself on a quest to save a sister who won’t be saved, to find a boy who can’t be found, to solve a case that will blow her world apart and prove almost as tough to crack as Millie Black."
+    },
+    {
+      "id": "tmdb:90228",
+      "name": "Dune: Prophecy",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/oWVohNsxkxA3u92EzRo8fTuXIS0.jpg",
+      "type": "series",
+      "releaseInfo": "17-11-2024",
+      "description": "Ten thousand years before the ascension of Paul Atreides, sisters Valya and Tula Harkonnen establish the fabled sect and female order that would become known as the Bene Gesserit to control the future of humankind."
+    },
+    {
+      "id": "tmdb:223518",
+      "name": "Breath of Fire",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/52BdtBXtn7Io5YKZ9B9bGtgsmVi.jpg",
+      "type": "series",
+      "releaseInfo": "23-10-2024",
+      "description": "This series explores the culture of modern spirituality through the rise of Kundalini yoga in the West, from its origins with Yogi Bhajan to its presence today."
+    },
+    {
+      "id": "tmdb:273801",
+      "name": "It's Florida, Man.",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/yrGQwoY9XUglAlCDzsIlr3ws4pM.jpg",
+      "type": "series",
+      "releaseInfo": "18-10-2024",
+      "description": "This irreverent late-night comedy series brings to life unbelievable, ripped-from-the-headlines tales of the Sunshine State. Featuring interviews with everyday Floridians and playful recreations starring a rotating cast of actors and comedians, this hilarious and outrageous series sheds light on the viral, wacky, and weird."
+    },
+    {
+      "id": "tmdb:272321",
+      "name": "I'm Not a Monster: The Lois Riess Murders",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tHaBRBAozZl1VQKPoDw9Zdnql5e.jpg",
+      "type": "series",
+      "releaseInfo": "15-10-2024",
+      "description": "In 2018, a small-town murder in Minnesota shocks a community when 56-year-old wife, mother, and grandmother Lois Riess kills her husband David and goes on the run from the authorities. Years later, Lois sits down with the filmmakers telling her story for the first time. Lois herself attempts to explain her reprehensible actions which reveals a disturbing family history and an addiction to gambling."
+    },
+    {
+      "id": "tmdb:216619",
+      "name": "The Franchise",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kWitzLQnweAcYFyjzVblkoByQDO.jpg",
+      "type": "series",
+      "releaseInfo": "06-10-2024",
+      "description": "The crew of an unloved franchise movie fight for their place in a savage and unruly cinematic universe. The series shines a light on the secret chaos inside the world of superhero moviemaking, to ask the question — how exactly does the cinematic sausage get made? Because every f*ck-up has an origin story."
+    },
+    {
+      "id": "tmdb:194764",
+      "name": "The Penguin",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vOWcqC4oDQws1doDWLO7d3dh5qc.jpg",
+      "type": "series",
+      "releaseInfo": "19-09-2024",
+      "description": "With the city in peril following the seawall's collapse, Oswald \"Oz\" Cobb seeks to fill the power vacuum left by the death of Carmine Falcone and finally give his mother Francis the life he's always promised. But first, Oz must confront his enemies and his own demoralizing reputation as \"the Penguin.\""
+    },
+    {
+      "id": "tmdb:260843",
+      "name": "Wise Guy: David Chase and The Sopranos",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/s6YjdHqqSVo9rKuLFVVyoM7rUmd.jpg",
+      "type": "series",
+      "releaseInfo": "07-09-2024",
+      "description": "A portrait of celebrated filmmaker David Chase: his life, his career and his groundbreaking work on the HBO original series The Sopranos."
+    },
+    {
+      "id": "tmdb:259271",
+      "name": "Chimp Crazy",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kdiqhuYK7WDCSihybbBsXBII0Zq.jpg",
+      "type": "series",
+      "releaseInfo": "18-08-2024",
+      "description": "Former nurse-turned-exotic animal broker Tonia Haddix, who refers to herself as the “Dolly Parton of chimps”, spends her days caring for animals in captivity. However, her limitless love for one chimpanzee in particular spins into a wild cat-and-mouse game with authorities and an animal rights group."
+    },
+    {
+      "id": "tmdb:258919",
+      "name": "Charlie Hustle & the Matter of Pete Rose",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/12wJvNxKxmNmolZqf4akcmk9Yyz.jpg",
+      "type": "series",
+      "releaseInfo": "24-07-2024",
+      "description": "A retrospective journey, spanning more than 60 years, to tell the story of Pete Rose, baseball's all-time hits leader whose on-field achievements and off-field transgressions have made him one of the most polarizing figures in all of sports."
+    },
+    {
+      "id": "tmdb:257916",
+      "name": "Hard Knocks: Offseason",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVtNmTAxvkP4vYeaxPeaosXW7wx.jpg",
+      "type": "series",
+      "releaseInfo": "02-07-2024",
+      "description": "Chronicles the New York Giants' preparations for the 2024 NFL season."
+    },
+    {
+      "id": "tmdb:253314",
+      "name": "One South: Portrait of a Psych Unit",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cUcQIROJeEp5qKBqZFgxT3Kd5JC.jpg",
+      "type": "series",
+      "releaseInfo": "25-06-2024",
+      "description": "One South is an inpatient psychiatric unit at Zucker Hillside Hospital in Queens, NY, specializing in treating young adults. It may look more like a college dorm than a psychiatric hospital, but patients arrive every day in acute crisis. They are dealing with a variety of mental health issues, including depression, anxiety, personality disorders, and psychosis, and many have contemplated or attempted suicide. A team of doctors, social workers, and nurses work together to stabilize the patients and prepare them to return to the outside world"
+    },
+    {
+      "id": "tmdb:253254",
+      "name": "Fantasmas",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3aGkoKJLA0URkJHU7XDXB58C02G.jpg",
+      "type": "series",
+      "releaseInfo": "07-06-2024",
+      "description": "Julio Torres spins a fantastical tale of when he lost a gold oyster earring. In his search to find the precious object, Julio reflects on the offbeat characters he encounters in introspective, often eerie, and always comedic vignettes set in a dreamy, alternate version of New York City."
+    },
+    {
+      "id": "tmdb:245929",
+      "name": "Ren Faire",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1FmskgCiConpCzLnj38UEqumb5W.jpg",
+      "type": "series",
+      "releaseInfo": "02-06-2024",
+      "description": "When the ailing king of America's largest renaissance festival declares his retirement, an epic power struggle ensues between an actor, a former elephant trainer, and a kettle-corn kingpin to claim his throne."
+    },
+    {
+      "id": "tmdb:245901",
+      "name": "Stax: Soulsville USA",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2SQAw64TOv5HMrBd34WqqDVr99I.jpg",
+      "type": "series",
+      "releaseInfo": "20-05-2024",
+      "description": "The story of an underdog, interracial record label that ushered in groundbreaking music."
+    },
+    {
+      "id": "tmdb:226698",
+      "name": "Conan O'Brien Must Go",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/oWD5vxCy9WeseW1QtKnh0Kr3z8Z.jpg",
+      "type": "series",
+      "releaseInfo": "18-04-2024",
+      "description": "Conan O'Brien visits new friends he met through his podcast, \"Conan O'Brien Needs a Fan,\" where he dives deep with listeners from across the country and the world."
+    },
+    {
+      "id": "tmdb:129398",
+      "name": "The Sympathizer",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zAxObqiOEooIuQtH338b8zOaFEu.jpg",
+      "type": "series",
+      "releaseInfo": "14-04-2024",
+      "description": "Near the end of the Vietnam War, a spy who was embedded in the South Vietnam army flees to the United States and takes up residence in a refugee community, where he continues to gather intelligence and report back to the Viet Cong."
+    },
+    {
+      "id": "tmdb:241230",
+      "name": "The Synanon Fix: Did the Cure Become a Cult?",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/s8KJ86vspZIM69RA7EX3bspIIec.jpg",
+      "type": "series",
+      "releaseInfo": "01-04-2024",
+      "description": "Explore the rise and fall of the Synanon organization — through the eyes of the members who lived it — from its early days as a groundbreaking drug rehabilitation program to its later descent into what many consider a cult."
+    },
+    {
+      "id": "tmdb:241071",
+      "name": "Jerrod Carmichael Reality Show",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/AdE8OzKWUiUQBF2mV9oqBxu5Gy6.jpg",
+      "type": "series",
+      "releaseInfo": "29-03-2024",
+      "description": "Follow the personal life of Jerrod Carmichael, through his encounters with friends, family, and strangers, all in his search for love, sex, and connection."
+    },
+    {
+      "id": "tmdb:206829",
+      "name": "The Regime",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ztqPixNyezY6pWSNIP2AlhwPMO0.jpg",
+      "type": "series",
+      "releaseInfo": "03-03-2024",
+      "description": "The story of one year within the walls of the palace of a modern European regime as it begins to unravel."
+    },
+    {
+      "id": "tmdb:241231",
+      "name": "God Save Texas",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8dG4zXjHyUoLRwZDbNDgrhltsf4.jpg",
+      "type": "series",
+      "releaseInfo": "27-02-2024",
+      "description": "Returning to their hometowns, Texas filmmakers Richard Linklater, Alex Stapleton, and Iliana Sosa chronicle the complex history of each city, while examining the toll that the prison system, oil business, and border laws have on those communities."
+    },
+    {
+      "id": "tmdb:238986",
+      "name": "Murder in Boston: Roots, Rampage & Reckoning",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5fUnfGaKIJJYc8zRBgZLha5ACuh.jpg",
+      "type": "series",
+      "releaseInfo": "04-12-2023",
+      "description": "On October 23, 1989, Charles Stuart places a frantic 911 call reporting that he and his pregnant wife — a white couple — have been shot by a Black man. The ensuing investigation ignites decades-old tensions and brutal racial profiling amidst a media firestorm and skepticism about Stuart's story."
+    },
+    {
+      "id": "tmdb:238179",
+      "name": "Love Has Won: The Cult of Mother God",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/i5yPnJJ7tOzswWQSlZK83VYaVNV.jpg",
+      "type": "series",
+      "releaseInfo": "13-11-2023",
+      "description": "Chronicles the life and death of Amy Carlson, also known as Mother God, a self-proclaimed spiritual savior who built a cult through her online manifestos and live-streaming sessions. As Amy's health declined, her followers believed her death would lead to her evacuation by UFO and salvation for humanity. Told through the eyes of Amy's devotees and constructed from the cult's archival footage, the three-part docuseries captures the perils of internet proselytizing and a conspiracy-driven faith."
+    },
+    {
+      "id": "tmdb:236250",
+      "name": "Navajo Police: Class 57",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/uzzkUAZQIedEYnjN7YNMCMUvhAC.jpg",
+      "type": "series",
+      "releaseInfo": "17-10-2023",
+      "description": "Follow the officers and recruits of the Navajo Police Department through the rigorous training, the physical challenges, and the self-doubt, delving into their backstories to reveal an overview of life on the reservation and the motivations that drew them to the force. While the turbulent stories of Class 57 unfold in real time, the series provides an ever-widening portrait of the Navajo Nation at large."
+    },
+    {
+      "id": "tmdb:233600",
+      "name": "Savior Complex",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4ar1t2dQndyFG5CXEdaapNUpApc.jpg",
+      "type": "series",
+      "releaseInfo": "26-09-2023",
+      "description": "An investigation into an American missionary accused of dangerously treating sick children in Uganda despite having no medical training."
+    },
+    {
+      "id": "tmdb:231396",
+      "name": "Telemarketers",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eyeamvQYIgDQo1vFOs8pMujPVBf.jpg",
+      "type": "series",
+      "releaseInfo": "13-08-2023",
+      "description": "This docuseries chronicles the darkly comedic, unexpected 20-year journey of two unlikely office buddies, who stumble upon the murky truth behind the work they’ve been doing at a seedy New Jersey call center – persuading people to give money to charities – and vow to expose the crooked American telemarketing industry from within."
+    },
+    {
+      "id": "tmdb:228355",
+      "name": "The Golden Boy",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7pw4941SSho2jA2flH1jwFQkQPj.jpg",
+      "type": "series",
+      "releaseInfo": "24-07-2023",
+      "description": "Nicknamed \"The Golden Boy,\" Oscar De La Hoya – with his good looks, electric charisma, and heartfelt story of winning Olympic gold for his dying mother – rocketed to national prominence as a superstar both in and outside the ring. But all was not what it appeared to be behind that polished facade."
+    },
+    {
+      "id": "tmdb:229166",
+      "name": "Last Call: When a Serial Killer Stalked Queer New York",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/efffniTkFy8ejfcCM1BaMzWDAIi.jpg",
+      "type": "series",
+      "releaseInfo": "09-07-2023",
+      "description": "In the early 1990s, with homophobia and hate crimes on the rise as the AIDS crisis worsens, a serial killer preys upon gay men in New York City, infiltrating queer nightlife to find his victims."
+    },
+    {
+      "id": "tmdb:227158",
+      "name": "Burden of Proof",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hRWOyqvJ08ZuDTy2O1wFbAVpf4R.jpg",
+      "type": "series",
+      "releaseInfo": "06-06-2023",
+      "description": "When 15-year-old Jennifer Pandos went missing in 1987, her parents told everyone she ran away. Decades later, her brother Stephen begins a relentless odyssey in search of the truth. His investigation into the case threatens to destroy his family as he becomes strongly convinced that his parents are both implicated in the crime. As time passes, more threads unravel and new evidence comes to light, Stephen starts to question everything he has come to believe."
+    },
+    {
+      "id": "tmdb:135251",
+      "name": "The Idol",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gO9k7t9jSdkkWVG0deMZDpELZGw.jpg",
+      "type": "series",
+      "releaseInfo": "04-06-2023",
+      "description": "After a nervous breakdown derailed Jocelyn's last tour, she’s determined to claim her rightful status as the greatest and sexiest pop star in America. Her passions are reignited by Tedros, a nightclub impresario with a sordid past. Will her romantic awakening take her to glorious new heights or the deepest and darkest depths of her soul?"
+    },
+    {
+      "id": "tmdb:223237",
+      "name": "Angel City",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1xxOop0mWgDSlMcHdjW4GWY6dGQ.jpg",
+      "type": "series",
+      "releaseInfo": "16-05-2023",
+      "description": "A gripping docuseries that goes behind the scenes and onto the pitch of the groundbreaking Los Angeles-based professional women’s soccer team, Angel City Football Club."
+    },
+    {
+      "id": "tmdb:96237",
+      "name": "White House Plumbers",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/z3OTxrOz0LdalxN62ejpeQfxWNN.jpg",
+      "type": "series",
+      "releaseInfo": "01-05-2023",
+      "description": "The true story of how Nixon’s own political saboteurs and Watergate masterminds accidentally toppled the Presidency they were zealously trying to protect."
+    },
+    {
+      "id": "tmdb:216795",
+      "name": "Rain Dogs",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cA3JlHtx24lEnflydTdX6TReAva.jpg",
+      "type": "series",
+      "releaseInfo": "06-03-2023",
+      "description": "An unconventional love story between a working-class single mum, her young daughter and a privileged gay man.\n\nA wild and punky tale of a mother's love for her daughter, of deep-rooted and passionate friendships, and of brilliance thwarted by poverty and prejudice."
+    },
+    {
+      "id": "tmdb:100088",
+      "name": "The Last of Us",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dmo6TYuuJgaYinXBPjrgG9mB5od.jpg",
+      "type": "series",
+      "releaseInfo": "15-01-2023",
+      "description": "Twenty years after modern civilization has been destroyed, Joel, a hardened survivor, is hired to smuggle Ellie, a 14-year-old girl, out of an oppressive quarantine zone. What starts as a small job soon becomes a brutal, heartbreaking journey, as they both must traverse the United States and depend on each other for survival."
+    },
+    {
+      "id": "tmdb:216374",
+      "name": "Sex Diaries",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/j5K9XSQzuW6gMiNqrIKahj4Jz9k.jpg",
+      "type": "series",
+      "releaseInfo": "16-12-2022",
+      "description": "Follow eight New Yorkers in short, intimate profiles as they navigate sex and dating in the city."
+    },
+    {
+      "id": "tmdb:214509",
+      "name": "Unveiled: Surviving La Luz del Mundo",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gUH7Rqw7LPaMPm8sa7OTOYcMR6O.jpg",
+      "type": "series",
+      "releaseInfo": "06-12-2022",
+      "description": "Explore the horrifying story of the Christian church La Luz del Mundo (LLDM) and the sexual abuse that scores of members, many of them minors, say they have suffered at the hands of its successive leaders, known as the \"Apostles.\""
+    },
+    {
+      "id": "tmdb:214719",
+      "name": "Branson",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pCA5z6jHj1O6bRmjx85MyK9sYr5.jpg",
+      "type": "series",
+      "releaseInfo": "01-12-2022",
+      "description": "An expansive and intimate 70-year journey, from Branson’s upbringing as the son of a spirited, tough-love mother in Britain, to his pursuits of extreme, personal daredevilry that serve both to grow his businesses’ brands and feed his insatiable, lifelong thirst for high-stakes adventure."
+    },
+    {
+      "id": "tmdb:213083",
+      "name": "Shaq",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1jIAXxjHo4FUYFCNZ8YNfgDfWzD.jpg",
+      "type": "series",
+      "releaseInfo": "23-11-2022",
+      "description": "Featuring a series of revealing interviews with Shaquille O'Neal, this four-part documentary tells the story of a basketball legend unlike any other, whose larger-than-life personality transcended the sport and transformed him into a cultural icon."
+    },
+    {
+      "id": "tmdb:209728",
+      "name": "Hostages",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/p1pPd1HcXdlmXfC1uOzCXTCwIhZ.jpg",
+      "type": "series",
+      "releaseInfo": "28-09-2022",
+      "description": "On November 4, 1979, Iranian student activists stormed the U.S. embassy in Tehran, taking over 60 Americans hostage. What was planned as a 48-hour sit-in to protest American imperialism, ballooned into an international crisis and 24/7 media event that would last 444 days. With never-before-seen archival footage and revelatory new interviews with the American hostages and Iranian hostage-takers alike, the series is a gripping chronicle of one of the most dramatic international deadlocks in American history, a deep dive into the geo-political history that led to the crisis, and an exploration of the political fallout that reverberates today."
+    },
+    {
+      "id": "tmdb:94997",
+      "name": "House of the Dragon",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7V0Ebks0GgpKvQ7QbLAIdX5dos4.jpg",
+      "type": "series",
+      "releaseInfo": "21-08-2022",
+      "description": "The Targaryen dynasty is at the absolute apex of its power, with more than 15 dragons under their yoke. Most empires crumble from such heights. In the case of the Targaryens, their slow fall begins when King Viserys breaks with a century of tradition by naming his daughter Rhaenyra heir to the Iron Throne. But when Viserys later fathers a son, the court is shocked when Rhaenyra retains her status as his heir, and seeds of division sow friction across the realm."
+    },
+    {
+      "id": "tmdb:204284",
+      "name": "The Rehearsal",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/mIevNYxovnH4sR22qkUmAgS5vdv.jpg",
+      "type": "series",
+      "releaseInfo": "15-07-2022",
+      "description": "With a construction crew, a legion of actors, and seemingly unlimited resources, Nathan Fielder allows ordinary people to prepare for life's biggest moments by \"rehearsing\" them in carefully crafted simulations of his own design. When a single misstep could shatter your entire world, why leave life to chance?"
+    },
+    {
+      "id": "tmdb:204570",
+      "name": "Edge of the Earth",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8aVOErYLJkjVOC3r3Oe3ui1Jg3k.jpg",
+      "type": "series",
+      "releaseInfo": "12-07-2022",
+      "description": "Follow four groups of elite action-adventure athletes on four unique, never-before-accomplished missions taking place around the globe, within awe-inspiring, undiscovered realms of nature."
+    },
+    {
+      "id": "tmdb:204899",
+      "name": "The Anarchists",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1KK0u33xUQ0Z87lMoRD11NomFja.jpg",
+      "type": "series",
+      "releaseInfo": "10-07-2022",
+      "description": "Unfolding over six years, what begins as an impulsive one-off gathering turns into an ever-growing annual event attracting sponsorship from crypto-currency companies and featuring capitalist statist speakers such as Ron Paul and BitCoin investor Roger Ver. And when rule-avoidant \"freedom\" activists come together in one of the most dangerous cities in the world, incoherent ideology and cognitive dissonance rears its ugly head."
+    },
+    {
+      "id": "tmdb:203282",
+      "name": "Mind Over Murder",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qDhVWwcRCXSFJuIOfLyvj1buTzY.jpg",
+      "type": "series",
+      "releaseInfo": "20-06-2022",
+      "description": "Chronicles the bizarre and psychologically complex story of six individuals who were convicted for the 1985 murder of a beloved 68- year-old grandmother, Helen Wilson, in Beatrice, Nebraska."
+    },
+    {
+      "id": "tmdb:115626",
+      "name": "Irma Vep",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gVST8KoYxV8A0ZtlitzEaKeE5L2.jpg",
+      "type": "series",
+      "releaseInfo": "06-06-2022",
+      "description": "Mira is an American movie star disillusioned by her career and a recent breakup, who comes to France to star as “Irma Vep” in a remake of the French silent film classic, “Les Vampires.” Set against the backdrop of a lurid crime thriller, Mira struggles as the distinctions between herself and the character she plays begin to blur and merge."
+    },
+    {
+      "id": "tmdb:201123",
+      "name": "George Carlin's American Dream",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/Ab2MuFKz1DaOiMmofxwZbxyf6Pe.jpg",
+      "type": "series",
+      "releaseInfo": "20-05-2022",
+      "description": "A look at the life and work of legendary comedian George Carlin."
+    },
+    {
+      "id": "tmdb:81322",
+      "name": "The Time Traveler's Wife",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/rwPIGO0tCcCZKWHwTOHOu5FGj0k.jpg",
+      "type": "series",
+      "releaseInfo": "15-05-2022",
+      "description": "The intricate and magical love story of Clare and Henry, and a marriage with a problem… time travel."
+    },
+    {
+      "id": "tmdb:125949",
+      "name": "We Own This City",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qNOYmU6JYMeu2I0xOX9pgCBOBXi.jpg",
+      "type": "series",
+      "releaseInfo": "25-04-2022",
+      "description": "The story of the rise and fall of the Baltimore Police Department's Gun Trace Task Force — and the corruption and moral collapse that befell an American city in which the policies of drug prohibition and mass arrest were championed at the expense of actual police work."
+    },
+    {
+      "id": "tmdb:115915",
+      "name": "The Baby",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pFpZNexdMLM1nLALKHVDhPbuMtM.jpg",
+      "type": "series",
+      "releaseInfo": "24-04-2022",
+      "description": "When 38 year-old Natasha is unexpectedly landed with a baby, her life of doing what she wants, when she wants, dramatically implodes. Controlling, manipulative and with violent powers, the baby twists Natasha's life into a horror show. Where does it come from? What does it want? And what lengths will Natasha have to go to in order to get her life back?"
+    },
+    {
+      "id": "tmdb:195099",
+      "name": "The Invisible Pilot",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5T5FQ6nIssxojVioynA0G103Yer.jpg",
+      "type": "series",
+      "releaseInfo": "04-04-2022",
+      "description": "The tale of a charismatic, daredevil husband and father who unexpectedly jumped off a bridge in 1977, despite a seemingly happy home life and a lucrative career as a pilot. His small-town Arkansas community searches for his body in vain while family and friends seek answers. Years later, a mysterious story emerges involving hypnosis, secret identities and a double life of dangerous missions and law-breaking. And that’s just the beginning…"
+    },
+    {
+      "id": "tmdb:158320",
+      "name": "Phoenix Rising",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/y400KxI6wZiWEHwZBYxyfGU58E7.jpg",
+      "type": "series",
+      "releaseInfo": "15-03-2022",
+      "description": "Actress and activist Evan Rachel Wood takes her experience as a survivor of domestic violence and pursues justice, heals generational wounds, and reclaims her story. Almost a decade after escaping a dangerous relationship, Wood co-authors and successfully lobbies for passage of The Phoenix Act, legislation that extends the statute of limitations for domestic violence cases in California."
+    },
+    {
+      "id": "tmdb:158330",
+      "name": "Game Theory with Bomani Jones",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/djcEDl60FT9wMk6P2Rop69zUvd4.jpg",
+      "type": "series",
+      "releaseInfo": "13-03-2022",
+      "description": "Bomani Jones breaks down timely issues in the world of sports in this series that features a mix of topical news, in-depth analysis, interviews with special guests, field pieces, interstitials, and Jones' signature commentary."
+    },
+    {
+      "id": "tmdb:158787",
+      "name": "Undercurrent: The Disappearance of Kim Wall",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/w6xhLDm94wb47HrRd8rGwW0Ziwf.jpg",
+      "type": "series",
+      "releaseInfo": "08-03-2022",
+      "description": "An investigation into the disappearance of journalist Kim Wall while on board Danish entrepreneur Peter Madsen's self-made submarine."
+    },
+    {
+      "id": "tmdb:124067",
+      "name": "Winning Time: The Rise of the Lakers Dynasty",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6B9hTge98t52bQofyvs1M370k7n.jpg",
+      "type": "series",
+      "releaseInfo": "06-03-2022",
+      "description": "A fast-break series chronicling the professional and personal lives of the 1980s Los Angeles Lakers, one of sports' most revered and dominant dynasties — a team that defined an era, both on and off the court."
+    },
+    {
+      "id": "tmdb:81723",
+      "name": "The Gilded Age",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
+      "type": "series",
+      "releaseInfo": "24-01-2022",
+      "description": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path."
+    },
+    {
+      "id": "tmdb:106308",
+      "name": "Somebody Somewhere",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1GkoExnlnyTcyGWIoHA4YG8mysc.jpg",
+      "type": "series",
+      "releaseInfo": "16-01-2022",
+      "description": "Sam is a true Kansan on the surface but beneath it all struggles to fit the hometown mold. As she grapples with loss and acceptance, singing is Sam’s saving grace and leads her on a journey to discover herself and a community of outsiders that don’t fit in but don’t give up, showing that finding your people, and finding your voice, is possible. Anywhere. Somewhere."
+    },
+    {
+      "id": "tmdb:153309",
+      "name": "Chillin Island",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdVGHAyeQMARAW1yhqIpGltgBb1.jpg",
+      "type": "series",
+      "releaseInfo": "17-12-2021",
+      "description": "New York City natives and rap personalities Alec “Despot” Reinstein, Ashok “Dap” Kondabolu and Aleksey “Lakutis” Weintraub invite their friends to join them at the edge of nature to commune in deserts and swamps in a valiant effort to reveal unknowable truths from the dreamstate of the shared human existence."
+    },
+    {
+      "id": "tmdb:139086",
+      "name": "The Murders at Starved Rock",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xjCTvdaI9U6isyHUZybGtzLgE0Y.jpg",
+      "type": "series",
+      "releaseInfo": "14-12-2021",
+      "description": "This documentary series explores the 1960 brutal murders of three women in Starved Rock State Park in LaSalle County, Illinois, and the decades of questions and doubts that have haunted the son of the prosecutor in the case, as the man found guilty seeks to clear his name after sixty years in prison."
+    },
+    {
+      "id": "tmdb:113987",
+      "name": "Landscapers",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gdtEDSv1j6HXRHheQfUYCiJk7G5.jpg",
+      "type": "series",
+      "releaseInfo": "06-12-2021",
+      "description": "A seemingly ordinary British couple become the focus of an extraordinary investigation when two dead bodies are discovered in the back garden of a house in Nottingham."
+    },
+    {
+      "id": "tmdb:137681",
+      "name": "Black and Missing",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/umpvbUdGrNU7DhsDROOX06Qf1cT.jpg",
+      "type": "series",
+      "releaseInfo": "23-11-2021",
+      "description": "Sisters-in-law and Black and Missing Foundation founders Derrica and Natalie Wilson fight an uphill battle to bring awareness to the Black missing persons cases that are marginalized by law enforcement and national media."
+    },
+    {
+      "id": "tmdb:138993",
+      "name": "Hard Knocks: In Season",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8NGCrBJksPZ9jwHxJuxfAkcAUV8.jpg",
+      "type": "series",
+      "releaseInfo": "17-11-2021",
+      "description": "The Emmy-winning weekly series delivers its signature all-access coverage in the first show of any kind to document an NFL franchise in-season and in real time, following the Colts as they navigate the challenges of an NFL season and battle for a playoff berth."
+    },
+    {
+      "id": "tmdb:132076",
+      "name": "Nuclear Family",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8AY7Yea6iKPEcPKBAM1YzOCij0Z.jpg",
+      "type": "series",
+      "releaseInfo": "26-09-2021",
+      "description": "Ry Russo-Young turns the camera on her own past to explore the meaning of family. In the late 70s/early 80s, when the concept of a gay family was inconceivable to most, Ry and her sister Cade were born to two lesbian mothers through sperm donors. Ry’s idyllic childhood was threatened by an unexpected lawsuit which sent shockwaves through her family’s lives and continues to reverberate today."
+    },
+    {
+      "id": "tmdb:132639",
+      "name": "Level Playing Field",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8NMWZnlpDn9XapcXwHVbbqIPyGc.jpg",
+      "type": "series",
+      "releaseInfo": "14-09-2021",
+      "description": "A sports documentary series featuring a range of stories that illuminate how public policies have contributed to inequities in the sports landscape and society at large."
+    },
+    {
+      "id": "tmdb:112077",
+      "name": "Scenes from a Marriage",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wlsivaJuU6HScCFKcgv1cgtdmQt.jpg",
+      "type": "series",
+      "releaseInfo": "12-09-2021",
+      "description": "A chronicle of the many years of love and turmoil that bind a contemporary American couple, tracking their relationship as it progresses through a number of successive stages: matrimony, parenthood, infidelity, divorce and subsequent partnerships."
+    },
+    {
+      "id": "tmdb:131139",
+      "name": "NYC Epicenters 9/11➔2021½",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qRQcNVk07ceysyUCoMlf27ytCUl.jpg",
+      "type": "series",
+      "releaseInfo": "22-08-2021",
+      "description": "An unprecedented, sweeping portrait of New Yorkers as they rebuild and rebound, from a devastating terrorist attack through the ongoing global pandemic, weaving together visual imagery and first-hand accounts from a variety of New Yorkers."
+    },
+    {
+      "id": "tmdb:126423",
+      "name": "Obama: In Pursuit of a More Perfect Union",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cx2oOEQHvNdrhTLdXrmoKzim2Xq.jpg",
+      "type": "series",
+      "releaseInfo": "03-08-2021",
+      "description": "President Obama's personal story and his vision for America, set against the backdrop of the country's racial history."
+    },
+    {
+      "id": "tmdb:128966",
+      "name": "Small Town News: KPVM Pahrump",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zTRkIOK0x15WA9zeaxyKBwEZPM3.jpg",
+      "type": "series",
+      "releaseInfo": "02-08-2021",
+      "description": "Pulling back the curtain on life at a privately owned TV station in the small desert town of Pahrump, Nevada, revealing a colorful cast of characters in front of and behind the cameras."
+    }
+  ]
+}

@@ -1,0 +1,804 @@
+{
+  "metas": [
+    {
+      "id": "tmdb:343253",
+      "name": "TIMBERLAKE",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/AiiQODMn4rRUOCrIYEABnKyqbnD.jpg",
+      "type": "series",
+      "releaseInfo": "10-12-2026",
+      "description": "After 30 years of unparalleled success and relentless scrutiny, Justin Timberlake looks at his life today and reckons with the drama, the headlines, and the cost of never slowing down."
+    },
+    {
+      "id": "tmdb:345698",
+      "name": "Nayi Manzil (TV Series)",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zN8TgwPSUR39MPx3XmZrnRugSNx.jpg",
+      "type": "series",
+      "releaseInfo": "13-11-2026",
+      "description": "In Pakistan's fast-growing tech world, ambitious entrepreneurs pursue success through startups, innovation, and investment while facing fierce competition, financial risks, betrayal, and corporate rivalries."
+    },
+    {
+      "id": "tmdb:254630",
+      "name": "12 12 12",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "type": "series",
+      "releaseInfo": "12-11-2026",
+      "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe."
+    },
+    {
+      "id": "tmdb:306179",
+      "name": "Awkwafina: The Unlikely Cook",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2rvloZvMNPQR7xEWCQWMRTuHsDB.jpg",
+      "type": "series",
+      "releaseInfo": "06-11-2026",
+      "description": "Hollywood actor and comedian Nora Lum (a.k.a. Awkwafina) is the descendant of restaurant royalty...but she can't cook. Join the star on an inspiring culinary road trip as she learns the craft and attempts to revive her family's beloved Chinese eatery."
+    },
+    {
+      "id": "tmdb:292741",
+      "name": "Nocturne",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+      "type": "series",
+      "releaseInfo": "29-10-2026",
+      "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself."
+    },
+    {
+      "id": "tmdb:250203",
+      "name": "Brothers",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jD7ZQpDEZzAVReJzkOtmuFoIl2m.jpg",
+      "type": "series",
+      "releaseInfo": "22-09-2026",
+      "description": "Hollywood actors Matthew McConaughey and Woody Harrelson have been best friends for years, but a shocking family secret suggests their connection might be closer."
+    },
+    {
+      "id": "tmdb:258230",
+      "name": "Last Seen",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vozJZjHv0Yyv4PjoOxF5tVMUGFI.jpg",
+      "type": "series",
+      "releaseInfo": "09-09-2026",
+      "description": "When emergency dispatcher Ian Ridley receives a frantic call from a teenager he believes could be his long-missing daughter, he stops at nothing to find her."
+    },
+    {
+      "id": "tmdb:294722",
+      "name": "The Dynasty: UConn Huskies",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5lZ0NLV93fIx8yIWT38h8rt5u2I.jpg",
+      "type": "series",
+      "releaseInfo": "20-08-2026",
+      "description": "Go inside the most dominant program in college basketball history as Geno Auriemma pushes his players to the limit to win 12 titles. Rebecca Lobo, Diana Taurasi, Paige Bueckers, and more reveal what it takes to survive UConn and build a dynasty."
+    },
+    {
+      "id": "tmdb:278624",
+      "name": "Lucky",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xsrkiXg8EuNNtbPtbmvCxg95gK7.jpg",
+      "type": "series",
+      "releaseInfo": "14-07-2026",
+      "description": "When a multi-million-dollar heist goes sideways, con artist Lucky is forced to go on the run. Pursued by both the FBI and a ruthless crime boss, Lucky must fight for her life—and a way out."
+    },
+    {
+      "id": "tmdb:277439",
+      "name": "Cape Fear",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3ZLy3cfQa9prahoRq1teMmr5pvW.jpg",
+      "type": "series",
+      "releaseInfo": "04-06-2026",
+      "description": "When convicted murderer Max Cady is released from prison, he begins infiltrating the family of the married attorneys who helped put him behind bars."
+    },
+    {
+      "id": "tmdb:252107",
+      "name": "Star City",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jjJZyBCDgyYylGdtctuqEYcO7Lc.jpg",
+      "type": "series",
+      "releaseInfo": "28-05-2026",
+      "description": "Step into a thrilling chapter inspired by For All Mankind. Same alt-history universe. Different perspective: the Soviet Union's. Go behind the Iron Curtain with the cosmonauts, engineers, and intelligence officers who risked it all in the race for the Moon."
+    },
+    {
+      "id": "tmdb:285404",
+      "name": "Maximum Pleasure Guaranteed",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/oeD9rnfk7AohNiJTRoCx4SOKhXj.jpg",
+      "type": "series",
+      "releaseInfo": "19-05-2026",
+      "description": "A newly divorced mom falls down a dangerous rabbit hole of blackmail, murder, and youth soccer."
+    },
+    {
+      "id": "tmdb:321841",
+      "name": "Circuits in Focus",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/oZv6dtjBfu18spLsBLaOeqgBeJG.jpg",
+      "type": "series",
+      "releaseInfo": "30-04-2026",
+      "description": "World champion Nico Rosberg and Formula E driver Emelia Hartford reveal F1 track insights."
+    },
+    {
+      "id": "tmdb:270476",
+      "name": "Widow's Bay",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5lcxWLVAEICkFpuAiV1aMy7ZZj3.jpg",
+      "type": "series",
+      "releaseInfo": "28-04-2026",
+      "description": "The mayor of a New England town resolves to turn it into the next tourist hot spot, despite local warnings that it's cursed."
+    },
+    {
+      "id": "tmdb:316832",
+      "name": "My Brother the Minotaur",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/iKvNRK9ThYLgxkmalt2CrQyvEpQ.jpg",
+      "type": "series",
+      "releaseInfo": "24-04-2026",
+      "description": "When a minotaur raised by humans starts dreaming of his mythical past, he sets out on a wild adventure—with help from his brother and friends—to understand who he really is."
+    },
+    {
+      "id": "tmdb:245318",
+      "name": "Margo's Got Money Troubles",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/fRR0Ho2c1nFJQiXWg4LNIgRPbg0.jpg",
+      "type": "series",
+      "releaseInfo": "14-04-2026",
+      "description": "The daughter of a former Hooter's waitress and an ex-pro wrestler, Margo is a recent college dropout and aspiring writer. Faced with a new baby, mounting pile of bills, and dwindling number of ways to pay them, Margo must find a way forward."
+    },
+    {
+      "id": "tmdb:108181",
+      "name": "Imperfect Women",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pIR9b3gFNyhhV9QRHexJyZcEhut.jpg",
+      "type": "series",
+      "releaseInfo": "17-03-2026",
+      "description": "After a murder shatters the lives of three best friends, their decades-long bond is tested when an investigation reveals betrayals and shocking truths."
+    },
+    {
+      "id": "tmdb:315800",
+      "name": "Twisted Yoga",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ka3A5KXE5V372POop6yVeCVzJzl.jpg",
+      "type": "series",
+      "releaseInfo": "13-03-2026",
+      "description": "Ex-members of a tantric yoga school speak out about how they went from searching for wellness and community to fearing they'd joined a cult, and seeking justice for alleged abuse and manipulation at the hands of a self-styled guru."
+    },
+    {
+      "id": "tmdb:257992",
+      "name": "The Hunt",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ipf1giXcXX50ylcmDBtDcXHMTaa.jpg",
+      "type": "series",
+      "releaseInfo": "04-03-2026",
+      "description": "When friends on a hunting trip get into a deadly clash with other hunters, they vow to keep it a secret. But as paranoia sets in—and a ruthless gang seeks revenge—the friends must confront their morality, families, and savage instincts."
+    },
+    {
+      "id": "tmdb:312693",
+      "name": "Small Prophets",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/39pC4gr8GTD7dDcuoGLbbyZSyTk.jpg",
+      "type": "series",
+      "releaseInfo": "09-02-2026",
+      "description": "The magical and mundane unfold in a suburban shed as a lonely man stumbles on the supernatural."
+    },
+    {
+      "id": "tmdb:230936",
+      "name": "Born to Be Wild",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/m1Ih0GIUIWez6H4vNOdiKSow4w.jpg",
+      "type": "series",
+      "releaseInfo": "19-12-2025",
+      "description": "From first steps to first hunts, follow six rare baby animals as they learn survival skills and bring hope for the future of their species in the wild."
+    },
+    {
+      "id": "tmdb:308530",
+      "name": "Bryan Adams and Friends: A Great Big Holiday Jam",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2Qs62U0zCdE5bJ2wfdb0vrp7ys1.jpg",
+      "type": "series",
+      "releaseInfo": "08-12-2025",
+      "description": "A holiday party only Bryan Adams could throw, blending festive classics, timeless hits, and surprise collaborations, with the intimacy of a front-row jam session."
+    },
+    {
+      "id": "tmdb:225171",
+      "name": "Pluribus",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
+      "type": "series",
+      "releaseInfo": "06-11-2025",
+      "description": "The most miserable person on Earth must save the world from happiness."
+    },
+    {
+      "id": "tmdb:252000",
+      "name": "Down Cemetery Road",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pjmQbrJ3FesJobbqCnUwBCtfcvH.jpg",
+      "type": "series",
+      "releaseInfo": "29-10-2025",
+      "description": "When a child goes missing in the aftermath of a house explosion, a concerned neighbor teams up with a private investigator to find them. As secrets unravel and a military conspiracy emerges, all hell is unleashed on South Oxford's sleepy suburbs."
+    },
+    {
+      "id": "tmdb:292130",
+      "name": "Mr. Scorsese",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/atok9lbfro3hZxGTlaJZWN0BWRM.jpg",
+      "type": "series",
+      "releaseInfo": "16-10-2025",
+      "description": "Explore the many lives of Martin Scorsese through intimate interviews with the man himself, access to his private archives, plus conversations with Robert De Niro, Leonardo DiCaprio, Margot Robbie, Daniel Day-Lewis, Steven Spielberg, and more."
+    },
+    {
+      "id": "tmdb:291361",
+      "name": "Knife Edge: Chasing Michelin Stars",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/uy86enXqGHNQArqgYC3Rbb3zNUZ.jpg",
+      "type": "series",
+      "releaseInfo": "10-10-2025",
+      "description": "Experience thrilling highs and crushing lows as the world's best chefs pursue the ultimate accolade: a Michelin Star. These anonymous inspectors have never let anyone in on their mysterious ways, until now."
+    },
+    {
+      "id": "tmdb:221079",
+      "name": "The Last Frontier",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4S2gS1mECZ5wDRBVAZE6KWmJHI3.jpg",
+      "type": "series",
+      "releaseInfo": "09-10-2025",
+      "description": "When a prison transport plane crashes in the remote Alaskan wilderness—freeing dozens of violent inmates—the region's lone marshal must protect the town he's vowed to keep safe."
+    },
+    {
+      "id": "tmdb:299236",
+      "name": "The Sisters Grimm",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1W4l1TtOSQ7vFRzeouh9ur14OX9.jpg",
+      "type": "series",
+      "releaseInfo": "02-10-2025",
+      "description": "One year after their parents' mysterious disappearance, sisters Sabrina and Daphne move to a magical town where fairytales are real and secrets lurk behind every corner."
+    },
+    {
+      "id": "tmdb:296976",
+      "name": "KPOPPED",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gIOJfyABw8QWjvRT1BfkPyoBISe.jpg",
+      "type": "series",
+      "releaseInfo": "28-08-2025",
+      "description": "Global music icons team up with world-renowned K-pop idols for spectacular song battles. Performing their biggest hits with a K-pop twist, these artists show up, show out, and shut it down in a friendly competition for the ultimate bragging rights."
+    },
+    {
+      "id": "tmdb:196890",
+      "name": "Chief of War",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8Mckh3qJRTzXTQNZtpb133RHmO4.jpg",
+      "type": "series",
+      "releaseInfo": "31-07-2025",
+      "description": "With Hawaii's four kingdoms divided by war, the ferocious warrior Kaʻiana embarks on an epic mission to unite his people—as an existential threat approaches their shores."
+    },
+    {
+      "id": "tmdb:230935",
+      "name": "The Wild Ones",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ieU298y9GWvkETiLpcdPnlocuYu.jpg",
+      "type": "series",
+      "releaseInfo": "11-07-2025",
+      "description": "Explore hidden corners of Earth with a trio of experts as they try to save six endangered species from extinction. With crafty camerawork and survival skills, the team race to find, record, and protect these elusive creatures before it's too late."
+    },
+    {
+      "id": "tmdb:215995",
+      "name": "Smoke",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/c6xRvQCL07MVNamjfVU2an600q9.jpg",
+      "type": "series",
+      "releaseInfo": "26-06-2025",
+      "description": "When an arson investigator begrudgingly teams up with a police detective, their race to stop two arsonists ignites a twisted game of secrets and suspicions."
+    },
+    {
+      "id": "tmdb:291416",
+      "name": "Not a Box",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/AlY9yaupUXgkqzFkw11foUfjcn6.jpg",
+      "type": "series",
+      "releaseInfo": "12-06-2025",
+      "description": "Get creative with bright-eyed bunny Riley! With just one cardboard box, Riley imagines magical worlds full of new friends and fantastic adventures."
+    },
+    {
+      "id": "tmdb:248830",
+      "name": "Stick",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
+      "type": "series",
+      "releaseInfo": "03-06-2025",
+      "description": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself."
+    },
+    {
+      "id": "tmdb:241554",
+      "name": "Murderbot",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/mIKfKo2uDk3itzAPYIcSeYr4KtF.jpg",
+      "type": "series",
+      "releaseInfo": "15-05-2025",
+      "description": "In a high-tech future, a rogue security robot secretly gains free will. To stay hidden, it reluctantly joins a new mission protecting scientists on a dangerous planet... even though it just wants to binge soap operas."
+    },
+    {
+      "id": "tmdb:262594",
+      "name": "Long Way Home",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1RwUnfSIChKVfsrS69ZMN51RhRA.jpg",
+      "type": "series",
+      "releaseInfo": "09-05-2025",
+      "description": "Best friends Ewan McGregor and Charley Boorman gear up for their fourth Long Way series—this time going from Ewan's home in Scotland to Charley's in England. They'll take the scenic route, of course, through 17 European countries on cranky old bikes."
+    },
+    {
+      "id": "tmdb:231001",
+      "name": "Carême",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8tQixGBd6qCPu8of0jtLPqAViYb.jpg",
+      "type": "series",
+      "releaseInfo": "30-04-2025",
+      "description": "Witness the rise of the world's first celebrity chef, Antonin Carême, and his descent into espionage in Napoleon-era France—where manipulation is king. With his gifts for gastronomy and seduction, he becomes the perfect weapon in a fight for power."
+    },
+    {
+      "id": "tmdb:241491",
+      "name": "Government Cheese",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7K1HAVNCPig4zY7uuZ71OAMsSJT.jpg",
+      "type": "series",
+      "releaseInfo": "15-04-2025",
+      "description": "When Hampton is released from prison, his long-awaited family reunion doesn't quite go as he hoped. In his absence, Hampton's wife and sons formed an unconventional family unit, and his return spins their world into chaos."
+    },
+    {
+      "id": "tmdb:241609",
+      "name": "Your Friends & Neighbors",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lcp63INKEsVHUly9eayx7gEEOcG.jpg",
+      "type": "series",
+      "releaseInfo": "10-04-2025",
+      "description": "When a financial titan suddenly finds himself divorced and jobless, he starts robbing his wealthy neighbors to stay afloat. Stealing from his own social circle strangely exhilarates him—but he gradually gets tangled in a deadly web."
+    },
+    {
+      "id": "tmdb:286622",
+      "name": "Fight for Glory: 2024 World Series",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5coCluJbX8MCb8PKMuPoDY7OErg.jpg",
+      "type": "series",
+      "releaseInfo": "27-03-2025",
+      "description": "Experience the battle of juggernauts like never before as the Yankees and Dodgers revive MLB's most iconic playoff rivalry. With intimate access to superstar players, managers, and their families, witness the sacrifices it takes to claim baseball's throne."
+    },
+    {
+      "id": "tmdb:285310",
+      "name": "Number One on the Call Sheet",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/AtsvZq4sJ0pRSCiZFcBmWR3mVQq.jpg",
+      "type": "series",
+      "releaseInfo": "27-03-2025",
+      "description": "Some of Hollywood's biggest stars reveal their journeys to game-changing leading roles. In candid interviews, they shine a light on the highs and lows of their craft, breakthrough moments, blueprints for success, and the next generation's huge potential."
+    },
+    {
+      "id": "tmdb:247767",
+      "name": "The Studio",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2c6ofLTa5CRfeQjVA1bWiYBdxQN.jpg",
+      "type": "series",
+      "releaseInfo": "25-03-2025",
+      "description": "Desperate for celebrity approval, the newly appointed head of a movie studio and his executive team at Continental Studios must juggle corporate demands with creative ambitions as they try to keep movies alive and relevant."
+    },
+    {
+      "id": "tmdb:216412",
+      "name": "Side Quest",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1DGS6UQ063QLAjLlBAvKY5GcsM4.jpg",
+      "type": "series",
+      "releaseInfo": "25-03-2025",
+      "description": "Go deeper into the Mythic Quest universe in these four standalone stories. Follow the lives of players, comic book shop owners, touring orchestra musicians, and members of the art department as they search for community, success, and love."
+    },
+    {
+      "id": "tmdb:225303",
+      "name": "BE@RBRICK",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8QNmKKMhmjmSlQRtXQ0g1gIu7cM.jpg",
+      "type": "series",
+      "releaseInfo": "20-03-2025",
+      "description": "In a town where everyone's roles are predetermined, an aspiring singer-songwriter and her bandmates break free to pursue their dreams and inspire others to do the same."
+    },
+    {
+      "id": "tmdb:209876",
+      "name": "Dope Thief",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sIed5PCiMNHd7G55DR9ObSRV9v2.jpg",
+      "type": "series",
+      "releaseInfo": "13-03-2025",
+      "description": "Two lifelong friends in Philadelphia pose as DEA agents to rob small-time drug dealers. It's a perfect grift—until they choose the wrong mark and become targets of a massive narcotics enterprise."
+    },
+    {
+      "id": "tmdb:239362",
+      "name": "Berlin ER",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pNKkxCtuwBYYx3JtzO9Nq41izuD.jpg",
+      "type": "series",
+      "releaseInfo": "26-02-2025",
+      "description": "After her private life falls apart, a young doctor seeking a fresh start takes over the emergency room in Berlin's toughest, most chaotic hospital. Battling staff resistance and a run-down system, she must unite her maverick team to save lives."
+    },
+    {
+      "id": "tmdb:243477",
+      "name": "Onside: Major League Soccer",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zjIquJT2IY1QN9vRf41250kKp1e.jpg",
+      "type": "series",
+      "releaseInfo": "20-02-2025",
+      "description": "Go beyond the pitch with unparalleled access to the players and personalities who power MLS. Electrifying moments and captivating stories made 2024 an unforgettable season—and gave us a glimpse of the future."
+    },
+    {
+      "id": "tmdb:282727",
+      "name": "Goldie",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2DYdDBgUxJe0JEhjRCI9Je9wCnu.jpg",
+      "type": "series",
+      "releaseInfo": "13-02-2025",
+      "description": "Follow Goldie as she shakes up her beloved town of Boysenberg with her best friends. Together, they learn that being different is something to celebrate—and it's a whole lot of fun."
+    },
+    {
+      "id": "tmdb:230365",
+      "name": "Love You to Death",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1LtIltJvYBAAOFcopI726ZMKuJ1.jpg",
+      "type": "series",
+      "releaseInfo": "05-02-2025",
+      "description": "Raúl's world is unraveling. Marta's unexpectedly pregnant. After a funeral meet-cute brings them together, they stumble through the chaos of life and love."
+    },
+    {
+      "id": "tmdb:257945",
+      "name": "Vietnam: The War That Changed America",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lJiG3rmP8smQ415jJ0J0SG0sDtU.jpg",
+      "type": "series",
+      "releaseInfo": "31-01-2025",
+      "description": "The reunion of old friends, first-person accounts, and rarely seen footage paint an extraordinary and deeply profound picture of what it was like to live through one of history's longest wars."
+    },
+    {
+      "id": "tmdb:246381",
+      "name": "Prime Target",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bGYCimDXRL7cE3uETLZzMCFOdJo.jpg",
+      "type": "series",
+      "releaseInfo": "22-01-2025",
+      "description": "A brilliant math student is on the verge of a major breakthrough when a shadowy enemy tries to stop him. Fighting for answers—and his life—he teams up with a government agent to unravel a high-stakes conspiracy."
+    },
+    {
+      "id": "tmdb:276501",
+      "name": "The Secret Lives of Animals",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/uH3uuCHmfeJoG8b2mgK2jJ5CzKr.jpg",
+      "type": "series",
+      "releaseInfo": "18-12-2024",
+      "description": "Discover the clever and creative ways animals navigate life’s most extraordinary challenges, from leaving home to finding a partner."
+    },
+    {
+      "id": "tmdb:274382",
+      "name": "Wonder Pets: In the City",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hgugRSvdi2zH1buV68d3Yj13Jwu.jpg",
+      "type": "series",
+      "releaseInfo": "12-12-2024",
+      "description": "Team up for heroic adventures with Izzy the Guinea Pig, Tate the Snake, and Zuri the Bunny—a trio of opera-singing New York City classroom pets—as they answer calls from animals in need all around the world."
+    },
+    {
+      "id": "tmdb:240920",
+      "name": "Before",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/AeoPVoc7Ojq7zZ6bujJCZFeKhDM.jpg",
+      "type": "series",
+      "releaseInfo": "24-10-2024",
+      "description": "After tragically losing his wife, child psychiatrist Dr. Eli Adler encounters a troubled young boy who seems to have a haunting connection to Eli's past."
+    },
+    {
+      "id": "tmdb:147050",
+      "name": "Disclaimer",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6TdW4T2EsnhXrPQccB8szK93UhF.jpg",
+      "type": "series",
+      "releaseInfo": "11-10-2024",
+      "description": "When an intriguing novel appears at the bedside of a journalist whose career has been built on revealing transgressions, she is horrified to realize she's a key character in a long-buried story—one that exposes her darkest secret."
+    },
+    {
+      "id": "tmdb:234310",
+      "name": "Where's Wanda?",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/e31KF5NW91PA5ktaxqGMmx6myea.jpg",
+      "type": "series",
+      "releaseInfo": "02-10-2024",
+      "description": "After the Klatts' daughter goes missing, they take matters into their own hands and hatch a wild plan: Spy on the neighborhood. As they make their way into small-time espionage, shocking secrets come to light one by one."
+    },
+    {
+      "id": "tmdb:195305",
+      "name": "Midnight Family",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3hwZQGHjuy6qhkgshPe7QPRSBVH.jpg",
+      "type": "series",
+      "releaseInfo": "24-09-2024",
+      "description": "Marigaby is a medical student by day—and by night, she saves lives with her family in Mexico City's high-stakes business of private ambulances. As pressure from both worlds threatens to drag her down, Marigaby will do whatever it takes to stay afloat."
+    },
+    {
+      "id": "tmdb:231000",
+      "name": "La Maison",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2pZVYs4UQIpCFRLoO8mgZXVr5Yj.jpg",
+      "type": "series",
+      "releaseInfo": "19-09-2024",
+      "description": "High fashion meets high drama in this behind-the-curtain look at an iconic French haute couture house. When the family dynasty behind the house falls into scandal, they must find a way to reinvent themselves—or be destroyed by their rivals."
+    },
+    {
+      "id": "tmdb:259811",
+      "name": "K-Pop Idols",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3z1gTejcRNohVCXMHEef55PDpiM.jpg",
+      "type": "series",
+      "releaseInfo": "29-08-2024",
+      "description": "Glitz meets grit in this backstage pass to artists from around the world. Through trials and triumphs, Jessi, CRAVITY, and BLACKSWAN give everything they've got to an art form that demands nothing less than perfection."
+    },
+    {
+      "id": "tmdb:130853",
+      "name": "Bad Monkey",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
+      "type": "series",
+      "releaseInfo": "13-08-2024",
+      "description": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey."
+    },
+    {
+      "id": "tmdb:251604",
+      "name": "Yo Gabba GabbaLand!",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7r0X0z3DXIDCFI6I9JJ2gtq68Bb.jpg",
+      "type": "series",
+      "releaseInfo": "08-08-2024",
+      "description": "Step inside a fantastic land of fun and imagination with Kammy Kam and her beloved friends! Through music and magic, they learn about their world and unlock limitless wonder."
+    },
+    {
+      "id": "tmdb:259684",
+      "name": "Cowboy Cartel",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qrT4s9PZaLYw61NWA29V1ApKyh9.jpg",
+      "type": "series",
+      "releaseInfo": "01-08-2024",
+      "description": "When a rookie FBI agent uncovers a massive money laundering operation in American horse racing, he risks his life to take down the culprits: Mexico's deadliest cartel."
+    },
+    {
+      "id": "tmdb:253983",
+      "name": "Women in Blue",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9CHpaYUqgFM81e0emaWkfyFyche.jpg",
+      "type": "series",
+      "releaseInfo": "30-07-2024",
+      "description": "In 1971, four women defy ultraconservative norms and join Mexico's first female police force—only to discover that it's a publicity stunt to distract the media from a serial killer. As the body count grows, they make a pact to bring the killer to justice."
+    },
+    {
+      "id": "tmdb:114924",
+      "name": "Time Bandits",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ahnTuygdAbjXvLKzLQlK2txosMX.jpg",
+      "type": "series",
+      "releaseInfo": "23-07-2024",
+      "description": "Eleven-year-old Kevin's passion for history is put to the test when he joins a ragtag group of time-traveling thieves on a high-stakes and hilarious adventure."
+    },
+    {
+      "id": "tmdb:157434",
+      "name": "Omnivore",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dAq20aE4H96OAC3DGfknxMRUC4M.jpg",
+      "type": "series",
+      "releaseInfo": "18-07-2024",
+      "description": "From Peruvian salt flats to Rwandan coffee forests, explore and celebrate the ingredients that built societies, shaped beliefs, and forever altered the tapestry of humanity."
+    },
+    {
+      "id": "tmdb:120549",
+      "name": "Lady in the Lake",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ydA20m966HriSYiSfgnXxhQx995.jpg",
+      "type": "series",
+      "releaseInfo": "18-07-2024",
+      "description": "When the disappearance of a young girl grips the city of Baltimore on Thanksgiving 1966, the lives of two women, Maddie Schwartz and Cleo Sherwood, converge on a fatal collision course."
+    },
+    {
+      "id": "tmdb:256693",
+      "name": "Me",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zYE9357q2thkuiRAsMA60H0eKiB.jpg",
+      "type": "series",
+      "releaseInfo": "11-07-2024",
+      "description": "New school. New family. New superpower. It's a season of change for 12-year-old Ben Vasani when he discovers that he can transform into anyone he meets. As a shapeshifter, Ben must figure out who he is and who he wants to be."
+    },
+    {
+      "id": "tmdb:157226",
+      "name": "Sunny",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7x3rqEpps3msoQhBUJyiaXotGBL.jpg",
+      "type": "series",
+      "releaseInfo": "09-07-2024",
+      "description": "The life of an American woman living in Kyoto, Japan, is upended when her husband and son disappear in a mysterious plane crash. As consolation, she's given Sunny, one of a new class of domestic robots made by her husband's electronics company."
+    },
+    {
+      "id": "tmdb:237853",
+      "name": "WondLa",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/nacwwHnoCz1MX9tIrFTnnNqLmax.jpg",
+      "type": "series",
+      "releaseInfo": "27-06-2024",
+      "description": "Forced to flee her underground sanctuary for Earth’s surface, Eva discovers a world unlike anything she expected. As she journeys across perilous terrain and unknown civilizations, Eva searches to answer the ultimate question: Is she the last human?"
+    },
+    {
+      "id": "tmdb:208251",
+      "name": "Land of Women",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5mcJEOFZplTgnZ8N9YjYGhlb7LF.jpg",
+      "type": "series",
+      "releaseInfo": "26-06-2024",
+      "description": "Gala is a New York City socialite on the run in a quaint Spanish town with her mother and daughter. Gala's new life brings her into the path of a brash but charming winery owner—and a deep well of family secrets."
+    },
+    {
+      "id": "tmdb:226745",
+      "name": "Camp Snoopy",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vN5fuofxX5jvRnu6R3NhGipUhbI.jpg",
+      "type": "series",
+      "releaseInfo": "13-06-2024",
+      "description": "After discovering their troop is in danger of disbanding, Snoopy and the Beagle Scouts set off to the great outdoors to earn their badges. Meanwhile, Charlie Brown and friends enjoy their summer at Camp Spring Lake."
+    },
+    {
+      "id": "tmdb:156933",
+      "name": "Presumed Innocent",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7MXg0BxuSRWz2yKc03M40du2mrc.jpg",
+      "type": "series",
+      "releaseInfo": "11-06-2024",
+      "description": "A horrific murder upends the Chicago Prosecuting Attorney's Office when one of its own is suspected of the crime—leaving the accused fighting to keep his family together."
+    },
+    {
+      "id": "tmdb:197124",
+      "name": "The Big Cigar",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2p40gebB8gr7FqZtjCczdcMHltv.jpg",
+      "type": "series",
+      "releaseInfo": "16-05-2024",
+      "description": "Black Panther Party co-founder Huey P. Newton enlists an unlikely ally—Hollywood producer Bert Schneider—to elude an FBI manhunt and escape to Cuba."
+    },
+    {
+      "id": "tmdb:251927",
+      "name": "Hollywood Con Queen",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/rV4434HAuCg35dRHewbqeFsn0BA.jpg",
+      "type": "series",
+      "releaseInfo": "07-05-2024",
+      "description": "A mysterious figure—known as the Con Queen—is impersonating powerful female executives in Hollywood, luring victims with the promise of life-changing career opportunities. A journalist and a private investigator set out to find the culprit behind the scam."
+    },
+    {
+      "id": "tmdb:196322",
+      "name": "Dark Matter",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3Q6IF6vMeurpZE0hytEoqRueQpM.jpg",
+      "type": "series",
+      "releaseInfo": "07-05-2024",
+      "description": "Jason Dessen is abducted into an alternate version of his life. To get back to his real family, he embarks on a harrowing journey to save them from the most terrifying foe imaginable: himself."
+    },
+    {
+      "id": "tmdb:197591",
+      "name": "Franklin",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/a9YV5QCdg95Zp02rKzkVxLxDtUC.jpg",
+      "type": "series",
+      "releaseInfo": "11-04-2024",
+      "description": "In December 1776, Benjamin Franklin is world-famous for his electrical experiments. But his passion and power are put to the test when he embarks on a secret mission to France—with the fate of American independence hanging in the balance."
+    },
+    {
+      "id": "tmdb:203744",
+      "name": "Sugar",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tLmwLYiI7EpPbhgmdeivNGY0xw7.jpg",
+      "type": "series",
+      "releaseInfo": "04-04-2024",
+      "description": "John Sugar is a dashing private eye navigating the dark corners of sunny LA. Though he sees only the good in humanity, Sugar is haunted by a secret too dangerous to expose."
+    },
+    {
+      "id": "tmdb:248287",
+      "name": "STEVE! (martin) a documentary in 2 pieces",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/f4Ygn7mAFlUYBWoDlTjvkejxQ4P.jpg",
+      "type": "series",
+      "releaseInfo": "28-03-2024",
+      "description": "Steve Martin is one of the most beloved and enigmatic figures in entertainment. Dive into his extraordinary story from two distinct points of view—past and present—as Martin reflects on how his beginnings led to his unexpectedly fulfilling life today."
+    },
+    {
+      "id": "tmdb:157367",
+      "name": "Palm Royale",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7WcJLCS31BiVYgvnh19lOjZoiiZ.jpg",
+      "type": "series",
+      "releaseInfo": "19-03-2024",
+      "description": "In 1969, an ambitious woman aspires to cross the line between the haves and have-nots to secure her seat at America's most exclusive, fashionable, and treacherous table: Palm Beach high society."
+    },
+    {
+      "id": "tmdb:155533",
+      "name": "Manhunt",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pN5qeqDgCG1Pij7KaEBKLkyjn4A.jpg",
+      "type": "series",
+      "releaseInfo": "14-03-2024",
+      "description": "A conspiracy thriller about one of the best known but least understood crimes in history. This is the astonishing story of the hunt for John Wilkes Booth in the aftermath of Abraham Lincoln's assassination—as the fate of the country hangs in the balance."
+    },
+    {
+      "id": "tmdb:197459",
+      "name": "The Completely Made-Up Adventures of Dick Turpin",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6UZwXEb6S6KYW7JmdYM17mNUTPv.jpg",
+      "type": "series",
+      "releaseInfo": "01-03-2024",
+      "description": "Legendary highwayman Dick Turpin sets out on a series of wildly absurd escapades when he's made the reluctant leader of a band of outlaws—and tasked with outwitting utterly corrupt lawman Jonathan Wilde."
+    },
+    {
+      "id": "tmdb:247104",
+      "name": "Earthsounds",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9lfg9REfxUx8xyCuNMalxzawYpQ.jpg",
+      "type": "series",
+      "releaseInfo": "23-02-2024",
+      "description": "Immersive audio reveals the unexpected, unfamiliar, and untold ways in which animals communicate around the world."
+    },
+    {
+      "id": "tmdb:197125",
+      "name": "Constellation",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/21ICs3fxlxGslbzS4moCHk9HNo6.jpg",
+      "type": "series",
+      "releaseInfo": "21-02-2024",
+      "description": "When a fatal accident occurs on board the International Space Station, a lone astronaut makes the heroic journey back to Earth, only to discover key pieces of her life—including her young daughter—have changed."
+    },
+    {
+      "id": "tmdb:237890",
+      "name": "Messi's World Cup: The Rise of a Legend",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/iVYu4CooA9vSEpbJPiqV9wSJll.jpg",
+      "type": "series",
+      "releaseInfo": "20-02-2024",
+      "description": "Follow the legend's epic journey through five World Cups, culminating in 2022's triumph. As the championship run unfolds, Messi shares some of his most personal reflections—on his national team career and the challenges he's faced."
+    },
+    {
+      "id": "tmdb:239748",
+      "name": "The Dynasty: New England Patriots",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/68d28XHYGsU5m9pRkRUUdDKXfbP.jpg",
+      "type": "series",
+      "releaseInfo": "15-02-2024",
+      "description": "Go inside the franchise's 20-year journey, from the unique chemistry that fueled six Super Bowl wins to the internal strife that sparked a turf war. Tom Brady, Bill Belichick, Robert Kraft, and key players reveal the road to—and cost of—greatness."
+    },
+    {
+      "id": "tmdb:157368",
+      "name": "The New Look",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aQBpF8VmEIgow41OL9h4nU4WN6v.jpg",
+      "type": "series",
+      "releaseInfo": "13-02-2024",
+      "description": "The shocking story of how fashion icon Christian Dior and his contemporaries including Coco Chanel, Pierre Balmain, and Cristóbal Balenciaga navigated the horrors of World War Il and launched modern fashion."
+    },
+    {
+      "id": "tmdb:46518",
+      "name": "Masters of the Air",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/rSAmgcoA74371rplbqM27yVsd3y.jpg",
+      "type": "series",
+      "releaseInfo": "25-01-2024",
+      "description": "During World War II, airmen risk their lives with the 100th Bomb Group, a brotherhood forged by courage, loss, and triumph."
+    },
+    {
+      "id": "tmdb:204490",
+      "name": "Criminal Record",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kpnfeVRExCutHXFVXzaSdT8tAJl.jpg",
+      "type": "series",
+      "releaseInfo": "10-01-2024",
+      "description": "In the heart of London, an anonymous phone call draws two brilliant detectives—a young woman in the early stages of her career and a well-connected man determined to protect his legacy—into a fight to correct an old miscarriage of justice."
+    },
+    {
+      "id": "tmdb:238126",
+      "name": "John Lennon: Murder Without a Trial",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/n7MVyZMdoDtzZXjILcPrzBrV87W.jpg",
+      "type": "series",
+      "releaseInfo": "06-12-2023",
+      "description": "For the first time, key figures from John Lennon's life and death—including friends, doctors, and investigators—share personal memories and reveal what happened on the night of his killing."
+    },
+    {
+      "id": "tmdb:202411",
+      "name": "Monarch: Legacy of Monsters",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7LBbaEaLSbqdviBYaSS1rRPMnrs.jpg",
+      "type": "series",
+      "releaseInfo": "16-11-2023",
+      "description": "After surviving Godzilla's attack on San Francisco, Cate is shaken yet again by a shocking secret. Amid monstrous threats, she embarks on a globetrotting adventure to learn the truth about her family—and the mysterious organization known as Monarch."
+    },
+    {
+      "id": "tmdb:213338",
+      "name": "The Buccaneers",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vbbZRlzz41JQjBOT9OEKHgonhZ3.jpg",
+      "type": "series",
+      "releaseInfo": "08-11-2023",
+      "description": "A group of fun-loving American girls burst onto the scene in tightly corseted 1870s London, kicking off an Anglo-American culture clash. Sent to secure husbands and status, the buccaneers' hearts are set on much more than that."
+    },
+    {
+      "id": "tmdb:235851",
+      "name": "The Enfield Poltergeist",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ynt8L3PXuvW4oYM3Fyzyr6CP9Q3.jpg",
+      "type": "series",
+      "releaseInfo": "27-10-2023",
+      "description": "Experience the chilling true story of the world's most famous poltergeist case through original audio recordings made inside the house as the events unfolded."
+    },
+    {
+      "id": "tmdb:234800",
+      "name": "Curses!",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sB0pjty0yMjCXJG0X2I8zu8fM57.jpg",
+      "type": "series",
+      "releaseInfo": "26-10-2023",
+      "description": "The Vanderhouvens are a typical family...except a curse recently turned Alex—their loving husband and father—to stone. In order to save him, his wife and kids set out on spine-tingling adventures to return ancient artifacts stolen by an ancestor."
+    },
+    {
+      "id": "tmdb:117303",
+      "name": "Lessons in Chemistry",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tCPIf5f6jUIr8KDMWsfaXwXW0kl.jpg",
+      "type": "series",
+      "releaseInfo": "12-10-2023",
+      "description": "In the 1950s, Elizabeth Zott's dream of being a scientist is challenged by a society that says women belong in the domestic sphere. She accepts a job on a TV cooking show and sets out to teach a nation of overlooked housewives way more than recipes."
+    },
+    {
+      "id": "tmdb:228096",
+      "name": "Messi Meets America",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/55ItlRecf50PKpRrSNUFwuGIehq.jpg",
+      "type": "series",
+      "releaseInfo": "10-10-2023",
+      "description": "Join Lionel Messi as he embarks on his historic next chapter—taking North America and Major League Soccer by storm, and ushering in a new era of the game with his Inter Miami CF teammates."
+    },
+    {
+      "id": "tmdb:213337",
+      "name": "Still Up",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zuLPqkFVDKwbtLobpHzJTCGP13B.jpg",
+      "type": "series",
+      "releaseInfo": "22-09-2023",
+      "description": "Bonded by insomnia, best friends Lisa and Danny stay connected to each other late into the night and find their way through a world of wonderfully weird surprises as their relationship deepens."
+    },
+    {
+      "id": "tmdb:231963",
+      "name": "The Super Models",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4530J8Q1tiQQbMgg7EdHw146SmS.jpg",
+      "type": "series",
+      "releaseInfo": "19-09-2023",
+      "description": "In the '80s, Naomi Campbell, Cindy Crawford, Linda Evangelista, and Christy Turlington became fashion icons—then transcended their industry by uniting. This is the story of how they claimed their power and shaped the world that followed."
+    },
+    {
+      "id": "tmdb:131992",
+      "name": "The Changeling",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cLUeNjCHs8q4crMTyywflohSD8w.jpg",
+      "type": "series",
+      "releaseInfo": "07-09-2023",
+      "description": "Apollo and Emma's love story is a fairy tale—until Emma mysteriously vanishes. Bereft, Apollo finds himself on a death-defying odyssey through a New York City he didn't know existed."
+    },
+    {
+      "id": "tmdb:231319",
+      "name": "Wanted: The Escape of Carlos Ghosn",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2edG1gG9BxbvuDNn2nSJazUjX66.jpg",
+      "type": "series",
+      "releaseInfo": "25-08-2023",
+      "description": "The riveting story of CEO-turned-fugitive Carlos Ghosn, including his reign of power, shocking arrest, and calculated getaway that stunned the world."
+    },
+    {
+      "id": "tmdb:204358",
+      "name": "Strange Planet",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zM1UUFXEhlc417nshpi3GyG9TzA.jpg",
+      "type": "series",
+      "releaseInfo": "08-08-2023",
+      "description": "Welcome to a distant planet not unlike our own, with hilarious yet poignant observations on life, love, and friendship—told in the most peculiar way."
+    }
+  ]
+}
