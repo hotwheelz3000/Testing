@@ -91,7 +91,7 @@
       "id": "tt35609216",
       "type": "series",
       "name": "Quiztopia",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/yuPwSsctYMgT9bqiSpfNVFiEJjv.png",
       "description": "In an alternate Japan, a charismatic host runs a deadly quiz where winners get any wish and losers pay dearly. His world unravels when rebels target him.",
@@ -1370,6 +1370,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/uqcUOKfJviztoNhiKxNXq7SBdUa.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/f5261k7TXm7TupLaXE3ufvnaPBH.png",
       "description": ""
+    },
+    {
+      "id": "tt0413573",
+      "type": "series",
+      "name": "Grey's Anatomy",
+      "poster": "https://resizing.flixster.com/usdi5Gufse-kUb6aK27o7tClubY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185019_b_v12_bw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/keAZqhg9lmOHEhmG5njqIsuxf0f.png",
+      "description": "Tomatometer 84%"
     },
     {
       "id": "tt13720112",

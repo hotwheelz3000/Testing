@@ -19,6 +19,15 @@
       "logo": "https://images.metahub.space/logo/medium/tt39379537/img"
     },
     {
+      "id": "tt37543981",
+      "type": "movie",
+      "name": "Ministry of Love",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt37543981/img",
+      "background": "https://image.tmdb.org/t/p/w1280/AgoQV31gcHH7GSzCag8OHU6arP4.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt37543981/img"
+    },
+    {
       "id": "tt49892305",
       "type": "movie",
       "name": "Recep Ivedik 8 - Part 1: On Tab",
@@ -69,7 +78,7 @@
       "name": "Castration Movie ⅗: Year of the Hyaena",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt37922558/img",
-      "background": "https://image.tmdb.org/t/p/w1280/pvXrADDDY0kGzLHdVKmHWwkLOUD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1NSoxqalrdfWvsD48rgCSLdstJH.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4ODMAKkq0xyJOX2LiWaS0dGXRwt.png"
     },
     {
@@ -179,6 +188,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt43589736/img",
       "background": "https://image.tmdb.org/t/p/w1280/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/rX3Z8gReGSn4nrDqhbVBczpOm3o.png"
+    },
+    {
+      "id": "tt36408401",
+      "type": "movie",
+      "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt36408401/img",
+      "background": "https://image.tmdb.org/t/p/w1280/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kzuF8jo49x9a1dqQYPOqvfC9t1x.png"
     },
     {
       "id": "tt50828463",
@@ -383,7 +401,7 @@
       "name": "Mouse",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt13652154/img",
-      "background": "https://image.tmdb.org/t/p/w1280/hhYNSY9q8qFGr7hIwY7CSOT6VuW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uzDm9yII1ex9ChMh5bydUKkqIa0.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fvsVxeBwvkysbRZwApie3xPSkHI.png"
     },
     {
@@ -628,15 +646,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/nRyfQof9YzZ39zCGHWDcGNxWcqm.png"
     },
     {
-      "id": "tt45368240",
-      "type": "movie",
-      "name": "You Can See Everything",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
-      "background": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wz3JU2WtZMBeln4zpvR9RmVQ9gM.png"
-    },
-    {
       "id": "tt44822485",
       "type": "movie",
       "name": "Norm: The Tale of Norm Macdonald",
@@ -734,6 +743,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt32752251/img",
       "background": "https://image.tmdb.org/t/p/w1280/qRL4a5J8unmbDbnwdEMFsXWm0J8.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/maPuENOHLM1z8v3CTwR4G9fCIpj.png"
+    },
+    {
+      "id": "tt2216550",
+      "type": "movie",
+      "name": "If I Were You 3",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt2216550/img",
+      "background": "https://image.tmdb.org/t/p/w1280/1NtHLLXZHNilJ1d8st16ly0CTyW.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt2216550/img"
     },
     {
       "id": "tt37027309",
@@ -1599,15 +1617,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt38035813/img",
       "background": "https://image.tmdb.org/t/p/w1280/sOuOhlbJ9ScYaLZwL2hCIoaqs4I.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt38035813/img"
-    },
-    {
-      "id": "tt43617119",
-      "type": "movie",
-      "name": "Love in Slow Motion",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt43617119/img",
-      "background": "https://image.tmdb.org/t/p/w1280/u017fKh6C7nhOyBeYdRPY8EdhMv.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1fplqIKdKxsBattNSuliB3ZiAoi.png"
     }
   ]
 }

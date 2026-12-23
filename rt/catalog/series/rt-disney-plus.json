@@ -1,6 +1,16 @@
 {
   "metas": [
     {
+      "id": "tmdb:342075",
+      "type": "series",
+      "name": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//62yzhQbEABzWWXeXitW0ZQBr1UV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oXzfnl28Bv4ynwRUIO1mCaJVfc9.jpg",
+      "description": "With Night Raven College buzzing with excitement about the upcoming Interdorm Spelldrive Tournament, and Leona Kingscholar, housewarden of Savanaclaw House, fiercely determined to win, a series of mysterious accidents begin to plague the students. At the headmage's request, Yu and Grim begin to investigate, only to uncover a shocking truth.",
+      "releaseInfo": "2026",
+      "logo": "https://image.tmdb.org/t/p/w500/cREL1Cc44sGBM4DMW49WCTI0tCp.png"
+    },
+    {
       "id": "tmdb:345386",
       "type": "series",
       "name": "The Mysterious Island",
@@ -735,16 +745,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/vCEcmurlpRV0AVURe94b9kjjDix.png"
     },
     {
-      "id": "tt28306749",
-      "type": "series",
-      "name": "Disney Twisted-Wonderland: The Animation",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//4hT2pA7J7uvdlNZzYIHQzapXCY6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/27ntwTTA3ygsktcwiJYcximegwb.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rT6TyFco3KLRI6bRFV7oPCRSjti.png",
-      "description": "High school student Yuken is suddenly transported to Twisted Wonderland, a world of magic and wonder. Now, he must face monsters, whimsical magicians-in-training, and mysterious incidents, all without any magic of his own. Will Yu ever find a way back to his own world?",
-      "releaseInfo": "2025"
-    },
-    {
       "id": "tt34779099",
       "type": "series",
       "name": "Entrepreneurs",
@@ -802,16 +802,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/5Bz1TDeFKM1SdkkIRjqVsuCts5v.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt23170480/img",
       "description": "38-year-old Sami navigates life with unparalleled optimism: by day, he works as a cleaner in a snack bar, but in the evening, he puts on a suit and pretends to his daughter, Isa, that he is still employed as a tax consultant. He lost that job due to a misstep—an incident that now also compels him to attend weekly group therapy sessions for anger management.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tt34710525",
-      "type": "series",
-      "name": "Cat's Eye",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//wg4LPYsGyEfQnCi9otmR41jRDRc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/n62nM0utFaKQiKJPJd1B7ZLhswt.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7rMcCTicpRfthH9xrFj52nv0qlH.png",
-      "description": "By day, sisters Hitomi, Rui and Ai run the popular Cat's Eye Café; by night, they slip into the shadows, executing high-stakes art heists with precision and style.",
       "releaseInfo": "2025"
     },
     {
