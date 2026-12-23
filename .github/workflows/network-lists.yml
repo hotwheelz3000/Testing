@@ -1,0 +1,41 @@
+name: Build network lists
+on:
+  schedule:
+    - cron: "47 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: build-addons # shared with "Build addons" so they never push at the same time
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PAGES_BRANCH: "claude/maid-hotel-game-kga08a"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.PAGES_BRANCH }}
+          path: site
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build
+        run: cd site && node ../network-lists/build.mjs
+        env:
+          TMDB_KEY: ${{ secrets.TMDB_KEY }}
+      - name: Publish
+        if: ${{ !cancelled() }}
+        run: |
+          cd site
+          [ -d networks ] || exit 0
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add networks
+          if ! git diff --cached --quiet; then
+            git commit -m "Update network lists"
+            git push origin HEAD:${{ env.PAGES_BRANCH }}
+          fi
