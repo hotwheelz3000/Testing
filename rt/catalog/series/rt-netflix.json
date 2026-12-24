@@ -82,7 +82,7 @@
       "type": "series",
       "name": "Unaccustomed Earth",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/v27ZgqTWCa0cUvuTOoiXstbc1Go.png",
       "description": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community.",
       "releaseInfo": "2026"
@@ -968,7 +968,7 @@
       "poster": "https://resizing.flixster.com/xhURlRRiKYTtjMgO4EJ5-7wr1zo=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzJjMjFhOTktZGRhZi00MWNjLTk4MDYtZTU1MTA0NjUyNTMyLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ituJmU0BgXUSPmTAeVi0j0zHI5u.svg",
-      "description": "Tomatometer 63%"
+      "description": "Tomatometer 67%"
     },
     {
       "id": "tt13292830",
@@ -977,6 +977,15 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22854028_b_v12_as.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tRo9pMhE2OOrePz4Pw3eirPBnxr.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/aBZ5mKd2q76V2jK30epONCFvE16.png",
+      "description": ""
+    },
+    {
+      "id": "tt32125269",
+      "type": "series",
+      "name": "Beyond the Gates",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28339808_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
       "description": ""
     },
     {
@@ -1197,7 +1206,7 @@
       "id": "tt0426769",
       "type": "series",
       "name": "Peppa Pig",
-      "poster": "https://resizing.flixster.com/KPbyBT16_dTcfT5oJarpI2kRw34=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p274928_b_v8_br.jpg",
+      "poster": "https://resizing.flixster.com/srQqeO19dLSm5DxWOu_O2f-xoLI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p274928_b_v12_bs.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/r9QAxAW2KGQaVnEOxXKJuZ6RSJe.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4ROhs4WEFyLn68mjrF9TkFrGzyH.png",
       "description": ""
@@ -1342,6 +1351,15 @@
       "poster": "https://resizing.flixster.com/1EiBI4dPXZ5PufnOTnncfoQcLX0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31790655_b_v8_ae.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uqcUOKfJviztoNhiKxNXq7SBdUa.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/f5261k7TXm7TupLaXE3ufvnaPBH.png",
+      "description": ""
+    },
+    {
+      "id": "tt4508624",
+      "type": "series",
+      "name": "My Lottery Dream Home",
+      "poster": "https://resizing.flixster.com/zMRvjets6FIMi6YW886uP_zbBZU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11547416_b_v12_bw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9CuJKEBva4zIYByxGUOproULZyr.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mvXfPSzWlOIwabxiPVtj2vAKqmK.png",
       "description": ""
     },
     {

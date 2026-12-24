@@ -969,15 +969,6 @@
       "releaseInfo": "2022"
     },
     {
-      "id": "tt0068120",
-      "type": "series",
-      "name": "The Price Is Right",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183911_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/p0umYdTa7csDT9SkZX8DD52Sy4a.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/o6q4702ze6nvWJUn9nMWEkQZdWY.png",
-      "description": ""
-    },
-    {
       "id": "tt0069658",
       "type": "series",
       "name": "The Young and the Restless",
@@ -993,6 +984,15 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7805542_b_v12_ae.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ojZdqcOI3PjVfeNAAtLoruT4Fpl.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/aceBQl9zIFXWux50eKALeT3YtI2.png",
+      "description": ""
+    },
+    {
+      "id": "tt0068120",
+      "type": "series",
+      "name": "The Price Is Right",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183911_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/p0umYdTa7csDT9SkZX8DD52Sy4a.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/o6q4702ze6nvWJUn9nMWEkQZdWY.png",
       "description": ""
     },
     {

@@ -71,6 +71,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/ojaPgOho748TTZJWMMid28fjhkx.png"
     },
     {
+      "id": "tt43687205",
+      "type": "movie",
+      "name": "Juan Gabriel: Mi Primer Bellas Artes",
+      "releaseInfo": "",
+      "description": "Mexico’s most iconic concert comes to U.S. theaters on September 15th, celebrating Mexican Independence Day and commemorating the 10th anniversary of Juan Gabriel’s passing. Experience his legendary first performance at Mexico City’s “Palacio de Bellas Artes” in 1990—a landmark event that forever transformed Mexican music. More than three decades later, this historic concert returns in a special theatrical release with newly restored picture and sound, plus an exclusive new opening featuring never-before-seen rehearsal footage from Juan Gabriel’s personal archive that offers a unique glimpse into the making of this unforgettable night. Every song, every standing ovation, and every iconic moment has been revitalized, allowing longtime fans and new audiences to experience this extraordinary performance like never before. Celebrate the timeless legacy of Juan Gabriel on the big screen in this once-in-a-generation cinematic event.",
+      "poster": "https://image.tmdb.org/t/p/w500/x8Am9sMOpRpkQ5zt95kAF2RodWF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5H2yLcrDz3f4BWlLdR3ifY5jzZy.jpg"
+    },
+    {
       "id": "tt1756855",
       "type": "movie",
       "name": "Coyote vs. Acme",
@@ -1557,7 +1566,7 @@
       "name": "Kokomo City",
       "releaseInfo": "",
       "description": "Four Black transgender sex workers in Atlanta and New York City break down the walls of their profession.",
-      "poster": "https://image.tmdb.org/t/p/w500/A6xJwNiO80OfA3YPwcJvtqWNgic.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3LehvN7fYx3p4yaPDh8pktXdIo2.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/twrfK3Db0EW1WLpzT9pKjJGdHxY.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/d3bBEBZkfkKKgzhYgSDModSRorC.png"
     },
@@ -1972,16 +1981,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/liGvBdUsyOfiTJjNCD55JJfISzb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/dR78i8aMsa8wIuBiHGfU8K5gNL7.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/oFvb9X3ETvWBY0R2FKKerGyRYLA.png"
-    },
-    {
-      "id": "tt1447981",
-      "type": "movie",
-      "name": "Monster High: The Movie",
-      "releaseInfo": "",
-      "description": "Clawdeen Wolf, half human and half werewolf, has recently started attending Monster High, a school for monsters in all forms. After quickly befriending her classmates Frankie Stein and Draculaura, Clawdeen feels like she has finally found a place where she can truly be herself, or so she thinks. Soon, a devious plan to destroy Monster High threatens to reveal her real identity and Clawdeen must learn to embrace her true monster heart before it's too late.",
-      "poster": "https://image.tmdb.org/t/p/w500/768OBP28OA4mjavOUAIRlVo14Xu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gK9kQNHmq271E7Gx5FAet9CQHLI.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bKCTKnpWwSKv9aiUNgnC3ViydVS.png"
     }
   ]
 }

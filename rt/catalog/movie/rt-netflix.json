@@ -400,6 +400,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/cRS07KNESng8vQKP3eHOZkOPnwW.png"
     },
     {
+      "id": "tt48500521",
+      "type": "movie",
+      "name": "Unprotected: Murder in Galicia",
+      "releaseInfo": "",
+      "description": "Documentary film that tells the story of Isabel Fuentes. In April 2015, alleged burglars left her on the brink of death in her own home, in the village of Pazos, in Verín. From the very beginning, the Guardia Civil sergeant in charge of the case suspected that the account of what had happened did not add up and tried to protect Isabel from further attack.",
+      "poster": "https://image.tmdb.org/t/p/w500/ljDe9CMzO7PpM86WOqIZzDfokgE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5DEE6tP6FOkgfjvoQYvjNjvt3cn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/15Ei7xpsEDTZXstqjFV4790811e.png"
+    },
+    {
       "id": "tt41593493",
       "type": "movie",
       "name": "Avedon",
@@ -546,7 +556,7 @@
       "releaseInfo": "",
       "description": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
       "poster": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/rIAGtabQ6B9RaQ5yqUDYZp5W9aa.png"
     },
     {
@@ -628,6 +638,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/sQw3m4hl1xyoT9zr7shnNCHDKI3.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hE90kqyiFm9apunHLQirvdO7KyR.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/uBYReWhXWWyMoOvv7s0XpAcFqxb.png"
+    },
+    {
+      "id": "tt37042061",
+      "type": "movie",
+      "name": "March of the Jaguars",
+      "releaseInfo": "",
+      "description": "Follow the journey of three jaguars in the Pantanal region.",
+      "poster": "https://image.tmdb.org/t/p/w500/vnoQL5i7p7IV3G7vkysuVRK0ndn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hP2fwUHdm7AP64GU5lkn5BYsBsz.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hQGA3qgSN75EXX7UNu31GceQiDs.png"
     },
     {
       "id": "tt28773062",
@@ -867,6 +887,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/vjWUwcvoXbDyoHtkKhTpZCBcGm8.png"
+    },
+    {
+      "id": "tt33481268",
+      "type": "movie",
+      "name": "Virtuous Women",
+      "releaseInfo": "",
+      "description": "What begins as a VIP retreat for women to achieve the best version of themselves, soon transforms into an absurd and dangerous journey.",
+      "poster": "https://image.tmdb.org/t/p/w500/v9wSMFf9Ysj40aHHUJ1VeLStZWn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/x4SK7QQPUjDCi9Q95PCR5Ckpip1.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt33481268/img"
     },
     {
       "id": "tt37803364",
@@ -1951,25 +1981,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/tQkUqSEj0z7t7gMwkxVHanI7JfP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/oPsRr7AfNLw6XaPuMpvkWK0bIUA.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/2WDyVZ2JJqMNWEUXewc0olRsguN.png"
-    },
-    {
-      "id": "tt41300402",
-      "type": "movie",
-      "name": "AFI Life Achievement Award: A Tribute to Eddie Murphy",
-      "releaseInfo": "",
-      "description": "Comedy trailblazer Eddie Murphy celebrates his legendary film career in this star-studded tribute filmed live in Los Angeles.",
-      "poster": "https://image.tmdb.org/t/p/w500/pxWhmE1NDCXsxDbLV1UYALVMlMk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tYGuI1GH0c2vEA15EgCN7LFw2eX.jpg"
-    },
-    {
-      "id": "tt43122943",
-      "type": "movie",
-      "name": "Instadocs: Alex Murdaugh, Unconvicted",
-      "releaseInfo": "",
-      "description": "Why was Alex Murdaugh's conviction overturned? The debut of \"Instadocs\" digs into stunning allegations of jury interference in his double murder trial.",
-      "poster": "https://image.tmdb.org/t/p/w500/3hhrFvWvcH6k11j7ZXS2c749Ywp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gxQ2lstfNVrzoawF3Z2S77YpTWR.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt43122943/img"
     }
   ]
 }
