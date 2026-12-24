@@ -975,6 +975,24 @@
       "releaseInfo": "2024"
     },
     {
+      "id": "tt0159881",
+      "type": "series",
+      "name": "Jeopardy!",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184056_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/55tcKzl0gZ0lR1q7TrVJm0h9lkT.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hXubFnO5leCpSielP3s6yt4x3t5.png",
+      "description": ""
+    },
+    {
+      "id": "tt0072584",
+      "type": "series",
+      "name": "Wheel of Fortune",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184057_b_v12_aj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A6Sp44grqCnvKs5Plhy3oQncUrq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5DK56vvQumUDylf4YHrQA3szIQe.png",
+      "description": ""
+    },
+    {
       "id": "tt0409591",
       "type": "series",
       "name": "Naruto",
@@ -1055,15 +1073,6 @@
       "description": ""
     },
     {
-      "id": "tt0159881",
-      "type": "series",
-      "name": "Jeopardy!",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184056_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/55tcKzl0gZ0lR1q7TrVJm0h9lkT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hXubFnO5leCpSielP3s6yt4x3t5.png",
-      "description": ""
-    },
-    {
       "id": "tt11691774",
       "type": "series",
       "name": "Only Murders in the Building",
@@ -1088,15 +1097,6 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33642963_b_v12_ab.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pnWDLePHuMROfNN0a13asDpUr7I.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/2nKQiCGVZ36EW0v3QB9nlI7vLzb.png",
-      "description": ""
-    },
-    {
-      "id": "tt0072584",
-      "type": "series",
-      "name": "Wheel of Fortune",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184057_b_v12_aj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/A6Sp44grqCnvKs5Plhy3oQncUrq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5DK56vvQumUDylf4YHrQA3szIQe.png",
       "description": ""
     },
     {
@@ -1209,7 +1209,7 @@
       "id": "tt1785123",
       "type": "series",
       "name": "Storage Wars",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8354064_b_v12_ay.jpg",
+      "poster": "https://resizing.flixster.com/9n9jda94HuVHagqZabKNKwySgYo=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8354064_b_v12_ay.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wVuVvxpp1ljzlhBrFW22xktyaFL.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/7BQ9jDHrCmtRfeDYUQ98Ol1LTmF.png",
       "description": ""

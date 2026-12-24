@@ -190,15 +190,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/rX3Z8gReGSn4nrDqhbVBczpOm3o.png"
     },
     {
-      "id": "tt36408401",
-      "type": "movie",
-      "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36408401/img",
-      "background": "https://image.tmdb.org/t/p/w1280/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kzuF8jo49x9a1dqQYPOqvfC9t1x.png"
-    },
-    {
       "id": "tt50828463",
       "type": "movie",
       "name": "Nate Bargatze: Good for Nathan",
@@ -216,6 +207,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/umIrgCdfDgZXXlzMCkLk38CURs.jpg"
     },
     {
+      "id": "tt36408401",
+      "type": "movie",
+      "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt36408401/img",
+      "background": "https://image.tmdb.org/t/p/w1280/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kzuF8jo49x9a1dqQYPOqvfC9t1x.png"
+    },
+    {
       "id": "tt32213169",
       "type": "movie",
       "name": "Way of the Warrior Kid",
@@ -223,6 +223,14 @@
       "poster": "https://images.metahub.space/poster/medium/tt32213169/img",
       "background": "https://image.tmdb.org/t/p/w1280/hKw8dqVdqNRIuBJUAjUkyaWEnvs.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/mCfaqYhkDzWKqijmIGWFwtSyllY.png"
+    },
+    {
+      "id": "tt28611844",
+      "type": "movie",
+      "name": "Willem Dafoe",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt28611844/img",
+      "background": "https://image.tmdb.org/t/p/w1280/73p8YbeKPZJn46sAmlBF7orWR6E.jpg"
     },
     {
       "id": "tt14413964",
@@ -277,15 +285,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt43596156/img",
       "background": "https://image.tmdb.org/t/p/w1280/a8syGZWwgV4ofi70OtvoIGsNjFz.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/3iWhf5rCvpwxyMVBG8DYPQCyOk4.png"
-    },
-    {
-      "id": "tt47791876",
-      "type": "movie",
-      "name": "Snoopy Presents: 12 Days of Snoopy",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt47791876/img",
-      "background": "https://image.tmdb.org/t/p/w1280/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bvDdyHHWa7VefwjUELJqwkC2axC.png"
     },
     {
       "id": "tt43738410",
@@ -528,6 +527,14 @@
       "poster": "https://images.metahub.space/poster/medium/tt38504402/img",
       "background": "https://image.tmdb.org/t/p/w1280/9uU3523A14KJ90Jr8pQx0NGGIgb.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/rdXOJM4FUgNxlVoMqFs64SagHCO.png"
+    },
+    {
+      "id": "tt46065968",
+      "type": "movie",
+      "name": "Pehla Pyaar Doosri Baar",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt46065968/img",
+      "background": "https://image.tmdb.org/t/p/w1280/fiIBbG6dkjyrZo3h4xVjNCGOVyF.jpg"
     },
     {
       "id": "tt43986787",
@@ -959,6 +966,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt22526100/img",
       "background": "https://image.tmdb.org/t/p/w1280/o7Oy9Gbx1CCyaweL8xUhtMW4Puq.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/z40xIF1yUFjT3sdtRg8BlyWJ53n.png"
+    },
+    {
+      "id": "tt18468926",
+      "type": "movie",
+      "name": "Concessions",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt18468926/img",
+      "background": "https://image.tmdb.org/t/p/w1280/tNfV5u9VuYm8wbmfVbTzRuVLR6y.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rW76VTPQxt7fLpDO14aO4IzzF08.png"
     },
     {
       "id": "tt42655940",
@@ -1607,16 +1623,7 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt43063916/img",
       "background": "https://image.tmdb.org/t/p/w1280/8gg1n99c3LC0SEq99FLIDDXVSa.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt43063916/img"
-    },
-    {
-      "id": "tt38035813",
-      "type": "movie",
-      "name": "Make Zhonghe Great Again",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt38035813/img",
-      "background": "https://image.tmdb.org/t/p/w1280/sOuOhlbJ9ScYaLZwL2hCIoaqs4I.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt38035813/img"
+      "logo": "https://image.tmdb.org/t/p/w500/86bkjwrqZbjruKvoOEFFOlshrF0.png"
     }
   ]
 }

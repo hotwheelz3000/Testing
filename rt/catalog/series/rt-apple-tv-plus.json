@@ -1489,15 +1489,6 @@
       "description": "Tomatometer 94%"
     },
     {
-      "id": "tt12916182",
-      "type": "series",
-      "name": "My Kind of Country",
-      "poster": "https://resizing.flixster.com/3Ea8z3fzoNliQy4lOj9J6Qzl7vo=/164x246/v2/https://resizing.flixster.com/TF6Nn1l0kXPFQkswKa5MwgSG1b4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOWFjYjE5NzMtYzExNi00NzhjLWIwMGMtYzY2ODE0ZDZjNGI5LnBuZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/8KGaXMM86IJj8hmrTGQvy3ryE4v.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cFBWfUXOmKI9FX0wdo6pPhkPngx.png",
-      "description": "Tomatometer 100%"
-    },
-    {
       "id": "tt15084142",
       "type": "series",
       "name": "The Problem With Jon Stewart",
@@ -1505,6 +1496,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/xTT4ZDKT0NAGoOj6d070523smae.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/5NHx5Ip19ChDCL1De6l0rVGIsx5.png",
       "description": "Tomatometer 71%"
+    },
+    {
+      "id": "tt12916182",
+      "type": "series",
+      "name": "My Kind of Country",
+      "poster": "https://resizing.flixster.com/3Ea8z3fzoNliQy4lOj9J6Qzl7vo=/164x246/v2/https://resizing.flixster.com/TF6Nn1l0kXPFQkswKa5MwgSG1b4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOWFjYjE5NzMtYzExNi00NzhjLWIwMGMtYzY2ODE0ZDZjNGI5LnBuZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/8KGaXMM86IJj8hmrTGQvy3ryE4v.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cFBWfUXOmKI9FX0wdo6pPhkPngx.png",
+      "description": "Tomatometer 100%"
     },
     {
       "id": "tt14792896",

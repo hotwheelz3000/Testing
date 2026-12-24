@@ -962,13 +962,13 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt32125269",
+      "id": "tt8962124",
       "type": "series",
-      "name": "Beyond the Gates",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28339808_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
-      "description": ""
+      "name": "Emily in Paris",
+      "poster": "https://resizing.flixster.com/xhURlRRiKYTtjMgO4EJ5-7wr1zo=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzJjMjFhOTktZGRhZi00MWNjLTk4MDYtZTU1MTA0NjUyNTMyLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ituJmU0BgXUSPmTAeVi0j0zHI5u.svg",
+      "description": "Tomatometer 63%"
     },
     {
       "id": "tt13292830",
@@ -1551,20 +1551,20 @@
       "description": ""
     },
     {
-      "id": "tt40029087",
-      "type": "series",
-      "name": "Unicorn Academy: Secrets Revealed",
-      "poster": "https://resizing.flixster.com/I5fpIBYtmAjhpONhGHCGoipmDBA=/164x246/v2/https://resizing.flixster.com/Qb2qpmpbWB_zJ0-jxGMTeb26bFA=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzI5Yjk5NWYtZTlkMC00MGIyLTk3OTQtY2FhYmM5YWUyZjk4LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/wySgT9mfmQzJgttiSDuONykUVh5.jpg",
-      "description": ""
-    },
-    {
       "id": "tt50514651",
       "type": "series",
       "name": "KPop Demon Hunters Lyric Videos",
       "poster": "https://resizing.flixster.com/9kfdOV1HKx4kfHkVKmg-mMXXHOU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31423519_b_v8_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2fojmokvvcEfPqZucBaHxXAxT77.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fzNlDkFizgcqv5HLR7UtB5XeTzb.png",
+      "description": ""
+    },
+    {
+      "id": "tt40029087",
+      "type": "series",
+      "name": "Unicorn Academy: Secrets Revealed",
+      "poster": "https://resizing.flixster.com/I5fpIBYtmAjhpONhGHCGoipmDBA=/164x246/v2/https://resizing.flixster.com/Qb2qpmpbWB_zJ0-jxGMTeb26bFA=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzI5Yjk5NWYtZTlkMC00MGIyLTk3OTQtY2FhYmM5YWUyZjk4LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/wySgT9mfmQzJgttiSDuONykUVh5.jpg",
       "description": ""
     },
     {
@@ -1655,15 +1655,6 @@
       "poster": "https://resizing.flixster.com/_E9GwpdDzWXeDJtT8U65HrACUyQ=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p19354913_b_v8_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4n254E5RVKprQbJNV86Kr5WuZaI.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/x20IyZ5tgkQxU5iioSsEJBN1lXq.png",
-      "description": ""
-    },
-    {
-      "id": "tt3869122",
-      "type": "series",
-      "name": "The Magic School Bus Rides Again",
-      "poster": "https://resizing.flixster.com/IEX6SDhF6v0hS1UBB_ibOBzv0E8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14491493_b_v8_ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dfvbteFQiK6e7PPajb6khojI2ko.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6o1mywj1JShxHa8vgEMgFj5ucHp.png",
       "description": ""
     }
   ]

@@ -230,6 +230,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/umIrgCdfDgZXXlzMCkLk38CURs.jpg"
     },
     {
+      "id": "tt36408401",
+      "type": "movie",
+      "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "releaseInfo": "",
+      "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+      "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kzuF8jo49x9a1dqQYPOqvfC9t1x.png"
+    },
+    {
       "id": "tt51547822",
       "type": "movie",
       "name": "Chiara Ferragni: Front Facing",
@@ -388,16 +398,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/zjASMxUqsye6BKLbW78FA9d64Yy.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/okmLf17lLDfAjJdFjizyblCphrj.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/cRS07KNESng8vQKP3eHOZkOPnwW.png"
-    },
-    {
-      "id": "tt48500521",
-      "type": "movie",
-      "name": "Unprotected: Murder in Galicia",
-      "releaseInfo": "",
-      "description": "Documentary film that tells the story of Isabel Fuentes. In April 2015, alleged burglars left her on the brink of death in her own home, in the village of Pazos, in Verín. From the very beginning, the Guardia Civil sergeant in charge of the case suspected that the account of what had happened did not add up and tried to protect Isabel from further attack.",
-      "poster": "https://image.tmdb.org/t/p/w500/ljDe9CMzO7PpM86WOqIZzDfokgE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5DEE6tP6FOkgfjvoQYvjNjvt3cn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/15Ei7xpsEDTZXstqjFV4790811e.png"
     },
     {
       "id": "tt41593493",
@@ -1970,16 +1970,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/3hhrFvWvcH6k11j7ZXS2c749Ywp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gxQ2lstfNVrzoawF3Z2S77YpTWR.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt43122943/img"
-    },
-    {
-      "id": "tt34459219",
-      "type": "movie",
-      "name": "The Breadwinner",
-      "releaseInfo": "",
-      "description": "After his wife Katie lands a once-in-a-lifetime deal on Shark Tank that takes her on a prolonged business trip - lifelong breadwinner Nate Wilcox now has to fend for his family as a first-time stay-at-home dad.",
-      "poster": "https://image.tmdb.org/t/p/w500/4apG9Xk6HQvV48JKEjSUeiebju7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fr7qqRnV6Iw0ZewavsAvO1SNinZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dXt1zMzx521gTj6ioOiXcIcOlMv.png"
     }
   ]
 }

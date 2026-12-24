@@ -468,7 +468,7 @@
     {
       "id": "tt36948232",
       "type": "movie",
-      "name": "La disparition de Jack Wolfe",
+      "name": "Just Play Dead",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt36948232/img",
       "background": "https://image.tmdb.org/t/p/w1280/lBWfbmUj9Jw0EM1OYtDXr0B5FPW.jpg",
@@ -518,6 +518,24 @@
       "poster": "https://images.metahub.space/poster/medium/tt21285562/img",
       "background": "https://image.tmdb.org/t/p/w1280/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/kShfjkGuqc5zOWvYDlXC1YNwEHO.png"
+    },
+    {
+      "id": "tt32359586",
+      "type": "movie",
+      "name": "The Unknown",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt32359586/img",
+      "background": "https://image.tmdb.org/t/p/w1280/hHP8fvXcTSULxsONiXp2fqxYUpY.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt32359586/img"
+    },
+    {
+      "id": "tt42903440",
+      "type": "movie",
+      "name": "Dad, I Want to Talk...",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt42903440/img",
+      "background": "https://image.tmdb.org/t/p/w1280/oj93gx6nEqcmU8sFDr5c43bA0Jl.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/x2DhxKl3oNhjPaJqhEFxSKjjrw5.png"
     },
     {
       "id": "tt32338669",
@@ -1214,14 +1232,6 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt37202764/img",
       "background": "https://image.tmdb.org/t/p/w1280/al0jSjK6p44ayWX8z4K3YS3dbjF.jpg"
-    },
-    {
-      "id": "tt34625288",
-      "type": "movie",
-      "name": "The Eyes of Others",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt34625288/img",
-      "background": "https://image.tmdb.org/t/p/w1280/eoZGgOb3zbTZXKPbOx5cS6DZYwV.jpg"
     }
   ]
 }

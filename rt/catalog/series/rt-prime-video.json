@@ -32,9 +32,18 @@
       "id": "tmdb:340420",
       "type": "series",
       "name": "Niels & Martijn Leren Vrouwen Begrijpen",
-      "poster": "https://image.tmdb.org/t/p/w500/AeAxEq2MwakgI1C48EO7eAKyVC8.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//AeAxEq2MwakgI1C48EO7eAKyVC8.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/dImuD2oea6UqR7aDpBTypHL5ZFv.jpg",
       "description": "",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt34720912",
+      "type": "series",
+      "name": "THE WATCH: America’s Nuclear Mission",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//3XLfonbaBuEDjw6lG0WAZ56LXBb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6L4knTIlJv1wVTIWIMKDFtyp8LB.jpg",
+      "description": "THE WATCH: AMERICA'S NUCLEAR MISSION is the first television series in history to film inside the ultra-secret world of the U.S. military's global nuclear deterrence mission.",
       "releaseInfo": "2026"
     },
     {
@@ -169,15 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//1H7sjDOFTqGFwCB0w6IQG8Sp2r0.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rZRfFIMmaucoYMydwlQ1mVVu8W3.jpg",
       "description": "Through archive footage and accounts from people close to him, this documentary series follows French rapper Koba LaD from his beginnings in Évry to his breakthrough in music. It explores the contrasts between his public success, his personal life and the legal troubles that led to his imprisonment.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:332683",
-      "type": "series",
-      "name": "Rock, Paper, Landmines",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//kK5p5DJTS2rAzOVrvjhLMg7rsmm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4Htao8kvzIdGVImpD614CCQgjDc.jpg",
-      "description": "Glico, Daruma-san ga Koronda... A game everyone knows—transformed into the ultimate battle of wits!?",
       "releaseInfo": "2026"
     },
     {
@@ -724,16 +724,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:332448",
-      "type": "series",
-      "name": "BEAUTY BATTLE ROYALE: Japan-Korea Next-Generation Makeup Artist Championship",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//vsU538dJe2ksVcpODr7ulVPhikr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uWElEPkzmh6VQ4fOrLd4haWKHpU.jpg",
-      "description": "",
-      "releaseInfo": "2026",
-      "logo": "https://image.tmdb.org/t/p/w500/5xYstv2CuB43LCQAlskWz7GSEia.png"
-    },
-    {
       "id": "tmdb:330120",
       "type": "series",
       "name": "Bayrak Taşıyanlar",
@@ -944,6 +934,15 @@
       "description": "Tomatometer 72%"
     },
     {
+      "id": "tt32125269",
+      "type": "series",
+      "name": "Beyond the Gates",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28339808_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
+      "description": ""
+    },
+    {
       "id": "tt11363282",
       "type": "series",
       "name": "The Real Housewives of Salt Lake City",
@@ -953,12 +952,38 @@
       "description": ""
     },
     {
+      "id": "tt49909449",
+      "type": "series",
+      "name": "Small Town Trouble: Texas",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33949506_b_v12_ac.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/54OIzxOag4gmFdhXz4GIerPfcuq.jpg",
+      "description": ""
+    },
+    {
       "id": "tt1454824",
       "type": "series",
       "name": "Monsters Inside Me",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p3542051_b_v12_ad.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zPwurtClWPxo5xlVOGnwzRsd4EI.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/7kQlZCi1lecidc17ibHTHuBWQFK.png",
+      "description": ""
+    },
+    {
+      "id": "tt0262153",
+      "type": "series",
+      "name": "Caillou",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186052_b_v12_aj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3x1jwRo3v14zIqjIBAxqY45uFZw.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qtx0uYQ1xC7DyIShB04MBgsa3HN.png",
+      "description": ""
+    },
+    {
+      "id": "tt3027156",
+      "type": "series",
+      "name": "Street Outlaws",
+      "poster": "https://images.fandango.com/cms/assets/688ae830-1663-11ec-a769-91f6c1f3c5b6--rtvideodefault.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/d5lTgzzY0vs3Or89oc5ik7ONgQA.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zdVDCYUR6JB5OApHN7azkra1mr1.png",
       "description": ""
     },
     {
@@ -1033,7 +1058,7 @@
       "id": "tt43691412",
       "type": "series",
       "name": "The Laid-off Cheat-Granting Mage Enjoys a Second Lease on Life",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34188885_i_v12_aa.jpg",
+      "poster": "https://resizing.flixster.com/7fgX7Ozgz4PfBTAadsSXM7jCBI0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34188885_i_v12_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/icq6GuO0cxICLRiL6RYlen7h3UW.png",
       "description": ""
@@ -1042,7 +1067,7 @@
       "id": "tt35769369",
       "type": "series",
       "name": "Chitose Is in the Ramune Bottle",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30888135_b_v8_aa.jpg",
+      "poster": "https://resizing.flixster.com/X1diCRnVV34EshufbYiIZgoifKI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30888135_b_v8_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4BE1aoCu5mCG3ZJ7alNDQkB3oK4.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ukWiOIWceHNGiS81CurwkfOSwWc.png",
       "description": ""
@@ -1051,7 +1076,7 @@
       "id": "tt6289132",
       "type": "series",
       "name": "The Boulet Brothers' Dragula",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14519968_b_v12_ag.jpg",
+      "poster": "https://resizing.flixster.com/B0YefldnrcT8Hd46Bt3Q6R8Nvg8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14519968_b_v12_ag.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/o5HFD1RbugnCc1TTAWI3TJrp4ix.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ou6IuSAcQxr5qIdZfv7jqfVJZEo.png",
       "description": ""
@@ -1347,7 +1372,7 @@
       "poster": "https://resizing.flixster.com/jusviQ9WpsGdXJ28EHJVEkFukBA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28121997_b_v12_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/fZXW2QPESgq0nls3KI8KmpN94RI.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/rXyjC4x28gz1CSD8fm0Cu92KgEY.png",
-      "description": "Tomatometer 65%"
+      "description": "Tomatometer 67%"
     },
     {
       "id": "tt2396135",
@@ -1374,23 +1399,6 @@
       "poster": "https://resizing.flixster.com/ojkSbbGqG02QjikipF1L_xJy0II=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25443665_b_v8_ac.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2KKDIwALX3HJWCjeDnvLa3Ag6ki.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ah6wYzvs50YeR5PpMUjWKCknako.png",
-      "description": ""
-    },
-    {
-      "id": "tt32374361",
-      "type": "series",
-      "name": "Harry Potter: Wizards of Baking",
-      "poster": "https://resizing.flixster.com/QuaPGPabJ4T9Q1a_DazMF2ZfPE4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28440858_b_v12_bd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9mDlwBdCu501924dXnzz2Gtc8XI.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6UyNPkN149yMyLANdSnYTvvIczI.png",
-      "description": ""
-    },
-    {
-      "id": "tt49909449",
-      "type": "series",
-      "name": "Small Town Trouble: Texas",
-      "poster": "https://resizing.flixster.com/Zu65FwS_TDx6zyTbDopcHmpF8ww=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33949506_b_v12_ac.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/54OIzxOag4gmFdhXz4GIerPfcuq.jpg",
       "description": ""
     }
   ]
