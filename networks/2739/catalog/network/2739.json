@@ -9,8 +9,16 @@
       "description": "With Night Raven College buzzing with excitement about the upcoming Interdorm Spelldrive Tournament, and Leona Kingscholar, housewarden of Savanaclaw House, fiercely determined to win, a series of mysterious accidents begin to plague the students. At the headmage's request, Yu and Grim begin to investigate, only to uncover a shocking truth."
     },
     {
+      "id": "tmdb:346404",
+      "name": "Marvel Recap",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lfLGpGKnSnUG2I0VIMdezxzzCf7.jpg",
+      "type": "series",
+      "releaseInfo": "19-12-2026",
+      "description": "A character- and story-focused explainer diving into key beats, history, and facts across comic book and on-screen history."
+    },
+    {
       "id": "tmdb:345386",
-      "name": "The Mysterious Island",
+      "name": "La isla misteriosa",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJ5f4t3F0kubGL9HIBzTrlAAyuY.jpg",
       "type": "series",
       "releaseInfo": "16-12-2026",
@@ -698,7 +706,7 @@
     {
       "id": "tmdb:304354",
       "name": "The Worst Trip Around the World",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jiTn3gzk6OzaWWIE8yiNcmFwv99.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sVi2LSxTayoIpd2KgR3D2UmGDq.jpg",
       "type": "series",
       "releaseInfo": "07-11-2025",
       "description": "Having no clue about what traveling around the world entails, Juanpa Zurita convinces Disney+ that he can do it with just a small plane and legendary pilot Matt Guthmiller. Traveling to eight destinations across four continents, with eight celebrity guests to make sure he wouldn’t fail alone, and a small budget he managed to get from Disney, it was inevitable this would turn into a complete disaster."
@@ -790,14 +798,6 @@
       "type": "series",
       "releaseInfo": "08-10-2025",
       "description": "Between 1995 and 2001 in southern France, a teenage girl vanishes and three young women are murdered—sparking a relentless manhunt that will haunt detective Flore Robin and the Perpignan police for years."
-    },
-    {
-      "id": "tmdb:224699",
-      "name": "Habibi Baba Boom",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/msWp7FYxHoNfZOKW1oVz5tAtYkO.jpg",
-      "type": "series",
-      "releaseInfo": "01-10-2025",
-      "description": "38-year-old Sami navigates life with unparalleled optimism: by day, he works as a cleaner in a snack bar, but in the evening, he puts on a suit and pretends to his daughter, Isa, that he is still employed as a tax consultant. He lost that job due to a misstep—an incident that now also compels him to attend weekly group therapy sessions for anger management."
     }
   ]
 }

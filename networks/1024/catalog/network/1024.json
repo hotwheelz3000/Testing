@@ -27,9 +27,18 @@
     {
       "id": "tmdb:340420",
       "name": "Niels & Martijn Leren Vrouwen Begrijpen",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/AeAxEq2MwakgI1C48EO7eAKyVC8.jpg",
       "type": "series",
       "releaseInfo": "07-12-2026",
       "description": ""
+    },
+    {
+      "id": "tmdb:337803",
+      "name": "THE WATCH: America’s Nuclear Mission",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3XLfonbaBuEDjw6lG0WAZ56LXBb.jpg",
+      "type": "series",
+      "releaseInfo": "06-12-2026",
+      "description": "THE WATCH: AMERICA'S NUCLEAR MISSION is the first television series in history to film inside the ultra-secret world of the U.S. military's global nuclear deterrence mission."
     },
     {
       "id": "tmdb:344736",
@@ -309,14 +318,6 @@
       "type": "series",
       "releaseInfo": "19-10-2026",
       "description": "The Threads of Fear is a psychological thriller miniseries that turns everyday situations into unsettling and disturbing experiences. Across eight episodes, it explores how fear can emerge in the most unexpected places, transforming the familiar into a true nightmare."
-    },
-    {
-      "id": "tmdb:336973",
-      "name": "Hometown Giants",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3aFyknHefFWZmV4tDUGgGYExHIG.jpg",
-      "type": "series",
-      "releaseInfo": "16-10-2026",
-      "description": "Step inside the Vancouver Giants major junior hockey team, where celebrity owners Michael Bublé and Drew Scott set out to revive a franchise that hasn't won a championship since 2007. For the players, they're teenagers living away from home, finishing high school, and chasing NHL dreams they've built their lives around, even though only a few will ever make it."
     },
     {
       "id": "tmdb:298550",
@@ -788,14 +789,6 @@
       "type": "series",
       "releaseInfo": "26-06-2026",
       "description": "A competitive captive reality show blending high-stakes strategy, economy and psychological warfare. Sixteen celebrities are split into four teams, battling through physical and mental challenges to earn points-the only currency inside a mysterious HQ run by the System. Face the Ace's power, survive weekly votes, and rebuild alliances every reset."
-    },
-    {
-      "id": "tmdb:325913",
-      "name": "What Would You Rather?: Decide to Survive",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1YuZSZFU5KHSgaEnra7noMDCiFq.jpg",
-      "type": "series",
-      "releaseInfo": "25-06-2026",
-      "description": "Romesh Ranganathan hosts ten UK online stars playing Would You Rather for real. Fiendish dilemmas decide everything, from hilarious supersized games to how they eat and sleep. There's no right decision, but making the least worst choice could guarantee survival (in the game, not literally). You've played it hypothetically, now they're playing it for real, and only one will be crowned champion."
     }
   ]
 }
