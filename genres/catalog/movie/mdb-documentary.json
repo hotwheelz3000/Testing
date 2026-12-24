@@ -882,6 +882,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/mkvFyapSNKkj7yHGGqzNrDLjz2I.png"
     },
     {
+      "id": "tt30833959",
+      "type": "movie",
+      "name": "Cheech & Chong's Last Movie",
+      "releaseInfo": "2025",
+      "poster": "https://images.metahub.space/poster/medium/tt30833959/img",
+      "background": "https://image.tmdb.org/t/p/w1280/jXbRKBJ8L5qOskM5lMfb32LOSUY.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/etyQJOtvVQpxbDePVFja2mZJMlD.png"
+    },
+    {
       "id": "tt36351149",
       "type": "movie",
       "name": "Oklahoma City Bombing: American Terror",
@@ -1779,15 +1788,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt30317302/img",
       "background": "https://image.tmdb.org/t/p/w1280/vzO729sITNJ1jB6Y9AJpIhlbvb2.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/shWWmJNobuOy4yP2E1JRnkw4LRc.png"
-    },
-    {
-      "id": "tt30177031",
-      "type": "movie",
-      "name": "Curry & Cyanide: The Jolly Joseph Case",
-      "releaseInfo": "2023",
-      "poster": "https://images.metahub.space/poster/medium/tt30177031/img",
-      "background": "https://image.tmdb.org/t/p/w1280/j6jTAXID9G6pcRbW3qCgCmXzl7s.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6XF15ZzTbz3a5900WNdMa5j08BD.png"
     }
   ]
 }

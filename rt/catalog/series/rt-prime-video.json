@@ -987,6 +987,14 @@
       "description": ""
     },
     {
+      "id": "tt52595394",
+      "type": "series",
+      "name": "Hells Angels: At War",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30992346_b_v12_aa.jpg",
+      "background": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30992346_b_v12_aa.jpg",
+      "description": ""
+    },
+    {
       "id": "tt0795129",
       "type": "series",
       "name": "House Hunters International",
@@ -1005,11 +1013,11 @@
       "description": ""
     },
     {
-      "id": "tt52595394",
+      "id": "tt49996033",
       "type": "series",
-      "name": "Hells Angels: At War",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30992346_b_v12_aa.jpg",
-      "background": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30992346_b_v12_aa.jpg",
+      "name": "History's Mystery Files",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34353658_b_v12_ab.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zY9QA23zuQAwLU9FxcgV5O3za8S.jpg",
       "description": ""
     },
     {
@@ -1022,14 +1030,6 @@
       "description": ""
     },
     {
-      "id": "tt49996033",
-      "type": "series",
-      "name": "History's Mystery Files",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34353658_b_v12_ab.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zY9QA23zuQAwLU9FxcgV5O3za8S.jpg",
-      "description": ""
-    },
-    {
       "id": "tt43691412",
       "type": "series",
       "name": "The Laid-off Cheat-Granting Mage Enjoys a Second Lease on Life",
@@ -1039,21 +1039,21 @@
       "description": ""
     },
     {
-      "id": "tt6289132",
-      "type": "series",
-      "name": "The Boulet Brothers' Dragula",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14519968_b_v12_ag.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o5HFD1RbugnCc1TTAWI3TJrp4ix.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ou6IuSAcQxr5qIdZfv7jqfVJZEo.png",
-      "description": ""
-    },
-    {
       "id": "tt35769369",
       "type": "series",
       "name": "Chitose Is in the Ramune Bottle",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30888135_b_v8_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4BE1aoCu5mCG3ZJ7alNDQkB3oK4.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ukWiOIWceHNGiS81CurwkfOSwWc.png",
+      "description": ""
+    },
+    {
+      "id": "tt6289132",
+      "type": "series",
+      "name": "The Boulet Brothers' Dragula",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14519968_b_v12_ag.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o5HFD1RbugnCc1TTAWI3TJrp4ix.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ou6IuSAcQxr5qIdZfv7jqfVJZEo.png",
       "description": ""
     },
     {
@@ -1341,15 +1341,6 @@
       "description": "Tomatometer 72%"
     },
     {
-      "id": "tt2396135",
-      "type": "series",
-      "name": "Shetland",
-      "poster": "https://resizing.flixster.com/_B9o1P7d7IFuyUszM9heEOpTyCA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9809946_b_v8_as.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AdlDrgoNCDu3naYjZMwmiklBHnV.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/t3YeSQyOIrQquSBrEQfeWkAuaM0.png",
-      "description": ""
-    },
-    {
       "id": "tt21908964",
       "type": "series",
       "name": "Call Me Bae",
@@ -1357,6 +1348,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/fZXW2QPESgq0nls3KI8KmpN94RI.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/rXyjC4x28gz1CSD8fm0Cu92KgEY.png",
       "description": "Tomatometer 65%"
+    },
+    {
+      "id": "tt2396135",
+      "type": "series",
+      "name": "Shetland",
+      "poster": "https://resizing.flixster.com/_B9o1P7d7IFuyUszM9heEOpTyCA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9809946_b_v8_as.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AdlDrgoNCDu3naYjZMwmiklBHnV.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/t3YeSQyOIrQquSBrEQfeWkAuaM0.png",
+      "description": ""
     },
     {
       "id": "tt2815522",
@@ -1383,6 +1383,14 @@
       "poster": "https://resizing.flixster.com/QuaPGPabJ4T9Q1a_DazMF2ZfPE4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28440858_b_v12_bd.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9mDlwBdCu501924dXnzz2Gtc8XI.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6UyNPkN149yMyLANdSnYTvvIczI.png",
+      "description": ""
+    },
+    {
+      "id": "tt49909449",
+      "type": "series",
+      "name": "Small Town Trouble: Texas",
+      "poster": "https://resizing.flixster.com/Zu65FwS_TDx6zyTbDopcHmpF8ww=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33949506_b_v12_ac.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/54OIzxOag4gmFdhXz4GIerPfcuq.jpg",
       "description": ""
     }
   ]
