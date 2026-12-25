@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:224377",
+      "name": "Harry Potter",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
+      "type": "series",
+      "releaseInfo": "25-12-2026",
+      "description": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past."
+    },
+    {
       "id": "tmdb:342644",
       "name": "My Favorite Murder",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sgeJMIcgMsvo1AHc0YMZwcKxz8C.jpg",
@@ -791,14 +799,6 @@
       "type": "series",
       "releaseInfo": "03-08-2021",
       "description": "President Obama's personal story and his vision for America, set against the backdrop of the country's racial history."
-    },
-    {
-      "id": "tmdb:128966",
-      "name": "Small Town News: KPVM Pahrump",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zTRkIOK0x15WA9zeaxyKBwEZPM3.jpg",
-      "type": "series",
-      "releaseInfo": "02-08-2021",
-      "description": "Pulling back the curtain on life at a privately owned TV station in the small desert town of Pahrump, Nevada, revealing a colorful cast of characters in front of and behind the cameras."
     }
   ]
 }

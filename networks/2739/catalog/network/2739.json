@@ -73,14 +73,6 @@
       "description": "While Napoleon Bonaparte is exiled on Elba, kings and crown princes, ministers and spies, noblewomen and mistresses, adventurers, inventors, artists, and concubines gather in Vienna to celebrate and negotiate. Here, the fate of Europe is decided on the dance floor and in the boudoir."
     },
     {
-      "id": "tmdb:345698",
-      "name": "Nayi Manzil (TV Series)",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zN8TgwPSUR39MPx3XmZrnRugSNx.jpg",
-      "type": "series",
-      "releaseInfo": "13-11-2026",
-      "description": "In Pakistan's fast-growing tech world, ambitious entrepreneurs pursue success through startups, innovation, and investment while facing fierce competition, financial risks, betrayal, and corporate rivalries."
-    },
-    {
       "id": "tmdb:340321",
       "name": "Style Wars",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/huoiVrSJAd5TqqRYKCCMVbyvxQe.jpg",
@@ -319,14 +311,6 @@
       "type": "series",
       "releaseInfo": "29-07-2026",
       "description": "A competitive mystery-variety series fusing deduction, role-play, and entertainment. Each episode drops the cast into a murder case as characters who gather clues, hold secret talks, and complete the story themselves—from the opening crime through character intros, clue rounds, interviews, a final vote, and the ending."
-    },
-    {
-      "id": "tmdb:317374",
-      "name": "Locker Diaries: Descendants",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2gqUrmVrgmmbghymywdpzPFw2as.jpg",
-      "type": "series",
-      "releaseInfo": "25-07-2026",
-      "description": "Glimpse the drama happening in the school hallways of Auradon Prep and discover the secret adventures that unfold."
     },
     {
       "id": "tmdb:324434",
@@ -640,14 +624,6 @@
       "description": "Perry the Platypus battles an evil animal agent working for ANATHEMA (the Alliance of Nefarious Animals That Has an Exceptionally Memorable Acronym)."
     },
     {
-      "id": "tmdb:252161",
-      "name": "Haunted House Secrets",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/n6Uo05D6wO64zazA9GUo6eGQliH.jpg",
-      "type": "series",
-      "releaseInfo": "16-01-2026",
-      "description": "What kind of story lies behind each wounded soul?” Follow the “Haunted House Specialty Shop” as they visit haunted houses and explore the stories behind them. The emotions left behind in these houses—anger, sadness, reluctance, regret—reflect the challenges faced by A-Ze and his companions. As they resolve each soul’s lingering obsession, they also overcome their own obstacles and continue moving forward."
-    },
-    {
       "id": "tmdb:246473",
       "name": "Made in Korea",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2yEXTvaCPUe9In5MZJBLFwiq0NL.jpg",
@@ -798,6 +774,14 @@
       "type": "series",
       "releaseInfo": "08-10-2025",
       "description": "Between 1995 and 2001 in southern France, a teenage girl vanishes and three young women are murdered—sparking a relentless manhunt that will haunt detective Flore Robin and the Perpignan police for years."
+    },
+    {
+      "id": "tmdb:224699",
+      "name": "Habibi Baba Boom",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/msWp7FYxHoNfZOKW1oVz5tAtYkO.jpg",
+      "type": "series",
+      "releaseInfo": "01-10-2025",
+      "description": "38-year-old Sami navigates life with unparalleled optimism: by day, he works as a cleaner in a snack bar, but in the evening, he puts on a suit and pretends to his daughter, Isa, that he is still employed as a tax consultant. He lost that job due to a misstep—an incident that now also compels him to attend weekly group therapy sessions for anger management."
     }
   ]
 }

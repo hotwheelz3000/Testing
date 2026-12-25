@@ -595,7 +595,7 @@
     {
       "id": "tmdb:196322",
       "name": "Dark Matter",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3Q6IF6vMeurpZE0hytEoqRueQpM.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/c6MRUtPk0nEPQ9FBD9RdRKt2rIm.jpg",
       "type": "series",
       "releaseInfo": "07-05-2024",
       "description": "Jason Dessen is abducted into an alternate version of his life. To get back to his real family, he embarks on a harrowing journey to save them from the most terrifying foe imaginable: himself."
@@ -611,7 +611,7 @@
     {
       "id": "tmdb:203744",
       "name": "Sugar",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tLmwLYiI7EpPbhgmdeivNGY0xw7.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dNrk52Rt13MxwahLneTZJezM6qD.jpg",
       "type": "series",
       "releaseInfo": "04-04-2024",
       "description": "John Sugar is a dashing private eye navigating the dark corners of sunny LA. Though he sees only the good in humanity, Sugar is haunted by a secret too dangerous to expose."
@@ -639,14 +639,6 @@
       "type": "series",
       "releaseInfo": "14-03-2024",
       "description": "A conspiracy thriller about one of the best known but least understood crimes in history. This is the astonishing story of the hunt for John Wilkes Booth in the aftermath of Abraham Lincoln's assassination—as the fate of the country hangs in the balance."
-    },
-    {
-      "id": "tmdb:197459",
-      "name": "The Completely Made-Up Adventures of Dick Turpin",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6UZwXEb6S6KYW7JmdYM17mNUTPv.jpg",
-      "type": "series",
-      "releaseInfo": "01-03-2024",
-      "description": "Legendary highwayman Dick Turpin sets out on a series of wildly absurd escapades when he's made the reluctant leader of a band of outlaws—and tasked with outwitting utterly corrupt lawman Jonathan Wilde."
     },
     {
       "id": "tmdb:247104",
@@ -799,6 +791,14 @@
       "type": "series",
       "releaseInfo": "08-08-2023",
       "description": "Welcome to a distant planet not unlike our own, with hilarious yet poignant observations on life, love, and friendship—told in the most peculiar way."
+    },
+    {
+      "id": "tmdb:198102",
+      "name": "Hijack",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2C51clnxQdiqPDeqQlXcUx70hse.jpg",
+      "type": "series",
+      "releaseInfo": "28-06-2023",
+      "description": "Expert negotiator Sam Nelson is in for the ride of his life—and so is everyone on board with him—after a group of hijackers take control. Sam will try every move in his playbook to take them down...as the stakes grow higher by the second."
     }
   ]
 }

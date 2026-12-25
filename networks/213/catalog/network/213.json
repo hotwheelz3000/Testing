@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tmdb:346528",
+      "name": "DONOR",
+      "type": "series",
+      "releaseInfo": "25-12-2026",
+      "description": "Shortly after returning to work following treatment for a heart condition, elite detective Seiichi Kudo is assigned to investigate a bizarre murder on a riverbank. With the investigation yielding few leads, a suspicious reporter named Takumi Sawaki approaches him. Somehow, Sawaki knows the truth Kudo has kept hidden from everyone around him."
+    },
+    {
       "id": "tmdb:346145",
       "name": "Chasing Shadows",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
@@ -393,14 +400,6 @@
       "description": "Alan and his friends navigate a world of friendship, romance, rivalry, and extraordinary adventures. From high school bullies and secret pop star identities to supernatural encounters and unexpected love stories, every episode transports the group into a new universe where they discover that love and friendship can overcome even the wildest challenges."
     },
     {
-      "id": "tmdb:345698",
-      "name": "Nayi Manzil (TV Series)",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zN8TgwPSUR39MPx3XmZrnRugSNx.jpg",
-      "type": "series",
-      "releaseInfo": "13-11-2026",
-      "description": "In Pakistan's fast-growing tech world, ambitious entrepreneurs pursue success through startups, innovation, and investment while facing fierce competition, financial risks, betrayal, and corporate rivalries."
-    },
-    {
       "id": "tmdb:341603",
       "name": "Stars and Vows: Anele & Buzza",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lcCadlmIDtTdYbYfM2UlkCXhxEO.jpg",
@@ -790,14 +789,6 @@
       "type": "series",
       "releaseInfo": "29-09-2026",
       "description": "The Straw Hats hit the high seas in a two-part LEGO special! Join Luffy, Nami, Usopp and the crew on their epic journey, fully reimagined brick by brick."
-    },
-    {
-      "id": "tmdb:334702",
-      "name": "Last Trace with Kaelyn Moore",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/a8hgF7UAoshScIhzc6aoaAQpxkc.jpg",
-      "type": "series",
-      "releaseInfo": "28-09-2026",
-      "description": "Every case leaves something behind: a grainy frame, a timestamp, a witness who swears they saw something. Last Trace is a weekly show that follows the record to the precise point where it goes cold, and asks what got missed the first time."
     }
   ]
 }

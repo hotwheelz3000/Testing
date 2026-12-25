@@ -9,20 +9,20 @@
       "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners."
     },
     {
+      "id": "tmdb:346793",
+      "name": "NFL Play Action",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wxPHfDWXJghN3mS9ffJQ4DBpJX3.jpg",
+      "type": "series",
+      "releaseInfo": "13-12-2026",
+      "description": "A can't-miss weekly cultural recap of NFL football, spotlighting the biggest storylines, stars, and moments on and off the field. The magazine-style studio show covers 360 degrees of the NFL for a co-viewing, family audience: football, fashion, food, follies and more."
+    },
+    {
       "id": "tmdb:255834",
       "name": "Garfield",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
       "type": "series",
       "releaseInfo": "11-12-2026",
       "description": "Follows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures."
-    },
-    {
-      "id": "tmdb:331480",
-      "name": "Who the Hell Is Hamish?",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
-      "type": "series",
-      "releaseInfo": "10-12-2026",
-      "description": "Inspired by an industrious fraudster, and the group of victims who eventually decided they had had enough of him, the charming and cultured Hamish sets his sights on Bec, a recently divorced single mother with three sons and access to a significant family trust. When Bec notices gaps in his story and some odd behaviour, what starts as private unease widens into something far larger: a pattern of deception spanning continents and suspected of leaving more than $70 million in its wake."
     },
     {
       "id": "tmdb:341792",
@@ -39,14 +39,6 @@
       "type": "series",
       "releaseInfo": "17-11-2026",
       "description": "Follows a no-holds-barred custody battle between two high-powered lawyers, which extends beyond the courtroom into social media and the court of public opinion."
-    },
-    {
-      "id": "tmdb:345698",
-      "name": "Nayi Manzil (TV Series)",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zN8TgwPSUR39MPx3XmZrnRugSNx.jpg",
-      "type": "series",
-      "releaseInfo": "13-11-2026",
-      "description": "In Pakistan's fast-growing tech world, ambitious entrepreneurs pursue success through startups, innovation, and investment while facing fierce competition, financial risks, betrayal, and corporate rivalries."
     },
     {
       "id": "tmdb:284833",
@@ -481,14 +473,6 @@
       "description": "Rock, Paper, and Scissors are best friends and roommates who compete over everything, but it’s (mostly) all love. They each bring something different to the friendship - Rock is the moral compass, Paper is the practical one, and Scissors is the right amount of chaos. Together, they get into the wildest adventures."
     },
     {
-      "id": "tmdb:244442",
-      "name": "#CyberSleuths: The Idaho Murders",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/IT2dEVHbMBenmDouyHSebkuNjr.jpg",
-      "type": "series",
-      "releaseInfo": "06-02-2024",
-      "description": "Four college students are murdered in Idaho. A group of amateur detectives obsessed with true crime try to solve the case by examining evidence and pursuing leads."
-    },
-    {
       "id": "tmdb:242757",
       "name": "The Changemakers",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7Gm8LdRYtXxxXuG4FLssumOEcZw.jpg",
@@ -799,6 +783,14 @@
       "type": "series",
       "releaseInfo": "29-06-2022",
       "description": "14 of the world’s biggest reality superstars from some of television’s most iconic series – “Jersey Shore,” “Love Is Blind,” “RuPaul’s Drag Race,” “Geordie Shore,” “Acapulco Shore,” “Rio Shore,” and “Bachelor in Paradise” – come together for an epic vacation at the ultimate shore house in the Canary Islands, to battle it out for a cash prize and global bragging rights."
+    },
+    {
+      "id": "tmdb:203439",
+      "name": "Hip Hop My House",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJrNJnTSfFbnCpSRjlspoDu5dZr.jpg",
+      "type": "series",
+      "releaseInfo": "21-06-2022",
+      "description": "Harlem rapper Cam’ron brings his iconic style to this high-octane hip-hop makeover series with the help of interior designer Zeez Louize. Together they spin one lucky superfan’s crib into a larger-than-life tribute to rap icons, past and present."
     }
   ]
 }
