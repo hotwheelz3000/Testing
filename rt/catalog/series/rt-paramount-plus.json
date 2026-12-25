@@ -11,6 +11,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tt52395237",
+      "type": "series",
+      "name": "NFL Play Action",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//wxPHfDWXJghN3mS9ffJQ4DBpJX3.jpg",
+      "background": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//wxPHfDWXJghN3mS9ffJQ4DBpJX3.jpg",
+      "description": "A can't-miss weekly cultural recap of NFL football, spotlighting the biggest storylines, stars, and moments on and off the field. The magazine-style studio show covers 360 degrees of the NFL for a co-viewing, family audience: football, fashion, food, follies and more.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tt40476444",
       "type": "series",
       "name": "Garfield",
@@ -18,15 +27,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4DrMco042uKtTt3jbgBysHC1JCh.png",
       "description": "Follows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt44082819",
-      "type": "series",
-      "name": "Who the Hell Is Hamish?",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/evOAQl8k7JbbyBo26odTf5eBJgE.jpg",
-      "description": "Inspired by an industrious fraudster, and the group of victims who eventually decided they had had enough of him, the charming and cultured Hamish sets his sights on Bec, a recently divorced single mother with three sons and access to a significant family trust. When Bec notices gaps in his story and some odd behaviour, what starts as private unease widens into something far larger: a pattern of deception spanning continents and suspected of leaving more than $70 million in its wake.",
       "releaseInfo": "2026"
     },
     {
@@ -579,16 +579,6 @@
       "releaseInfo": "2024"
     },
     {
-      "id": "tt30971252",
-      "type": "series",
-      "name": "#CyberSleuths: The Idaho Murders",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//IT2dEVHbMBenmDouyHSebkuNjr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iFNwYqMqdL4ALhyoS0Cd3Q7zME9.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uH1ZZnBJ9Q0oqcgFcJo2YjDQ6Ac.png",
-      "description": "Four college students are murdered in Idaho. A group of amateur detectives obsessed with true crime try to solve the case by examining evidence and pursuing leads.",
-      "releaseInfo": "2024"
-    },
-    {
       "id": "tt22192288",
       "type": "series",
       "name": "The Changemakers",
@@ -757,7 +747,7 @@
       "type": "series",
       "name": "The Family Stallone",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//ixyT8oYgT7tcuq4FLo4skZGhdpH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/794vnApbMd8XJONLEL0MuAK5CnU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/raN41fEUfauBJ2Nhm1spqbNFoul.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/5sLqCjWDLqgC07G6wcCDRu25F8y.png",
       "description": "Follow legendary actor Sylvester Stallone with his wife and daughters in a direct access to their daily life.",
       "releaseInfo": "2023"
@@ -969,11 +959,30 @@
       "releaseInfo": "2022"
     },
     {
+      "id": "tt20833496",
+      "type": "series",
+      "name": "Hip Hop My House",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//oJrNJnTSfFbnCpSRjlspoDu5dZr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/smkzCnjaYA9Uvx3DisOYG47FHsU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kbriEoIYkZOhaW6FVRjYTPgb48p.png",
+      "description": "Harlem rapper Cam’ron brings his iconic style to this high-octane hip-hop makeover series with the help of interior designer Zeez Louize. Together they spin one lucky superfan’s crib into a larger-than-life tribute to rap icons, past and present.",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tt0068120",
+      "type": "series",
+      "name": "The Price Is Right",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183911_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/p0umYdTa7csDT9SkZX8DD52Sy4a.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/o6q4702ze6nvWJUn9nMWEkQZdWY.png",
+      "description": ""
+    },
+    {
       "id": "tt0069658",
       "type": "series",
       "name": "The Young and the Restless",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183904_b_v12_ai.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/24plaX4WSNEbqx74MzZBLPwlpBE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9abMIArcm95q0CtTOTZnLdUIoSm.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/7kDWTV2oeNucKzSjyURtuoq7iFh.png",
       "description": ""
     },
@@ -984,15 +993,6 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7805542_b_v12_ae.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ojZdqcOI3PjVfeNAAtLoruT4Fpl.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/aceBQl9zIFXWux50eKALeT3YtI2.png",
-      "description": ""
-    },
-    {
-      "id": "tt0068120",
-      "type": "series",
-      "name": "The Price Is Right",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183911_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/p0umYdTa7csDT9SkZX8DD52Sy4a.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/o6q4702ze6nvWJUn9nMWEkQZdWY.png",
       "description": ""
     },
     {
@@ -1046,15 +1046,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/s4jP2FlmBlFn3BgQJ0tWACl4bZN.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/oymXh0PRTAHhi7utBQzCgqBHqBn.png",
       "description": ""
-    },
-    {
-      "id": "tt33043892",
-      "type": "series",
-      "name": "Dexter: Resurrection",
-      "poster": "https://resizing.flixster.com/V3LduWMbAlkjqAUGqT_WXXcRNgY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTk3ODYyOWEtZDZiNi00NGIxLWE2YWEtZDdhM2JhMDliZjE1LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zmSrXguBz56KTnCR7Tvi5vLjjI1.png",
-      "description": "Tomatometer 90%"
     },
     {
       "id": "tt11041332",
@@ -1136,6 +1127,14 @@
       "background": "https://image.tmdb.org/t/p/w1280/tLLKdlawWsTeWoQNYLxETrJigVA.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/7dG9DCWNbSmn9mrsfIqT688OC6j.png",
       "description": ""
+    },
+    {
+      "id": "tt44082819",
+      "type": "series",
+      "name": "Who The Hell Is Hamish?",
+      "poster": "https://resizing.flixster.com/uJTZ7WYlKa9nK6FooB7byZ8CrQw=/164x246/v2/https://resizing.flixster.com/1-jR32Gz0t_e5IGl2ce1whYwqRA=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYjQ4MzM4MTYtNmJiOS00NTBlLWE4Y2UtZjVkNzAxYmVhM2M0LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/evOAQl8k7JbbyBo26odTf5eBJgE.jpg",
+      "description": "Tomatometer 100%"
     },
     {
       "id": "tt33078239",
@@ -1746,7 +1745,7 @@
       "type": "series",
       "name": "RuPaul's Drag Race: Untucked!",
       "poster": "https://resizing.flixster.com/Q0woYxYGRDPumHbvKmwt662RUXk=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8506120_b_v12_bs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xxgmphUJJOGwhKFKFU3aIKPv96O.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uk2uZ4RYHgp84PxKFQ3YcNrLKqd.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/xH88YkcrjQUnMOelht5hPGLOrRS.png",
       "description": ""
     },
@@ -1775,15 +1774,6 @@
       "poster": "https://resizing.flixster.com/mGga-xzncNfDc8AUETSWrIM0ijE=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31979609_b_v12_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wuC7mXI7cqXW9WYuHYD1bzQYy4b.jpg",
       "description": ""
-    },
-    {
-      "id": "tt11794812",
-      "type": "series",
-      "name": "Cross",
-      "poster": "https://resizing.flixster.com/7-SA_g5sWC_P1BX4YOrz_W5DYP4=/164x246/v2/https://resizing.flixster.com/yAhzOyb8eLpJYDRfWNwbnDjq_4c=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMWRhYTU0YzctMzY3OS00MzAwLWJhYjktZjQ1NzJiNmFkNGRiLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/w4HqCpNojW3kbgtj4qHCnf5G7bf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7bMlHayTFER3SMiOY6rqZOHaA4v.png",
-      "description": "Tomatometer 85%"
     }
   ]
 }

@@ -204,7 +204,7 @@
       "type": "series",
       "name": "Campus Drivers",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//1vqJ8kNCz91C2fUpXSma7oAWCc5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oaWJm4brEMSWBmQIB73DFxsU683.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6ZwcqnyZLNVCNI9Ik6zbmFFV4JY.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/yIZq5hr4ztF5ntlGv1QsgwgvBfT.png",
       "description": "Lois arrives in Belrose with Max, the love of her life. Lane, the creator of Campus Drivers, the hottest app on campus, is known for never getting attached. Their paths were never meant to cross. But some encounters change everything, reopening old wounds. And when love appears unexpectedly, nothing is certain anymore.",
       "releaseInfo": "2026"
@@ -727,7 +727,7 @@
       "type": "series",
       "name": "Sterling Point",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//cThLWEGs6BEqY0QZMbU4FAeWwPT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hefI7YLI8SrMaXx5Omssoq3Sh3Z.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nOWU1NSYQEOXRXcdfZbtJshwRGK.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/oI9xCt2yBSRhJRWpDb5v3JB3uZ0.png",
       "description": "After discovering she's inherited a remote island in Canada from the estranged grandfather she was never allowed to meet, 17-year-old Annie Jacobson decides to investigate, pulling her into a world of buried secrets, unexpected sisterhood, and the complicated family history she was never meant to find.",
       "releaseInfo": "2026"
@@ -925,6 +925,34 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:325913",
+      "type": "series",
+      "name": "What Would You Rather?: Decide to Survive",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//1YuZSZFU5KHSgaEnra7noMDCiFq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dWks7GPNW97w2uxQ4i0XhMezZGp.jpg",
+      "description": "Romesh Ranganathan hosts ten UK online stars playing Would You Rather for real. Fiendish dilemmas decide everything, from hilarious supersized games to how they eat and sleep. There's no right decision, but making the least worst choice could guarantee survival (in the game, not literally). You've played it hypothetically, now they're playing it for real, and only one will be crowned champion.",
+      "releaseInfo": "2026",
+      "logo": "https://image.tmdb.org/t/p/w500/895xlNdRDISIOe0hxH1uueMXlL8.png"
+    },
+    {
+      "id": "tt33043892",
+      "type": "series",
+      "name": "Dexter: Resurrection",
+      "poster": "https://resizing.flixster.com/V3LduWMbAlkjqAUGqT_WXXcRNgY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTk3ODYyOWEtZDZiNi00NGIxLWE2YWEtZDdhM2JhMDliZjE1LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zmSrXguBz56KTnCR7Tvi5vLjjI1.png",
+      "description": "Tomatometer 90%"
+    },
+    {
+      "id": "tt9340526",
+      "type": "series",
+      "name": "P-Valley",
+      "poster": "https://resizing.flixster.com/F9Qit-woKmho_OsEZ5FcIbpTtf8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzRhNzkwNWQtYWZlOS00YTFlLTlmZDMtNjViNjIxM2ExOTExLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/avxfLMaYaJkCHhTz6nRA3Ugp3Qj.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hG8MiKrDOxH2iBgeIAEGe59RPNz.png",
+      "description": "Tomatometer 95%"
+    },
+    {
       "id": "tt33246591",
       "type": "series",
       "name": "The Assassin",
@@ -1052,8 +1080,8 @@
       "id": "tt33883905",
       "type": "series",
       "name": "Beat Bobby Flay: Holiday Throwdown",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28440776_b_v12_ao.jpg",
-      "background": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28440776_b_v12_ao.jpg",
+      "poster": "https://resizing.flixster.com/lkUiQ4YjS0fj3QufJgfXnzpmM80=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28440776_b_v12_ao.jpg",
+      "background": "https://resizing.flixster.com/lkUiQ4YjS0fj3QufJgfXnzpmM80=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28440776_b_v12_ao.jpg",
       "description": ""
     },
     {
@@ -1336,15 +1364,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/A1g8X7atNe7sjIEDJIyGbmaDfJn.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/sUGgacX6YMrqn21Xu0eWnNJns5d.png",
       "description": ""
-    },
-    {
-      "id": "tt9340526",
-      "type": "series",
-      "name": "P-Valley",
-      "poster": "https://resizing.flixster.com/ugdh9DkAdlKnp8Gm6GbwFXDqwNU=/164x246/v2/https://resizing.flixster.com/F9Qit-woKmho_OsEZ5FcIbpTtf8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzRhNzkwNWQtYWZlOS00YTFlLTlmZDMtNjViNjIxM2ExOTExLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/avxfLMaYaJkCHhTz6nRA3Ugp3Qj.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hG8MiKrDOxH2iBgeIAEGe59RPNz.png",
-      "description": "Tomatometer 95%"
     },
     {
       "id": "tt6151526",

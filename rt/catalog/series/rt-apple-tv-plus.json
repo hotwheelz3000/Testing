@@ -15,7 +15,7 @@
       "type": "series",
       "name": "12 12 12",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/pczEboTXvQhnOo0VCAFJrd2Y8E2.png",
       "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
       "releaseInfo": "2026"
@@ -732,7 +732,7 @@
       "id": "tt19231492",
       "type": "series",
       "name": "Dark Matter",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//3Q6IF6vMeurpZE0hytEoqRueQpM.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//c6MRUtPk0nEPQ9FBD9RdRKt2rIm.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wFEAy4xRes1eeclsu7Z73Vzz7ET.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/41oTdX0XzO8VskZTfiNIKijfRuq.png",
       "description": "Jason Dessen is abducted into an alternate version of his life. To get back to his real family, he embarks on a harrowing journey to save them from the most terrifying foe imaginable: himself.",
@@ -752,7 +752,7 @@
       "id": "tt16418808",
       "type": "series",
       "name": "Sugar",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//tLmwLYiI7EpPbhgmdeivNGY0xw7.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//dNrk52Rt13MxwahLneTZJezM6qD.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hL8GNwTjFlvB3nyMuIYldLWWYb5.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/5RK1xYHGELAkLRkjcwJrCHomJSp.png",
       "description": "John Sugar is a dashing private eye navigating the dark corners of sunny LA. Though he sees only the good in humanity, Sugar is haunted by a secret too dangerous to expose.",
@@ -786,16 +786,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/x3XEQ3Wey8enS7mMjo3eUJp8Myi.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/y1xZSCnwWhX0LlCnhN50UTOhX0a.png",
       "description": "A conspiracy thriller about one of the best known but least understood crimes in history. This is the astonishing story of the hunt for John Wilkes Booth in the aftermath of Abraham Lincoln's assassination—as the fate of the country hangs in the balance.",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "tt19516036",
-      "type": "series",
-      "name": "The Completely Made-Up Adventures of Dick Turpin",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//6UZwXEb6S6KYW7JmdYM17mNUTPv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/23rUL85G2GwSwesjsfuYR8O7Gq5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rNqZxzCulyZ3uYTBu5S6vcupQPk.png",
-      "description": "Legendary highwayman Dick Turpin sets out on a series of wildly absurd escapades when he's made the reluctant leader of a band of outlaws—and tasked with outwitting utterly corrupt lawman Jonathan Wilde.",
       "releaseInfo": "2024"
     },
     {
@@ -989,6 +979,16 @@
       "releaseInfo": "2023"
     },
     {
+      "id": "tt19854762",
+      "type": "series",
+      "name": "Hijack",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//2C51clnxQdiqPDeqQlXcUx70hse.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aRZ7k1M3AdjVv8n3Fi6cAkEdpYY.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6bd6s380VDuzNhdxWYAdBNVmdU6.png",
+      "description": "Expert negotiator Sam Nelson is in for the ride of his life—and so is everyone on board with him—after a group of hijackers take control. Sam will try every move in his playbook to take them down...as the stakes grow higher by the second.",
+      "releaseInfo": "2023"
+    },
+    {
       "id": "tt5875444",
       "type": "series",
       "name": "Slow Horses",
@@ -1079,15 +1079,6 @@
       "description": "Tomatometer 96%"
     },
     {
-      "id": "tt19854762",
-      "type": "series",
-      "name": "Hijack",
-      "poster": "https://resizing.flixster.com/nOzRosZ_TcSfnma32C0_LjPXR-o=/164x246/v2/https://resizing.flixster.com/bSBLMliav9rQyCu3f_Gscs1rnWE=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvY2E0NTU2MjktY2E3MS00ZDFhLTkzMmMtZWMzNzc1NDkzMjk3LnBuZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/aRZ7k1M3AdjVv8n3Fi6cAkEdpYY.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6bd6s380VDuzNhdxWYAdBNVmdU6.png",
-      "description": "Tomatometer 80%"
-    },
-    {
       "id": "tt10577736",
       "type": "series",
       "name": "Tehran",
@@ -1101,7 +1092,7 @@
       "type": "series",
       "name": "Loot",
       "poster": "https://resizing.flixster.com/RuhkLqB5lMHc0fzZG10EEmbu344=/164x246/v2/https://resizing.flixster.com/1DS7NTqX5tuxW3y6F9m7fF3dPyI=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvM2IxOGMzMDYtNDgyYS00ZmQxLTg4YjYtZGJlZjVlOTY3MDA1LnBuZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/wk1ylquzPsZFRSuGXyAfZ0gyHmV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/15boPorcwy0wOZKFwQtCBdYdaB2.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/vAsxrB9TCC98p5i2CyiYtLpOrWL.png",
       "description": "Tomatometer 82%"
     },
@@ -1140,6 +1131,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/i9IEOD1Li1y89xRHKH9kiE8dt9z.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/9GVYsIKN0gL5B9dnwHXM1JH3THv.png",
       "description": "Tomatometer 59%"
+    },
+    {
+      "id": "tt19516036",
+      "type": "series",
+      "name": "The Completely Made-Up Adventures of Dick Turpin",
+      "poster": "https://resizing.flixster.com/yJUfyNZ2YGBgfR_tRQzxLDpkXvg=/164x246/v2/https://resizing.flixster.com/_0nSRKSF6TOlVFlogispgJDdrRY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYWYzYzAxZGEtNjViZi00NDAwLTkyYWEtOTc3Y2M2NDA0YTUwLnBuZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/23rUL85G2GwSwesjsfuYR8O7Gq5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rNqZxzCulyZ3uYTBu5S6vcupQPk.png",
+      "description": "Tomatometer 84%"
     },
     {
       "id": "tt34692112",

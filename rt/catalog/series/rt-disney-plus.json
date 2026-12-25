@@ -300,16 +300,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt41880577",
-      "type": "series",
-      "name": "Locker Diaries: Descendants",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//2gqUrmVrgmmbghymywdpzPFw2as.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cXrXcd6sf8SFyGkrjDA4PnwyTay.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hCEJbnbhSliWgnq2USJhnOhdT2N.png",
-      "description": "Glimpse the drama happening in the school hallways of Auradon Prep and discover the secret adventures that unfold.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:324434",
       "type": "series",
       "name": "Soy Luna: Let's Roll Again",
@@ -616,16 +606,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt39295414",
-      "type": "series",
-      "name": "Haunted House Secrets",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//n6Uo05D6wO64zazA9GUo6eGQliH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yJu5sa3pmXjfeY1ATA2qsqCie6I.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt39295414/img",
-      "description": "What kind of story lies behind each wounded soul?” Follow the “Haunted House Specialty Shop” as they visit haunted houses and explore the stories behind them. The emotions left behind in these houses—anger, sadness, reluctance, regret—reflect the challenges faced by A-Ze and his companions. As they resolve each soul’s lingering obsession, they also overcome their own obstacles and continue moving forward.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tt33298903",
       "type": "series",
       "name": "Made in Korea",
@@ -802,6 +782,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/kXBr9CWrutta2PxUkbYlI9EXrC8.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/xpzZNr9CWevdLqxtbPapsLa5dMI.png",
       "description": "Between 1995 and 2001 in southern France, a teenage girl vanishes and three young women are murdered—sparking a relentless manhunt that will haunt detective Flore Robin and the Perpignan police for years.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tt23170480",
+      "type": "series",
+      "name": "Habibi Baba Boom",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//msWp7FYxHoNfZOKW1oVz5tAtYkO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5Bz1TDeFKM1SdkkIRjqVsuCts5v.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt23170480/img",
+      "description": "38-year-old Sami navigates life with unparalleled optimism: by day, he works as a cleaner in a snack bar, but in the evening, he puts on a suit and pretends to his daughter, Isa, that he is still employed as a tax consultant. He lost that job due to a misstep—an incident that now also compels him to attend weekly group therapy sessions for anger management.",
       "releaseInfo": "2025"
     },
     {
