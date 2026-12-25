@@ -789,6 +789,16 @@
       "releaseInfo": "2024"
     },
     {
+      "id": "tt19516036",
+      "type": "series",
+      "name": "The Completely Made-Up Adventures of Dick Turpin",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//6UZwXEb6S6KYW7JmdYM17mNUTPv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/23rUL85G2GwSwesjsfuYR8O7Gq5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rNqZxzCulyZ3uYTBu5S6vcupQPk.png",
+      "description": "Legendary highwayman Dick Turpin sets out on a series of wildly absurd escapades when he's made the reluctant leader of a band of outlaws—and tasked with outwitting utterly corrupt lawman Jonathan Wilde.",
+      "releaseInfo": "2024"
+    },
+    {
       "id": "tt13276218",
       "type": "series",
       "name": "Earthsounds",
@@ -1131,15 +1141,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/i9IEOD1Li1y89xRHKH9kiE8dt9z.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/9GVYsIKN0gL5B9dnwHXM1JH3THv.png",
       "description": "Tomatometer 59%"
-    },
-    {
-      "id": "tt19516036",
-      "type": "series",
-      "name": "The Completely Made-Up Adventures of Dick Turpin",
-      "poster": "https://resizing.flixster.com/yJUfyNZ2YGBgfR_tRQzxLDpkXvg=/164x246/v2/https://resizing.flixster.com/_0nSRKSF6TOlVFlogispgJDdrRY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYWYzYzAxZGEtNjViZi00NDAwLTkyYWEtOTc3Y2M2NDA0YTUwLnBuZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/23rUL85G2GwSwesjsfuYR8O7Gq5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rNqZxzCulyZ3uYTBu5S6vcupQPk.png",
-      "description": "Tomatometer 84%"
     },
     {
       "id": "tt34692112",

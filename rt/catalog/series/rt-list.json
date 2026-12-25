@@ -21,15 +21,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt50731031",
-      "type": "series",
-      "name": "Nayi Manzil (TV Series)",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//zN8TgwPSUR39MPx3XmZrnRugSNx.jpg",
-      "background": "https://images.metahub.space/background/medium/tt50731031/img",
-      "description": "In Pakistan's fast-growing tech world, ambitious entrepreneurs pursue success through startups, innovation, and investment while facing fierce competition, financial risks, betrayal, and corporate rivalries.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tt42006761",
       "type": "series",
       "name": "The Secret Lives of Mormon Wives: Orange County",
@@ -975,13 +966,14 @@
       "releaseInfo": "2024"
     },
     {
-      "id": "tt0159881",
+      "id": "tt21382958",
       "type": "series",
-      "name": "Jeopardy!",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184056_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/55tcKzl0gZ0lR1q7TrVJm0h9lkT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hXubFnO5leCpSielP3s6yt4x3t5.png",
-      "description": ""
+      "name": "La Máquina",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//hDsIZmWVr4kTJFjgZ8Gwzx6nDJD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iGEIrrNu0m1HcoSiefgBtrXuSLs.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kQZjwkCdMsIchropHvzPaVDkPym.png",
+      "description": "After a devastating loss, Esteban “La Máquina” Osuna is at a low point in his boxing career. Lucky for him, his manager and best friend Andy Lujan is determined to get him back on top. But when a nefarious organization rears its head, the stakes of this rematch become life or death. Esteban must juggle his own personal demons and protect his family.",
+      "releaseInfo": "2024"
     },
     {
       "id": "tt0072584",
@@ -1002,6 +994,24 @@
       "description": ""
     },
     {
+      "id": "tt0159881",
+      "type": "series",
+      "name": "Jeopardy!",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184056_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/55tcKzl0gZ0lR1q7TrVJm0h9lkT.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hXubFnO5leCpSielP3s6yt4x3t5.png",
+      "description": ""
+    },
+    {
+      "id": "tt0056758",
+      "type": "series",
+      "name": "General Hospital",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183893_b_v8_ao.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ljS3auI8tPDYyLw6CnNpLcr2kjT.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wIldHi49Sm5sj8W8BqasYTqcyWj.png",
+      "description": ""
+    },
+    {
       "id": "tt53711596",
       "type": "series",
       "name": "Megastructures: Behind the Build",
@@ -1016,15 +1026,6 @@
       "poster": "https://resizing.flixster.com/Oz9d0eBDGGrSjL6MBZ92uasGh14=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYjNlNGZiZDUtMjg5Mi00N2Q0LWExZmItMjZmYjQ4Nzk1NTMzLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/27ntwTTA3ygsktcwiJYcximegwb.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/rT6TyFco3KLRI6bRFV7oPCRSjti.png",
-      "description": ""
-    },
-    {
-      "id": "tt0056758",
-      "type": "series",
-      "name": "General Hospital",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183893_b_v8_ao.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ljS3auI8tPDYyLw6CnNpLcr2kjT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wIldHi49Sm5sj8W8BqasYTqcyWj.png",
       "description": ""
     },
     {
@@ -1142,6 +1143,15 @@
       "description": ""
     },
     {
+      "id": "tt0320037",
+      "type": "series",
+      "name": "Jimmy Kimmel Live!",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184869_b_v12_af.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/taqVKvEmMlI2hs2g364fXWzv0ia.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xiYj5NlGEYglNfG2Wytbd6hvZtB.png",
+      "description": ""
+    },
+    {
       "id": "tt4226226",
       "type": "series",
       "name": "Holiday Baking Championship",
@@ -1207,7 +1217,7 @@
       "id": "tt1721666",
       "type": "series",
       "name": "Sister Wives",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8261699_b_v12_as.jpg",
+      "poster": "https://resizing.flixster.com/H7CxEC_0Iqd1LHTicx3nZcwRtIY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8261699_b_v12_as.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/bpD0l55NTyHzIGX0QdTdogTk1ro.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/pXjrIxIfWClX2LLtM8lK7yhqc8F.png",
       "description": ""
@@ -1317,15 +1327,6 @@
       "poster": "https://resizing.flixster.com/WLzy-Cu_arp9Z8NDRTid6pPqVdg=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p29607199_b_v12_ac.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6oKCM7LO23QWTQ6RdSsCEprqKR0.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt38642046/img",
-      "description": ""
-    },
-    {
-      "id": "tt0320037",
-      "type": "series",
-      "name": "Jimmy Kimmel Live!",
-      "poster": "https://resizing.flixster.com/QiZkraVW1blT9TFQ72bm5XkDo14=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184869_b_v12_af.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/taqVKvEmMlI2hs2g364fXWzv0ia.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xiYj5NlGEYglNfG2Wytbd6hvZtB.png",
       "description": ""
     },
     {

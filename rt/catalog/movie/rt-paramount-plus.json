@@ -51,6 +51,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/bCmgLJxpjsKsu4eEkWhGkuSAkw2.png"
     },
     {
+      "id": "tt7526136",
+      "type": "movie",
+      "name": "Heart of the Beast",
+      "releaseInfo": "",
+      "description": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
+      "poster": "https://image.tmdb.org/t/p/w500/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zJ3jZa2gJzEQ8KWRxMYRox3qr2O.png"
+    },
+    {
       "id": "tt37752275",
       "type": "movie",
       "name": "Clash of the Thundermans",
@@ -825,16 +835,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/xSj6EbdwHs3MFT2tRj9L3I7TE5j.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/vgT0kAaWU88do5RrCfHhXRVPnXM.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/a76axqYW9mGAFej8PXYf0Jb5MTe.png"
-    },
-    {
-      "id": "tt2396431",
-      "type": "movie",
-      "name": "Dear Santa",
-      "releaseInfo": "",
-      "description": "Likeable 6th grader Liam writes to Santa asking him to prove that he's real. But Liam is dyslexic and accidentally sends his letter to Satan instead, who shows up at Liam's house, excited to have his first fanboy letter and wanting a little of Liam's soul.",
-      "poster": "https://image.tmdb.org/t/p/w500/fRbDHbGBXg6kwQYr3CRYeKPJW5q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yYQDu8yX2zZaCa1hUWD24jq3JRu.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5llMQWZLLq1v4P1UkIiA7UjyEbr.png"
     },
     {
       "id": "tt21987878",

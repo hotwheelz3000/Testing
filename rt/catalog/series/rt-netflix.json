@@ -208,7 +208,7 @@
       "id": "tt35933285",
       "type": "series",
       "name": "O Saathi Re",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//q78xp8RCNfotnRUWPCG4PcJ7Onl.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wBgaYDh5tlhursrrOt2kKuxu76s.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6bXv7YapIuR3woFadjnzBdKgjRz.png",
       "description": "When Karan finds out his wife Roshni is having an affair, he devotes himself to helping her thrive — even as it destroys him.",
@@ -962,13 +962,22 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt8962124",
+      "id": "tmdb:334702",
       "type": "series",
-      "name": "Emily in Paris",
-      "poster": "https://resizing.flixster.com/xhURlRRiKYTtjMgO4EJ5-7wr1zo=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzJjMjFhOTktZGRhZi00MWNjLTk4MDYtZTU1MTA0NjUyNTMyLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ituJmU0BgXUSPmTAeVi0j0zHI5u.svg",
-      "description": "Tomatometer 67%"
+      "name": "Last Trace with Kaelyn Moore",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//a8hgF7UAoshScIhzc6aoaAQpxkc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gMTcYXihtu73audRCICZJ2ugyQF.jpg",
+      "description": "Every case leaves something behind: a grainy frame, a timestamp, a witness who swears they saw something. Last Trace is a weekly show that follows the record to the precise point where it goes cold, and asks what got missed the first time.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt11041332",
+      "type": "series",
+      "name": "Yellowjackets",
+      "poster": "https://resizing.flixster.com/HFC3tGB1ElYpM9aHGWufgVMAmVw=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDJjOTcxMzUtYjE4YS00MDY2LWFmYWYtMTU2ODY1NWI1ODJlLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rNTY34G4jfaT7YUiSRFw8vtSOjG.png",
+      "description": "Tomatometer 91%"
     },
     {
       "id": "tt13292830",
@@ -978,6 +987,24 @@
       "background": "https://image.tmdb.org/t/p/w1280/tRo9pMhE2OOrePz4Pw3eirPBnxr.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/aBZ5mKd2q76V2jK30epONCFvE16.png",
       "description": ""
+    },
+    {
+      "id": "tt0437700",
+      "type": "series",
+      "name": "America's Test Kitchen",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p329265_b_v8_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dXSZzDVE6bQ6Y8fwDRijYYaOrob.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fXaDdaR5t2idrHRlFZXk8C9yAIJ.png",
+      "description": ""
+    },
+    {
+      "id": "tt8962124",
+      "type": "series",
+      "name": "Emily in Paris",
+      "poster": "https://resizing.flixster.com/xhURlRRiKYTtjMgO4EJ5-7wr1zo=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzJjMjFhOTktZGRhZi00MWNjLTk4MDYtZTU1MTA0NjUyNTMyLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ituJmU0BgXUSPmTAeVi0j0zHI5u.svg",
+      "description": "Tomatometer 67%"
     },
     {
       "id": "tt32125269",
@@ -1040,15 +1067,6 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34580379_b_v8_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yXkRoVxzXRl23nZcLABWfiAlTye.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/uOvxgYUV63Ow4ntdXiUhEVS2l2q.png",
-      "description": ""
-    },
-    {
-      "id": "tt0437700",
-      "type": "series",
-      "name": "America's Test Kitchen",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p329265_b_v8_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dXSZzDVE6bQ6Y8fwDRijYYaOrob.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fXaDdaR5t2idrHRlFZXk8C9yAIJ.png",
       "description": ""
     },
     {
