@@ -313,6 +313,14 @@
       "description": "A competitive mystery-variety series fusing deduction, role-play, and entertainment. Each episode drops the cast into a murder case as characters who gather clues, hold secret talks, and complete the story themselves—from the opening crime through character intros, clue rounds, interviews, a final vote, and the ending."
     },
     {
+      "id": "tmdb:317374",
+      "name": "Locker Diaries: Descendants",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2gqUrmVrgmmbghymywdpzPFw2as.jpg",
+      "type": "series",
+      "releaseInfo": "25-07-2026",
+      "description": "Glimpse the drama happening in the school hallways of Auradon Prep and discover the secret adventures that unfold."
+    },
+    {
       "id": "tmdb:324434",
       "name": "Soy Luna: Let's Roll Again",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bxVoTkGOLPYqjA4sAcxPMgspDSz.jpg",
@@ -622,6 +630,14 @@
       "type": "series",
       "releaseInfo": "16-01-2026",
       "description": "Perry the Platypus battles an evil animal agent working for ANATHEMA (the Alliance of Nefarious Animals That Has an Exceptionally Memorable Acronym)."
+    },
+    {
+      "id": "tmdb:252161",
+      "name": "Haunted House Secrets",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/n6Uo05D6wO64zazA9GUo6eGQliH.jpg",
+      "type": "series",
+      "releaseInfo": "16-01-2026",
+      "description": "What kind of story lies behind each wounded soul?” Follow the “Haunted House Specialty Shop” as they visit haunted houses and explore the stories behind them. The emotions left behind in these houses—anger, sadness, reluctance, regret—reflect the challenges faced by A-Ze and his companions. As they resolve each soul’s lingering obsession, they also overcome their own obstacles and continue moving forward."
     },
     {
       "id": "tmdb:246473",

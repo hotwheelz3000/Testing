@@ -473,6 +473,14 @@
       "description": "Rock, Paper, and Scissors are best friends and roommates who compete over everything, but it’s (mostly) all love. They each bring something different to the friendship - Rock is the moral compass, Paper is the practical one, and Scissors is the right amount of chaos. Together, they get into the wildest adventures."
     },
     {
+      "id": "tmdb:244442",
+      "name": "#CyberSleuths: The Idaho Murders",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/IT2dEVHbMBenmDouyHSebkuNjr.jpg",
+      "type": "series",
+      "releaseInfo": "06-02-2024",
+      "description": "Four college students are murdered in Idaho. A group of amateur detectives obsessed with true crime try to solve the case by examining evidence and pursuing leads."
+    },
+    {
       "id": "tmdb:242757",
       "name": "The Changemakers",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7Gm8LdRYtXxxXuG4FLssumOEcZw.jpg",

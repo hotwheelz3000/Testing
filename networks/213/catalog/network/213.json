@@ -18,7 +18,7 @@
     {
       "id": "tmdb:344510",
       "name": "Million Dollar Secret: Mexico",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cN26jthgkprVTUOtoQsafuhnQQ7.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
       "type": "series",
       "releaseInfo": "18-12-2026",
       "description": "In this fierce competition series, 12 guests must find the secret millionaire hiding among them and avoid elimination to keep the money and win the game."
@@ -170,7 +170,7 @@
     {
       "id": "tmdb:281722",
       "name": "O Saathi Re",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/q78xp8RCNfotnRUWPCG4PcJ7Onl.jpg",
       "type": "series",
       "releaseInfo": "04-12-2026",
       "description": "When Karan finds out his wife Roshni is having an affair, he devotes himself to helping her thrive — even as it destroys him."
@@ -789,6 +789,14 @@
       "type": "series",
       "releaseInfo": "29-09-2026",
       "description": "The Straw Hats hit the high seas in a two-part LEGO special! Join Luffy, Nami, Usopp and the crew on their epic journey, fully reimagined brick by brick."
+    },
+    {
+      "id": "tmdb:334702",
+      "name": "Last Trace with Kaelyn Moore",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/a8hgF7UAoshScIhzc6aoaAQpxkc.jpg",
+      "type": "series",
+      "releaseInfo": "28-09-2026",
+      "description": "Every case leaves something behind: a grainy frame, a timestamp, a witness who swears they saw something. Last Trace is a weekly show that follows the record to the precise point where it goes cold, and asks what got missed the first time."
     }
   ]
 }

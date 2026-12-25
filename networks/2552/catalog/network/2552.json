@@ -9,14 +9,6 @@
       "description": "After 30 years of unparalleled success and relentless scrutiny, Justin Timberlake looks at his life today and reckons with the drama, the headlines, and the cost of never slowing down."
     },
     {
-      "id": "tmdb:345698",
-      "name": "Nayi Manzil (TV Series)",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zN8TgwPSUR39MPx3XmZrnRugSNx.jpg",
-      "type": "series",
-      "releaseInfo": "13-11-2026",
-      "description": "In Pakistan's fast-growing tech world, ambitious entrepreneurs pursue success through startups, innovation, and investment while facing fierce competition, financial risks, betrayal, and corporate rivalries."
-    },
-    {
       "id": "tmdb:254630",
       "name": "12 12 12",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
@@ -639,6 +631,14 @@
       "type": "series",
       "releaseInfo": "14-03-2024",
       "description": "A conspiracy thriller about one of the best known but least understood crimes in history. This is the astonishing story of the hunt for John Wilkes Booth in the aftermath of Abraham Lincoln's assassination—as the fate of the country hangs in the balance."
+    },
+    {
+      "id": "tmdb:197459",
+      "name": "The Completely Made-Up Adventures of Dick Turpin",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6UZwXEb6S6KYW7JmdYM17mNUTPv.jpg",
+      "type": "series",
+      "releaseInfo": "01-03-2024",
+      "description": "Legendary highwayman Dick Turpin sets out on a series of wildly absurd escapades when he's made the reluctant leader of a band of outlaws—and tasked with outwitting utterly corrupt lawman Jonathan Wilde."
     },
     {
       "id": "tmdb:247104",
