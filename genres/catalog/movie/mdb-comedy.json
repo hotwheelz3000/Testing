@@ -28,6 +28,15 @@
       "logo": "https://images.metahub.space/logo/medium/tt37543981/img"
     },
     {
+      "id": "tt45862036",
+      "type": "movie",
+      "name": "Another Disaster Holiday",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt45862036/img",
+      "background": "https://image.tmdb.org/t/p/w1280/z5zZDTUQxcB1f0aJDlfFbLPTiFI.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vR9m2HeMrA36kkrFpr60rVOui7g.png"
+    },
+    {
       "id": "tt49892305",
       "type": "movie",
       "name": "Recep Ivedik 8 - Part 1: On Tab",
@@ -109,6 +118,15 @@
       "logo": "https://images.metahub.space/logo/medium/tt50662545/img"
     },
     {
+      "id": "tt50901529",
+      "type": "movie",
+      "name": "Fraggle Rock: A Holiday Gift",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt50901529/img",
+      "background": "https://image.tmdb.org/t/p/w1280/72GEYmf40psyPIQIRkjQKkv3900.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5r2SfxPQSHggmDPNb1N3GgPC3lT.png"
+    },
+    {
       "id": "tt39107065",
       "type": "movie",
       "name": "My Crazy Feminist Girlfriend",
@@ -170,6 +188,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt37232950/img",
       "background": "https://image.tmdb.org/t/p/w1280/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/cAqzyxd8OeROrDUHKJK2nRd7kTy.png"
+    },
+    {
+      "id": "tt39139918",
+      "type": "movie",
+      "name": "Cosmic Samson",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt39139918/img",
+      "background": "https://image.tmdb.org/t/p/w1280/ravPP5uoZIHsjp4ed6qw38MSOaw.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt39139918/img"
     },
     {
       "id": "tt44866108",
@@ -240,6 +267,24 @@
       "poster": "https://images.metahub.space/poster/medium/tt14413964/img",
       "background": "https://image.tmdb.org/t/p/w1280/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/jvyG7hSjMWGRJ7QVKVHKXaKyKvj.png"
+    },
+    {
+      "id": "tt33044571",
+      "type": "movie",
+      "name": "Aakasamlo Oka Tara",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt33044571/img",
+      "background": "https://image.tmdb.org/t/p/w1280/a6u8Q88S9iktsy1kvg6Xx4zXsUG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/silocQuvM0e8T0hLCNdtNTZ34Uq.png"
+    },
+    {
+      "id": "tt41075537",
+      "type": "movie",
+      "name": "Bachelor Party D'eux",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt41075537/img",
+      "background": "https://image.tmdb.org/t/p/w1280/erBbnB0x1WeE9zZHo9h2kJww5ZU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/tMdysMGtczGNIPOWlo4Yc8YHjZn.png"
     },
     {
       "id": "tt6611324",
@@ -534,7 +579,8 @@
       "name": "Pehla Pyaar Doosri Baar",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt46065968/img",
-      "background": "https://image.tmdb.org/t/p/w1280/fiIBbG6dkjyrZo3h4xVjNCGOVyF.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/fiIBbG6dkjyrZo3h4xVjNCGOVyF.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt46065968/img"
     },
     {
       "id": "tt43986787",
@@ -569,8 +615,8 @@
       "name": "Udta Teer",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt31806773/img",
-      "background": "https://image.tmdb.org/t/p/w1280/ncVecUcDZe1EOWtHaU2f8BFvbx4.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9gCpdllQQVi8GVyQRKQcaTXQJuc.png"
+      "background": "https://image.tmdb.org/t/p/w1280/kh8Fh3Dj77L3O0LHZeBrisH8jKv.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt31806773/img"
     },
     {
       "id": "tt33998222",
@@ -1173,6 +1219,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/whVwua9UQ1xGOhvGQp3QlGBRo0G.png"
     },
     {
+      "id": "tt38807889",
+      "type": "movie",
+      "name": "Monster Mia",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt38807889/img",
+      "background": "https://image.tmdb.org/t/p/w1280/tWUDo5HL2lCKhn3RMBPHBgnrOOA.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6iBjtnHclfLpQdu3iqDP8qEFOwp.png"
+    },
+    {
       "id": "tt37752275",
       "type": "movie",
       "name": "Clash of the Thundermans",
@@ -1579,51 +1634,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt8820258/img",
       "background": "https://image.tmdb.org/t/p/w1280/riezFXKrSq1XNnRLJi3AKIwEV8d.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/y3TH2T94gzxHKimHKNB2a30ZrXL.png"
-    },
-    {
-      "id": "tt36934619",
-      "type": "movie",
-      "name": "How to Lose a Popularity Contest",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36934619/img",
-      "background": "https://image.tmdb.org/t/p/w1280/p6RXoveMLzMGrmfCsRgARNRIYHZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uQb1xJl3TaK8UDFETVQuxQp1g5H.png"
-    },
-    {
-      "id": "tt36580813",
-      "type": "movie",
-      "name": "Pluto",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36580813/img",
-      "background": "https://image.tmdb.org/t/p/w1280/cSiQqEN2IbNxWXNZ2YLd32DSVrK.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt36580813/img"
-    },
-    {
-      "id": "tt32332915",
-      "type": "movie",
-      "name": "I Want Your Sex",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt32332915/img",
-      "background": "https://image.tmdb.org/t/p/w1280/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/o9xJmqCCgV4CVR99GpPyhaDFl0E.png"
-    },
-    {
-      "id": "tt38843957",
-      "type": "movie",
-      "name": "Mary Beth Barone: Galaxy Brain",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt38843957/img",
-      "background": "https://image.tmdb.org/t/p/w1280/4X3GQW8zt29dVja3z34F2E54Row.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vOAivznaI1M6lat9Kv6L2oWTP1s.png"
-    },
-    {
-      "id": "tt43063916",
-      "type": "movie",
-      "name": "Crazy Magical Mexico",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt43063916/img",
-      "background": "https://image.tmdb.org/t/p/w1280/8gg1n99c3LC0SEq99FLIDDXVSa.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/86bkjwrqZbjruKvoOEFFOlshrF0.png"
     }
   ]
 }

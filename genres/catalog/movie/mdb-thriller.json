@@ -1232,6 +1232,14 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt37202764/img",
       "background": "https://image.tmdb.org/t/p/w1280/al0jSjK6p44ayWX8z4K3YS3dbjF.jpg"
+    },
+    {
+      "id": "tt34625288",
+      "type": "movie",
+      "name": "The Eyes of Others",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt34625288/img",
+      "background": "https://image.tmdb.org/t/p/w1280/eoZGgOb3zbTZXKPbOx5cS6DZYwV.jpg"
     }
   ]
 }
