@@ -9,6 +9,7 @@ const IMG = "https://image.tmdb.org/t/p";
 const WEEK = 7 * 86400 * 1000;
 const cache = fileCache("_cache/tmdb.json");
 const imdbIds = fileCache("_cache/tmdb-imdb.json"); // TMDB id -> IMDb id never changes, kept forever
+const tmdbIds = fileCache("_cache/imdb-tmdb.json"); // "type|tt..." -> TMDB id, noted when a source gives us both
 const genreCache = fileCache("_cache/tmdb-genres.json"); // item -> TMDB genre ids, kept forever
 
 export async function api(path, params = {}) {
@@ -77,6 +78,19 @@ export async function imdbIdFor(kind, id) {
   return (saved[key] = ext.imdb_id || null);
 }
 
+// Notes which TMDB title an IMDb id came from (TMDB often lacks the IMDb id of brand-new shows).
+export async function rememberTmdbId(type, imdbId, tmdbId) { (await tmdbIds.load())[`${type}|${imdbId}`] = Number(tmdbId); }
+
+// TMDB id for a catalog item (null if unknown).
+export async function tmdbIdFor(m) {
+  const own = m.id.match(/^tmdb:(\d+)$/)?.[1];
+  if (own) return Number(own);
+  const noted = (await tmdbIds.load())[`${m.type}|${m.id}`];
+  if (noted) return noted;
+  const found = await api(`/find/${m.id}`, { external_source: "imdb_id" });
+  return found?.[m.type === "movie" ? "movie_results" : "tv_results"]?.[0]?.id ?? null;
+}
+
 // TMDB genre ids for a catalog item (movie Horror = 27). null if unknown.
 export async function tmdbGenres(m) {
   if (!KEY) return null;
@@ -96,4 +110,4 @@ export async function tmdbGenres(m) {
   return genres;
 }
 
-export const saveTmdbCache = async () => { await cache.save(); await imdbIds.save(); await genreCache.save(); };
+export const saveTmdbCache = async () => { await cache.save(); await imdbIds.save(); await tmdbIds.save(); await genreCache.save(); };

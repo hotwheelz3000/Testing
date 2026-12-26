@@ -2,7 +2,7 @@
 import { get, norm } from "./util.mjs";
 import { imdbMatch } from "./imdb.mjs";
 import { metahub as art } from "./artwork.mjs";
-import { api as tmdbApi, imdbIdFor, tmdbEnabled } from "./tmdb.mjs";
+import { api as tmdbApi, imdbIdFor, rememberTmdbId, tmdbEnabled } from "./tmdb.mjs";
 
 const MAX = 200;
 
@@ -78,6 +78,8 @@ async function stremio({ url }, type) {
     // Only trust a match whose name lines up; otherwise keep the source id (e.g. tmdb:123).
     if (hit?.name && !norm(hit.name).startsWith(norm(m.name))) hit = null;
     const id = hit?.id || m.id;
+    const tmdbId = m.id.match(/^tmdb:(\d+)$/)?.[1];
+    if (hit && tmdbId) await rememberTmdbId(type, id, tmdbId);
     metas.push({
       id, type, name: m.name, ...art(id),
       poster: m.poster || hit?.poster, background: m.background || art(id).background,

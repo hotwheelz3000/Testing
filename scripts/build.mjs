@@ -6,6 +6,7 @@ import { sources } from "./sources.mjs";
 import { tmdbEnabled, tmdbGenres } from "./tmdb.mjs";
 import { fixArt, saveArtCache } from "./artwork.mjs";
 import { saveImdbCache } from "./imdb.mjs";
+import { writeDetails, saveDetailsCache } from "./details.mjs";
 import { writeCatalog, writeManifest } from "./catalog.mjs";
 
 const MAX = 200;
@@ -112,9 +113,14 @@ for (const addon of config.addons) {
 
   if (addon.dedupe) removeSharedTitles(cats, results, addon.dedupe.priority);
   for (const c of cats) await writeCatalog(`${addon.folder}/catalog/${c.type}/${c.id}`, results[`${c.type}/${c.id}`]);
+  if (addon.details && tmdbEnabled) {
+    try { await writeDetails(addon.folder, cats.flatMap(c => results[`${c.type}/${c.id}`])); }
+    catch (e) { failures++; console.log(`!! backup details failed: ${e.message}`); }
+  }
   await writeManifest(addon, cats);
 }
 
 await saveImdbCache();
 await saveArtCache();
+await saveDetailsCache();
 console.log(`\nDone. ${failures} catalog(s) failed.`);

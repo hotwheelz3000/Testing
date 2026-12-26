@@ -20,6 +20,7 @@ For apps that want a plain URL, swap `stremio://` for `https://`.
 - `scripts/artwork.mjs`: posters, backgrounds and logos, with backups (see Notes).
 - `scripts/tmdb.mjs`: official TMDB artwork (uses the `TMDB_KEY` secret).
 - `scripts/imdb.mjs`: matches titles to IMDb ids through Cinemeta.
+- `scripts/details.mjs`: backup details pages for titles Cinemeta doesn't have yet (see Notes).
 - `scripts/catalog.mjs`: writes catalog files (with See All paging) and manifests.
 - `scripts/util.mjs`: downloads with retries, JSON files, caches, name matching.
 - `.github/workflows/rt.yml`: the "Build addons" schedule. **Run workflow** can build just one addon (e.g. `genres`).
@@ -47,5 +48,6 @@ Images listed in `covers.json` are downloaded automatically (the "Save covers" w
 - TV lists come from journey.co.il's TMDB network catalogs (`/stremio/catalog/network/<TMDB network id>.json`, 100 newest, no key). Network ids: Netflix 213, Hulu 453, Apple TV+ 2552, Prime 1024, Disney+ 2739, Paramount+ 4330.
 - Latest BritBox (TV) merges TMDB "streaming on BritBox/Acorn TV (US)", TMDB networks (BritBox 4025, Acorn TV 2697, BBC One 4, Two 332, Three 3, Four 100, iPlayer 3156) and Rotten Tomatoes `acorn-tv`; movies merge the TMDB providers and Rotten Tomatoes.
 - TV catalogs use `merge`: the TMDB network list first, then Rotten Tomatoes titles not already listed (no duplicates, max 200). Movie catalogs merge TMDB Discover (newest released movies streaming on the service in the US, at least 5 TMDB ratings so tiny releases don't crowd out known ones; provider ids Netflix 8, Hulu 15, Apple TV+ 350, Prime 9, Disney+ 337, Paramount+ 531|582|1853|2303|2616, BritBox 151, Acorn TV 87) with Rotten Tomatoes "newest".
+- `"details": true` on an addon (Latest Streaming) adds backup details pages: each build checks which titles Cinemeta is missing and saves their description, artwork and episodes from TMDB in `<folder>/meta/`. A page is removed once Cinemeta has the title.
 - A catalog can have a `fallback` source, used when its main source fails. If both fail, the last good version is kept.
 - After changing names or catalogs, remove and re-add the addon in Nuvio; it caches manifests.

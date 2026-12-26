@@ -18,11 +18,13 @@ export async function writeCatalog(dir, metas) {
 export async function writeManifest(addon, cats) {
   // Series catalogs first, then movies (stable within each type).
   const listed = [...cats].sort((a, b) => (a.type === "series" ? 0 : 1) - (b.type === "series" ? 0 : 1));
+  const types = [...new Set(listed.map(c => c.type))];
+  const idPrefixes = addon.idPrefixes || ["tt"];
   await writeJson(`${addon.folder}/manifest.json`, {
     id: addon.id, version: addon.version, name: addon.name, description: addon.description,
-    resources: ["catalog"],
-    types: [...new Set(listed.map(c => c.type))],
+    resources: ["catalog", ...(addon.details ? [{ name: "meta", types, idPrefixes }] : [])],
+    types,
     catalogs: listed.map(c => ({ type: c.type, id: c.id, name: c.name, extra: SKIP_EXTRA })),
-    idPrefixes: addon.idPrefixes || ["tt"],
+    idPrefixes,
   });
 }
