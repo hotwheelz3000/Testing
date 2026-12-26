@@ -1,10 +1,21 @@
 {
   "id": "com.hotwheelz3000.rt",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "name": "Latest Streaming",
   "description": "Newest titles per streaming service: TV from TMDB network lists + Rotten Tomatoes, movies from TMDB Discover + Rotten Tomatoes",
   "resources": [
-    "catalog"
+    "catalog",
+    {
+      "name": "meta",
+      "types": [
+        "series",
+        "movie"
+      ],
+      "idPrefixes": [
+        "tt",
+        "tmdb"
+      ]
+    }
   ],
   "types": [
     "series",
