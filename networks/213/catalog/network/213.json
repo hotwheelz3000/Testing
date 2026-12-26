@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:346893",
+      "name": "GROTESQQQUE",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/spCJeW1IVXWZZrTGi7k3a2Of1Jj.jpg",
+      "type": "series",
+      "releaseInfo": "25-12-2026",
+      "description": "An alien and a civil servant search for friends, girls clash in a wild battle royale, and a vampire roams a dead world in this three-part anime anthology."
+    },
+    {
       "id": "tmdb:346528",
       "name": "DONOR",
       "type": "series",
@@ -310,14 +318,6 @@
       "type": "series",
       "releaseInfo": "26-11-2026",
       "description": "1982. When the matriarch of a Dutch hotel empire is kidnapped for ransom, her family launches a desperate effort to free her."
-    },
-    {
-      "id": "tmdb:343634",
-      "name": "Picturelogue ～Escape From Oogiri Labyrinth～",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg",
-      "type": "series",
-      "releaseInfo": "25-11-2026",
-      "description": "Contestants race to escape a mind-bending maze in 90 minutes, using their wit to caption photos and teaming up with partners for physical challenges."
     },
     {
       "id": "tmdb:340615",

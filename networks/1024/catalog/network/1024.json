@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tmdb:346996",
+      "name": "30Dishes Bangkok",
+      "type": "series",
+      "releaseInfo": "22-12-2026",
+      "description": "Three two-person teams have 12 hours to race through Bangkok, finding and eating 30 secret dishes. Maps reveal locations but not the food. Points reward spiciness, portion size, and boldness. Once claimed, a dish is off the board."
+    },
+    {
+      "id": "tmdb:346998",
+      "name": "Cocina Conmigo",
+      "type": "series",
+      "releaseInfo": "20-12-2026",
+      "description": "In this healthy cooking show, Eve shares simple, accessible recipes that anyone can make. With a warm and genuine approach, she demonstrates that if she can do it, so can you—making cooking an easy and enjoyable daily habit."
+    },
+    {
       "id": "tmdb:344608",
       "name": "Holey Moley - Mini Golf Extreme",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4GK1xEYgucGelHlzJgFw3xoLGF9.jpg",
@@ -781,22 +795,6 @@
       "type": "series",
       "releaseInfo": "27-06-2026",
       "description": "A crime series based on the bestseller *The Black Book of Hours* by Eva García Sáenz de Urturi. Kraken receives a mysterious phone call ordering him to track down a rare, valuable book; if he fails, his mother will be killed. The problem, however, is that his mother has been dead for decades. Together with his inseparable partner Esti, he must solve a complex case filled with suspense, action, and emotion."
-    },
-    {
-      "id": "tmdb:326367",
-      "name": "Alliance",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/t9Og3WjlXcptadBFhLFJL3cSMDy.jpg",
-      "type": "series",
-      "releaseInfo": "26-06-2026",
-      "description": "A competitive captive reality show blending high-stakes strategy, economy and psychological warfare. Sixteen celebrities are split into four teams, battling through physical and mental challenges to earn points-the only currency inside a mysterious HQ run by the System. Face the Ace's power, survive weekly votes, and rebuild alliances every reset."
-    },
-    {
-      "id": "tmdb:325913",
-      "name": "What Would You Rather?: Decide to Survive",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1YuZSZFU5KHSgaEnra7noMDCiFq.jpg",
-      "type": "series",
-      "releaseInfo": "25-06-2026",
-      "description": "Romesh Ranganathan hosts ten UK online stars playing Would You Rather for real. Fiendish dilemmas decide everything, from hilarious supersized games to how they eat and sleep. There's no right decision, but making the least worst choice could guarantee survival (in the game, not literally). You've played it hypothetically, now they're playing it for real, and only one will be crowned champion."
     }
   ]
 }
