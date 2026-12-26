@@ -320,6 +320,14 @@
       "description": "1982. When the matriarch of a Dutch hotel empire is kidnapped for ransom, her family launches a desperate effort to free her."
     },
     {
+      "id": "tmdb:343634",
+      "name": "Picturelogue ～Escape From Oogiri Labyrinth～",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg",
+      "type": "series",
+      "releaseInfo": "25-11-2026",
+      "description": "Contestants race to escape a mind-bending maze in 90 minutes, using their wit to caption photos and teaming up with partners for physical challenges."
+    },
+    {
       "id": "tmdb:340615",
       "name": "The Trials of Karen Read",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
@@ -713,7 +721,7 @@
     {
       "id": "tmdb:285322",
       "name": "Below",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vgLqqhMUbljp585qPp1EFCyJtcz.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ozmDVnXravzf4AN07T4dn9xclm4.jpg",
       "type": "series",
       "releaseInfo": "08-10-2026",
       "description": "When a mysterious sea creature terrorizes a small Newfoundland town, a hard-bitten fisherman and his family fight to protect their close-knit community."
@@ -789,14 +797,6 @@
       "type": "series",
       "releaseInfo": "29-09-2026",
       "description": "The Straw Hats hit the high seas in a two-part LEGO special! Join Luffy, Nami, Usopp and the crew on their epic journey, fully reimagined brick by brick."
-    },
-    {
-      "id": "tmdb:334702",
-      "name": "Last Trace with Kaelyn Moore",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/a8hgF7UAoshScIhzc6aoaAQpxkc.jpg",
-      "type": "series",
-      "releaseInfo": "28-09-2026",
-      "description": "Every case leaves something behind: a grainy frame, a timestamp, a witness who swears they saw something. Last Trace is a weekly show that follows the record to the precise point where it goes cold, and asks what got missed the first time."
     }
   ]
 }
