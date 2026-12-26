@@ -79,13 +79,12 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt31844371",
+      "id": "tmdb:344244",
       "type": "series",
-      "name": "Vienna Game",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//eX6E7u6AicwNsMAZ2lm8zFM8lz2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hQ7pzPFt7HiwAnsTwTsUadwHu6A.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt31844371/img",
-      "description": "While Napoleon Bonaparte is exiled on Elba, kings and crown princes, ministers and spies, noblewomen and mistresses, adventurers, inventors, artists, and concubines gather in Vienna to celebrate and negotiate. Here, the fate of Europe is decided on the dance floor and in the boudoir.",
+      "name": "Mother Knows Murder with Niecy Nash-Betts & Dia La Ren",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//blOAThUGMLYPjkSgTh2hT2z0PrK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ruT89BEu84p67coW3iLQxgzxPgS.jpg",
+      "description": "A true-crime series and podcast hosted by actress Niecy Nash-Betts and her daughter, Dia La Ren Nash.",
       "releaseInfo": "2026"
     },
     {
@@ -241,6 +240,26 @@
       "description": "Corinne runs Chénoise prison with her unlikely team: By-the-book Jeff, JP who's always been closer to inmates than colleagues, and rookie Stéphanie.",
       "releaseInfo": "2026",
       "logo": "https://image.tmdb.org/t/p/w500/79qQpBeCHH7riCansYg9z4tLUoL.png"
+    },
+    {
+      "id": "tmdb:334054",
+      "type": "series",
+      "name": "The Scream Murder: A True Teen Horror Story Podcast",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//c1dCQ9ge4Kj9z8LSjLms7KC5AYc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uhFOznwVV8E3ReL4pDgkBjeCw5z.jpg",
+      "description": "Scream Murder: A True Teen Horror Story producers Pat Rogers and Conor McCarthy take a deeper look at the killing of 16-year-old Cassie Stoddart. On a Friday, she went to her aunt’s house to dogsit. Sunday, she was found dead, stabbed 30 times. A murder plot too shocking to believe, except it was all recorded. With exclusive access, and never-before-seen interviews, Pat and Conor take an unprecedented deep dive into the search for Cassie's killer as teenage insecurities and horror movies contort into something terrible.",
+      "releaseInfo": "2026",
+      "logo": "https://image.tmdb.org/t/p/w500/eERejYIELibDydErtgHbwZqKJ7d.png"
+    },
+    {
+      "id": "tt44842745",
+      "type": "series",
+      "name": "Welcome to the Family: The Murder of Dan Markel",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//5EtHGrVmuFmfaVdRJbvpjkqN4vd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oLsJziZaI6gCUhAJOfGdDmlZM3U.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/njX7yYtzO6fS1LvBBPJivZz2ov1.png",
+      "description": "How far would you go for your family? The brutal murder of a prominent law professor in Tallahassee, Florida reveals the dark secrets of a wealthy family. A series of larger-than-life suspects leads to a mind-bending story of a murder-for-hire-plot, a messy custody battle, ex-lovers – and family dentistry. With exclusive access to those at the center of this extraordinary story, many of whom have never spoken before, this is the definitive telling of a case which took 11 years to solve.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:332379",
@@ -831,15 +850,6 @@
       "poster": "https://resizing.flixster.com/n4uK0kACoJyUM1yBXngZtgwG2Q8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p24696928_b_v12_ba.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/f9iKdNLMbL2VFKtMlIz3pkzjKcT.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/eaOKv0AV9rEHLSTF2s9tsXaNZJs.png",
-      "description": ""
-    },
-    {
-      "id": "tt9581768",
-      "type": "series",
-      "name": "The Circle",
-      "poster": "https://resizing.flixster.com/R9VveV-QJzBL3qnII4PVXMa_ROk=/164x246/v2/https://resizing.flixster.com/p8WzCsYY4kgY6Vc1JMElljfXb60=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZmQyY2Q0YWUtNWJmMi00YWRjLWE5OTYtOTU3OGU0ZGM2ZDE1LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/9RvOSdK6oHbTZmGswApOziC0zc8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mgIcMlLLPJnhIOCBw9J32t3jdXk.svg",
       "description": ""
     },
     {

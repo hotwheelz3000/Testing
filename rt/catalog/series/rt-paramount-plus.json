@@ -979,6 +979,15 @@
       "releaseInfo": "2022"
     },
     {
+      "id": "tt33043892",
+      "type": "series",
+      "name": "Dexter: Resurrection",
+      "poster": "https://resizing.flixster.com/V3LduWMbAlkjqAUGqT_WXXcRNgY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTk3ODYyOWEtZDZiNi00NGIxLWE2YWEtZDdhM2JhMDliZjE1LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zmSrXguBz56KTnCR7Tvi5vLjjI1.png",
+      "description": "Tomatometer 90%"
+    },
+    {
       "id": "tt0069658",
       "type": "series",
       "name": "The Young and the Restless",
@@ -1074,15 +1083,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/lU3esiXkPlIccL8FUcrSE7LzOzy.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/pH5p7NcPc86pWd0zvu0t8Jg8cfl.png",
       "description": "Tomatometer 82%"
-    },
-    {
-      "id": "tt16098700",
-      "type": "series",
-      "name": "Fire Country",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22213607_b_v12_an.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r6jUY6q3ObYOeFFWxM7jemS7IWE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/p3ERm7hTttnkOSb57Yq5xOZRlA3.png",
-      "description": ""
     },
     {
       "id": "tt3121722",
@@ -1188,15 +1188,6 @@
       "poster": "https://resizing.flixster.com/GQegg6JgGUxUbj_LMFhnfvyaN50=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26467713_b_v12_ap.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mxq7PO5QCIqBEeU09xfthxx7wGY.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/AjFQsoR7MhvnVwHK96zZwgK0OZM.png",
-      "description": ""
-    },
-    {
-      "id": "tt0364845",
-      "type": "series",
-      "name": "NCIS",
-      "poster": "https://resizing.flixster.com/6mHn0rwp5i_CcsZz-fa3fhnIaMU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184930_b_v12_ay.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bRUIbYZkAtGhDw2fWteAJkg7WjR.png",
       "description": ""
     },
     {

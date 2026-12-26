@@ -34,7 +34,7 @@
       "type": "series",
       "name": "Million Dollar Secret: Mexico",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2uZeCrSksjdlXjZXlVD9Ykabxx1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cpUPXsazI0qThSRNopm0QA8726V.jpg",
       "description": "In this fierce competition series, 12 guests must find the secret millionaire hiding among them and avoid elimination to keep the money and win the game.",
       "releaseInfo": "2026"
     },
@@ -199,7 +199,7 @@
       "type": "series",
       "name": "The December Breeze",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//tczZnjpluajsheBCBdRNkk4akk2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/l7KG8m41ykzUsdQawemmptBRtBw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4Mmzj6FzKNHRGk4awouD9MwRL14.jpg",
       "description": "This is a love story: the love between friends. Four women from Colombian high society defy norms and discover that to desire is to shape their destiny.",
       "releaseInfo": "2026",
       "logo": "https://image.tmdb.org/t/p/w500/9OkgNdtMV11aSXe5h5J9iP3A0Y9.png"
@@ -391,6 +391,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/6k5dug3eriqHf1kgJeLHXrfBROc.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/3kkjD0F5E9etkH3JufiQEF4xgGx.png",
       "description": "1982. When the matriarch of a Dutch hotel empire is kidnapped for ransom, her family launches a desperate effort to free her.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt52456115",
+      "type": "series",
+      "name": "Picturelogue ～Escape From Oogiri Labyrinth～",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//1y5QobUcGzCZuaEk4iAf06C8wXW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ytrFcr88F7HgHmLWoFySFbNY5Bs.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt52456115/img",
+      "description": "Contestants race to escape a mind-bending maze in 90 minutes, using their wit to caption photos and teaming up with partners for physical challenges.",
       "releaseInfo": "2026"
     },
     {
@@ -867,7 +877,7 @@
       "id": "tt35934755",
       "type": "series",
       "name": "Below",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//vgLqqhMUbljp585qPp1EFCyJtcz.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//ozmDVnXravzf4AN07T4dn9xclm4.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cn0feYcDvVzVjUDoXa1O8sRgzz.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/A6vkCbJKDb7IeOrBuW1mKWzwxUr.png",
       "description": "When a mysterious sea creature terrorizes a small Newfoundland town, a hard-bitten fisherman and his family fight to protect their close-knit community.",
@@ -962,13 +972,13 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:334702",
+      "id": "tt11041332",
       "type": "series",
-      "name": "Last Trace with Kaelyn Moore",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//a8hgF7UAoshScIhzc6aoaAQpxkc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gMTcYXihtu73audRCICZJ2ugyQF.jpg",
-      "description": "Every case leaves something behind: a grainy frame, a timestamp, a witness who swears they saw something. Last Trace is a weekly show that follows the record to the precise point where it goes cold, and asks what got missed the first time.",
-      "releaseInfo": "2026"
+      "name": "Yellowjackets",
+      "poster": "https://resizing.flixster.com/HFC3tGB1ElYpM9aHGWufgVMAmVw=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDJjOTcxMzUtYjE4YS00MDY2LWFmYWYtMTU2ODY1NWI1ODJlLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rNTY34G4jfaT7YUiSRFw8vtSOjG.png",
+      "description": "Tomatometer 91%"
     },
     {
       "id": "tt13292830",
@@ -995,7 +1005,7 @@
       "poster": "https://resizing.flixster.com/xhURlRRiKYTtjMgO4EJ5-7wr1zo=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzJjMjFhOTktZGRhZi00MWNjLTk4MDYtZTU1MTA0NjUyNTMyLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ituJmU0BgXUSPmTAeVi0j0zHI5u.svg",
-      "description": "Tomatometer 67%"
+      "description": "Tomatometer 65%"
     },
     {
       "id": "tt32125269",
@@ -1079,6 +1089,15 @@
       "description": ""
     },
     {
+      "id": "tt16098700",
+      "type": "series",
+      "name": "Fire Country",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22213607_b_v12_an.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r6jUY6q3ObYOeFFWxM7jemS7IWE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/p3ERm7hTttnkOSb57Yq5xOZRlA3.png",
+      "description": ""
+    },
+    {
       "id": "tt39123061",
       "type": "series",
       "name": "The Ramparts of Ice",
@@ -1156,6 +1175,15 @@
       "poster": "https://resizing.flixster.com/D70U-MBfTLWPbWR-rKU8_hxF234=/164x246/v2/https://resizing.flixster.com/GGjs2BNwCq_txO-pkaz0aDfbGIQ=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYmZjOWQ3NmUtMTY3Ni00ZWRmLWJhNTctYzBjNDMwYzVhNDQ0LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/oIcCYbSJKv8wUjT5uxj79jsR5ru.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/yXHcPi56YL3oV1eAqybXWznDR6K.png",
+      "description": ""
+    },
+    {
+      "id": "tt0364845",
+      "type": "series",
+      "name": "NCIS",
+      "poster": "https://resizing.flixster.com/6mHn0rwp5i_CcsZz-fa3fhnIaMU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184930_b_v12_ay.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bRUIbYZkAtGhDw2fWteAJkg7WjR.png",
       "description": ""
     },
     {
@@ -1293,15 +1321,6 @@
       "description": ""
     },
     {
-      "id": "tt52456115",
-      "type": "series",
-      "name": "Picturelogue - Escape From Oogiri Labyrinth",
-      "poster": "https://images.metahub.space/poster/medium/tt52456115/img",
-      "background": "https://image.tmdb.org/t/p/w1280/ytrFcr88F7HgHmLWoFySFbNY5Bs.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt52456115/img",
-      "description": ""
-    },
-    {
       "id": "tt39906446",
       "type": "series",
       "name": "Miraculous: Tales of Ladybug and Cat Noir",
@@ -1370,24 +1389,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/uqcUOKfJviztoNhiKxNXq7SBdUa.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/f5261k7TXm7TupLaXE3ufvnaPBH.png",
       "description": ""
-    },
-    {
-      "id": "tt4508624",
-      "type": "series",
-      "name": "My Lottery Dream Home",
-      "poster": "https://resizing.flixster.com/zMRvjets6FIMi6YW886uP_zbBZU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11547416_b_v12_bw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9CuJKEBva4zIYByxGUOproULZyr.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mvXfPSzWlOIwabxiPVtj2vAKqmK.png",
-      "description": ""
-    },
-    {
-      "id": "tt0413573",
-      "type": "series",
-      "name": "Grey's Anatomy",
-      "poster": "https://resizing.flixster.com/usdi5Gufse-kUb6aK27o7tClubY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185019_b_v12_bw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/keAZqhg9lmOHEhmG5njqIsuxf0f.png",
-      "description": "Tomatometer 84%"
     },
     {
       "id": "tt13720112",
@@ -1682,6 +1683,42 @@
       "poster": "https://resizing.flixster.com/i4bDbAxn5tWoVIR4VMoKIJ2hiFg=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p15533656_b_v12_au.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2sAQs9nIhLXcJU7rz8Vq19j8rO0.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/v13B28OTWtsXbrqirPOMOkPt3d0.png",
+      "description": ""
+    },
+    {
+      "id": "tt3869122",
+      "type": "series",
+      "name": "The Magic School Bus Rides Again",
+      "poster": "https://resizing.flixster.com/IEX6SDhF6v0hS1UBB_ibOBzv0E8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14491493_b_v8_ad.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dfvbteFQiK6e7PPajb6khojI2ko.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6o1mywj1JShxHa8vgEMgFj5ucHp.png",
+      "description": ""
+    },
+    {
+      "id": "tt38939446",
+      "type": "series",
+      "name": "Sparks of Tomorrow",
+      "poster": "https://resizing.flixster.com/MpVlJD6xI-Ci5lOam0Mp8-HtVqI=/164x246/v2/https://resizing.flixster.com/qVWB3cFmZT9xMPpp4kbvjvUD7fQ=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOWZkMzg2M2UtNThhYS00OTczLWI3M2MtMzNkYzQzNWM4MjIyLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/fx5JyhFvPn1GSm5ITtNNM6hmpUa.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/KHWtztbgwrmFfw9nChveLfIIIH.png",
+      "description": ""
+    },
+    {
+      "id": "tt36832679",
+      "type": "series",
+      "name": "The Final Problem",
+      "poster": "https://resizing.flixster.com/6OK5aNO22ps93CoNZodwU7uE2Bg=/164x246/v2/https://resizing.flixster.com/TatVyjgSLGD36IlRUaefcv--dWM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZmJkMjBhNGQtYTBhZS00NmVkLWFjNjMtNDI1MjFiMzVkMWIwLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/m9QKL9smb61v1XSYJoHdl7p5yUd.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uQmgmmmTlGX6kXGtOnR7XEZWBqc.png",
+      "description": "Tomatometer 100%"
+    },
+    {
+      "id": "tt9054364",
+      "type": "series",
+      "name": "That Time I Got Reincarnated as a Slime",
+      "poster": "https://resizing.flixster.com/kfq-6wc1xiu8bI4ZF8CtUbbE8cg=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p16111914_b_v11_ah.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eJOy7YWAHgOS3V477sdTsq4v9jp.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/nBd0dWeSmD08NsoBTkSLlHDZg4l.png",
       "description": ""
     }
   ]

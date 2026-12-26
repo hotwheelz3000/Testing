@@ -100,6 +100,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/vIY7hkuhytQv8EgbeUvxjdUgVFL.png"
     },
     {
+      "id": "tt21950128",
+      "type": "movie",
+      "name": "The 3 Killer Pigs",
+      "releaseInfo": "",
+      "description": "A local farmer is desperate and does the unthinkable in his attempt to get his precious livestock back. A blood oath is put in place when the killer pigs make their way back to where their nightmare began. Darkness shrouds the farmhouse and its occupants when the three piggies come home.",
+      "poster": "https://image.tmdb.org/t/p/w500/cz3ZhQpyHU4RFAeIyOaaokK48Yj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bM5eaVQlbrT0V1ZpU8pod8GNJdK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/aXqCTauftBj9jeuS3ezVILz4AT1.png"
+    },
+    {
       "id": "tt43655467",
       "type": "movie",
       "name": "Ali G: Who Iz I?",
@@ -681,6 +691,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/aBS0RzFsuKbg7npGADgFEl8bKt2.png"
     },
     {
+      "id": "tt41516374",
+      "type": "movie",
+      "name": "Alien Disclosure Day",
+      "releaseInfo": "",
+      "description": "A deep space mining ship returns to Earth carrying deadly alien stowaways. The aliens immediately launch a brutal attack on Earth. Now humanity must fight back, board the vessel, and destroy it before the planet is lost forever.",
+      "poster": "https://image.tmdb.org/t/p/w500/3H618SeumBUmIed19k3jpC4dDjM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kNJNk1bwlfgzAZLrKmqhXppCkOq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ne8i8tne13lq2yrrxTEAw52uVU5.png"
+    },
+    {
       "id": "tt42338585",
       "type": "movie",
       "name": "MYSTERY ARENA",
@@ -1153,7 +1173,7 @@
       "name": "Pretty Lethal",
       "releaseInfo": "",
       "description": "A troupe of ballerinas find themselves fighting for survival as they attempt to escape from a remote inn after their bus breaks down on the way to a dance competition.",
-      "poster": "https://image.tmdb.org/t/p/w500/znTPnXCK3lEQJgqXCvP7e5FUz6f.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/hlMc5wKqtCzkKPTRzg2SUwxeA2j.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/z3bzhmC0CPikWeerUkLO73YvGrC.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/rNF0Xv2GyqtVqSYfJ9xHuSMb3DV.png"
     },
@@ -1931,26 +1951,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/yphysF14qWFvrIbFVg3vEnbudwT.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ryA5uYC7mVZv9dEnAGvL9Iv8kVZ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/5r0Zo46uiUrUEizedOTl9CEdgAx.png"
-    },
-    {
-      "id": "tt38625398",
-      "type": "movie",
-      "name": "12 Hours in October",
-      "releaseInfo": "",
-      "description": "Inspired by the events of October 7, 2023, the film depicts the separate points of view of different characters as they face the terror and chaos of the first twelve hours of that fateful day.",
-      "poster": "https://image.tmdb.org/t/p/w500/uRI6pASQX30W1Jv8JEWVFh2Rya2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iMWiF9Bsap49MJrAdylo7VudBoh.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/14nGjnp72pv8HWFfXANMxB5gbaK.png"
-    },
-    {
-      "id": "tt37344163",
-      "type": "movie",
-      "name": "Timur",
-      "releaseInfo": "",
-      "description": "Follows the real-life international hostage crisis that took place in Mapenduma in 1996. The subsequent rescue operation was overseen by now-Indonesian President Prabowo Subianto.",
-      "poster": "https://image.tmdb.org/t/p/w500/53p7jzq79wwb8e0E5e99IDypwqS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aqIBmVNMLtENBgDppcnIdrQLOt4.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt37344163/img"
     }
   ]
 }
