@@ -774,7 +774,7 @@
       "id": "tt40856520",
       "type": "series",
       "name": "Adarsh Baal Vidyalaya",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//1XbcSqURUvhgu2nnoQRZ7cXmTsJ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//lTBg6l89GTF3r5AVmYe0souOUpW.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/KuURjmH4i9RXOp5ANocM4AiJy9.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt40856520/img",
       "description": "A relaxed principal tries to reform a failing public school, triggering a messy transformation as misfit teachers work to repair the system one lesson at a time.",
@@ -915,26 +915,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt28114822",
-      "type": "series",
-      "name": "Alliance",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//t9Og3WjlXcptadBFhLFJL3cSMDy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AeernvinPEq18chslga48UGitqr.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt28114822/img",
-      "description": "A competitive captive reality show blending high-stakes strategy, economy and psychological warfare. Sixteen celebrities are split into four teams, battling through physical and mental challenges to earn points-the only currency inside a mysterious HQ run by the System. Face the Ace's power, survive weekly votes, and rebuild alliances every reset.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:325913",
-      "type": "series",
-      "name": "What Would You Rather?: Decide to Survive",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//1YuZSZFU5KHSgaEnra7noMDCiFq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dWks7GPNW97w2uxQ4i0XhMezZGp.jpg",
-      "description": "Romesh Ranganathan hosts ten UK online stars playing Would You Rather for real. Fiendish dilemmas decide everything, from hilarious supersized games to how they eat and sleep. There's no right decision, but making the least worst choice could guarantee survival (in the game, not literally). You've played it hypothetically, now they're playing it for real, and only one will be crowned champion.",
-      "releaseInfo": "2026",
-      "logo": "https://image.tmdb.org/t/p/w500/895xlNdRDISIOe0hxH1uueMXlL8.png"
-    },
-    {
       "id": "tt33043892",
       "type": "series",
       "name": "Dexter: Resurrection",
@@ -942,6 +922,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/zmSrXguBz56KTnCR7Tvi5vLjjI1.png",
       "description": "Tomatometer 90%"
+    },
+    {
+      "id": "tt11041332",
+      "type": "series",
+      "name": "Yellowjackets",
+      "poster": "https://resizing.flixster.com/HFC3tGB1ElYpM9aHGWufgVMAmVw=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDJjOTcxMzUtYjE4YS00MDY2LWFmYWYtMTU2ODY1NWI1ODJlLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rNTY34G4jfaT7YUiSRFw8vtSOjG.png",
+      "description": "Tomatometer 91%"
     },
     {
       "id": "tt9340526",
@@ -1015,6 +1004,14 @@
       "description": ""
     },
     {
+      "id": "tt3609634",
+      "type": "series",
+      "name": "All Creatures Great and Small",
+      "poster": "https://resizing.flixster.com/j_-BthpAwnCEn7iYWETXUcXI3gc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjgxNzEzMi53ZWJw",
+      "background": "https://resizing.flixster.com/j_-BthpAwnCEn7iYWETXUcXI3gc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjgxNzEzMi53ZWJw",
+      "description": "Tomatometer 99%"
+    },
+    {
       "id": "tt33246591",
       "type": "series",
       "name": "The Assassin",
@@ -1024,12 +1021,13 @@
       "description": "Tomatometer 72%"
     },
     {
-      "id": "tt3609634",
+      "id": "tt13189134",
       "type": "series",
-      "name": "All Creatures Great and Small",
-      "poster": "https://resizing.flixster.com/j_-BthpAwnCEn7iYWETXUcXI3gc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjgxNzEzMi53ZWJw",
-      "background": "https://resizing.flixster.com/j_-BthpAwnCEn7iYWETXUcXI3gc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjgxNzEzMi53ZWJw",
-      "description": "Tomatometer 99%"
+      "name": "LOL - Last One Laughing Spain",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p19862424_b_v12_ak.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jaoGUoXicjJdVbkEz5rovvrZcis.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt13189134/img",
+      "description": ""
     },
     {
       "id": "tt28313387",
@@ -1038,15 +1036,6 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p25443665_b_v8_ac.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2KKDIwALX3HJWCjeDnvLa3Ag6ki.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ah6wYzvs50YeR5PpMUjWKCknako.png",
-      "description": ""
-    },
-    {
-      "id": "tt13189134",
-      "type": "series",
-      "name": "LOL - Last One Laughing Spain",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p19862424_b_v12_ak.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jaoGUoXicjJdVbkEz5rovvrZcis.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt13189134/img",
       "description": ""
     },
     {
@@ -1156,6 +1145,14 @@
       "description": ""
     },
     {
+      "id": "tt52595394",
+      "type": "series",
+      "name": "Hells Angels: At War",
+      "poster": "https://resizing.flixster.com/uwLALJevA80H9kU3TUm-1pvkak8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30992346_b_v12_aa.jpg",
+      "background": "https://resizing.flixster.com/uwLALJevA80H9kU3TUm-1pvkak8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30992346_b_v12_aa.jpg",
+      "description": ""
+    },
+    {
       "id": "tt1191056",
       "type": "series",
       "name": "The Real Housewives of New York City",
@@ -1170,14 +1167,6 @@
       "name": "Deadly Women 2.0",
       "poster": "https://resizing.flixster.com/Rz6XGEUUnMENsZLyJh0sI6I54zE=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34539872_b_v12_ab.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rjnc9guLqVYrTf3BDyoiO8JjrUe.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt52595394",
-      "type": "series",
-      "name": "Hells Angels: At War",
-      "poster": "https://resizing.flixster.com/uwLALJevA80H9kU3TUm-1pvkak8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30992346_b_v12_aa.jpg",
-      "background": "https://resizing.flixster.com/uwLALJevA80H9kU3TUm-1pvkak8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30992346_b_v12_aa.jpg",
       "description": ""
     },
     {
@@ -1198,12 +1187,12 @@
       "description": ""
     },
     {
-      "id": "tt0795129",
+      "id": "tt0133302",
       "type": "series",
-      "name": "House Hunters International",
-      "poster": "https://resizing.flixster.com/7fnwVmYx1uQWdRK_IXY7sn7G11Y=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185817_b_v12_db.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/q0zY5AbqOhCghYWWwzpfT7dhcfb.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3ClRDwDNP8OOID7MCbZOvcyYKpv.png",
+      "name": "Frontline",
+      "poster": "https://resizing.flixster.com/rKSOsTWHSzqHqRzZMzhc0PrGDO4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184043_b_v12_af.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4Nbq8ARdNjZsurfuPjnCBRRXKnA.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3jkdZd4on9WASY3crXAXckSA06i.png",
       "description": ""
     },
     {
@@ -1216,21 +1205,12 @@
       "description": ""
     },
     {
-      "id": "tt0133302",
+      "id": "tt0795129",
       "type": "series",
-      "name": "Frontline",
-      "poster": "https://resizing.flixster.com/rKSOsTWHSzqHqRzZMzhc0PrGDO4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184043_b_v12_af.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4Nbq8ARdNjZsurfuPjnCBRRXKnA.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3jkdZd4on9WASY3crXAXckSA06i.png",
-      "description": ""
-    },
-    {
-      "id": "tt35769369",
-      "type": "series",
-      "name": "Chitose Is in the Ramune Bottle",
-      "poster": "https://resizing.flixster.com/X1diCRnVV34EshufbYiIZgoifKI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30888135_b_v8_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4BE1aoCu5mCG3ZJ7alNDQkB3oK4.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ukWiOIWceHNGiS81CurwkfOSwWc.png",
+      "name": "House Hunters International",
+      "poster": "https://resizing.flixster.com/7fnwVmYx1uQWdRK_IXY7sn7G11Y=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185817_b_v12_db.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/q0zY5AbqOhCghYWWwzpfT7dhcfb.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3ClRDwDNP8OOID7MCbZOvcyYKpv.png",
       "description": ""
     },
     {
@@ -1240,6 +1220,15 @@
       "poster": "https://resizing.flixster.com/B0YefldnrcT8Hd46Bt3Q6R8Nvg8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14519968_b_v12_ag.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/o5HFD1RbugnCc1TTAWI3TJrp4ix.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ou6IuSAcQxr5qIdZfv7jqfVJZEo.png",
+      "description": ""
+    },
+    {
+      "id": "tt35769369",
+      "type": "series",
+      "name": "Chitose Is in the Ramune Bottle",
+      "poster": "https://resizing.flixster.com/X1diCRnVV34EshufbYiIZgoifKI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30888135_b_v8_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4BE1aoCu5mCG3ZJ7alNDQkB3oK4.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ukWiOIWceHNGiS81CurwkfOSwWc.png",
       "description": ""
     },
     {
@@ -1331,14 +1320,6 @@
       "description": ""
     },
     {
-      "id": "tt43396977",
-      "type": "series",
-      "name": "Late Night Law",
-      "poster": "https://resizing.flixster.com/CLIUpxAFXkmzQaC5bUAbWMoZ2js=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33060555_b_v12_ac.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nNZcmKcDtR3pexbFIc8jhqoAyHh.jpg",
-      "description": ""
-    },
-    {
       "id": "tt0200325",
       "type": "series",
       "name": "Antiques Roadshow",
@@ -1354,6 +1335,14 @@
       "poster": "https://resizing.flixster.com/-FMPV8D-0pP560fAUEZ48ykXKew=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33995668_i_v8_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6tdkrWkbHlNZ8ZGn5blye4KTm57.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/vuetBPAN3TGi4XsRSsgiM6GV2F8.png",
+      "description": ""
+    },
+    {
+      "id": "tt43396977",
+      "type": "series",
+      "name": "Late Night Law",
+      "poster": "https://resizing.flixster.com/CLIUpxAFXkmzQaC5bUAbWMoZ2js=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33060555_b_v12_ac.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nNZcmKcDtR3pexbFIc8jhqoAyHh.jpg",
       "description": ""
     },
     {
@@ -1407,15 +1396,6 @@
       "poster": "https://resizing.flixster.com/HcRycUeGD1XHeYrBVtGdpEWZWR0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185958_b_v12_am.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/AqrHCKseQYMcdrMxFtCMYj56wUD.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/wtNDQ8RlApxBDefa7r7Fzn8mHlw.png",
-      "description": ""
-    },
-    {
-      "id": "tt19868830",
-      "type": "series",
-      "name": "Pupstruction",
-      "poster": "https://resizing.flixster.com/n4uK0kACoJyUM1yBXngZtgwG2Q8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p24696928_b_v12_ba.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f9iKdNLMbL2VFKtMlIz3pkzjKcT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/eaOKv0AV9rEHLSTF2s9tsXaNZJs.png",
       "description": ""
     },
     {

@@ -979,21 +979,21 @@
       "releaseInfo": "2022"
     },
     {
-      "id": "tt0068120",
-      "type": "series",
-      "name": "The Price Is Right",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183911_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/p0umYdTa7csDT9SkZX8DD52Sy4a.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/o6q4702ze6nvWJUn9nMWEkQZdWY.png",
-      "description": ""
-    },
-    {
       "id": "tt0069658",
       "type": "series",
       "name": "The Young and the Restless",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183904_b_v12_ai.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9abMIArcm95q0CtTOTZnLdUIoSm.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/7kDWTV2oeNucKzSjyURtuoq7iFh.png",
+      "description": ""
+    },
+    {
+      "id": "tt0068120",
+      "type": "series",
+      "name": "The Price Is Right",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183911_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/p0umYdTa7csDT9SkZX8DD52Sy4a.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/o6q4702ze6nvWJUn9nMWEkQZdWY.png",
       "description": ""
     },
     {
@@ -1103,6 +1103,24 @@
       "description": ""
     },
     {
+      "id": "tt0239195",
+      "type": "series",
+      "name": "Survivor",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p187348_b_v12_by.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1oaj0RL4cM0WuUQJUuarpVWrhb0.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rKebE7JhuVrixfQoN695u44hX5F.png",
+      "description": ""
+    },
+    {
+      "id": "tt10752770",
+      "type": "series",
+      "name": "Tyler Perry's Sistas",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p17380108_b_v13_an.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ehLvLgBKq5mK5qYBNMmhLtg8dO9.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xe0j1IJNdsIP3qusjTNEETR6NB9.png",
+      "description": ""
+    },
+    {
       "id": "tt7491982",
       "type": "series",
       "name": "FBI",
@@ -1119,6 +1137,24 @@
       "background": "https://image.tmdb.org/t/p/w1280/faxI8ewOUkQRy4z4vwP6kci8Ilk.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/enUFBYILCUcrvtEg6EJXu37V0vR.png",
       "description": "Tomatometer 63%"
+    },
+    {
+      "id": "tt6594882",
+      "type": "series",
+      "name": "Blippi",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34328176_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2LHDsO6R64yy7CeC7LgKznyS0F6.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/q4qyDpjPsnssYjK1sTzc83ekkTs.png",
+      "description": ""
+    },
+    {
+      "id": "tt0271894",
+      "type": "series",
+      "name": "48 Hours",
+      "poster": "https://resizing.flixster.com/D9_1pnMOVOcmeQAjUibl_YuPR2o=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNmRlMzJhYmMtNzU3NC00MDE5LWEzNGItYzY3NjE1OTdjMDdkLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/dsf201EcCENveE99OHK6vwYgekn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zr0wxKDkqtBviBTFTDAdHjYWHD8.png",
+      "description": ""
     },
     {
       "id": "tt10521222",
@@ -1174,6 +1210,15 @@
       "description": ""
     },
     {
+      "id": "tt0285335",
+      "type": "series",
+      "name": "The Amazing Race",
+      "poster": "https://resizing.flixster.com/F_n3EtrCz13E9lVy5Fper292GiI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p188109_b_v12_aq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mSkisNewxu55Ivar5EubhcIuoqn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/c4eB0vUciffD2ukqLcdldBnq0Jt.png",
+      "description": ""
+    },
+    {
       "id": "tt4781664",
       "type": "series",
       "name": "48 Hours on ID",
@@ -1225,6 +1270,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/zQd9MXHkpm1ARY4WAvKkrjp1dRH.png",
       "description": "Tomatometer 48%"
+    },
+    {
+      "id": "tt13875494",
+      "type": "series",
+      "name": "Tracker",
+      "poster": "https://resizing.flixster.com/fZpzTPZeYMfGdTcMV14ZXVjrPRw=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p23665385_b_v12_al.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/RgoTGiL5ElOWDLuXEiD1Qph5Io.png",
+      "description": ""
     },
     {
       "id": "tt33270224",

@@ -28,6 +28,15 @@
       "logo": "https://images.metahub.space/logo/medium/tt37543981/img"
     },
     {
+      "id": "tt51547785",
+      "type": "movie",
+      "name": "The Faithful Gathering",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt51547785/img",
+      "background": "https://image.tmdb.org/t/p/w1280/gRpWVmb5biD2nkBLy9rxnhSvupk.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt51547785/img"
+    },
+    {
       "id": "tt45862036",
       "type": "movie",
       "name": "Another Disaster Holiday",
@@ -250,14 +259,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt32213169/img",
       "background": "https://image.tmdb.org/t/p/w1280/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/mCfaqYhkDzWKqijmIGWFwtSyllY.png"
-    },
-    {
-      "id": "tt28611844",
-      "type": "movie",
-      "name": "Willem Dafoe",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt28611844/img",
-      "background": "https://image.tmdb.org/t/p/w1280/73p8YbeKPZJn46sAmlBF7orWR6E.jpg"
     },
     {
       "id": "tt14413964",

@@ -54,15 +54,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/4HGguU2fNzhw3GRa1KQ6vGiHLWB.jpg"
     },
     {
-      "id": "tt36408401",
-      "type": "movie",
-      "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36408401/img",
-      "background": "https://image.tmdb.org/t/p/w1280/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kzuF8jo49x9a1dqQYPOqvfC9t1x.png"
-    },
-    {
       "id": "tt18351090",
       "type": "movie",
       "name": "Perfect Liars",
@@ -133,6 +124,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt17497130/img",
       "background": "https://image.tmdb.org/t/p/w1280/thKVLeS5rgEJzT40FiYFBRl0r3t.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt17497130/img"
+    },
+    {
+      "id": "tt38686316",
+      "type": "movie",
+      "name": "Ghost Soldier",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt38686316/img",
+      "background": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wLNBiQT6kWvp6vfFGl4dNfel8vp.png"
     },
     {
       "id": "tt38793125",
@@ -304,15 +304,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt37971717/img",
       "background": "https://image.tmdb.org/t/p/w1280/7AArZYRp6zGtbvSbbqoHn9xFp0L.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/eUfI2sn6ZYlKfjFxNY7EKIGJIa9.png"
-    },
-    {
-      "id": "tt27541205",
-      "type": "movie",
-      "name": "Queen at Sea",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt27541205/img",
-      "background": "https://image.tmdb.org/t/p/w1280/308iVAhH5ByQb0wvaJmY3o79apn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gOrMK0GTcNVLB9fnLpUU476fgUS.png"
     },
     {
       "id": "tt37020296",
