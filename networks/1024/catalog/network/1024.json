@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:346854",
+      "name": "Merikutty Joseph Case",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/671yCKBW6BDSt0zpTTIHIX0uOSO.jpg",
+      "type": "series",
+      "releaseInfo": "24-12-2026",
+      "description": "A young police clerk in Thalassery is tasked with closing the case file of a dead elderly couple, only to find odd gaps that point to a hidden past."
+    },
+    {
       "id": "tmdb:346996",
       "name": "30Dishes Bangkok",
       "type": "series",
@@ -16,7 +24,7 @@
     },
     {
       "id": "tmdb:344608",
-      "name": "Holey Moley - Mini Golf Extreme",
+      "name": "Holey Moley - Minigolf Extreme",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4GK1xEYgucGelHlzJgFw3xoLGF9.jpg",
       "type": "series",
       "releaseInfo": "18-12-2026",
@@ -45,14 +53,6 @@
       "type": "series",
       "releaseInfo": "07-12-2026",
       "description": ""
-    },
-    {
-      "id": "tmdb:337803",
-      "name": "THE WATCH: America’s Nuclear Mission",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3XLfonbaBuEDjw6lG0WAZ56LXBb.jpg",
-      "type": "series",
-      "releaseInfo": "06-12-2026",
-      "description": "THE WATCH: AMERICA'S NUCLEAR MISSION is the first television series in history to film inside the ultra-secret world of the U.S. military's global nuclear deterrence mission."
     },
     {
       "id": "tmdb:344736",
@@ -93,6 +93,14 @@
       "type": "series",
       "releaseInfo": "01-12-2026",
       "description": "The highlight of the pre-Christmas season: the Comedy Advent Calendar! 24 little doors, each featuring one of Germany’s funniest minds—and every single one of them has a huge Christmas surprise in store. Riding on their sleigh, Michelle Hunziker and Hazel Brugger travel from one door to the next."
+    },
+    {
+      "id": "tmdb:337803",
+      "name": "The Watch: America's Nuclear Mission",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3XLfonbaBuEDjw6lG0WAZ56LXBb.jpg",
+      "type": "series",
+      "releaseInfo": "01-12-2026",
+      "description": "The first television series in history to film inside the ultra-secret world of the U.S. military's global nuclear deterrence mission."
     },
     {
       "id": "tmdb:337600",
@@ -629,6 +637,14 @@
       "description": "Follows Grylls as he takes the cast of The Chosen, as well as series creator Dallas Jenkins, on adventures in the wilderness."
     },
     {
+      "id": "tmdb:331731",
+      "name": "Gladiators - Die Show der Giganten",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bqpsrmSltcerqoUgntM5VX5BpI3.jpg",
+      "type": "series",
+      "releaseInfo": "06-08-2026",
+      "description": "\"Gladiators – The Show of Giants,\" hosted by Laura Wontorra and Jan Köppen with commentary by Frank Buschmann, is a spectacular test of strength in which 17 gladiators face off against formidable professionals in action-packed games! Who will be crowned the Gladiators champion?"
+    },
+    {
       "id": "tmdb:283297",
       "name": "Sterling Point",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cThLWEGs6BEqY0QZMbU4FAeWwPT.jpg",
@@ -779,14 +795,6 @@
       "type": "series",
       "releaseInfo": "01-07-2026",
       "description": "Before Elle Woods was a fish-out-of-water at Harvard, we meet her in 1995 in the tumultuous waters of high school where she encounters tricky friendships, forbidden romance, and questionable fashion choices. In this unexpected chapter of her adolescence, we learn about the experiences that shaped Elle into the iconic young woman we've come to know and love."
-    },
-    {
-      "id": "tmdb:326568",
-      "name": "Kraken: The Black Book of Hours",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dUXjK9jKXXamGAOlYWo0cIrOn9Q.jpg",
-      "type": "series",
-      "releaseInfo": "27-06-2026",
-      "description": "A crime series based on the bestseller *The Black Book of Hours* by Eva García Sáenz de Urturi. Kraken receives a mysterious phone call ordering him to track down a rare, valuable book; if he fails, his mother will be killed. The problem, however, is that his mother has been dead for decades. Together with his inseparable partner Esti, he must solve a complex case filled with suspense, action, and emotion."
     }
   ]
 }

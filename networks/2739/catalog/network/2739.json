@@ -58,7 +58,7 @@
     },
     {
       "id": "tmdb:316752",
-      "name": "About Us",
+      "name": "Somos así",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/p9dfUH3jSgdpVzrwdGZtBG1TADS.jpg",
       "type": "series",
       "releaseInfo": "18-11-2026",
@@ -87,14 +87,6 @@
       "type": "series",
       "releaseInfo": "10-11-2026",
       "description": "A true-crime series and podcast hosted by actress Niecy Nash-Betts and her daughter, Dia La Ren Nash."
-    },
-    {
-      "id": "tmdb:341667",
-      "name": "Lilas Dreams & Memories",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bJiiC6sbazrnlZJNnewOjg1ofQP.jpg",
-      "type": "series",
-      "releaseInfo": "07-11-2026",
-      "description": "Singer-songwriter Rira Ikuta travels to Salt Lake City—the iconic setting of *High School Musical*, a film that significantly influenced her artistic career—and then to Los Angeles, home to the world’s very first Disneyland. This travel and music documentary follows her as she pursues new dreams as an artist."
     },
     {
       "id": "tmdb:279246",
@@ -182,14 +174,6 @@
       "type": "series",
       "releaseInfo": "30-09-2026",
       "description": "A brutal chase for survival across a vast battlefield where no one can be trusted and only the last one standing wins."
-    },
-    {
-      "id": "tmdb:272130",
-      "name": "Addicted",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/89uZ2R7XQ0oZbHVBPySRjWkHUzi.jpg",
-      "type": "series",
-      "releaseInfo": "30-09-2026",
-      "description": "Each character’s unbreakable addiction stems from unresolved life issues. To avenge herself against the scumbag WANG Fei-Peng, Casey ZHANG quietly approaches his alcohol-addicted wife, YANG Man-ru. Unexpectedly, they become close friends despite their age difference and embark on a path of drug abuse. Anti-narcotics officer CHEN Qi-ming, while investigating the case, reunites with his first love, YANG Man-ru. Their unresolved feelings lead to his guilt and struggle. Their obsessive attachments, akin to addiction, drag them into their own abysses."
     },
     {
       "id": "tmdb:335571",
@@ -318,6 +302,22 @@
       "type": "series",
       "releaseInfo": "29-07-2026",
       "description": "A competitive mystery-variety series fusing deduction, role-play, and entertainment. Each episode drops the cast into a murder case as characters who gather clues, hold secret talks, and complete the story themselves—from the opening crime through character intros, clue rounds, interviews, a final vote, and the ending."
+    },
+    {
+      "id": "tmdb:317374",
+      "name": "Locker Diaries: Descendants",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2gqUrmVrgmmbghymywdpzPFw2as.jpg",
+      "type": "series",
+      "releaseInfo": "25-07-2026",
+      "description": "Glimpse the drama happening in the school hallways of Auradon Prep and discover the secret adventures that unfold."
+    },
+    {
+      "id": "tmdb:324434",
+      "name": "Soy Luna: Let's Roll Again",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bxVoTkGOLPYqjA4sAcxPMgspDSz.jpg",
+      "type": "series",
+      "releaseInfo": "24-07-2026",
+      "description": "After an accident that sidelined her, Luna returns to her beloved Jam & Roller. Putting on her skates again won't be easy, especially when a hidden villain's plan starts to complicate her life. She'll also face a dilemma, torn between old flames. Amidst songs, adventures, and reunions with friends, Luna will have to overcome many obstacles to fulfill her dream."
     },
     {
       "id": "tmdb:328337",
