@@ -313,14 +313,6 @@
       "description": "A competitive mystery-variety series fusing deduction, role-play, and entertainment. Each episode drops the cast into a murder case as characters who gather clues, hold secret talks, and complete the story themselves—from the opening crime through character intros, clue rounds, interviews, a final vote, and the ending."
     },
     {
-      "id": "tmdb:317374",
-      "name": "Locker Diaries: Descendants",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2gqUrmVrgmmbghymywdpzPFw2as.jpg",
-      "type": "series",
-      "releaseInfo": "25-07-2026",
-      "description": "Glimpse the drama happening in the school hallways of Auradon Prep and discover the secret adventures that unfold."
-    },
-    {
       "id": "tmdb:324434",
       "name": "Soy Luna: Let's Roll Again",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bxVoTkGOLPYqjA4sAcxPMgspDSz.jpg",
@@ -790,14 +782,6 @@
       "type": "series",
       "releaseInfo": "08-10-2025",
       "description": "Between 1995 and 2001 in southern France, a teenage girl vanishes and three young women are murdered—sparking a relentless manhunt that will haunt detective Flore Robin and the Perpignan police for years."
-    },
-    {
-      "id": "tmdb:224699",
-      "name": "Habibi Baba Boom",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/msWp7FYxHoNfZOKW1oVz5tAtYkO.jpg",
-      "type": "series",
-      "releaseInfo": "01-10-2025",
-      "description": "38-year-old Sami navigates life with unparalleled optimism: by day, he works as a cleaner in a snack bar, but in the evening, he puts on a suit and pretends to his daughter, Isa, that he is still employed as a tax consultant. He lost that job due to a misstep—an incident that now also compels him to attend weekly group therapy sessions for anger management."
     }
   ]
 }
