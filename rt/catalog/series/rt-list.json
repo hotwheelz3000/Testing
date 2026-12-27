@@ -1,6 +1,202 @@
 {
   "metas": [
     {
+      "id": "tt52829160",
+      "type": "series",
+      "name": "Overkill: What Happened to Todd Stermer?",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//zccrDxyGI2Jb2iVNXRk3wzXHdSm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AgHgwB0Ma11LOaKuBRHXqKhOKax.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/n51L8jvOnHpVS46h4VpAaUabSdK.png",
+      "description": "A family in turmoil. Suspicion at every turn. And a house divided. When a beloved husband is burned alive, his wife swears it’s an accident, and the family is left bitterly torn apart over who’s to blame.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt49910378",
+      "type": "series",
+      "name": "The Circle",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//2y0LB12EE1QMu6nuFVgGjj6dVAb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dwh5ZBvqyI4gK7ewSH2Zp5nuGPz.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/aoIibiG3Y1Wf5qkaeySMY6twLwE.png",
+      "description": "This social experiment brings together everyday players and celebrities to compete side by side in a game of popularity where identity is ever-changing, and anyone can be anyone. Filmed in real time, the series gives viewers exclusive access as twists and player ratings unfold, with audience votes shaping the game. This fresh take supercharges the original's signature mix of strategy and deception into an addictive experience built for today's always-on audience.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt42006761",
+      "type": "series",
+      "name": "The Secret Lives of Mormon Wives: Orange County",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//rEcJkRhfs663zsjWCJhtsbRWv7g.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5EHptJkOkxSUu03F9bqMUXMI4Co.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hQabjplPfQFGcjRdKzxbtrqGThC.png",
+      "description": "A new group of dynamic young mothers in Orange County collide in a community where beliefs are not just their religion; they are their identity. While some defend their way of life, fighting against modernity, others embrace change, becoming a platform to disrupt the status quo. Scandals and secrets will be revealed, facades will crumble, and families and friendships will change forever on both sides of the battlefield as this group of strong, game-changing influencers comes together to build their answer to #MomTok.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:344244",
+      "type": "series",
+      "name": "Mother Knows Murder with Niecy Nash-Betts & Dia La Ren",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//blOAThUGMLYPjkSgTh2hT2z0PrK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ruT89BEu84p67coW3iLQxgzxPgS.jpg",
+      "description": "A true-crime series and podcast hosted by actress Niecy Nash-Betts and her daughter, Dia La Ren Nash.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt50135019",
+      "type": "series",
+      "name": "Get Huge: Looksmaxxing to Death",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//9qODvXSjoQmRKU9Xp24Oiucv9aZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ddJt3lGs2vMzvXY4Nb7xbvTfJ3Q.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7eNUMvQELYVydcjwhxDavtUW1dK.png",
+      "description": "An unflinching portrait of masculinity in the influencer age, where extreme biohacking, online performance and a series of suspicious deaths converge.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt33398233",
+      "type": "series",
+      "name": "The Well",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//oPkabCdepLRtoVZSLrhuZbMpfce.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nRTLOJJy07Wc28OYE7VXl89gYBt.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hzK81dq2owAuTdn7fReyhEvY0Zk.png",
+      "description": "Before an aging serial killer on death row takes his secrets to the grave, a team of detectives in California's rural Central Valley are thrust back into the decades-old \"Speed Freak Killers\" mystery. Guided by one of the killers himself, the female-led team hunts for undiscovered victims and seeks atonement for their department's past mistakes.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:345281",
+      "type": "series",
+      "name": "All's Fair Official Podcast",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//6ttzTqp1VcZLN99gf0iW7M3ndmR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qKgv9jq519aFCTuv9OduaCA9UMQ.jpg",
+      "description": "Katz talks with cast and crew about season 2's plots, clothes, and set stories",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:334708",
+      "type": "series",
+      "name": "Desperately Devoted",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//oxYZkiHFTSvSecYcJU03tTJ1uuD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7NZgezdhx8PJN6eqG8QA4Rpel0T.jpg",
+      "description": "Teri Hatcher reunites with her former on-screen daughter Andrea Bowen and her real-life daughter Emerson Tenney to revisit Desperate Housewives, reflecting on its most memorable storylines, characters and behind-the-scenes moments.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt42007258",
+      "type": "series",
+      "name": "The Mob",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//p7Z3iK7g3ZEOm60h121fvtDmA3f.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jPah9SEWeBCXQwyKqoMdQp7tqci.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fYPMz1VhqgmaQ5ZIJtSqDDKxQlQ.png",
+      "description": "Celebrities compete in mob-themed challenges at an Italian villa for $250,000. They elect a don who controls eliminations and prize money. As power demands loyalty, contestants must decide whether to support the don or overthrow them.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt48356732",
+      "type": "series",
+      "name": "Swipe Right on the Devil",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//oW8Bz7jYpJ6Z7IktvXMym9hdgci.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/u0ySQwafNWcUswOSeHU5dGOn8sf.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6be27XnXM6yNk63W4C4NLkYZmrS.png",
+      "description": "Revisits the 2017 murder of 24-year-old Sydney Loofe, who disappeared and was later found dead after going on a Tinder date with Bailey Boswell.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt21952924",
+      "type": "series",
+      "name": "Phony",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//iCyQc8cSSHkxUHbkvzbC77owALt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/roUD5m2nj6k88azMFsiqBae29cr.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xqc5IeHc6TzT1uvNZ1CCNIiTeNC.png",
+      "description": "After waking up from a freak car accident, Sonny discovers that his mother has been replaced by an impostor.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:338577",
+      "type": "series",
+      "name": "Cold Case Files: Murder in Paradise",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//hKmfZM9QoAEKCfRZxmYQ2FOEEZy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cQNsg08iI03OcLIdGyMOXLD6X2h.jpg",
+      "description": "From the beaches of Puerto Rico, the islands of Florida, and the coastal playgrounds of California and Mexico, this series uncovers cases where relationships turn deadly, fortunes are at stake, and the truth is often buried beneath money, influence, and silence.",
+      "releaseInfo": "2026",
+      "logo": "https://image.tmdb.org/t/p/w500/qi7Dr3zuHqRAvg0xCOi8caLdHdv.png"
+    },
+    {
+      "id": "tmdb:334709",
+      "type": "series",
+      "name": "Fake Doctors, Real Friends with Zach and Donald",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//rBL04exdInHWTlcoqCVIrXcCm2a.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rU4lK4aFt3aDuODpxP4gIMTzqyi.jpg",
+      "description": "Scrubs stars and longtime friends Zach Braff and Donald Faison revisit the beloved hospital comedy episode by episode, sharing behind-the-scenes stories, memories from the set and conversations with cast members and fans.",
+      "releaseInfo": "2026",
+      "logo": "https://image.tmdb.org/t/p/w500/5jSsBupNxkiVqTUKaOt6PvpPnxr.png"
+    },
+    {
+      "id": "tmdb:334707",
+      "type": "series",
+      "name": "American Horror Story Official Podcast",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//8ustmzB6e36Frm3X3skX0iN2Q85.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AiQChzQHbqDPeo6hiJq8fnjruq9.jpg",
+      "description": "Go deeper into the terrifying world of American Horror Story: 13 as each new episode is unpacked through discussions of its biggest twists, returning characters, hidden details and the stories behind the season’s latest nightmares.",
+      "releaseInfo": "2026",
+      "logo": "https://image.tmdb.org/t/p/w500/4wdhfJ04iWPFJNhhIfTbVTjB6Ko.png"
+    },
+    {
+      "id": "tmdb:334715",
+      "type": "series",
+      "name": "Thanks Dad with Ego Nwodim",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//yAwVbaFO4HsfQDm0kgoKIU8yVn8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tR3SL1ddL5wLJiySOlklW5aQMzw.jpg",
+      "description": "Ego Nwodim sits down with comedians, actors, musicians, athletes and other guests for funny and heartfelt conversations about fathers, family, mentorship and the people who helped shape their lives.",
+      "releaseInfo": "2026",
+      "logo": "https://image.tmdb.org/t/p/w500/vmRY6gR6CsGtFQyRpoIximuLyxr.png"
+    },
+    {
+      "id": "tmdb:334710",
+      "type": "series",
+      "name": "StraightioLab",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//3l8Irngoc6kk3ysViPbDEZsqByr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4yrCQA1vogPqaeqrpw0O13u29wg.jpg",
+      "description": "Comedians George Civeris and Sam Taggart hilariously examine the strange universe of “straight culture,” treating everything from gender reveals and fraternities to the military and themed restaurants like mysterious sociological phenomena.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:334054",
+      "type": "series",
+      "name": "The Scream Murder: A True Teen Horror Story Podcast",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//c1dCQ9ge4Kj9z8LSjLms7KC5AYc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uhFOznwVV8E3ReL4pDgkBjeCw5z.jpg",
+      "description": "Scream Murder: A True Teen Horror Story producers Pat Rogers and Conor McCarthy take a deeper look at the killing of 16-year-old Cassie Stoddart. On a Friday, she went to her aunt’s house to dogsit. Sunday, she was found dead, stabbed 30 times. A murder plot too shocking to believe, except it was all recorded. With exclusive access, and never-before-seen interviews, Pat and Conor take an unprecedented deep dive into the search for Cassie's killer as teenage insecurities and horror movies contort into something terrible.",
+      "releaseInfo": "2026",
+      "logo": "https://image.tmdb.org/t/p/w500/eERejYIELibDydErtgHbwZqKJ7d.png"
+    },
+    {
+      "id": "tt45372557",
+      "type": "series",
+      "name": "The UnBelievable:  Encounters with Dan Aykroyd",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//8NF55AAaXUMEj8pQxffyHopoXWW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g65aoUJMzbsu7M7MCbnY7VnJz9c.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3wKvtJT3DfeR9VrNrknYVDuXkSz.png",
+      "description": "What happens when an ordinary day takes a truly extraordinary turn? Dan Aykroyd dives into history's strangest brushes with the unexplained—from alleged alien abductions and cryptid sightings to haunted houses, ghostly visitors, and demonic possessions. Whether you call them impossible, paranormal, or just plain weird, these are the encounters that left witnesses rattled, investigators scratching their heads, and skeptics wondering if there might be more out there than we can explain.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt44842745",
+      "type": "series",
+      "name": "Welcome to the Family: The Murder of Dan Markel",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//5EtHGrVmuFmfaVdRJbvpjkqN4vd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oLsJziZaI6gCUhAJOfGdDmlZM3U.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/njX7yYtzO6fS1LvBBPJivZz2ov1.png",
+      "description": "How far would you go for your family? The brutal murder of a prominent law professor in Tallahassee, Florida reveals the dark secrets of a wealthy family. A series of larger-than-life suspects leads to a mind-bending story of a murder-for-hire-plot, a messy custody battle, ex-lovers – and family dentistry. With exclusive access to those at the center of this extraordinary story, many of whom have never spoken before, this is the definitive telling of a case which took 11 years to solve.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt42007275",
+      "type": "series",
+      "name": "The Girls: A Khloé Kardashian Project",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//8P12ytuz41DKCBSpjX3Ntev177Z.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3wbETP2ujDBQ1GdajfVwTDJTKoe.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/79NCHHxpuiOV02wlkypJgU3WBfN.png",
+      "description": "They're building empires. They're building families. They're always unfiltered. Welcome to The Girls, where Khloé Kardashian's inner circle of real-life besties are raising babies, running businesses, and surviving brutally honest group chats. From surprise proposals to solo parenting, glam getaways to growing pains, this is the new era of reality TV where the chaos is couture — and the bonds are unbreakable.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:331877",
       "type": "series",
       "name": "Disney+ Hulu Throwbacks Podcast",
@@ -780,6 +976,33 @@
       "releaseInfo": "2024"
     },
     {
+      "id": "tt0096697",
+      "type": "series",
+      "name": "The Simpsons",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183872_b_v12_ap.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8HHJUncPJ30rmYAuSRYjHpz2B3R.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/heDwFJx51IiBSJtjA1JYcWOXy7M.png",
+      "description": ""
+    },
+    {
+      "id": "tt21376524",
+      "type": "series",
+      "name": "Animal Control",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p23199865_b_v12_ak.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xpUndYidC1kECwQ2JJZR3bdL2Et.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uGO1xGZNiNhBWMAIAwMAcijg3zJ.png",
+      "description": ""
+    },
+    {
+      "id": "tt23469464",
+      "type": "series",
+      "name": "Universal Basic Guys",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27386872_b_v12_ah.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6RPSHN0AGd0fMPS3YxJUjQh3TqI.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/c6Fw8ixtDwPPfk13WSv1nYAbsYs.png",
+      "description": ""
+    },
+    {
       "id": "tt0409591",
       "type": "series",
       "name": "Naruto",
@@ -991,39 +1214,12 @@
       "description": ""
     },
     {
-      "id": "tt0096697",
-      "type": "series",
-      "name": "The Simpsons",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183872_b_v12_ap.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8HHJUncPJ30rmYAuSRYjHpz2B3R.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/heDwFJx51IiBSJtjA1JYcWOXy7M.png",
-      "description": ""
-    },
-    {
-      "id": "tt21376524",
-      "type": "series",
-      "name": "Animal Control",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p23199865_b_v12_ak.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xpUndYidC1kECwQ2JJZR3bdL2Et.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uGO1xGZNiNhBWMAIAwMAcijg3zJ.png",
-      "description": ""
-    },
-    {
       "id": "tt9170070",
       "type": "series",
       "name": "90 Day Fiancé: The Other Way",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p16849332_b_v12_cc.jpg",
+      "poster": "https://resizing.flixster.com/Tp75vUG97ydh1Ajf71_QhYDGFH4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p16849332_b_v12_cc.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9jmxvWOt5xTjrJ03FNmViZCuZ5f.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/hL4QYq289eNRwMgRhNmkjhJrEmY.png",
-      "description": ""
-    },
-    {
-      "id": "tt23469464",
-      "type": "series",
-      "name": "Universal Basic Guys",
-      "poster": "https://resizing.flixster.com/1KMRao268QMK1G3hs5v9G4feRZU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27386872_b_v12_ah.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6RPSHN0AGd0fMPS3YxJUjQh3TqI.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/c6Fw8ixtDwPPfk13WSv1nYAbsYs.png",
       "description": ""
     },
     {
@@ -1104,15 +1300,6 @@
       "poster": "https://resizing.flixster.com/RNX5esAxrJ5f-LxA9dWYLIWVMHE=/164x246/v2/https://resizing.flixster.com/KlUdhnDFyolHV1_Xlm1MWRuH9OE=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYThmMThjNjEtN2QxNy00OGIwLWJlZDctMzk3ZjZlMTY1MTQ0LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/7CvmnHAVxhDbYE7jPp0PbKunqqs.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4cQRRcQJuAtCyFJJXzrea4QyEQ3.png",
-      "description": ""
-    },
-    {
-      "id": "tt9581768",
-      "type": "series",
-      "name": "The Circle",
-      "poster": "https://resizing.flixster.com/R9VveV-QJzBL3qnII4PVXMa_ROk=/164x246/v2/https://resizing.flixster.com/p8WzCsYY4kgY6Vc1JMElljfXb60=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZmQyY2Q0YWUtNWJmMi00YWRjLWE5OTYtOTU3OGU0ZGM2ZDE1LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/9RvOSdK6oHbTZmGswApOziC0zc8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mgIcMlLLPJnhIOCBw9J32t3jdXk.svg",
       "description": ""
     },
     {
@@ -1526,15 +1713,6 @@
       "description": ""
     },
     {
-      "id": "tt21952924",
-      "type": "series",
-      "name": "Phony",
-      "poster": "https://resizing.flixster.com/_slSIRtEZkcOBDToAusnSV09rcY=/164x246/v2/https://resizing.flixster.com/wU-DefTh1TcB-29vods17LDZa9k=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzg0NjFhNjUtMTdmNy00YmFiLThmY2QtYjgxYzY0YjFmMzc0LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/roUD5m2nj6k88azMFsiqBae29cr.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xqc5IeHc6TzT1uvNZ1CCNIiTeNC.png",
-      "description": "Tomatometer 95%"
-    },
-    {
       "id": "tt26748321",
       "type": "series",
       "name": "Doc",
@@ -1666,167 +1844,6 @@
       "poster": "https://resizing.flixster.com/PN1OawgR0qN3vlkw25_vPfBUFqU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p16204845_b_v12_bg.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qVESbDzDAfIc73XxjQ2R2b1iIfL.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/myaNkgR2F0zLR8reUvpPnXBmgsW.png",
-      "description": ""
-    },
-    {
-      "id": "tt1091909",
-      "type": "series",
-      "name": "Murdoch Mysteries",
-      "poster": "https://resizing.flixster.com/utEupHURX-BiH6bzMhHwqPpCPzw=/164x246/v2/https://resizing.flixster.com/4S3brBN5haulc9OWeBE5gqSCiQ0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjg1NTE5My53ZWJw",
-      "background": "https://image.tmdb.org/t/p/w1280/hYmHyUlJMQgeazELoHnORrEQ0vE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/tKbdpkoTIvlDesStmxBDaLf77Oi.png",
-      "description": ""
-    },
-    {
-      "id": "tt4508624",
-      "type": "series",
-      "name": "My Lottery Dream Home",
-      "poster": "https://resizing.flixster.com/zMRvjets6FIMi6YW886uP_zbBZU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11547416_b_v12_bw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9CuJKEBva4zIYByxGUOproULZyr.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mvXfPSzWlOIwabxiPVtj2vAKqmK.png",
-      "description": ""
-    },
-    {
-      "id": "tt13438882",
-      "type": "series",
-      "name": "Celebrity Wheel of Fortune",
-      "poster": "https://resizing.flixster.com/RyPZKjKb4FIwgDCBOz5uLPJ9hq0=/164x246/v2/https://resizing.flixster.com/oSKjDqj41gnshtfLJ5wCATuK3ao=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjgxNzE0Ni53ZWJw",
-      "background": "https://image.tmdb.org/t/p/w1280/vKk3womxcGLqOZLiGZ2aXA2PtOV.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jdGzw5XOa9iHrDCo6DlUaQPQnkA.png",
-      "description": ""
-    },
-    {
-      "id": "tt0413573",
-      "type": "series",
-      "name": "Grey's Anatomy",
-      "poster": "https://resizing.flixster.com/usdi5Gufse-kUb6aK27o7tClubY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185019_b_v12_bw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/keAZqhg9lmOHEhmG5njqIsuxf0f.png",
-      "description": "Tomatometer 84%"
-    },
-    {
-      "id": "tt7235466",
-      "type": "series",
-      "name": "9-1-1",
-      "poster": "https://resizing.flixster.com/rUpnraBpZK0KgsLh_CTfwej-4MY=/164x246/v2/https://resizing.flixster.com/kLwMOMo9dhSaXqqymZQUT2EJ0vk=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDY0OGM3N2YtMTA3Zi00Zjk4LWJlYjYtNTg0MjU2ZjU3NjA2LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/5QJtEzMR7NxRxBBEdB7JfM1l7Oj.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/twD0R1O15sPKDzUoJafwkm7fxCC.png",
-      "description": "Tomatometer 86%"
-    },
-    {
-      "id": "tt33550053",
-      "type": "series",
-      "name": "9-1-1: Nashville",
-      "poster": "https://resizing.flixster.com/I8fS6W7U03-AUtU1oQI8qFFvQ7c=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30219830_b_v12_ag.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ubqZEVCDp86myrZwJpyNwocLrce.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/afEZuBUbQS1ujZl1q43mR2xGn42.png",
-      "description": ""
-    },
-    {
-      "id": "tt31844371",
-      "type": "series",
-      "name": "Vienna Game",
-      "poster": "https://resizing.flixster.com/KCUHaHTKUzsFI2te5YPmeCmUMK0=/164x246/v2/https://resizing.flixster.com/iAoSluqqTw2FLkUAicHMXKl2LRM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNWI5ZWNmN2EtNjFlZC00YjI2LTkyZDctZWJiZjFmNDlhMDhhLnBuZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/hQ7pzPFt7HiwAnsTwTsUadwHu6A.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt31844371/img",
-      "description": ""
-    },
-    {
-      "id": "tt0106080",
-      "type": "series",
-      "name": "The Nanny",
-      "poster": "https://resizing.flixster.com/2rDbSR2c7FiF_iM6ayZfG6RJLVg=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183962_b_v8_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hCUOckGQ4WnYRoCPFSTdxxErnr7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/iaVERjHlMr58j4PfoLZhCiGDlwO.png",
-      "description": ""
-    },
-    {
-      "id": "tt18069218",
-      "type": "series",
-      "name": "Pole to Pole With Will Smith",
-      "poster": "https://resizing.flixster.com/e5x6s7i_WHQ3vayqhN_2Q08Gapc=/164x246/v2/https://resizing.flixster.com/w7yTpKSEZPPRcA0sYO61UV-lI44=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZWFkYTI1ODEtYTNkZC00YzBjLWEzMWItOTRhYzY4NjdkNmNjLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/dF5w4FpM62F4wygVUJMiDhAGwX8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2sTyf5L00Axvj9SSflyb4GZvwBz.png",
-      "description": "Tomatometer 100%"
-    },
-    {
-      "id": "tt42007258",
-      "type": "series",
-      "name": "The Mob",
-      "poster": "https://resizing.flixster.com/Gf3V4rSvI9RIbH0eq-rJwpXUoQk=/164x246/v2/https://resizing.flixster.com/fSuYEHrYW_5jyGZsgFkRMUkm0lM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMTg1MjRjMzktNGU1Ni00YzI4LWE0YTYtNGQ4YTVhNzdmMjZjLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/jPah9SEWeBCXQwyKqoMdQp7tqci.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fYPMz1VhqgmaQ5ZIJtSqDDKxQlQ.png",
-      "description": ""
-    },
-    {
-      "id": "tt22003362",
-      "type": "series",
-      "name": "Special Forces: World's Toughest Test",
-      "poster": "https://resizing.flixster.com/yifibBgImh1x_NsNI2MuqmgB3bE=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22962634_b_v12_ao.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yviKDevRL5hmKA4MhKFGFyr0cW9.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4DCKsr3C8meAWNvp7PaC9svgREZ.png",
-      "description": ""
-    },
-    {
-      "id": "tt2964642",
-      "type": "series",
-      "name": "Life Below Zero",
-      "poster": "https://resizing.flixster.com/IHp2jATtLDXqRXb3P2Sa8kfJoas=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9895118_b_v12_ce.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rlr7ldDpT67kuublz5W6QGDR6OJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8NTe00TI0dMUffM4T2iA0ZdpkHg.png",
-      "description": ""
-    },
-    {
-      "id": "tt28450216",
-      "type": "series",
-      "name": "Student of the Year: After Dark",
-      "poster": "https://resizing.flixster.com/fo4N0G72XtC94-9ZNt02R1DXfBU=/164x246/v2/https://resizing.flixster.com/HoycBkxX__qJYfoOAYIutqMasbY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvODFlY2RmNWEtZTNjMy00ODA1LWE4N2ItNDYyMjVhZDUwMzViLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/kaugQAtftkyTmZe9DxZOu01AIA3.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hJY5ujLN1bCiFBak8jPnUfBDs8L.png",
-      "description": "Tomatometer 30%"
-    },
-    {
-      "id": "tt50369345",
-      "type": "series",
-      "name": "Cars That Changed History",
-      "poster": "https://resizing.flixster.com/O8b3RxI7lbT6t2zwSucRXJ4LNIY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34069046_b_v8_ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4C6ngOaRD1aQC4Ao7TZfWUwo4Iv.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt1433058",
-      "type": "series",
-      "name": "Life After People",
-      "poster": "https://resizing.flixster.com/ogTUSe47D0vchf_L2TLhuy0DIQg=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p257705_b_v12_ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mPD0ct0FVmtD52DF73UfdzRa00S.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nIenrJj4JRXQySRpJE9dITbRhGt.png",
-      "description": ""
-    },
-    {
-      "id": "tt4680444",
-      "type": "series",
-      "name": "Forged in Fire",
-      "poster": "https://resizing.flixster.com/Bl3l7QtBXH55lJ8ljaZpxdSkCVw=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11771815_b_v12_cp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xOnS8d82wB19YcVWT2r2RDGsQOm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9s2Q0VJbDPfdQbjVRDWEpc7sOLj.png",
-      "description": ""
-    },
-    {
-      "id": "tt1442550",
-      "type": "series",
-      "name": "Shark Tank",
-      "poster": "https://resizing.flixster.com/3dfFLv86IrlYXFQ0h8CDHkAInhg=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p3560383_b_v12_bm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lxekzMqu4I1dWG7bK4IaurD5PbM.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pS81PENY8TLoo1Li2DEwDisXBrP.png",
-      "description": ""
-    },
-    {
-      "id": "tt27999015",
-      "type": "series",
-      "name": "Secrets of Penthouse",
-      "poster": "https://resizing.flixster.com/tXk6csW2b9sAfsIZ8ciJMq0iwIk=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p24978289_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6Dbz9sBwLiF6vjww7B52jY5N7UZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6XrC8TQKHdJN2l0CPQTz0ZR3Yi3.png",
       "description": ""
     }
   ]

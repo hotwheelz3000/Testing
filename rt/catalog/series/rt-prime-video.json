@@ -915,6 +915,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tt0078701",
+      "type": "series",
+      "name": "This Old House",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184111_b_v12_aj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zBTKswHgCoQ58SUreY1qh94fhFE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5tptnb4V4tLhzBp3GtK7ONHXcH9.png",
+      "description": ""
+    },
+    {
       "id": "tt2014553",
       "type": "series",
       "name": "Daniel Tiger's Neighborhood",
@@ -1042,7 +1051,7 @@
       "id": "tt13189134",
       "type": "series",
       "name": "LOL - Last One Laughing Spain",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p19862424_b_v12_ak.jpg",
+      "poster": "https://resizing.flixster.com/0jznj-hPakX-mUk63U-sIzDfNOI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p19862424_b_v12_ak.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jaoGUoXicjJdVbkEz5rovvrZcis.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt13189134/img",
       "description": ""

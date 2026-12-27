@@ -1,16 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:346893",
-      "type": "series",
-      "name": "GROTESQQQUE",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//spCJeW1IVXWZZrTGi7k3a2Of1Jj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lJbRlE2E0L0f3dzN6fJjy1YSSi8.jpg",
-      "description": "An alien and a civil servant search for friends, girls clash in a wild battle royale, and a vampire roams a dead world in this three-part anime anthology.",
-      "releaseInfo": "2026",
-      "logo": "https://image.tmdb.org/t/p/w500/5wsx1RBsdPQeB6jtuywZCjXdagz.png"
-    },
-    {
       "id": "tt53827828",
       "type": "series",
       "name": "DONOR",
@@ -590,16 +580,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt43681696",
-      "type": "series",
-      "name": "Taken: Natalee Holloway",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//rKyjcuSbsDDDcIisa6cx5k5yQNa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ryBFDxselVFSGGNCNIXrc8F6XgY.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hJCaMOD67FhOGsgmnss9iaJdwnk.png",
-      "description": "Beth Holloway, Natalee's mother, tells the full, definitive story of the case that's haunted her for the past 20 years - from the day of Natalee's disappearance to the dramatic confession two decades later.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tt38681812",
       "type": "series",
       "name": "Anaesthesia",
@@ -643,7 +623,7 @@
       "type": "series",
       "name": "Obsess",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//evZ32lniPdFD2US6McKn0Rj5dG8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zs166WTY4CE2Rr35PANP0Od90iu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nvKHhMqyK1ddrwbgVvaEUcceLpP.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt36838527/img",
       "description": "After returning home, Talal is pulled into a dark psychological journey where the lines between guilt, desire and his own disturbing impulses begin to blur. As buried feelings connected to a past love resurface, the darkness inside him grows stronger. Talal is forced to confront a terrifying question: can he free himself from his past, or will it consume him completely?",
       "releaseInfo": "2026"
@@ -972,13 +952,40 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt11041332",
+      "id": "tmdb:334702",
       "type": "series",
-      "name": "Yellowjackets",
-      "poster": "https://resizing.flixster.com/HFC3tGB1ElYpM9aHGWufgVMAmVw=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDJjOTcxMzUtYjE4YS00MDY2LWFmYWYtMTU2ODY1NWI1ODJlLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rNTY34G4jfaT7YUiSRFw8vtSOjG.png",
-      "description": "Tomatometer 91%"
+      "name": "Last Trace with Kaelyn Moore",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//a8hgF7UAoshScIhzc6aoaAQpxkc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gMTcYXihtu73audRCICZJ2ugyQF.jpg",
+      "description": "Every case leaves something behind: a grainy frame, a timestamp, a witness who swears they saw something. Last Trace is a weekly show that follows the record to the precise point where it goes cold, and asks what got missed the first time.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt23664162",
+      "type": "series",
+      "name": "The Åre Murders",
+      "poster": "https://resizing.flixster.com/m7bHs9VItYKqPCxMoQNCZI0TI-M=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYTJlZjdhOWQtOTg5Ni00ZWY2LWFmZGQtMzAyMjk1NDcyYTAwLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/mQqJNXIBDCWXgTmwvJV7kEgnDpW.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7c7dRT2a12c6MYp0neOChA58Vp3.png",
+      "description": "Tomatometer 86%"
+    },
+    {
+      "id": "tt42498501",
+      "type": "series",
+      "name": "Gift",
+      "poster": "https://resizing.flixster.com/humDcOWWwvfiHM27uNktGbP4T54=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDM5NmQ1NzItMDhiMS00YjExLTk4Y2QtMWJlNGRkODE4OTE0LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/4C8nlqPrcZwwScTtdkPQKul4K8V.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9PDV6sJpjoPdTMAp5jUdfqcSdTp.png",
+      "description": ""
+    },
+    {
+      "id": "tt39044730",
+      "type": "series",
+      "name": "Oxytoxin",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34580379_b_v8_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yXkRoVxzXRl23nZcLABWfiAlTye.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uOvxgYUV63Ow4ntdXiUhEVS2l2q.png",
+      "description": ""
     },
     {
       "id": "tt13292830",
@@ -1008,30 +1015,12 @@
       "description": "Tomatometer 65%"
     },
     {
-      "id": "tt32125269",
-      "type": "series",
-      "name": "Beyond the Gates",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28339808_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
-      "description": ""
-    },
-    {
       "id": "tt21433690",
       "type": "series",
       "name": "St. Denis Medical",
       "poster": "https://resizing.flixster.com/PB4NqlSz8zwBXpVDgu8Jk1K__kc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNTM1Yjg1MDctMjU2Mi00ZTEyLWJjZWEtOTZjZGNjYzVmMzA5LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/u698B6dIpdoPz1CXmESuELHS9wr.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/n4NK2M3mvQfMjIYeTv67liQg6ZQ.png",
-      "description": ""
-    },
-    {
-      "id": "tt42498501",
-      "type": "series",
-      "name": "Gift",
-      "poster": "https://resizing.flixster.com/humDcOWWwvfiHM27uNktGbP4T54=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDM5NmQ1NzItMDhiMS00YjExLTk4Y2QtMWJlNGRkODE4OTE0LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/4C8nlqPrcZwwScTtdkPQKul4K8V.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9PDV6sJpjoPdTMAp5jUdfqcSdTp.png",
       "description": ""
     },
     {
@@ -1059,15 +1048,6 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26973720_b_v8_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/w8L2oVjsSRZdZ1Wcszot9cKZMRO.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ulJpJulH2l9OKopOKZuWmZXKDhW.png",
-      "description": ""
-    },
-    {
-      "id": "tt39044730",
-      "type": "series",
-      "name": "Oxytoxin",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34580379_b_v8_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yXkRoVxzXRl23nZcLABWfiAlTye.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uOvxgYUV63Ow4ntdXiUhEVS2l2q.png",
       "description": ""
     },
     {
@@ -1382,6 +1362,15 @@
       "description": ""
     },
     {
+      "id": "tt0413573",
+      "type": "series",
+      "name": "Grey's Anatomy",
+      "poster": "https://resizing.flixster.com/usdi5Gufse-kUb6aK27o7tClubY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185019_b_v12_bw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/keAZqhg9lmOHEhmG5njqIsuxf0f.png",
+      "description": "Tomatometer 84%"
+    },
+    {
       "id": "tt13720112",
       "type": "series",
       "name": "The Empress",
@@ -1451,6 +1440,15 @@
       "poster": "https://resizing.flixster.com/SJWxVdJwvohpG6otvdrLSbPc0gU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p29641060_b_v8_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/q4TWNBdLlHkHDsX3h8K2r4sxlpN.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/2gs0Hq6jxWlHGmIgxLmyAqHqexD.png",
+      "description": ""
+    },
+    {
+      "id": "tt43681696",
+      "type": "series",
+      "name": "Taken: Natalee Holloway",
+      "poster": "https://resizing.flixster.com/7vP9AYulzHBS-z44kEI0MBRcLKc=/164x246/v2/https://resizing.flixster.com/9-oYXXCK9UbbWaPk4nKIjC2awOU=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvY2RkMWExNWMtNDZlNy00ZjllLWFkNTktYjY0Y2I5YmFlMTRhLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/ryBFDxselVFSGGNCNIXrc8F6XgY.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hJCaMOD67FhOGsgmnss9iaJdwnk.png",
       "description": ""
     },
     {
@@ -1692,24 +1690,6 @@
       "poster": "https://resizing.flixster.com/MpVlJD6xI-Ci5lOam0Mp8-HtVqI=/164x246/v2/https://resizing.flixster.com/qVWB3cFmZT9xMPpp4kbvjvUD7fQ=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOWZkMzg2M2UtNThhYS00OTczLWI3M2MtMzNkYzQzNWM4MjIyLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/fx5JyhFvPn1GSm5ITtNNM6hmpUa.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/KHWtztbgwrmFfw9nChveLfIIIH.png",
-      "description": ""
-    },
-    {
-      "id": "tt36832679",
-      "type": "series",
-      "name": "The Final Problem",
-      "poster": "https://resizing.flixster.com/6OK5aNO22ps93CoNZodwU7uE2Bg=/164x246/v2/https://resizing.flixster.com/TatVyjgSLGD36IlRUaefcv--dWM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZmJkMjBhNGQtYTBhZS00NmVkLWFjNjMtNDI1MjFiMzVkMWIwLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/m9QKL9smb61v1XSYJoHdl7p5yUd.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uQmgmmmTlGX6kXGtOnR7XEZWBqc.png",
-      "description": "Tomatometer 100%"
-    },
-    {
-      "id": "tt9054364",
-      "type": "series",
-      "name": "That Time I Got Reincarnated as a Slime",
-      "poster": "https://resizing.flixster.com/kfq-6wc1xiu8bI4ZF8CtUbbE8cg=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p16111914_b_v11_ah.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eJOy7YWAHgOS3V477sdTsq4v9jp.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nBd0dWeSmD08NsoBTkSLlHDZg4l.png",
       "description": ""
     }
   ]

@@ -484,6 +484,15 @@
       "logo": "https://images.metahub.space/logo/medium/tt34470118/img"
     },
     {
+      "id": "tt39089152",
+      "type": "movie",
+      "name": "Chelot",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt39089152/img",
+      "background": "https://image.tmdb.org/t/p/w1280/euRoLf48wYgzR33GLKuZxfCnW4i.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7yWK1Xof1u7CRbWRrO1sIcVIxV3.png"
+    },
+    {
       "id": "tt30850718",
       "type": "movie",
       "name": "April X",
@@ -1223,14 +1232,6 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt37202764/img",
       "background": "https://image.tmdb.org/t/p/w1280/al0jSjK6p44ayWX8z4K3YS3dbjF.jpg"
-    },
-    {
-      "id": "tt34625288",
-      "type": "movie",
-      "name": "The Eyes of Others",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt34625288/img",
-      "background": "https://image.tmdb.org/t/p/w1280/eoZGgOb3zbTZXKPbOx5cS6DZYwV.jpg"
     }
   ]
 }
