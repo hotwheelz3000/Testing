@@ -106,7 +106,7 @@
       "name": "Pradhama Drishtiya Kuttakkar",
       "releaseInfo": "",
       "description": "After her husband's tragic death, Aleena joins the police force through a compassionate appointment. What begins as a quiet new chapter soon turns into a high-stakes battle of wits and courage, testing everything she believes about justice, loyalty, and herself.",
-      "poster": "https://image.tmdb.org/t/p/w500/zrvnu0M5NkO7aniAhfLYi3xGK7E.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/yJ78kbekUBZMcxla1lXABI9o2wL.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zmfUqsFcQs6BjLJStofM5MD2l7L.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6Da7JBHLyyMcSHocBadzQyQ4ZAp.png"
     },
@@ -520,6 +520,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/s7nW3v97oAnYNG5TWjIqR76mlfL.png"
     },
     {
+      "id": "tt30691214",
+      "type": "movie",
+      "name": "Forbidden Fruits",
+      "releaseInfo": "",
+      "description": "At a mall store, Apple leads a secret witch cult with coworkers Cherry and Fig. New hire Pumpkin questions their sisterhood, forcing them to confront inner darkness or meet violent ends.",
+      "poster": "https://image.tmdb.org/t/p/w500/nSlKzxvXWOeDC9qZiwkhGuTAKkq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jAOpZDgy4eMY6o6oGdUiXk4SqvE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jAgJOU5eYbFzHokMa3eD2KFzolS.png"
+    },
+    {
       "id": "tt39283431",
       "type": "movie",
       "name": "Prathichaya",
@@ -647,6 +657,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/vOh6v3BaysP5Ipd89S1XAR3ZtJj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/dydvEc82Z6ptEx3aAubzJawesiQ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/nBJXMqkYbfmMvRIq0wMolPrd4i8.png"
+    },
+    {
+      "id": "tt26446095",
+      "type": "movie",
+      "name": "Space Cadet",
+      "releaseInfo": "",
+      "description": "A young astronaut and her guardian robot explore grief, loss and love across generations.",
+      "poster": "https://image.tmdb.org/t/p/w500/eTxfcOXIZs8mSaL7dqdmpnVmB5l.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/73hxOQL6bz5IpKPtCnLwVCduj3R.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/s4ZTCmtTLbfoZ0SrAVqzom331Vb.png"
     },
     {
       "id": "tt1764551",
@@ -1966,26 +1986,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/2XDQa6EmFHSA37j1t0w88vpWqj9.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3AGZKVr2DPT9H53gYtkSEC1tK1E.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/7UskZzw063uvjDaVg8H6ea6ZyYo.png"
-    },
-    {
-      "id": "tt32299316",
-      "type": "movie",
-      "name": "Dangerous Animals",
-      "releaseInfo": "",
-      "description": "A savvy and free-spirited surfer is abducted by a shark-obsessed serial killer. Held captive on his boat, she must figure out how to escape before he carries out a ritualistic feeding to the sharks below.",
-      "poster": "https://image.tmdb.org/t/p/w500/9tk3Si960hg4E49eMt81dS7Qe9Z.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/i5kvIf73Vrxu4lYF6rby0yw4FX2.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/tSv2BU5uFlPA7UqweiZyncT6U5n.png"
-    },
-    {
-      "id": "tt12908150",
-      "type": "movie",
-      "name": "The Life of Chuck",
-      "releaseInfo": "",
-      "description": "In this extraordinary story of an ordinary man, Charles 'Chuck' Krantz experiences the wonder of love, the heartbreak of loss, and the multitudes contained in all of us.",
-      "poster": "https://image.tmdb.org/t/p/w500/reMosvnsgjXk1fU40KYx5vKjzGS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1SgD8XMa6dDSBKbPU4TDe2cmfGK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3FUIEtcE2x8fsRBJMeDFE5QmYha.png"
     }
   ]
 }
