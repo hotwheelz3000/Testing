@@ -1,14 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:346893",
-      "name": "GROTESQQQUE",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/spCJeW1IVXWZZrTGi7k3a2Of1Jj.jpg",
-      "type": "series",
-      "releaseInfo": "25-12-2026",
-      "description": "An alien and a civil servant search for friends, girls clash in a wild battle royale, and a vampire roams a dead world in this three-part anime anthology."
-    },
-    {
       "id": "tmdb:346528",
       "name": "DONOR",
       "type": "series",
@@ -797,6 +789,14 @@
       "type": "series",
       "releaseInfo": "29-09-2026",
       "description": "The Straw Hats hit the high seas in a two-part LEGO special! Join Luffy, Nami, Usopp and the crew on their epic journey, fully reimagined brick by brick."
+    },
+    {
+      "id": "tmdb:334702",
+      "name": "Last Trace with Kaelyn Moore",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/a8hgF7UAoshScIhzc6aoaAQpxkc.jpg",
+      "type": "series",
+      "releaseInfo": "28-09-2026",
+      "description": "Every case leaves something behind: a grainy frame, a timestamp, a witness who swears they saw something. Last Trace is a weekly show that follows the record to the precise point where it goes cold, and asks what got missed the first time."
     }
   ]
 }
