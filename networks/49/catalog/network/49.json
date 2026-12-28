@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:346891",
+      "name": "Making Magic",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hYCgQGYnJvR4jPYjCNi29dueH6k.jpg",
+      "type": "series",
+      "releaseInfo": "28-12-2026",
+      "description": "An exclusive look behind the scenes at the making of the HBO Original series Harry Potter and the Philosopher’s Stone, showcasing the scale, craftsmanship, and complexity required to bring each episode to life."
+    },
+    {
       "id": "tmdb:224377",
       "name": "Harry Potter",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
@@ -791,14 +799,6 @@
       "type": "series",
       "releaseInfo": "22-08-2021",
       "description": "An unprecedented, sweeping portrait of New Yorkers as they rebuild and rebound, from a devastating terrorist attack through the ongoing global pandemic, weaving together visual imagery and first-hand accounts from a variety of New Yorkers."
-    },
-    {
-      "id": "tmdb:126423",
-      "name": "Obama: In Pursuit of a More Perfect Union",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cx2oOEQHvNdrhTLdXrmoKzim2Xq.jpg",
-      "type": "series",
-      "releaseInfo": "03-08-2021",
-      "description": "President Obama's personal story and his vision for America, set against the backdrop of the country's racial history."
     }
   ]
 }
