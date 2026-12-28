@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tt39480279",
+      "type": "movie",
+      "name": "The Watcher",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt39480279/img",
+      "background": "https://image.tmdb.org/t/p/w1280/eND0sgEgZJ2TlnL1txWMazMxqJf.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt39480279/img"
+    },
+    {
       "id": "tt38973703",
       "type": "movie",
       "name": "Proxies",
@@ -1224,14 +1233,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt39284948/img",
       "background": "https://image.tmdb.org/t/p/w1280/gG0I1NdBTFSzipLRIBNoWHIXQHI.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fzUol4ILj1VjjPypB9AdvMXizvX.png"
-    },
-    {
-      "id": "tt37202764",
-      "type": "movie",
-      "name": "Last Call",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt37202764/img",
-      "background": "https://image.tmdb.org/t/p/w1280/al0jSjK6p44ayWX8z4K3YS3dbjF.jpg"
     }
   ]
 }

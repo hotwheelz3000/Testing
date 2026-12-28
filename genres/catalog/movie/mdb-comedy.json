@@ -213,7 +213,7 @@
       "name": "SpongeBob SquarePants: Merry Christmas, Mr. Plankton",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt44866108/img",
-      "background": "https://image.tmdb.org/t/p/w1280/qsMSEZu00dtDPSylOPh2Bs7kZE9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hPonkzf1RpR2t3RQa3rXYdEtYLw.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/tl3CVakt71h5xvQK8w74N7cL1qR.png"
     },
     {
@@ -376,6 +376,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt39316936/img",
       "background": "https://image.tmdb.org/t/p/w1280/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/59Pp7g2RCyIIM9nIK4doGQMnOCr.png"
+    },
+    {
+      "id": "tt38773219",
+      "type": "movie",
+      "name": "Ebenezer",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt38773219/img",
+      "background": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/aHgQzaMPhqSzXgwft1PQNEnZSPY.svg"
     },
     {
       "id": "tt49625485",
@@ -700,6 +709,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/nRyfQof9YzZ39zCGHWDcGNxWcqm.png"
     },
     {
+      "id": "tt45368240",
+      "type": "movie",
+      "name": "You Can See Everything",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
+      "background": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wz3JU2WtZMBeln4zpvR9RmVQ9gM.png"
+    },
+    {
       "id": "tt44822485",
       "type": "movie",
       "name": "Norm: The Tale of Norm Macdonald",
@@ -914,6 +932,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt45584335/img",
       "background": "https://image.tmdb.org/t/p/w1280/wUU2MY2wK9SNsSaFzitJvhXAZez.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4RncGF0il5UPc69JIAtElAy8Qw4.png"
+    },
+    {
+      "id": "tt31450459",
+      "type": "movie",
+      "name": "Digger",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt31450459/img",
+      "background": "https://image.tmdb.org/t/p/w1280/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yihRNwM4YjIaDHGd3K9pHCfJweo.png"
     },
     {
       "id": "tt34611096",
@@ -1626,15 +1653,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt33054647/img",
       "background": "https://image.tmdb.org/t/p/w1280/rzpbPONqTazEuR4JfGucBZIftLv.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt33054647/img"
-    },
-    {
-      "id": "tt8820258",
-      "type": "movie",
-      "name": "Super Troopers 3",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt8820258/img",
-      "background": "https://image.tmdb.org/t/p/w1280/riezFXKrSq1XNnRLJi3AKIwEV8d.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/y3TH2T94gzxHKimHKNB2a30ZrXL.png"
     }
   ]
 }
