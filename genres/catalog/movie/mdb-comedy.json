@@ -217,6 +217,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/tl3CVakt71h5xvQK8w74N7cL1qR.png"
     },
     {
+      "id": "tt42576213",
+      "type": "movie",
+      "name": "Sidelined 3: End Game",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt42576213/img",
+      "background": "https://image.tmdb.org/t/p/w1280/504d0Q9TpwPFlCTIa4OY0F2DVX.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mwO81XWNgAeZHRg5jDxGwO8ZxAJ.png"
+    },
+    {
       "id": "tt43589736",
       "type": "movie",
       "name": "Mickey's Home Alone",
@@ -331,6 +340,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt43596156/img",
       "background": "https://image.tmdb.org/t/p/w1280/a8syGZWwgV4ofi70OtvoIGsNjFz.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/3iWhf5rCvpwxyMVBG8DYPQCyOk4.png"
+    },
+    {
+      "id": "tt41296534",
+      "type": "movie",
+      "name": "Melcow Pondicherry",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt41296534/img",
+      "background": "https://image.tmdb.org/t/p/w1280/ybs7HMG2emanRD1n9goaVAtXiVn.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt41296534/img"
     },
     {
       "id": "tt43738410",
@@ -1635,15 +1653,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt37853455/img",
       "background": "https://image.tmdb.org/t/p/w1280/bpll0oy6gHwLvypfFNfT2QI4VkT.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/AaHXwuFNm0gknm5FqwcjGxT415V.png"
-    },
-    {
-      "id": "tt34895535",
-      "type": "movie",
-      "name": "Nimrods",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt34895535/img",
-      "background": "https://image.tmdb.org/t/p/w1280/xZBJj34pgaFCvAEoesIKDxVq3oe.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1l6Xuzuc3xtdP2p2rF0CD7quMHu.png"
     },
     {
       "id": "tt33054647",
