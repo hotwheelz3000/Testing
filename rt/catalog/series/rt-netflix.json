@@ -11,15 +11,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt53827828",
-      "type": "series",
-      "name": "DONOR",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/658/1646383.jpg",
-      "background": "https://static.tvmaze.com/uploads/images/original_untouched/658/1646383.jpg",
-      "description": "Shortly after returning to work following treatment for a heart condition, elite detective Seiichi Kudo is assigned to investigate a bizarre murder on a riverbank. With the investigation yielding few leads, a suspicious reporter named Takumi Sawaki approaches him. Somehow, Sawaki knows the truth Kudo has kept hidden from everyone around him.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tt37202166",
       "type": "series",
       "name": "Chasing Shadows",
@@ -219,8 +210,8 @@
       "type": "series",
       "name": "O Saathi Re",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//q78xp8RCNfotnRUWPCG4PcJ7Onl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wBgaYDh5tlhursrrOt2kKuxu76s.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6bXv7YapIuR3woFadjnzBdKgjRz.png",
+      "background": "https://image.tmdb.org/t/p/w1280/bb4MaEcBfCEXvYw7l1A7ej69V80.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt35933285/img",
       "description": "When Karan finds out his wife Roshni is having an affair, he devotes himself to helping her thrive — even as it destroys him.",
       "releaseInfo": "2026"
     },
@@ -741,7 +732,7 @@
       "id": "tt38337376",
       "type": "series",
       "name": "Did Someone Happen to Mention Me?",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//wC91d4hwTv4fqeUzXy8RzE9nGQD.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//bwgllrBoOeLH6EJjoLc3XGXpj1e.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7ctEWkqGMkvo5GMtOejZndTL5Ta.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/2FBXwa7AFEkCwxhLpnuBxKCNM5u.png",
       "description": "Once Japan's most renowned actor, Gen is suddenly forgotten. Fueled by a need for recognition, he claws his way back from zero in this comedy.",
@@ -972,6 +963,24 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:334702",
+      "type": "series",
+      "name": "Last Trace with Kaelyn Moore",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//a8hgF7UAoshScIhzc6aoaAQpxkc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gMTcYXihtu73audRCICZJ2ugyQF.jpg",
+      "description": "Every case leaves something behind: a grainy frame, a timestamp, a witness who swears they saw something. Last Trace is a weekly show that follows the record to the precise point where it goes cold, and asks what got missed the first time.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt32125269",
+      "type": "series",
+      "name": "Beyond the Gates",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28339808_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
+      "description": ""
+    },
+    {
       "id": "tt12427840",
       "type": "series",
       "name": "Cocomelon",
@@ -1026,21 +1035,21 @@
       "description": ""
     },
     {
-      "id": "tt39044730",
-      "type": "series",
-      "name": "Oxytoxin",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34580379_b_v8_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yXkRoVxzXRl23nZcLABWfiAlTye.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uOvxgYUV63Ow4ntdXiUhEVS2l2q.png",
-      "description": ""
-    },
-    {
       "id": "tt0131179",
       "type": "series",
       "name": "Detective Conan",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p613567_b_v8_af.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/z67lpMtm8YGykJO4p89meuNMvj8.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/vX0VEwZViadujTUGcL0EU5orV8p.png",
+      "description": ""
+    },
+    {
+      "id": "tt39044730",
+      "type": "series",
+      "name": "Oxytoxin",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34580379_b_v8_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yXkRoVxzXRl23nZcLABWfiAlTye.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uOvxgYUV63Ow4ntdXiUhEVS2l2q.png",
       "description": ""
     },
     {
@@ -1249,21 +1258,21 @@
       "description": ""
     },
     {
-      "id": "tt31106862",
-      "type": "series",
-      "name": "Happy's Place",
-      "poster": "https://resizing.flixster.com/5snUXKDuVfbUwkzztEAVYy3FRXI=/164x246/v2/https://resizing.flixster.com/Xdh3f_ZXA9oo_o-4qrqwd_aXXIY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYmIyZDU4NDgtMDFlNC00NjA1LTliNjEtZDc4MWI1Y2NlYzI2LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/lQ9Yun6lMNNcQWFM0r2iKReKQeO.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fBNWt5oFlZY3BSBsodGP7MOkpXn.png",
-      "description": ""
-    },
-    {
       "id": "tt1871731",
       "type": "series",
       "name": "LEGO Ninjago: Masters of Spinjitzu",
       "poster": "https://resizing.flixster.com/Jx0BHqoRUikWRFbrPOaHcSHTHYs=/164x246/v2/https://resizing.flixster.com/QoZvwvtqy0gWl84YbZDZFgxynug=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjU0NDMzLndlYnA=",
       "background": "https://image.tmdb.org/t/p/w1280/flychdbFnPuxl4SjMeODR8RmuKr.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/7MSskBZ9qhIthuhqCBiBLpIyo7h.png",
+      "description": ""
+    },
+    {
+      "id": "tt31106862",
+      "type": "series",
+      "name": "Happy's Place",
+      "poster": "https://resizing.flixster.com/5snUXKDuVfbUwkzztEAVYy3FRXI=/164x246/v2/https://resizing.flixster.com/Xdh3f_ZXA9oo_o-4qrqwd_aXXIY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYmIyZDU4NDgtMDFlNC00NjA1LTliNjEtZDc4MWI1Y2NlYzI2LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/lQ9Yun6lMNNcQWFM0r2iKReKQeO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fBNWt5oFlZY3BSBsodGP7MOkpXn.png",
       "description": ""
     },
     {
@@ -1382,6 +1391,15 @@
       "description": ""
     },
     {
+      "id": "tt0413573",
+      "type": "series",
+      "name": "Grey's Anatomy",
+      "poster": "https://resizing.flixster.com/usdi5Gufse-kUb6aK27o7tClubY=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185019_b_v12_bw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/keAZqhg9lmOHEhmG5njqIsuxf0f.png",
+      "description": "Tomatometer 84%"
+    },
+    {
       "id": "tt13720112",
       "type": "series",
       "name": "The Empress",
@@ -1480,6 +1498,15 @@
       "description": ""
     },
     {
+      "id": "tt4508902",
+      "type": "series",
+      "name": "One Punch Man",
+      "poster": "https://resizing.flixster.com/1F1gJTDm1nuFEOcGZMwJXjFTv1A=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12178386_b_v8_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/s0w8JbuNNxL1YgaHeDWih12C3jG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/s4c20xXgSDjbYAcpKchuWRU3zuR.png",
+      "description": ""
+    },
+    {
       "id": "tt19869172",
       "type": "series",
       "name": "My Happy Marriage",
@@ -1523,6 +1550,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/bknKZO7DWVYKeByuJMnGI46PFZg.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/sNhrCQwDbvu6hGm8yKNQAh3njKf.png",
       "description": "Tomatometer 90%"
+    },
+    {
+      "id": "tt0388629",
+      "type": "series",
+      "name": "One Piece",
+      "poster": "https://resizing.flixster.com/SBB3HP7pLemoXP8BAoHb9huNsTw=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186423_b_v8_ae.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2rmK7mnchw9Xr3XdiTFSxTTLXqv.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9F7daAmibx8ZHTE17CdM5FAwiHE.png",
+      "description": ""
     },
     {
       "id": "tt17491088",
@@ -1665,77 +1701,6 @@
       "poster": "https://resizing.flixster.com/IEX6SDhF6v0hS1UBB_ibOBzv0E8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14491493_b_v8_ad.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/dfvbteFQiK6e7PPajb6khojI2ko.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6o1mywj1JShxHa8vgEMgFj5ucHp.png",
-      "description": ""
-    },
-    {
-      "id": "tt38939446",
-      "type": "series",
-      "name": "Sparks of Tomorrow",
-      "poster": "https://resizing.flixster.com/MpVlJD6xI-Ci5lOam0Mp8-HtVqI=/164x246/v2/https://resizing.flixster.com/qVWB3cFmZT9xMPpp4kbvjvUD7fQ=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOWZkMzg2M2UtNThhYS00OTczLWI3M2MtMzNkYzQzNWM4MjIyLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/fx5JyhFvPn1GSm5ITtNNM6hmpUa.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/KHWtztbgwrmFfw9nChveLfIIIH.png",
-      "description": ""
-    },
-    {
-      "id": "tt36832679",
-      "type": "series",
-      "name": "The Final Problem",
-      "poster": "https://resizing.flixster.com/6OK5aNO22ps93CoNZodwU7uE2Bg=/164x246/v2/https://resizing.flixster.com/TatVyjgSLGD36IlRUaefcv--dWM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZmJkMjBhNGQtYTBhZS00NmVkLWFjNjMtNDI1MjFiMzVkMWIwLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/m9QKL9smb61v1XSYJoHdl7p5yUd.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uQmgmmmTlGX6kXGtOnR7XEZWBqc.png",
-      "description": "Tomatometer 100%"
-    },
-    {
-      "id": "tt9054364",
-      "type": "series",
-      "name": "That Time I Got Reincarnated as a Slime",
-      "poster": "https://resizing.flixster.com/kfq-6wc1xiu8bI4ZF8CtUbbE8cg=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p16111914_b_v11_ah.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eJOy7YWAHgOS3V477sdTsq4v9jp.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nBd0dWeSmD08NsoBTkSLlHDZg4l.png",
-      "description": ""
-    },
-    {
-      "id": "tt33344252",
-      "type": "series",
-      "name": "Blood Legacy",
-      "poster": "https://resizing.flixster.com/At3INnM2wAasGXI7d4Z3YAV-eTg=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28213888_b_v11_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/red324eRaa3ea1u8RfTIsHTRWig.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/y8n3xeFScH6cydjt3RR7GrgWP8H.png",
-      "description": ""
-    },
-    {
-      "id": "tt33081352",
-      "type": "series",
-      "name": "A Different World",
-      "poster": "https://resizing.flixster.com/_djjx3n4EEi4cI2xWya5R634xtI=/164x246/v2/https://resizing.flixster.com/0AEqouI6bk7M_VZXwsz_mebAH-w=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMjg1YzNiNDktNWM2Ni00YzgyLTlhOGUtYzkxMTZiZDQyOGMzLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/1lVbKPOVjTV02FtLqiPk9F9z1Fh.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/btPU2DsXixzuZfvseRi1mYgcCPV.svg",
-      "description": "Tomatometer 81%"
-    },
-    {
-      "id": "tt39749747",
-      "type": "series",
-      "name": "Delusion",
-      "poster": "https://resizing.flixster.com/pTHDIOkyS5tmQF_6UY3c_9o4XFc=/164x246/v2/https://resizing.flixster.com/qT0dizZmtEVzEjS6piv6zk-e6_g=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzQyNDY4MzEtZWNiMS00MTY4LWI1YzAtM2JkOTMxYTc0Yjg5LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/cae4gjklRHnzQTmVCxpZnOdPw71.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt43589481",
-      "type": "series",
-      "name": "Thunder 3",
-      "poster": "https://resizing.flixster.com/Zkwt0OoA6bFfWJNeNEN5xDjmgYo=/164x246/v2/https://resizing.flixster.com/O7pRc1bdnHLVYjks5rjQCd9g6fY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYzM5OTNmODgtMjdiMC00YjY3LTk3OWEtNGVmOTAyNmQxYjVhLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/7HTP5m1BTMMHhBpLqkjfGvHbVZJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jSzyzG7ThYU5khGknvLVOoFfm0S.png",
-      "description": ""
-    },
-    {
-      "id": "tt0782374",
-      "type": "series",
-      "name": "Little People, Big World",
-      "poster": "https://resizing.flixster.com/hyk8V9t1qpbk9qil8SjkcaREKRs=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185369_b_v12_ac.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vytqfH9mt77DrpoojA2IqbN3FbY.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9kOryvxHT7K39kZxPsm4Tj4J3L1.png",
       "description": ""
     }
   ]

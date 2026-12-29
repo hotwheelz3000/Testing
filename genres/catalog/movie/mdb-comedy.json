@@ -48,7 +48,7 @@
     {
       "id": "tt49892305",
       "type": "movie",
-      "name": "Recep Ivedik 8 - Part 1: On Tab",
+      "name": "Recep Ivedik 8 | Part 1: On Tab",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt49892305/img",
       "background": "https://image.tmdb.org/t/p/w1280/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
@@ -231,7 +231,7 @@
       "name": "Mickey's Home Alone",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt43589736/img",
-      "background": "https://image.tmdb.org/t/p/w1280/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pP46ZQ9o8ibKMmopr4cIBlIX9x9.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/rX3Z8gReGSn4nrDqhbVBczpOm3o.png"
     },
     {
@@ -268,6 +268,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt32213169/img",
       "background": "https://image.tmdb.org/t/p/w1280/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/mCfaqYhkDzWKqijmIGWFwtSyllY.png"
+    },
+    {
+      "id": "tt34966140",
+      "type": "movie",
+      "name": "Focker In-Law",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt34966140/img",
+      "background": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wtz38IrQstLunVG1L7RlAmSg3gz.png"
     },
     {
       "id": "tt14413964",
@@ -351,6 +360,15 @@
       "logo": "https://images.metahub.space/logo/medium/tt41296534/img"
     },
     {
+      "id": "tt47791876",
+      "type": "movie",
+      "name": "Snoopy Presents: 12 Days of Snoopy",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt47791876/img",
+      "background": "https://image.tmdb.org/t/p/w1280/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bvDdyHHWa7VefwjUELJqwkC2axC.png"
+    },
+    {
       "id": "tt43738410",
       "type": "movie",
       "name": "DNK",
@@ -420,7 +438,7 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt35866986/img",
       "background": "https://image.tmdb.org/t/p/w1280/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2vFxYs7C5FnEFPT5l9EfLUOZ86p.png"
+      "logo": "https://image.tmdb.org/t/p/w500/kRnActYNrZlSHWFmd7Su0eNDZ3y.png"
     },
     {
       "id": "tt52900445",
@@ -545,7 +563,7 @@
       "name": "The Cat in the Hat",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt2321555/img",
-      "background": "https://image.tmdb.org/t/p/w1280/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/f6uRbYmnEl4XGW2P4WGbnQcl6iT.png"
     },
     {
@@ -995,6 +1013,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt39528902/img",
       "background": "https://image.tmdb.org/t/p/w1280/xnGBwwD9QjeQeRKzDEVp0cNAEFe.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/vhmPqjJgCpD3YgkMJ0IQNKxap01.png"
+    },
+    {
+      "id": "tt28084471",
+      "type": "movie",
+      "name": "Atlas of the Universe",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt28084471/img",
+      "background": "https://image.tmdb.org/t/p/w1280/oNbm7GoT7l2xnyYjT5Mnvf49xBC.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt28084471/img"
     },
     {
       "id": "tt36590599",
@@ -1635,33 +1662,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt11866682/img",
       "background": "https://image.tmdb.org/t/p/w1280/8fN4YSYUOAlYmUcqzGCuztaXms6.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/7pw4fy56nHzWo86MIBrEimImasZ.png"
-    },
-    {
-      "id": "tt37601032",
-      "type": "movie",
-      "name": "The Last Warrior: Kolobok",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt37601032/img",
-      "background": "https://image.tmdb.org/t/p/w1280/uwCrmXg12dZ39lsgAzp1kU6oji9.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt37601032/img"
-    },
-    {
-      "id": "tt37853455",
-      "type": "movie",
-      "name": "One Night Only",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt37853455/img",
-      "background": "https://image.tmdb.org/t/p/w1280/bpll0oy6gHwLvypfFNfT2QI4VkT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/AaHXwuFNm0gknm5FqwcjGxT415V.png"
-    },
-    {
-      "id": "tt33054647",
-      "type": "movie",
-      "name": "KikoRiki: Through the Universes",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt33054647/img",
-      "background": "https://image.tmdb.org/t/p/w1280/rzpbPONqTazEuR4JfGucBZIftLv.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt33054647/img"
     }
   ]
 }

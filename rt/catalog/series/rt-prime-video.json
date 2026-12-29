@@ -913,24 +913,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt32810392",
-      "type": "series",
-      "name": "One Night in Idaho",
-      "poster": "https://resizing.flixster.com/oMnVTM8UqKdCwdNk3c2fLrurEMo=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNGI1YmJiY2UtZmNhMy00NmQyLWE3ZjgtNzViODM5YWYwZGMwLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/eFK1v31SCDgctunzLxFdXtPqpik.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/c56nci9pwd0cCMDrwXlHxg6TzD5.png",
-      "description": "Tomatometer 100%"
-    },
-    {
-      "id": "tt32125269",
-      "type": "series",
-      "name": "Beyond the Gates",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28339808_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
-      "description": ""
-    },
-    {
       "id": "tt8270592",
       "type": "series",
       "name": "Miss Scarlet and the Duke",
@@ -940,13 +922,58 @@
       "description": ""
     },
     {
-      "id": "tt36852013",
+      "id": "tt1191056",
       "type": "series",
-      "name": "Harlan Coben's Final Twist",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30177542_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cWpmxJNlQWOVF2wPH4TjzIozRZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/32rj9BlkFpMSLwpbbwHQulXzEiW.png",
+      "name": "The Real Housewives of New York City",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186003_b_v12_ag.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kQ7i9d8c7egG0natUkycngBV6hJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/i04lsaW0a2qXWTtWFTCyzFfXbLT.png",
       "description": ""
+    },
+    {
+      "id": "tt1877005",
+      "type": "series",
+      "name": "Moonshiners",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8938792_b_v12_by.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jH8BWwd1kIfY3N614o9idhW8rOJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bmVWu2sZ56uLW1DHbg5TcsuVzJF.png",
+      "description": ""
+    },
+    {
+      "id": "tt0206501",
+      "type": "series",
+      "name": "NOVA",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184159_b_v12_af.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6tIHF6spOHL5rQ5HoQ3EVyL5uag.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zyWr7OFH5klMjsTRX3t4RPZsj3t.png",
+      "description": ""
+    },
+    {
+      "id": "tt0364151",
+      "type": "series",
+      "name": "American Masters",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185856_b_v12_ab.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jZGxKCxDbepPaARnSu74Df9UE5Y.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/r7baGqt5yNaHM44QdLnQOIAyTW9.png",
+      "description": ""
+    },
+    {
+      "id": "tt7316998",
+      "type": "series",
+      "name": "House of Games",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14488283_b_v8_ao.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cgmhJD4uq1ZlkcpDgPWCV0hu1Ry.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/g0FgoykxpopLTzZMrTyYDqJmjyf.png",
+      "description": ""
+    },
+    {
+      "id": "tt32810392",
+      "type": "series",
+      "name": "One Night in Idaho",
+      "poster": "https://resizing.flixster.com/oMnVTM8UqKdCwdNk3c2fLrurEMo=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNGI1YmJiY2UtZmNhMy00NmQyLWE3ZjgtNzViODM5YWYwZGMwLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/eFK1v31SCDgctunzLxFdXtPqpik.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/c56nci9pwd0cCMDrwXlHxg6TzD5.png",
+      "description": "Tomatometer 100%"
     },
     {
       "id": "tt2342499",
@@ -967,30 +994,12 @@
       "description": ""
     },
     {
-      "id": "tt6666966",
-      "type": "series",
-      "name": "Home Town",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12517574_b_v12_bp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/x83wSnu15VezdmtKmt6RhJt9gps.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/eC5huFtpaW4KHc0citmEC4bQpi1.png",
-      "description": ""
-    },
-    {
       "id": "tt0924651",
       "type": "series",
       "name": "The Graham Norton Show",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186449_b_v11_an.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5UNcEz7Lc3OGilpPn1Tb9cd1xsc.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/xZkWYamzlT6nFu9MI2Rr6NkjedX.png",
-      "description": ""
-    },
-    {
-      "id": "tt7316998",
-      "type": "series",
-      "name": "House of Games",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14488283_b_v8_ao.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cgmhJD4uq1ZlkcpDgPWCV0hu1Ry.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/g0FgoykxpopLTzZMrTyYDqJmjyf.png",
       "description": ""
     },
     {
@@ -1012,10 +1021,18 @@
       "description": ""
     },
     {
+      "id": "tt50614217",
+      "type": "series",
+      "name": "Fixer Upper: Chip Bought a Mansion",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34508506_b_v12_ab.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g0lDISbZAhHprp5nSEYeteIeGLd.jpg",
+      "description": ""
+    },
+    {
       "id": "tt0078701",
       "type": "series",
       "name": "This Old House",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184111_b_v12_aj.jpg",
+      "poster": "https://resizing.flixster.com/jjYiTTzF77KFP2jNUTS3ga81lmc=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184111_b_v12_aj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zBTKswHgCoQ58SUreY1qh94fhFE.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/5tptnb4V4tLhzBp3GtK7ONHXcH9.png",
       "description": ""
@@ -1083,20 +1100,20 @@
       "description": ""
     },
     {
+      "id": "tt11547684",
+      "type": "series",
+      "name": "Gravesend",
+      "poster": "https://resizing.flixster.com/1BtJWx5UM2Awq54qtVvARx8pdjU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18426142_b_v8_aa.jpg",
+      "background": "https://resizing.flixster.com/1BtJWx5UM2Awq54qtVvARx8pdjU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18426142_b_v8_aa.jpg",
+      "description": ""
+    },
+    {
       "id": "tt1641384",
       "type": "series",
       "name": "Young Justice",
       "poster": "https://resizing.flixster.com/SqfCjAaVWttbbJ0SyZnEHIXI1V8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8406603_b_v12_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pOKcw45cAMPu8DN7E3bN5FEvxM3.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/1v7U9HX4oHX6XYDbocNdbvysask.png",
-      "description": ""
-    },
-    {
-      "id": "tt11547684",
-      "type": "series",
-      "name": "Gravesend",
-      "poster": "https://resizing.flixster.com/1BtJWx5UM2Awq54qtVvARx8pdjU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18426142_b_v8_aa.jpg",
-      "background": "https://resizing.flixster.com/1BtJWx5UM2Awq54qtVvARx8pdjU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18426142_b_v8_aa.jpg",
       "description": ""
     },
     {
@@ -1267,15 +1284,6 @@
       "description": ""
     },
     {
-      "id": "tt1191056",
-      "type": "series",
-      "name": "The Real Housewives of New York City",
-      "poster": "https://resizing.flixster.com/gfgKTrLlY3W32ataJJM6Y47rssU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186003_b_v12_ag.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kQ7i9d8c7egG0natUkycngBV6hJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/i04lsaW0a2qXWTtWFTCyzFfXbLT.png",
-      "description": ""
-    },
-    {
       "id": "tt51991551",
       "type": "series",
       "name": "Deadly Women 2.0",
@@ -1310,6 +1318,15 @@
       "description": ""
     },
     {
+      "id": "tt6289132",
+      "type": "series",
+      "name": "The Boulet Brothers' Dragula",
+      "poster": "https://resizing.flixster.com/B0YefldnrcT8Hd46Bt3Q6R8Nvg8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14519968_b_v12_ag.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o5HFD1RbugnCc1TTAWI3TJrp4ix.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ou6IuSAcQxr5qIdZfv7jqfVJZEo.png",
+      "description": ""
+    },
+    {
       "id": "tt35769369",
       "type": "series",
       "name": "Chitose Is in the Ramune Bottle",
@@ -1334,15 +1351,6 @@
       "poster": "https://resizing.flixster.com/7fnwVmYx1uQWdRK_IXY7sn7G11Y=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185817_b_v12_db.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/q0zY5AbqOhCghYWWwzpfT7dhcfb.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/3ClRDwDNP8OOID7MCbZOvcyYKpv.png",
-      "description": ""
-    },
-    {
-      "id": "tt6289132",
-      "type": "series",
-      "name": "The Boulet Brothers' Dragula",
-      "poster": "https://resizing.flixster.com/B0YefldnrcT8Hd46Bt3Q6R8Nvg8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14519968_b_v12_ag.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o5HFD1RbugnCc1TTAWI3TJrp4ix.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ou6IuSAcQxr5qIdZfv7jqfVJZEo.png",
       "description": ""
     },
     {
@@ -1407,15 +1415,6 @@
       "description": ""
     },
     {
-      "id": "tt41296506",
-      "type": "series",
-      "name": "Magical Explorer",
-      "poster": "https://resizing.flixster.com/cu03c1cg6mBs77D2J85JnwImMaM=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33996215_i_v8_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oxS6i62MRfIeXFKN2F3uEipKwt7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yjtn1dgaIsIQmLFo1Jm0fvocbBL.png",
-      "description": ""
-    },
-    {
       "id": "tt43691418",
       "type": "series",
       "name": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
@@ -1425,11 +1424,12 @@
       "description": ""
     },
     {
-      "id": "tt41955951",
+      "id": "tt41296506",
       "type": "series",
-      "name": "Legacy Makers",
-      "poster": "https://resizing.flixster.com/0PUwlspohfeFmQXoOZdqEpuypzQ=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32899763_b_v11_aa.jpg",
-      "background": "https://resizing.flixster.com/0PUwlspohfeFmQXoOZdqEpuypzQ=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32899763_b_v11_aa.jpg",
+      "name": "Magical Explorer",
+      "poster": "https://resizing.flixster.com/cu03c1cg6mBs77D2J85JnwImMaM=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33996215_i_v8_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oxS6i62MRfIeXFKN2F3uEipKwt7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yjtn1dgaIsIQmLFo1Jm0fvocbBL.png",
       "description": ""
     },
     {
@@ -1439,6 +1439,14 @@
       "poster": "https://images.metahub.space/poster/medium/tt41298100/img",
       "background": "https://image.tmdb.org/t/p/w1280/k5G4ALskmO8GcSOO3fN8fePa9Ny.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/2n7hXr6wbzFwwJ0rWLiEkQHZByy.png",
+      "description": ""
+    },
+    {
+      "id": "tt41955951",
+      "type": "series",
+      "name": "Legacy Makers",
+      "poster": "https://resizing.flixster.com/0PUwlspohfeFmQXoOZdqEpuypzQ=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32899763_b_v11_aa.jpg",
+      "background": "https://resizing.flixster.com/0PUwlspohfeFmQXoOZdqEpuypzQ=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32899763_b_v11_aa.jpg",
       "description": ""
     },
     {
@@ -1466,50 +1474,6 @@
       "poster": "https://resizing.flixster.com/HcRycUeGD1XHeYrBVtGdpEWZWR0=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185958_b_v12_am.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/AqrHCKseQYMcdrMxFtCMYj56wUD.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/wtNDQ8RlApxBDefa7r7Fzn8mHlw.png",
-      "description": ""
-    },
-    {
-      "id": "tt2169245",
-      "type": "series",
-      "name": "MeatEater",
-      "poster": "https://resizing.flixster.com/L0k7ShTp63VOft-x7au7CeDAe6g=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9008313_b_v13_ac.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ejxWnm30XZh7Kq4xmoZR6i4ZelU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/lMNvGLOvDcp4ODbNhHDNKyfTKyB.png",
-      "description": ""
-    },
-    {
-      "id": "tt13303478",
-      "type": "series",
-      "name": "We Baby Bears",
-      "poster": "https://resizing.flixster.com/D6J4hU1g9-zFKIg54VQPJXe8wMI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p21056863_b_v12_ac.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/A1g8X7atNe7sjIEDJIyGbmaDfJn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/sUGgacX6YMrqn21Xu0eWnNJns5d.png",
-      "description": ""
-    },
-    {
-      "id": "tt6151526",
-      "type": "series",
-      "name": "The Rainmaker",
-      "poster": "https://resizing.flixster.com/Qm54VYObmoR5xbogYzh9sS7GkpY=/164x246/v2/https://resizing.flixster.com/UdOh6vSqafVyq0uk0vlFx7iXmSI=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzJhZTIzYzEtNjZiZC00Y2NmLWIyMmMtYjUxOTUwMDViMWM1LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/hDJbcLaY3YU7BaJDVE70gMyOdV6.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/avur9Jx0zfV4X6aKBmmZQSLiQ6i.png",
-      "description": "Tomatometer 55%"
-    },
-    {
-      "id": "tt1800864",
-      "type": "series",
-      "name": "Gold Rush",
-      "poster": "https://resizing.flixster.com/PpqPwnWfaC9RkjqA4T_Wm-QHH7w=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8825082_b_v12_bb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7phPrvswZeLQDc0n381q6xmgJGw.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dhoW3tgHqolJ862K0xHpaylgGYm.png",
-      "description": ""
-    },
-    {
-      "id": "tt53848155",
-      "type": "series",
-      "name": "Breaking Alcatraz: New Evidence",
-      "poster": "https://resizing.flixster.com/tkLGrL0mYpZRZ5_yqc0s2Ym8j0A=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34680846_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3mS61NuI20LPcZlbBju4FAFNK6O.jpg",
       "description": ""
     }
   ]

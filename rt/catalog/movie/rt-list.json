@@ -170,6 +170,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/kShfjkGuqc5zOWvYDlXC1YNwEHO.png"
     },
     {
+      "id": "tt27706593",
+      "type": "movie",
+      "name": "The Rivals of Amziah King",
+      "releaseInfo": "",
+      "description": "Deep within the backwoods of rural Oklahoma, charismatic and musically gifted Amziah King herds a bluegrass-playing band of misfits while overseeing the premier honey-making operation in town. When Amziah’s estranged foster daughter unexpectedly returns, Amziah leaps at the possibility to renew connection and create a family business. But the honey game is ruthless, and Amziah’s rivals threaten to destroy everything he has built.",
+      "poster": "https://image.tmdb.org/t/p/w500/xAdcsPCcW3I0bS4zUwDHWWZjSpd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nBSlvQrDX60rmngwcxMeMq33I9m.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6eXy55BkHwua4TMmBedwbpx8O6z.png"
+    },
+    {
       "id": "tt43657324",
       "type": "movie",
       "name": "KATSEYE: Wild Hearts",
@@ -1976,16 +1986,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/bzBtsLi17rK4G6kDvOXfUZfAhca.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kOUV5WbisWMg56d8eB45ZHEVxYq.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/vh47ZRcIdcz7BYQGEihfQ0q9jbi.png"
-    },
-    {
-      "id": "tt36463894",
-      "type": "movie",
-      "name": "Predator: Killer of Killers",
-      "releaseInfo": "",
-      "description": "While three of the fiercest warriors in human history—a Viking raider, a ninja in feudal Japan, and a WWII pilot—are killers in their own right, they are merely prey for their new opponent: the ultimate killer of killers.",
-      "poster": "https://image.tmdb.org/t/p/w500/2XDQa6EmFHSA37j1t0w88vpWqj9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3AGZKVr2DPT9H53gYtkSEC1tK1E.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7UskZzw063uvjDaVg8H6ea6ZyYo.png"
     }
   ]
 }

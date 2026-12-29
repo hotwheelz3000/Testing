@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tt39384188",
+      "type": "movie",
+      "name": "Revenge",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt39384188/img",
+      "background": "https://image.tmdb.org/t/p/w1280/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/p4J8WkSGfezqneLyymP3R1N78ij.png"
+    },
+    {
       "id": "tt39480279",
       "type": "movie",
       "name": "The Watcher",
@@ -123,7 +132,7 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt35866986/img",
       "background": "https://image.tmdb.org/t/p/w1280/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2vFxYs7C5FnEFPT5l9EfLUOZ86p.png"
+      "logo": "https://image.tmdb.org/t/p/w500/kRnActYNrZlSHWFmd7Su0eNDZ3y.png"
     },
     {
       "id": "tt17497130",
@@ -1224,15 +1233,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt31190636/img",
       "background": "https://image.tmdb.org/t/p/w1280/ztDdhv8O92O2pSyoTbdwLwsNYz0.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/zCaR7Nst4pCeUsCCGZOnqqsVOL6.png"
-    },
-    {
-      "id": "tt39284948",
-      "type": "movie",
-      "name": "Beck 54 - In the shadows",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt39284948/img",
-      "background": "https://image.tmdb.org/t/p/w1280/gG0I1NdBTFSzipLRIBNoWHIXQHI.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fzUol4ILj1VjjPypB9AdvMXizvX.png"
     }
   ]
 }

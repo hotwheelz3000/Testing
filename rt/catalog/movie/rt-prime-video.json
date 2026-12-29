@@ -839,6 +839,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/4yWYKEApZcLj1lxntXdTIpJ7H8Q.png"
     },
     {
+      "id": "tt17490712",
+      "type": "movie",
+      "name": "Mortal Kombat II",
+      "releaseInfo": "",
+      "description": "The fan favorite champions—now joined by Johnny Cage himself—are pitted against one another in the ultimate, no-holds barred, gory battle to defeat the dark rule of Shao Kahn that threatens the very existence of the Earthrealm and its defenders.",
+      "poster": "https://image.tmdb.org/t/p/w500/hwRdDFIhaEmpRgoki805YvyyjZf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kKffDryQNDBNvj1tllxKDrAUZ3w.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vXnxYz3yP9GOV9L9tblSeUAVLKD.png"
+    },
+    {
       "id": "tt32565993",
       "type": "movie",
       "name": "The Sheep Detectives",
@@ -1931,26 +1941,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/hs3wQWyXPQEHxnMjXOXRoHY0dOG.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/81CU1x2f7hUsZF6WeCo6WQxYx7K.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt34984715/img"
-    },
-    {
-      "id": "tt35146696",
-      "type": "movie",
-      "name": "Tu Meri Main Tera Main Tera Tu Meri",
-      "releaseInfo": "",
-      "description": "When a carefree NRI wedding planner and a headstrong novelist collide during a wild summer in Croatia, sparks fly in ways neither expected. What begins as playful clashes soon transforms into something deeper – only to be tested when love, family, and tradition pull them in opposite directions.",
-      "poster": "https://image.tmdb.org/t/p/w500/AjnKnLvlCdYkT7cUNrYcMc16zyV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oL6sSV6HIcx4R6aOVc1LYPEeyVO.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt35146696/img"
-    },
-    {
-      "id": "tt38043316",
-      "type": "movie",
-      "name": "The Anacondas",
-      "releaseInfo": "",
-      "description": "Explorers in Mexico uncover the ruins of an ancient snake-worshiping civilization. Celebration turns to horror when they awaken an ever-growing anaconda, starved of human sacrifices for centuries. Now, the team must band together to survive.",
-      "poster": "https://image.tmdb.org/t/p/w500/yphysF14qWFvrIbFVg3vEnbudwT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ryA5uYC7mVZv9dEnAGvL9Iv8kVZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5r0Zo46uiUrUEizedOTl9CEdgAx.png"
     }
   ]
 }
