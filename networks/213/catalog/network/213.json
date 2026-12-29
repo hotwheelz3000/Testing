@@ -9,14 +9,6 @@
       "description": "Drugs delivered on demand — and in just 30 minutes. Discover the stark reality behind South Korea's alarming drug crisis in this chilling docuseries."
     },
     {
-      "id": "tmdb:346528",
-      "name": "DONOR",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bUnNNpowM94QxNqBN0tIP6tXUXm.jpg",
-      "type": "series",
-      "releaseInfo": "25-12-2026",
-      "description": "Shortly after returning to work following treatment for a heart condition, elite detective Seiichi Kudo is assigned to investigate a bizarre murder on a riverbank. With the investigation yielding few leads, a suspicious reporter named Takumi Sawaki approaches him. Somehow, Sawaki knows the truth Kudo has kept hidden from everyone around him."
-    },
-    {
       "id": "tmdb:346145",
       "name": "Chasing Shadows",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
@@ -321,6 +313,14 @@
       "description": "1982. When the matriarch of a Dutch hotel empire is kidnapped for ransom, her family launches a desperate effort to free her."
     },
     {
+      "id": "tmdb:343634",
+      "name": "Picturelogue ～Escape From Oogiri Labyrinth～",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg",
+      "type": "series",
+      "releaseInfo": "25-11-2026",
+      "description": "Contestants race to escape a mind-bending maze in 90 minutes, using their wit to caption photos and teaming up with partners for physical challenges."
+    },
+    {
       "id": "tmdb:340615",
       "name": "The Trials of Karen Read",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
@@ -602,7 +602,7 @@
     {
       "id": "tmdb:300527",
       "name": "Did Someone Happen to Mention Me?",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wC91d4hwTv4fqeUzXy8RzE9nGQD.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bwgllrBoOeLH6EJjoLc3XGXpj1e.jpg",
       "type": "series",
       "releaseInfo": "22-10-2026",
       "description": "Once Japan's most renowned actor, Gen is suddenly forgotten. Fueled by a need for recognition, he claws his way back from zero in this comedy."
@@ -630,6 +630,14 @@
       "type": "series",
       "releaseInfo": "17-10-2026",
       "description": "When brides preparing to remarry begin dying in eerily similar ways, Inspector Chitra races to find the hidden link connecting their deaths."
+    },
+    {
+      "id": "tmdb:338770",
+      "name": "Socorro",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/rpB5uM8s95jlWfCVZuhExuSvxCW.jpg",
+      "type": "series",
+      "releaseInfo": "16-10-2026",
+      "description": ""
     },
     {
       "id": "tmdb:320754",
