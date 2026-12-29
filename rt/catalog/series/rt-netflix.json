@@ -972,6 +972,24 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tt37140489",
+      "type": "series",
+      "name": "Purple Dahlia",
+      "poster": "https://images.fandango.com/cms/assets/688ae830-1663-11ec-a769-91f6c1f3c5b6--rtvideodefault.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cWzRjD18FjAkFPAkrJGPF7g7oWd.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kuVGypF77XHSNUq03PQdZkO7w8r.png",
+      "description": ""
+    },
+    {
+      "id": "tt13292830",
+      "type": "series",
+      "name": "Batwheels",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22854028_b_v12_as.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tRo9pMhE2OOrePz4Pw3eirPBnxr.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/aBZ5mKd2q76V2jK30epONCFvE16.png",
+      "description": ""
+    },
+    {
       "id": "tt32125269",
       "type": "series",
       "name": "Beyond the Gates",
@@ -987,15 +1005,6 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18384803_b_v8_ae.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/AbX8RjDxs29PYTpZgpBLpuTxQrN.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/v1ee4i1M7KH2Yo7bfUoIXx7T142.png",
-      "description": ""
-    },
-    {
-      "id": "tt13292830",
-      "type": "series",
-      "name": "Batwheels",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22854028_b_v12_as.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tRo9pMhE2OOrePz4Pw3eirPBnxr.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/aBZ5mKd2q76V2jK30epONCFvE16.png",
       "description": ""
     },
     {
@@ -1023,15 +1032,6 @@
       "poster": "https://resizing.flixster.com/humDcOWWwvfiHM27uNktGbP4T54=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDM5NmQ1NzItMDhiMS00YjExLTk4Y2QtMWJlNGRkODE4OTE0LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/4C8nlqPrcZwwScTtdkPQKul4K8V.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/9PDV6sJpjoPdTMAp5jUdfqcSdTp.png",
-      "description": ""
-    },
-    {
-      "id": "tt37140489",
-      "type": "series",
-      "name": "Purple Dahlia",
-      "poster": "https://images.fandango.com/cms/assets/688ae830-1663-11ec-a769-91f6c1f3c5b6--rtvideodefault.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cWzRjD18FjAkFPAkrJGPF7g7oWd.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kuVGypF77XHSNUq03PQdZkO7w8r.png",
       "description": ""
     },
     {

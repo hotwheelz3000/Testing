@@ -979,12 +979,12 @@
       "releaseInfo": "2022"
     },
     {
-      "id": "tt36852013",
+      "id": "tt11097072",
       "type": "series",
-      "name": "Harlan Coben's Final Twist",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30177542_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cWpmxJNlQWOVF2wPH4TjzIozRZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/32rj9BlkFpMSLwpbbwHQulXzEiW.png",
+      "name": "Tyler Perry's Ruthless",
+      "poster": "https://resizing.flixster.com/wsauMEDuMu_ZY0_xZ3Yzur6UlQ8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjY3Njc3My53ZWJw",
+      "background": "https://image.tmdb.org/t/p/w1280/vhQffuCmvj9LGl5ZaEdt90VjfcM.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt11097072/img",
       "description": ""
     },
     {
@@ -994,6 +994,24 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183904_b_v12_ai.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9abMIArcm95q0CtTOTZnLdUIoSm.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/7kDWTV2oeNucKzSjyURtuoq7iFh.png",
+      "description": ""
+    },
+    {
+      "id": "tt4903514",
+      "type": "series",
+      "name": "Inside the Factory",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11719910_b_v8_bk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/x6oJ9xMFp9L8xqXwj26tSHocMnt.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8IRyZ0KlzXYaiRPL1Hlr4jx0zap.png",
+      "description": ""
+    },
+    {
+      "id": "tt36852013",
+      "type": "series",
+      "name": "Harlan Coben's Final Twist",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30177542_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cWpmxJNlQWOVF2wPH4TjzIozRZ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/32rj9BlkFpMSLwpbbwHQulXzEiW.png",
       "description": ""
     },
     {
@@ -1047,15 +1065,6 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7805542_b_v12_ae.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ojZdqcOI3PjVfeNAAtLoruT4Fpl.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/aceBQl9zIFXWux50eKALeT3YtI2.png",
-      "description": ""
-    },
-    {
-      "id": "tt11097072",
-      "type": "series",
-      "name": "Tyler Perry's Ruthless",
-      "poster": "https://resizing.flixster.com/wsauMEDuMu_ZY0_xZ3Yzur6UlQ8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjY3Njc3My53ZWJw",
-      "background": "https://image.tmdb.org/t/p/w1280/vhQffuCmvj9LGl5ZaEdt90VjfcM.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt11097072/img",
       "description": ""
     },
     {
@@ -1286,15 +1295,6 @@
       "poster": "https://resizing.flixster.com/mhgprreyTE6No4CEwV_wya5QK-o=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184854_b_v8_bj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/imM7dqtVl070IIKyOqzOHmHFXqq.png",
-      "description": ""
-    },
-    {
-      "id": "tt4903514",
-      "type": "series",
-      "name": "Inside the Factory",
-      "poster": "https://resizing.flixster.com/KE-IR_k2lxm7dpDAvyK6OyC-xrw=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11719910_b_v8_bk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/x6oJ9xMFp9L8xqXwj26tSHocMnt.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8IRyZ0KlzXYaiRPL1Hlr4jx0zap.png",
       "description": ""
     },
     {

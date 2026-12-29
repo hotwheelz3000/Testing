@@ -400,6 +400,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/bffuNBl0nUHIoMo4nq7pFxuzUbB.png"
     },
     {
+      "id": "tt39286108",
+      "type": "movie",
+      "name": "Razor",
+      "releaseInfo": "",
+      "description": "When a little girl is hunted to be killed by a powerful politician and his ruthless criminal network, an unassuming dog groomer becomes her guardian angel as her fate dangles between survival and certain death.",
+      "poster": "https://image.tmdb.org/t/p/w500/l6FVVzqj2RCDVR4EuDMIzDZEv24.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nTW3pqTaiO7ZvQwYPMHnju8qaB9.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt39286108/img"
+    },
+    {
       "id": "tt35224721",
       "type": "movie",
       "name": "Neglected",
@@ -1668,7 +1678,7 @@
       "name": "Sentimental Value",
       "releaseInfo": "",
       "description": "Sisters Nora and Agnes reunite with their estranged father, the charismatic Gustav, a once-renowned director who offers stage actress Nora a role in what he hopes will be his comeback film. When Nora turns it down, she soon discovers he has given her part to an eager young Hollywood star.",
-      "poster": "https://image.tmdb.org/t/p/w500/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/o6c4TQsnZilCFuQExQuRkF2letr.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fjYXCZDQRyRYPDYfHn20ZbxSYky.png"
     },
@@ -1976,16 +1986,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/uDDGtHbgcgMnpWTSlS17LrZlUGj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/acSAHwMOaFpUf46Ec5BhkOftxcW.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/dFyE9qVrN7VAdWFhmuTlFerrrM2.png"
-    },
-    {
-      "id": "tt32298285",
-      "type": "movie",
-      "name": "Sirāt",
-      "releaseInfo": "",
-      "description": "A man and his son arrive at a rave lost in the mountains of Morocco. They are looking for Marina, their daughter and sister, who disappeared months ago at another rave. Driven by fate, they decide to follow a group of ravers in search of one last party, in hopes Marina will be there.",
-      "poster": "https://image.tmdb.org/t/p/w500/bzBtsLi17rK4G6kDvOXfUZfAhca.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kOUV5WbisWMg56d8eB45ZHEVxYq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vh47ZRcIdcz7BYQGEihfQ0q9jbi.png"
     }
   ]
 }
