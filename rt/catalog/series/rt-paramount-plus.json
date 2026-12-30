@@ -1218,21 +1218,21 @@
       "description": ""
     },
     {
-      "id": "tt0364845",
-      "type": "series",
-      "name": "NCIS",
-      "poster": "https://resizing.flixster.com/6mHn0rwp5i_CcsZz-fa3fhnIaMU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184930_b_v12_ay.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bRUIbYZkAtGhDw2fWteAJkg7WjR.png",
-      "description": ""
-    },
-    {
       "id": "tt41814550",
       "type": "series",
       "name": "NCIS: New York",
       "poster": "https://resizing.flixster.com/atZaYU0uatkqUuLsc_JAzSlzvP0=/164x246/v2/https://resizing.flixster.com/FI32yF4f48KomQ1PybLVs8rV1X4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOWYzMjM1NTItYjM5OC00YjkzLTg0MWUtNzc5YTJiY2Q0MGI1LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/wLL8oRsz9XGFQpnCpgi8S0Pj6sO.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/1wcyS3C3JLbN9sipMhrDkWndoKd.png",
+      "description": ""
+    },
+    {
+      "id": "tt0364845",
+      "type": "series",
+      "name": "NCIS",
+      "poster": "https://resizing.flixster.com/6mHn0rwp5i_CcsZz-fa3fhnIaMU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184930_b_v12_ay.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bRUIbYZkAtGhDw2fWteAJkg7WjR.png",
       "description": ""
     },
     {
@@ -1318,10 +1318,10 @@
       "id": "tt0121955",
       "type": "series",
       "name": "South Park",
-      "poster": "https://resizing.flixster.com/glVCPqTjKn7HJ4uJm8Z4tTV1_tM=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184338_b_v11_aw.jpg",
+      "poster": "https://resizing.flixster.com/JhaluH7lo9sCGgdSil0vXXgOLqo=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184338_b_v12_ax.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3UviYOlhn8EgXMBuiT6MnUuo1w9.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4GZbeusQkSnYqH40W5ls67sYq5t.png",
-      "description": ""
+      "description": "Tomatometer 80%"
     },
     {
       "id": "tt13236336",

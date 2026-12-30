@@ -10,6 +10,24 @@
       "logo": "https://image.tmdb.org/t/p/w500/1K1mVHef4LIiuDQ3VdPcNS8Tk6G.png"
     },
     {
+      "id": "tt38958590",
+      "type": "movie",
+      "name": "Mission: Cross 2",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt38958590/img",
+      "background": "https://image.tmdb.org/t/p/w1280/hzEDpvrYkhSzNhT6Y51JoHMUUjV.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/o8AGCrzysXkuQJyE3VtL8bjsqNo.png"
+    },
+    {
+      "id": "tt39384188",
+      "type": "movie",
+      "name": "Revenge",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt39384188/img",
+      "background": "https://image.tmdb.org/t/p/w1280/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/p4J8WkSGfezqneLyymP3R1N78ij.png"
+    },
+    {
       "id": "tt39379537",
       "type": "movie",
       "name": "Crappy Birthday to You",
@@ -205,7 +223,7 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt39139918/img",
       "background": "https://image.tmdb.org/t/p/w1280/ravPP5uoZIHsjp4ed6qw38MSOaw.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt39139918/img"
+      "logo": "https://image.tmdb.org/t/p/w500/pGfSuswi7YQHQtteu8oUzTvSiWW.png"
     },
     {
       "id": "tt44866108",
@@ -1212,6 +1230,15 @@
       "logo": "https://images.metahub.space/logo/medium/tt40188247/img"
     },
     {
+      "id": "tt39098905",
+      "type": "movie",
+      "name": "Maids to Order",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt39098905/img",
+      "background": "https://image.tmdb.org/t/p/w1280/yNTH9XCcTcHLY3iPKBB9tRCfmIs.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dMhLIvoyesEBSYWzQhlu2S1FkRr.png"
+    },
+    {
       "id": "tt36583977",
       "type": "movie",
       "name": "Forgotten Island",
@@ -1635,33 +1662,6 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt35048414/img",
       "background": "https://image.tmdb.org/t/p/w1280/z4gNnPTp0PzdQFQYDujqS1CEJAh.jpg"
-    },
-    {
-      "id": "tt33095251",
-      "type": "movie",
-      "name": "Tony",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt33095251/img",
-      "background": "https://image.tmdb.org/t/p/w1280/uQvz6NdyhoWE6dMurFn0BriLIv9.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2FxtH9oC4p2ZUaO8Q656MSe0YD6.png"
-    },
-    {
-      "id": "tt32298494",
-      "type": "movie",
-      "name": "Late Fame",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt32298494/img",
-      "background": "https://image.tmdb.org/t/p/w1280/vZtrJjhxMUhlnvdNd83nFJsWZsO.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/i5LbA7MOTUL8mWltfY4u1wKLXuw.png"
-    },
-    {
-      "id": "tt11866682",
-      "type": "movie",
-      "name": "Love is Love",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt11866682/img",
-      "background": "https://image.tmdb.org/t/p/w1280/8fN4YSYUOAlYmUcqzGCuztaXms6.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7pw4fy56nHzWo86MIBrEimImasZ.png"
     }
   ]
 }
