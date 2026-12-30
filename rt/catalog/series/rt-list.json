@@ -976,6 +976,15 @@
       "releaseInfo": "2024"
     },
     {
+      "id": "tt0159881",
+      "type": "series",
+      "name": "Jeopardy!",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184056_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/55tcKzl0gZ0lR1q7TrVJm0h9lkT.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hXubFnO5leCpSielP3s6yt4x3t5.png",
+      "description": ""
+    },
+    {
       "id": "tt11691774",
       "type": "series",
       "name": "Only Murders in the Building",
@@ -1003,6 +1012,15 @@
       "description": ""
     },
     {
+      "id": "tt0072584",
+      "type": "series",
+      "name": "Wheel of Fortune",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184057_b_v12_aj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A6Sp44grqCnvKs5Plhy3oQncUrq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5DK56vvQumUDylf4YHrQA3szIQe.png",
+      "description": ""
+    },
+    {
       "id": "tt19872934",
       "type": "series",
       "name": "SuperKitties",
@@ -1012,21 +1030,11 @@
       "description": ""
     },
     {
-      "id": "tt0159881",
+      "id": "tt33406367",
       "type": "series",
-      "name": "Jeopardy!",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184056_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/55tcKzl0gZ0lR1q7TrVJm0h9lkT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hXubFnO5leCpSielP3s6yt4x3t5.png",
-      "description": ""
-    },
-    {
-      "id": "tt0072584",
-      "type": "series",
-      "name": "Wheel of Fortune",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184057_b_v12_aj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/A6Sp44grqCnvKs5Plhy3oQncUrq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5DK56vvQumUDylf4YHrQA3szIQe.png",
+      "name": "Northwoods Survival: Uncharted",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34539028_b_v12_ad.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zmOuER4hD6DC8mVe68TB8Wwg2nx.jpg",
       "description": ""
     },
     {
@@ -1208,7 +1216,7 @@
       "id": "tt4305162",
       "type": "series",
       "name": "Expedition Unknown",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11308404_b_v12_de.jpg",
+      "poster": "https://resizing.flixster.com/fk6mFGYesAPaD2_lR35IK4N4RCc=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11308404_b_v12_de.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9UIVlzVipr5tl7LKHmAi6ipJErM.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4R6qf5o5zAelBZPKzSzvDeIl9RY.png",
       "description": ""
@@ -1217,7 +1225,7 @@
       "id": "tt35257695",
       "type": "series",
       "name": "Ozark Law",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28998531_b_v12_ae.jpg",
+      "poster": "https://resizing.flixster.com/upF2ymiEkhpcKIv3YLMZ-H2VV70=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28998531_b_v12_ae.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gJinaXMDVPStjPthSReaMrptbZH.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/2qLZF8Kht9dQ3lGEMbg2FDTKWOj.png",
       "description": ""
@@ -1274,14 +1282,6 @@
       "poster": "https://resizing.flixster.com/Ex_p3aTxOJiXteOz-I2MG1NYv1g=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11388853_b_v12_cb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zAKM6hRSA4gigcrseamge38kVCX.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/j5LRap6bFlj5ScAuq4iOpMNAbaB.png",
-      "description": ""
-    },
-    {
-      "id": "tt33406367",
-      "type": "series",
-      "name": "Northwoods Survival: Uncharted",
-      "poster": "https://resizing.flixster.com/0QPyWeX7UJK1bBjOzIhWe16QA88=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34539028_b_v12_ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zmOuER4hD6DC8mVe68TB8Wwg2nx.jpg",
       "description": ""
     },
     {

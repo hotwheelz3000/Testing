@@ -122,7 +122,7 @@
       "type": "series",
       "name": "Good Morning STARTO",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//79Bk1YTqENlkjgUmXIHxhKlvFf9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/h1hltfmwkPpxlUTF864QNrETA5c.jpg",
       "description": "Every day brings a new roster of STARTO artists to the breakfast table, sharing untold Countdown Concert stories in a countdown to New Year's Eve 2026.",
       "releaseInfo": "2026",
       "logo": "https://image.tmdb.org/t/p/w500/35A8VNcVqX3Z9RRwCBxX4xyFYGU.png"
@@ -299,7 +299,7 @@
       "type": "series",
       "name": "Collect & Praise",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//sv6XxYblK99shoVkPI3uMa3bA4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pezW0kNDntXW0kX6UPEG6wPNxIx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/idyq1OBSiAXVf8gQEDTirhTXetb.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/vQTj6Ept6dgsKgXOmHGIyI1Bz1A.png",
       "description": "Faith comes second to fortune as a money-hungry pastor and his unpredictable deacon scheme their way through scandal, chaos and controversy.",
       "releaseInfo": "2026"
@@ -506,7 +506,7 @@
       "type": "series",
       "name": "Murder in Galicia",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//raqUffUyblJJBmWyVasUwv24bqP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jM5dhDrpRiVxuzcvAEeHhcAKt50.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gEmZkEFVp9SAN5u0xxob8E53ABV.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/lpwCHWx1d4FiHaeYCWfEv60owAC.png",
       "description": "In Pazos, Irene is brutally attacked, and Civil Guard sergeant Elías suspects her husband Aniceto, racing against time to uncover the truth before it’s too late.",
       "releaseInfo": "2026"
@@ -565,7 +565,7 @@
       "type": "series",
       "name": "Doozie's Doghouse",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//bhFbiSXg7KrwfXkpZfiLDq4QFCt.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/s0QcyTh2EPq53MhunhnsP91uKQl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xBn6gg9m88IrKkyt4Sekk1YhS4M.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/aFRUwdiV30oN14K6GFIEqidikxm.png",
       "description": "Dog-loving Doozie uses her creativity and imagination during playtime with her puppy pals.",
       "releaseInfo": "2026"
@@ -972,6 +972,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tt32125269",
+      "type": "series",
+      "name": "Beyond the Gates",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28339808_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
+      "description": ""
+    },
+    {
       "id": "tt37140489",
       "type": "series",
       "name": "Purple Dahlia",
@@ -990,21 +999,21 @@
       "description": ""
     },
     {
-      "id": "tt12427840",
-      "type": "series",
-      "name": "Cocomelon",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18384803_b_v8_ae.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AbX8RjDxs29PYTpZgpBLpuTxQrN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/v1ee4i1M7KH2Yo7bfUoIXx7T142.png",
-      "description": ""
-    },
-    {
       "id": "tt0437700",
       "type": "series",
       "name": "America's Test Kitchen",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p329265_b_v8_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/dXSZzDVE6bQ6Y8fwDRijYYaOrob.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fXaDdaR5t2idrHRlFZXk8C9yAIJ.png",
+      "description": ""
+    },
+    {
+      "id": "tt12427840",
+      "type": "series",
+      "name": "Cocomelon",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18384803_b_v8_ae.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AbX8RjDxs29PYTpZgpBLpuTxQrN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/v1ee4i1M7KH2Yo7bfUoIXx7T142.png",
       "description": ""
     },
     {

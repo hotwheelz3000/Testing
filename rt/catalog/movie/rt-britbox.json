@@ -424,6 +424,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/zqAASKF27dv70XbFNi4z0QH5DX0.png"
     },
     {
+      "id": "tt0086348",
+      "type": "movie",
+      "name": "Sparkling Cyanide",
+      "releaseInfo": "",
+      "description": "The beautiful but unfaithful wife of a successful lawyer meets her untimely end at their anniversary dinner. After a suicide note is found soon after her death, it seems more likely that she was murdered, as all the dinner guests had good reason to want her dead.",
+      "poster": "https://image.tmdb.org/t/p/w500/isrZIT9fobxCgdljh2ESdy6CCMI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vPHGaJTSvgrBPBYERUHgDglyk97.jpg"
+    },
+    {
       "id": "tt0084647",
       "type": "movie",
       "name": "The Secret Adversary",

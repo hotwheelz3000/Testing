@@ -51,7 +51,7 @@
       "name": "You Can See Everything",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
-      "background": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9rPqDhrZu82mI3ckisMWIKKJod8.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/wz3JU2WtZMBeln4zpvR9RmVQ9gM.png"
     },
     {
@@ -296,6 +296,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt36733913/img",
       "background": "https://image.tmdb.org/t/p/w1280/1zfDdIeGYSwLi7j1sL9HgEEL30V.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6AxXduvltsM3QW8HAN8FQlrWBS5.png"
+    },
+    {
+      "id": "tt40224401",
+      "type": "movie",
+      "name": "Untold: Jail Blazers",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt40224401/img",
+      "background": "https://image.tmdb.org/t/p/w1280/gyYTuYSwiqGNaqNomscb6oSZ8Mt.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/deFaNdptykyC0Xq9GjZN1dzVYgl.png"
     },
     {
       "id": "tt40224399",
@@ -1779,15 +1788,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt21247172/img",
       "background": "https://image.tmdb.org/t/p/w1280/ve9I8WStTQJ8XCyYOT0ddUZ1FKx.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/lzvSlTZNq2iwxszJkDNb5rRfUrD.png"
-    },
-    {
-      "id": "tt30317302",
-      "type": "movie",
-      "name": "Bitconned",
-      "releaseInfo": "2024",
-      "poster": "https://images.metahub.space/poster/medium/tt30317302/img",
-      "background": "https://image.tmdb.org/t/p/w1280/vzO729sITNJ1jB6Y9AJpIhlbvb2.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/shWWmJNobuOy4yP2E1JRnkw4LRc.png"
     }
   ]
 }
