@@ -972,21 +972,21 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt32125269",
-      "type": "series",
-      "name": "Beyond the Gates",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28339808_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
-      "description": ""
-    },
-    {
       "id": "tt37140489",
       "type": "series",
       "name": "Purple Dahlia",
       "poster": "https://images.fandango.com/cms/assets/688ae830-1663-11ec-a769-91f6c1f3c5b6--rtvideodefault.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cWzRjD18FjAkFPAkrJGPF7g7oWd.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/kuVGypF77XHSNUq03PQdZkO7w8r.png",
+      "description": ""
+    },
+    {
+      "id": "tt34599590",
+      "type": "series",
+      "name": "The Later Daters",
+      "poster": "https://resizing.flixster.com/F9KfWsi-puCQ_Sj8hydIORHuAXg=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTAwOGNiYjktMTdhOS00YzE5LThkZDctMTkwNmE1ODA5ZjE1LmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/nLQoCEOjGtKDzFmoS25auHUACSl.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/sa4VyJpg49PRilpJCPqu4cLFQGz.png",
       "description": ""
     },
     {
@@ -1032,6 +1032,15 @@
       "poster": "https://resizing.flixster.com/humDcOWWwvfiHM27uNktGbP4T54=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDM5NmQ1NzItMDhiMS00YjExLTk4Y2QtMWJlNGRkODE4OTE0LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/4C8nlqPrcZwwScTtdkPQKul4K8V.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/9PDV6sJpjoPdTMAp5jUdfqcSdTp.png",
+      "description": ""
+    },
+    {
+      "id": "tt1140939",
+      "type": "series",
+      "name": "Appa",
+      "poster": "https://images.fandango.com/cms/assets/688ae830-1663-11ec-a769-91f6c1f3c5b6--rtvideodefault.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dLWTG3G54ngP7xUf2FyW1ZdOfKq.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt1140939/img",
       "description": ""
     },
     {
@@ -1683,24 +1692,6 @@
       "poster": "https://resizing.flixster.com/KstV-OxsAqGIqY3qZfpDzz7FkPc=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p29262461_b_v8_ac.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/HeCU5pnPLGkrx9J1B2dDSqvUa2.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/2EW4Ierpy86rDzE1TQGSDWUFgWh.png",
-      "description": ""
-    },
-    {
-      "id": "tt7414406",
-      "type": "series",
-      "name": "All American",
-      "poster": "https://resizing.flixster.com/i4bDbAxn5tWoVIR4VMoKIJ2hiFg=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p15533656_b_v12_au.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2sAQs9nIhLXcJU7rz8Vq19j8rO0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/v13B28OTWtsXbrqirPOMOkPt3d0.png",
-      "description": ""
-    },
-    {
-      "id": "tt3869122",
-      "type": "series",
-      "name": "The Magic School Bus Rides Again",
-      "poster": "https://resizing.flixster.com/IEX6SDhF6v0hS1UBB_ibOBzv0E8=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14491493_b_v8_ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dfvbteFQiK6e7PPajb6khojI2ko.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6o1mywj1JShxHa8vgEMgFj5ucHp.png",
       "description": ""
     }
   ]

@@ -475,15 +475,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/iGOMhMPLJUEXiewep48JVTKb1d.png"
     },
     {
-      "id": "tt37957361",
-      "type": "movie",
-      "name": "Frostbite",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt37957361/img",
-      "background": "https://image.tmdb.org/t/p/w1280/fiMhHTj1BcYBdM15hRLbSNg3hBs.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt37957361/img"
-    },
-    {
       "id": "tt36948232",
       "type": "movie",
       "name": "Just Play Dead",

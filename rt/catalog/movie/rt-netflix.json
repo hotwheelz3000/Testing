@@ -1496,6 +1496,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/giInkuo6FN06fAmYOt1X7hEOLDU.png"
     },
     {
+      "id": "tt22084616",
+      "type": "movie",
+      "name": "Spider-Man: Brand New Day",
+      "releaseInfo": "",
+      "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dGMb0iSnNp7UMAHkKX63Kh6AJvy.png"
+    },
+    {
       "id": "tt38843957",
       "type": "movie",
       "name": "Mary Beth Barone: Galaxy Brain",
@@ -1972,16 +1982,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/btK2kz5XgoMdvJfOw2axKj4P5ja.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/fV0Y5uo3kwStaPhgT0AieLENFaw.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/tw0Q8TAjtgNfrEUP6rAdIwjISfq.png"
-    },
-    {
-      "id": "tt33365126",
-      "type": "movie",
-      "name": "Carolina Caroline",
-      "releaseInfo": "",
-      "description": "A young woman, desperate to leave her small town, runs away with a charming con man, embarking on a crime and passion-filled journey through the Southeast to find her estranged mother.",
-      "poster": "https://image.tmdb.org/t/p/w500/9Jkylw7Y5NQyi7C8IwXLBvVSrH2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5dE3rixgMUTXOQLuO3zya4zSFav.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/o8mAdF9zI3QfbSTVBGOtxs8UAUe.png"
     }
   ]
 }

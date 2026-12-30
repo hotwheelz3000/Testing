@@ -792,8 +792,8 @@
       "id": "tt47867455",
       "type": "series",
       "name": "Fatal First Dates",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//fvE2V2HwB1lKLkGWjfGAPbf6Rq1.jpg",
-      "background": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//fvE2V2HwB1lKLkGWjfGAPbf6Rq1.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//4yy020X3I2c2rb5dpLCODqDoXtc.jpg",
+      "background": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//4yy020X3I2c2rb5dpLCODqDoXtc.jpg",
       "description": "Fatal First Dates explores real cases where online dating and first meetings end in tragedy, revealing how trust, deception and modern technology can turn romance into danger.",
       "releaseInfo": "2026"
     },
@@ -912,6 +912,42 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tt31812476",
+      "type": "series",
+      "name": "Beast Games",
+      "poster": "https://resizing.flixster.com/klZ6HBnkmBfS5FTvnoObsYfqdps=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzA5MmViYjQtYmVlOC00MzdhLWJkOGQtYzg0YjVjNTBkMmNmLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/29l60qZ4l4kyhIvQPHP0olTZQnz.png",
+      "description": "Tomatometer 49%"
+    },
+    {
+      "id": "tt8270592",
+      "type": "series",
+      "name": "Miss Scarlet and the Duke",
+      "poster": "https://resizing.flixster.com/lPFbwUx9kGkz0yMrK1DpmruTjfk=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjgxNjQwNy53ZWJw",
+      "background": "https://image.tmdb.org/t/p/w1280/fRkL08tLtjMKaiDjkdniAS2MXw6.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1DxoW7P3fWxFiqtOcrOgASbIxk2.png",
+      "description": ""
+    },
+    {
+      "id": "tt32125269",
+      "type": "series",
+      "name": "Beyond the Gates",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28339808_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
+      "description": ""
+    },
+    {
+      "id": "tt1454824",
+      "type": "series",
+      "name": "Monsters Inside Me",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p3542051_b_v12_ad.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zPwurtClWPxo5xlVOGnwzRsd4EI.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7kQlZCi1lecidc17ibHTHuBWQFK.png",
+      "description": ""
+    },
+    {
       "id": "tt36849816",
       "type": "series",
       "name": "Wife Swap: The Real Housewives Edition",
@@ -930,15 +966,6 @@
       "description": ""
     },
     {
-      "id": "tt8270592",
-      "type": "series",
-      "name": "Miss Scarlet and the Duke",
-      "poster": "https://resizing.flixster.com/lPFbwUx9kGkz0yMrK1DpmruTjfk=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjgxNjQwNy53ZWJw",
-      "background": "https://image.tmdb.org/t/p/w1280/fRkL08tLtjMKaiDjkdniAS2MXw6.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1DxoW7P3fWxFiqtOcrOgASbIxk2.png",
-      "description": ""
-    },
-    {
       "id": "tt36694933",
       "type": "series",
       "name": "90 Day: Hunt for Love",
@@ -953,6 +980,7 @@
       "name": "Deadly Women 2.0",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34539872_b_v12_ab.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rjnc9guLqVYrTf3BDyoiO8JjrUe.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/oWhJtEMYqNNOusxE2J0lpgjEiCx.png",
       "description": ""
     },
     {
@@ -1037,6 +1065,15 @@
       "description": ""
     },
     {
+      "id": "tt16233256",
+      "type": "series",
+      "name": "Art in Bloom With Helen Dealtry",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p20433078_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uQHDfbQNmpo2vxf0AwOlsWgvWOL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cFVGfFXY2Joxa8WKMjYmw9ssegF.png",
+      "description": ""
+    },
+    {
       "id": "tt32810392",
       "type": "series",
       "name": "One Night in Idaho",
@@ -1049,7 +1086,7 @@
       "id": "tt2342499",
       "type": "series",
       "name": "Below Deck",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9194492_b_v12_ca.jpg",
+      "poster": "https://resizing.flixster.com/gn2bIywlIengWlAYfjlECfCsIJI=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9194492_b_v12_ca.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yL3g0vf5938of5GHQrfClzuLC15.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/qJNw1XKBOag3VHraa2SW304PMzJ.png",
       "description": ""
@@ -1079,6 +1116,14 @@
       "poster": "https://resizing.flixster.com/dzYfO0EygZ9KGU6_4B0PmJG3Op4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p23244647_b_v8_ah.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/q1gWNKKUONKagVu3ZgaK8KeMGW7.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/q6Gbc1TPc1G7IrFhtS6X4mPYYaL.png",
+      "description": ""
+    },
+    {
+      "id": "tt1692560",
+      "type": "series",
+      "name": "Deadly 60",
+      "poster": "https://resizing.flixster.com/VQUEJHpNWm6piaM67hbNVu_IQAg=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7876841_b_v8_ap.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xqrNccLfZypZvaAOEuIHPWgfDCw.jpg",
       "description": ""
     },
     {
@@ -1208,7 +1253,7 @@
       "id": "tt0244912",
       "type": "series",
       "name": "MotorWeek",
-      "poster": "https://resizing.flixster.com/hivHgHCIp6qsFrT2cW5n1DH211g=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186093_b_v10_ac.jpg",
+      "poster": "https://resizing.flixster.com/v8g4h9Hb_OrEdvVHKPhTcAiZYJQ=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p186093_b_v11_ac.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/t0t0TrDohzJt87BJipfgOsUKsYK.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/o5Cbo2gpS25D6f1vCRvL59DMO1w.png",
       "description": ""
@@ -1276,15 +1321,6 @@
       "description": ""
     },
     {
-      "id": "tt31812476",
-      "type": "series",
-      "name": "Beast Games",
-      "poster": "https://resizing.flixster.com/GLjaGOQ_8m6z_ECnQqdNzePCBVE=/164x246/v2/https://resizing.flixster.com/klZ6HBnkmBfS5FTvnoObsYfqdps=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzA5MmViYjQtYmVlOC00MzdhLWJkOGQtYzg0YjVjNTBkMmNmLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/29l60qZ4l4kyhIvQPHP0olTZQnz.png",
-      "description": "Tomatometer 49%"
-    },
-    {
       "id": "tt27792190",
       "type": "series",
       "name": "Maxton Hall - The World Between Us",
@@ -1308,15 +1344,6 @@
       "name": "Small Town Trouble: Texas",
       "poster": "https://resizing.flixster.com/Zu65FwS_TDx6zyTbDopcHmpF8ww=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33949506_b_v12_ac.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/54OIzxOag4gmFdhXz4GIerPfcuq.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt1454824",
-      "type": "series",
-      "name": "Monsters Inside Me",
-      "poster": "https://resizing.flixster.com/errbogJWMKLk5A9tyuP9Sf5Ol3E=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p3542051_b_v12_ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zPwurtClWPxo5xlVOGnwzRsd4EI.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7kQlZCi1lecidc17ibHTHuBWQFK.png",
       "description": ""
     },
     {
@@ -1448,24 +1475,6 @@
       "poster": "https://resizing.flixster.com/dRvLSrwLsYWbPmJTqsTySak9Udk=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28719250_b_v12_ab.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1Im1pO3zO0AIodTlqCB9aMxGgyt.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/hs5k5y15PRS8YrDyIYBc5WobcoW.png",
-      "description": ""
-    },
-    {
-      "id": "tt5327970",
-      "type": "series",
-      "name": "The Real Housewives of Potomac",
-      "poster": "https://resizing.flixster.com/0bTlEvr9utp_1RDA7IsJUKXFgUA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12332017_b_v12_aq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8PkQKCE8rTFTUmGrP47FgaXLTNQ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ou0EEKgRjWjjkEgpUK5LNWXCH3o.png",
-      "description": ""
-    },
-    {
-      "id": "tt41296506",
-      "type": "series",
-      "name": "Magical Explorer",
-      "poster": "https://resizing.flixster.com/cu03c1cg6mBs77D2J85JnwImMaM=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33996215_i_v8_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oxS6i62MRfIeXFKN2F3uEipKwt7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yjtn1dgaIsIQmLFo1Jm0fvocbBL.png",
       "description": ""
     }
   ]

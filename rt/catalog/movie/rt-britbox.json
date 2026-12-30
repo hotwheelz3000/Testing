@@ -243,6 +243,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/7SM0iGvEHwDQombmiEvDA5tMM8i.png"
     },
     {
+      "id": "tt2225780",
+      "type": "movie",
+      "name": "Still Life: A Three Pines Mystery",
+      "releaseInfo": "",
+      "description": "Chief Inspector Armand Gamache and his team arrive in Three Pines to solve the unusual murder of a much-loved woman and find dark secrets shadowing this usually peaceful village.",
+      "poster": "https://image.tmdb.org/t/p/w500/vX5Cj9S616awyEG7ieQY8aYuSDg.jpg",
+      "background": "https://image.tmdb.org/t/p/w500/vX5Cj9S616awyEG7ieQY8aYuSDg.jpg"
+    },
+    {
       "id": "tt4304382",
       "type": "movie",
       "name": "Caligula with Mary Beard",

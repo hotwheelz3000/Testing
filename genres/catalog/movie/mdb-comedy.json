@@ -28,6 +28,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/p4J8WkSGfezqneLyymP3R1N78ij.png"
     },
     {
+      "id": "tt46076940",
+      "type": "movie",
+      "name": "Save the Date for Christmas",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt46076940/img",
+      "background": "https://image.tmdb.org/t/p/w1280/uzF4Lb0UuucbRyNb0UauSSqyvIG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/RCfb2OpqW2QlEnufeBTduySE25.png"
+    },
+    {
       "id": "tt39379537",
       "type": "movie",
       "name": "Crappy Birthday to You",
@@ -716,7 +725,7 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
       "background": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/edYXpYo4TgEirZuMeKTSkOkF96p.png"
+      "logo": "https://image.tmdb.org/t/p/w500/dv6mqqqNzTEsw6RhsZjS2iWMkTG.png"
     },
     {
       "id": "tt49317723",
@@ -842,6 +851,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt9174288/img",
       "background": "https://image.tmdb.org/t/p/w1280/dtOHrO67PmcU8foXQIt3vHhNpX7.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/qufTSgXGkxaCA86SgPxNclnkgVB.png"
+    },
+    {
+      "id": "tt35995947",
+      "type": "movie",
+      "name": "Double Trouble",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt35995947/img",
+      "background": "https://image.tmdb.org/t/p/w1280/Aar97k3eDCtrzWWx9RJJQqegWUi.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/m5jYBcfLtUBG6ovRQZwKR4IylKV.png"
     },
     {
       "id": "tt32089596",
@@ -1654,14 +1672,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt43701966/img",
       "background": "https://image.tmdb.org/t/p/w1280/a5RtRhgcvhn6E6zUf8qyTseE8VF.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/oD2AyS0B8JcemPHbsMvKffdhTXE.png"
-    },
-    {
-      "id": "tt35048414",
-      "type": "movie",
-      "name": "Lockjaw",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt35048414/img",
-      "background": "https://image.tmdb.org/t/p/w1280/z4gNnPTp0PzdQFQYDujqS1CEJAh.jpg"
     }
   ]
 }
