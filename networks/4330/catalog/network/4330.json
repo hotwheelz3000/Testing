@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:339650",
+      "name": "The Day",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hufdi1NnrWe64GZTx9CdKNuTjax.jpg",
+      "type": "series",
+      "releaseInfo": "31-12-2026",
+      "description": "Police stumble upon a bank robbery mid-heist, and the criminals barricade themselves inside. A hostage negotiator battles time and mounting pressure to save the hostages during a tense siege."
+    },
+    {
       "id": "tmdb:296244",
       "name": "Frisco King",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
@@ -791,14 +799,6 @@
       "type": "series",
       "releaseInfo": "29-06-2022",
       "description": "14 of the world’s biggest reality superstars from some of television’s most iconic series – “Jersey Shore,” “Love Is Blind,” “RuPaul’s Drag Race,” “Geordie Shore,” “Acapulco Shore,” “Rio Shore,” and “Bachelor in Paradise” – come together for an epic vacation at the ultimate shore house in the Canary Islands, to battle it out for a cash prize and global bragging rights."
-    },
-    {
-      "id": "tmdb:203439",
-      "name": "Hip Hop My House",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJrNJnTSfFbnCpSRjlspoDu5dZr.jpg",
-      "type": "series",
-      "releaseInfo": "21-06-2022",
-      "description": "Harlem rapper Cam’ron brings his iconic style to this high-octane hip-hop makeover series with the help of interior designer Zeez Louize. Together they spin one lucky superfan’s crib into a larger-than-life tribute to rap icons, past and present."
     }
   ]
 }
