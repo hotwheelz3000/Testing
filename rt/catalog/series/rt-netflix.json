@@ -250,7 +250,7 @@
       "type": "series",
       "name": "Empress of Flames",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//uisfifX5MFwLIGdlG5mP3wTuZFr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gOlp7Cnb5TWwZAoyy4D7Bvq1P2l.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/vIMrCzyKDMumrMPmOqMkVVW6XP3.png",
       "description": "Born of royal blood, a fallen princess weaves through treachery and betrayal, trading her virtue for vengeance in a bid to reclaim her throne.",
       "releaseInfo": "2026"
@@ -399,7 +399,7 @@
       "type": "series",
       "name": "The Trials of Karen Read",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nae5Pzd3dQrbyBW2FLAHWSCnH35.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/yHXSFo0IIJh75JMFNoZwCwIHrIK.png",
       "description": "An accident, a deadly fight or an elaborate cover-up? This true-crime series digs into the murder trials of Karen Read that sparked viral conspiracies.",
       "releaseInfo": "2026"
@@ -981,6 +981,15 @@
       "description": ""
     },
     {
+      "id": "tt32125269",
+      "type": "series",
+      "name": "Beyond the Gates",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28339808_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
+      "description": ""
+    },
+    {
       "id": "tt34599590",
       "type": "series",
       "name": "The Later Daters",
@@ -1044,6 +1053,15 @@
       "description": ""
     },
     {
+      "id": "tt30003786",
+      "type": "series",
+      "name": "The Great Indian Kapil Show",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26973720_b_v8_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w8L2oVjsSRZdZ1Wcszot9cKZMRO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ulJpJulH2l9OKopOKZuWmZXKDhW.png",
+      "description": ""
+    },
+    {
       "id": "tt39044730",
       "type": "series",
       "name": "Oxytoxin",
@@ -1068,7 +1086,7 @@
       "poster": "https://resizing.flixster.com/xhURlRRiKYTtjMgO4EJ5-7wr1zo=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzJjMjFhOTktZGRhZi00MWNjLTk4MDYtZTU1MTA0NjUyNTMyLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ituJmU0BgXUSPmTAeVi0j0zHI5u.svg",
-      "description": "Tomatometer 67%"
+      "description": "Tomatometer 66%"
     },
     {
       "id": "tt21433690",
@@ -1098,15 +1116,6 @@
       "description": ""
     },
     {
-      "id": "tt30003786",
-      "type": "series",
-      "name": "The Great Indian Kapil Show",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26973720_b_v8_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w8L2oVjsSRZdZ1Wcszot9cKZMRO.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ulJpJulH2l9OKopOKZuWmZXKDhW.png",
-      "description": ""
-    },
-    {
       "id": "tt36596607",
       "type": "series",
       "name": "The Melody of Love",
@@ -1119,7 +1128,7 @@
       "id": "tt16447750",
       "type": "series",
       "name": "Maestro in Blue",
-      "poster": "https://resizing.flixster.com/P-gYTahtPFKygjWchbey3JWmfLY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZjFjOWRmYjktMWFhMC00MzMyLTg5OGUtZTYzNTVlNzExZGRmLmpwZw==",
+      "poster": "https://resizing.flixster.com/aRxW-jUYgDIXyYouqOir8pc4EVE=/164x246/v2/https://resizing.flixster.com/P-gYTahtPFKygjWchbey3JWmfLY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZjFjOWRmYjktMWFhMC00MzMyLTg5OGUtZTYzNTVlNzExZGRmLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/lMIIAqdNUOiyIDlqs8p9H3SHj0G.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/vnuWv11Juz8Uj9W5O1aPi5dnxih.png",
       "description": ""
@@ -1353,7 +1362,7 @@
       "poster": "https://resizing.flixster.com/zf1OgXMsp0p41mI3_B-TN0JlxOo=/164x246/v2/https://resizing.flixster.com/J08uSEoCQqhYCdMK8wnR9OQwgQA=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYWFiZWQ3ZjEtOGVkMS00NzY4LWE4MzEtZmJhOGNiYzIxMzg5LmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/qdMRREpBz0nTx6IxEy3U4TiHF5y.png",
-      "description": "Tomatometer 91%"
+      "description": "Tomatometer 92%"
     },
     {
       "id": "tt39741417",
@@ -1684,15 +1693,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/sDxHU2H98qa7DSpQ0mylVNlRj7X.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/qSfDIMfqjpNpANFpXTMBReFWzAG.png",
       "description": "Tomatometer 100%"
-    },
-    {
-      "id": "tt35406274",
-      "type": "series",
-      "name": "Ms. Rachel",
-      "poster": "https://resizing.flixster.com/KstV-OxsAqGIqY3qZfpDzz7FkPc=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p29262461_b_v8_ac.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/HeCU5pnPLGkrx9J1B2dDSqvUa2.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2EW4Ierpy86rDzE1TQGSDWUFgWh.png",
-      "description": ""
     }
   ]
 }

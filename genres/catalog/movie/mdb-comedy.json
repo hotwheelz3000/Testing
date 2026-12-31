@@ -172,6 +172,14 @@
       "logo": "https://image.tmdb.org/t/p/w500/sBubUaXK3JpZT0QXK31poLkqexV.png"
     },
     {
+      "id": "tt40423349",
+      "type": "movie",
+      "name": "Summer High",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt40423349/img",
+      "background": "https://image.tmdb.org/t/p/w1280/aywV4Q9GIm6Oo9nTlhaOuQC8dSy.jpg"
+    },
+    {
       "id": "tt39107065",
       "type": "movie",
       "name": "My Crazy Feminist Girlfriend",
@@ -639,6 +647,15 @@
       "logo": "https://image.tmdb.org/t/p/w500/L3fVB1dWVgFwzjWmAxEiGzpdMi.png"
     },
     {
+      "id": "tt27811608",
+      "type": "movie",
+      "name": "Nakhrewaalii",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt27811608/img",
+      "background": "https://image.tmdb.org/t/p/w1280/q8ZjNnXhyDffGFrDYfxxtL1rdUB.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt27811608/img"
+    },
+    {
       "id": "tt2586000",
       "type": "movie",
       "name": "The Strange Little Cat",
@@ -966,7 +983,7 @@
       "name": "Rolling Loud: The Movie",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt33184695/img",
-      "background": "https://images.metahub.space/background/medium/tt33184695/img",
+      "background": "https://image.tmdb.org/t/p/w1280/dkKLc92j4ZrbzBAW6wwioUGfpdu.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/yn2wPM0tE4r85yGPQ74KDb3vT0l.png"
     },
     {
@@ -1654,24 +1671,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt6743524/img",
       "background": "https://image.tmdb.org/t/p/w1280/vJb3fniB8E0JnSMr1tDyIsb6gPi.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/qK9GCg6yjYynL4THWjoNphn5JNN.png"
-    },
-    {
-      "id": "tt30345011",
-      "type": "movie",
-      "name": "On a String",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt30345011/img",
-      "background": "https://image.tmdb.org/t/p/w1280/97rtBInoyEflDnLi4IcY6hkwQZf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mHLF5cfdM2LYzCAMmXhbSEPp7CZ.png"
-    },
-    {
-      "id": "tt32268992",
-      "type": "movie",
-      "name": "Sacrifice",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt32268992/img",
-      "background": "https://image.tmdb.org/t/p/w1280/12kgv64tdeBHGCtTsZAb7nNaJX5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/umsFgheNo6N37cUG3gT0wBo7p4Z.png"
     }
   ]
 }
