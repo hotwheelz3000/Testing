@@ -71,6 +71,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/zJ3jZa2gJzEQ8KWRxMYRox3qr2O.png"
     },
     {
+      "id": "tt10794054",
+      "type": "movie",
+      "name": "The Weight",
+      "releaseInfo": "",
+      "description": "When Samuel is torn from his daughter and sent to a brutal prison, Warden Clancy offers him a high-stakes proposition: smuggle gold out of a remote mine with a dangerous crew of prisoners and he’ll win his freedom.",
+      "poster": "https://image.tmdb.org/t/p/w500/8i5iZV50CoEtmDCFM7RSxCkpE8h.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4klejBUCWsq2F9GHB5EH5mQdFOg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eQSz2dWxH8WtqOZ28BGjV6egONp.png"
+    },
+    {
       "id": "tt37752275",
       "type": "movie",
       "name": "Clash of the Thundermans",
@@ -1972,16 +1982,6 @@
       "description": "A portrait of musician David Johansen from Martin Scorsese and David Tedeschi featuring a live performance at Café Carlyle in New York City, where he performs as Buster Poindexter singing the Johansen songbook, along with new and archival interviews.",
       "poster": "https://image.tmdb.org/t/p/w500/iyE9AVVNMZnVFoZYvP3hw7CPma.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gknnHhpNT2kJSNu831eS7gjJVMn.jpg"
-    },
-    {
-      "id": "tt22179486",
-      "type": "movie",
-      "name": "Cursed Friends",
-      "releaseInfo": "",
-      "description": "Four friends wake on Halloween and realize the predict-your-future game they played in 2002 is coming true in disturbing ways. They must band together to help each other escape the wild fates that have turned their lives upside down.",
-      "poster": "https://image.tmdb.org/t/p/w500/f6AweNoG3q4tlVIHYUGzpM47mHf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c5JMUAiq5f5yTEgTZe5v1keBLcj.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/lLB48EV9gi7wH20vS2AFDd8eke2.png"
     }
   ]
 }

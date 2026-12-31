@@ -230,6 +230,16 @@
       "logo": "https://image.tmdb.org/t/p/w500/qeQdNFGoo6jh5k8U7lVjBFjSpP0.png"
     },
     {
+      "id": "tt35856037",
+      "type": "movie",
+      "name": "Your Mother Your Mother Your Mother",
+      "releaseInfo": "",
+      "description": "Latif, a devoutly religious hitman, struggles to balance work, faith and fatherhood. When his wife dies, he embarks on a desperate journey across Houston to protect his children, confronting the forces closing in around him – and the beliefs threatening to unravel within.",
+      "poster": "https://image.tmdb.org/t/p/w500/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vTWwAyfrTYFLHDD4vF94JzBBBpB.png"
+    },
+    {
       "id": "tt30834999",
       "type": "movie",
       "name": "Family",
@@ -1082,7 +1092,7 @@
       "type": "movie",
       "name": "Maya & Samar",
       "releaseInfo": "",
-      "description": "In contemporary Athens, two young women from conflicting cultures embark on a brief yet torrid affair that endangers the life of one, while propelling the other to instant online fame.",
+      "description": "Set in the city of Athens, the film follows the intense romance that blossoms between a Canadian journalist and a refugee dancer of Afghan origin. As their emotional bond deepens amidst the migration crisis, both women are forced to confront their profound cultural differences, disparities in privilege, and the constant dangers of a hostile environment, one that threatens not only their relationship but also Samar’s freedom and future.",
       "poster": "https://image.tmdb.org/t/p/w500/6UdKNWOlZFTiGxOyaOoNZcqMj7t.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ztDdhv8O92O2pSyoTbdwLwsNYz0.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/zCaR7Nst4pCeUsCCGZOnqqsVOL6.png"
@@ -1941,16 +1951,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/wz7DchRv3sXIH87LyjhhxJdrVGk.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/CZUyZdTBeOhr29KFjcsVjexEFE.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt37955769/img"
-    },
-    {
-      "id": "tt34984715",
-      "type": "movie",
-      "name": "Dhandoraa",
-      "releaseInfo": "",
-      "description": "In a remote village, over a single day, four characters respond differently to the death of an upper-caste man named Shivaji.",
-      "poster": "https://image.tmdb.org/t/p/w500/hs3wQWyXPQEHxnMjXOXRoHY0dOG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/81CU1x2f7hUsZF6WeCo6WQxYx7K.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt34984715/img"
     }
   ]
 }
