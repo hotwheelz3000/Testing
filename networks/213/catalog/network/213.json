@@ -1,6 +1,30 @@
 {
   "metas": [
     {
+      "id": "tmdb:347112",
+      "name": "Matsuko Unfiltered",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gjwaQqRcS5JsQuFyHnS0dP2ttIh.jpg",
+      "type": "series",
+      "releaseInfo": "01-01-2027",
+      "description": "Unscripted, unfiltered, unpredictable. Matsuko Deluxe's first Netflix talk show is all real talk with good food and good company. Served fresh weekly."
+    },
+    {
+      "id": "tmdb:344580",
+      "name": "Mark Rober's SCHOOLED!",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/c4uU7b8KPDh2xkSvHqzh0izUfYO.jpg",
+      "type": "series",
+      "releaseInfo": "01-01-2027",
+      "description": "Mark Rober welcomes bright young minds to the ultimate school of imagination and invention to compete for college money and a CrunchLabs apprenticeship."
+    },
+    {
+      "id": "tmdb:249037",
+      "name": "The Twin",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7efTKzY9TpGFWMWIEpYLZSsrR3r.jpg",
+      "type": "series",
+      "releaseInfo": "01-01-2027",
+      "description": "After a tragic accident, a desperate man turns to his estranged twin brother and sister-in-law for help, only to set off a devastating chain of events."
+    },
+    {
       "id": "tmdb:344317",
       "name": "High Korea: Under the Influence",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7U0oJPyDN4kyhm8zN9JCrWVERmT.jpg",
@@ -774,30 +798,6 @@
       "type": "series",
       "releaseInfo": "30-09-2026",
       "description": "The hit dating experiment lands in the Netherlands, where a group of Dutch singles date, fall in love and get engaged, all before meeting face-to-face."
-    },
-    {
-      "id": "tmdb:332911",
-      "name": "The Other Side",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bgKWL3S8AyzUsoEERkOSIz6CRmr.jpg",
-      "type": "series",
-      "releaseInfo": "29-09-2026",
-      "description": "Three years after her son mysteriously disappeared, a grieving mother begins experiencing disturbing visions that seem impossible to explain. When mirrors appear to reveal cracks between her reality and another parallel world, she becomes convinced that the truth about her son's disappearance may exist on the other side. As memories, hallucinations and reality begin to overlap, she is drawn into a dangerous mystery that also exposes hidden fractures within her marriage and family."
-    },
-    {
-      "id": "tmdb:318918",
-      "name": "LEGO ONE PIECE",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hTUHZ337JzqPvRXBQ3lu0GBkOvz.jpg",
-      "type": "series",
-      "releaseInfo": "29-09-2026",
-      "description": "The Straw Hats hit the high seas in a two-part LEGO special! Join Luffy, Nami, Usopp and the crew on their epic journey, fully reimagined brick by brick."
-    },
-    {
-      "id": "tmdb:334702",
-      "name": "Last Trace with Kaelyn Moore",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/a8hgF7UAoshScIhzc6aoaAQpxkc.jpg",
-      "type": "series",
-      "releaseInfo": "28-09-2026",
-      "description": "Every case leaves something behind: a grainy frame, a timestamp, a witness who swears they saw something. Last Trace is a weekly show that follows the record to the precise point where it goes cold, and asks what got missed the first time."
     }
   ]
 }
