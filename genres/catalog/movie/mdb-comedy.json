@@ -6,8 +6,8 @@
       "name": "The 12 Dates of Christmas",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt39219651/img",
-      "background": "https://image.tmdb.org/t/p/w1280/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1K1mVHef4LIiuDQ3VdPcNS8Tk6G.png"
+      "background": "https://image.tmdb.org/t/p/w1280/eZLRj50bZPwP0EEW0X1GPD9CwXR.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qQLrO1yDXc3wCsD1o3rWvl4EYEx.png"
     },
     {
       "id": "tt38958590",
@@ -17,6 +17,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt38958590/img",
       "background": "https://image.tmdb.org/t/p/w1280/hzEDpvrYkhSzNhT6Y51JoHMUUjV.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/o8AGCrzysXkuQJyE3VtL8bjsqNo.png"
+    },
+    {
+      "id": "tt38866383",
+      "type": "movie",
+      "name": "Adhure Hum Adhure Tum",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt38866383/img",
+      "background": "https://image.tmdb.org/t/p/w1280/rfe521QoAHqZteElMuI0PSOQEIb.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt38866383/img"
     },
     {
       "id": "tt39384188",
@@ -177,7 +186,8 @@
       "name": "Summer High",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt40423349/img",
-      "background": "https://image.tmdb.org/t/p/w1280/aywV4Q9GIm6Oo9nTlhaOuQC8dSy.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/aywV4Q9GIm6Oo9nTlhaOuQC8dSy.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt40423349/img"
     },
     {
       "id": "tt39107065",
@@ -337,8 +347,8 @@
       "name": "Aakasamlo Oka Tara",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt33044571/img",
-      "background": "https://image.tmdb.org/t/p/w1280/a6u8Q88S9iktsy1kvg6Xx4zXsUG.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/silocQuvM0e8T0hLCNdtNTZ34Uq.png"
+      "background": "https://image.tmdb.org/t/p/w1280/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt33044571/img"
     },
     {
       "id": "tt41075537",
@@ -902,7 +912,7 @@
       "name": "Misty Green",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt34385184/img",
-      "background": "https://image.tmdb.org/t/p/w1280/vb8ynrTs7xp7gaEIplf0zcjJZeh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kRGZNEcXcQMplFIANHLMAi4v2My.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/z3TILXYRqSDRHiuxToiyBqos8I1.png"
     },
     {
@@ -1456,7 +1466,7 @@
       "name": "The Sun Never Sets",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt37818327/img",
-      "background": "https://image.tmdb.org/t/p/w1280/ckDLzhqHG40CoNUwQWrAvzCYRIe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/s49gYSIvcYCfFGEGj1OiFtLD3tN.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/jEm9vSmY3pyZf2dClWIpKuNXIzR.png"
     },
     {
@@ -1466,7 +1476,16 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt33029123/img",
       "background": "https://image.tmdb.org/t/p/w1280/rGj0Td5ncKiTRCAw5OSDGV3kz1D.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/l9y893f08QQQg5xlzEgWzaWgAt3.png"
+      "logo": "https://images.metahub.space/logo/medium/tt33029123/img"
+    },
+    {
+      "id": "tt38201949",
+      "type": "movie",
+      "name": "Operation: Pickpocket Party",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt38201949/img",
+      "background": "https://image.tmdb.org/t/p/w1280/zj0UjmCotGH7BnMRbKEr5ZxQUZE.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt38201949/img"
     },
     {
       "id": "tt43141030",
@@ -1653,24 +1672,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt35060353/img",
       "background": "https://image.tmdb.org/t/p/w1280/opubkXrPWbXKXIv8hBsiamTmKoM.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/50Uw26nfG9grIsosp3M06aCWoOD.png"
-    },
-    {
-      "id": "tt36590417",
-      "type": "movie",
-      "name": "Don't Say Good Luck",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36590417/img",
-      "background": "https://image.tmdb.org/t/p/w1280/yzdMGn8IRHSGuV8AIzw19wkRU2W.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qXq4ZQXBUXigx151RfdXlGLyXSA.png"
-    },
-    {
-      "id": "tt6743524",
-      "type": "movie",
-      "name": "Camp Rock 3",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt6743524/img",
-      "background": "https://image.tmdb.org/t/p/w1280/vJb3fniB8E0JnSMr1tDyIsb6gPi.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qK9GCg6yjYynL4THWjoNphn5JNN.png"
     }
   ]
 }

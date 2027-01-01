@@ -1,235 +1,24 @@
 {
   "metas": [
     {
-      "id": "tt6144672",
+      "id": "tt43630561",
       "type": "series",
       "name": "The Day",
-      "poster": "https://resizing.flixster.com/TFhbYpzyqw4ZfGKzLMFy0U9G-ic=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYzA0NzEwNmUtNWZiOS00NzQxLWIwNWUtODkyNWNjMTZlODEwLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/l0YaOHd3j2TvCBPPG7jiXXQj10u.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt6144672/img",
-      "description": ""
-    },
-    {
-      "id": "tt32125269",
-      "type": "series",
-      "name": "Beyond the Gates",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28339808_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
-      "description": ""
-    },
-    {
-      "id": "tt0069658",
-      "type": "series",
-      "name": "The Young and the Restless",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183904_b_v12_ai.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9abMIArcm95q0CtTOTZnLdUIoSm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7kDWTV2oeNucKzSjyURtuoq7iFh.png",
-      "description": ""
-    },
-    {
-      "id": "tt0068120",
-      "type": "series",
-      "name": "The Price Is Right",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183911_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/p0umYdTa7csDT9SkZX8DD52Sy4a.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/o6q4702ze6nvWJUn9nMWEkQZdWY.png",
-      "description": ""
-    },
-    {
-      "id": "tt1863526",
-      "type": "series",
-      "name": "Bar Rescue",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8692405_b_v12_af.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3lDciKqPmB8EcIr0YWekBdTK2mN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/AlIO8Wj7f5SSuZ61hkKIpt1DixL.png",
-      "description": ""
-    },
-    {
-      "id": "tt11097072",
-      "type": "series",
-      "name": "Tyler Perry's Ruthless",
-      "poster": "https://resizing.flixster.com/wsauMEDuMu_ZY0_xZ3Yzur6UlQ8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjY3Njc3My53ZWJw",
-      "background": "https://image.tmdb.org/t/p/w1280/vhQffuCmvj9LGl5ZaEdt90VjfcM.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt11097072/img",
-      "description": ""
-    },
-    {
-      "id": "tt4903514",
-      "type": "series",
-      "name": "Inside the Factory",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11719910_b_v8_bk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/x6oJ9xMFp9L8xqXwj26tSHocMnt.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8IRyZ0KlzXYaiRPL1Hlr4jx0zap.png",
-      "description": ""
-    },
-    {
-      "id": "tt36852013",
-      "type": "series",
-      "name": "Harlan Coben's Final Twist",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30177542_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cWpmxJNlQWOVF2wPH4TjzIozRZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/32rj9BlkFpMSLwpbbwHQulXzEiW.png",
-      "description": ""
-    },
-    {
-      "id": "tt10827252",
-      "type": "series",
-      "name": "The Drew Barrymore Show",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18629596_b_v12_af.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zv0KJTB36V59qBfVPd4c5FADQOk.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fwch6KV8DBlIZkFK3RRlZjfroTr.svg",
-      "description": ""
-    },
-    {
-      "id": "tt4781664",
-      "type": "series",
-      "name": "48 Hours on ID",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8061133_b_v12_ab.jpg",
-      "background": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8061133_b_v12_ab.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt0123338",
-      "type": "series",
-      "name": "60 Minutes",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184224_b_v12_ar.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/s4jP2FlmBlFn3BgQJ0tWACl4bZN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/oymXh0PRTAHhi7utBQzCgqBHqBn.png",
-      "description": ""
-    },
-    {
-      "id": "tt33043892",
-      "type": "series",
-      "name": "Dexter: Resurrection",
-      "poster": "https://resizing.flixster.com/V3LduWMbAlkjqAUGqT_WXXcRNgY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOTk3ODYyOWEtZDZiNi00NGIxLWE2YWEtZDdhM2JhMDliZjE1LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zmSrXguBz56KTnCR7Tvi5vLjjI1.png",
-      "description": "Tomatometer 90%"
-    },
-    {
-      "id": "tt11041332",
-      "type": "series",
-      "name": "Yellowjackets",
-      "poster": "https://resizing.flixster.com/HFC3tGB1ElYpM9aHGWufgVMAmVw=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNDJjOTcxMzUtYjE4YS00MDY2LWFmYWYtMTU2ODY1NWI1ODJlLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rNTY34G4jfaT7YUiSRFw8vtSOjG.png",
-      "description": "Tomatometer 91%"
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//6hns2Gfo7U3ageBUGrNfDkW8SmU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eZwajFwwsEK8PyntRm6x1VMjZw4.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qfQzzDKkwEqQMjkynmdZRwRSPye.png",
+      "description": "In a tense one-day heist, lead negotiator DI Voxley forms an unlikely alliance with hostage-taker Luke. Told from dual perspectives, Vox is determined to secure the hostages' safety while Luke grapples with other personal motives.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tt37196475",
       "type": "series",
       "name": "Frisco King",
-      "poster": "https://resizing.flixster.com/2eUTHnyBfcArr0AsEcNhyPyzZ3s=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzJlYjI2ZTYtNDM5OC00MDJiLWIwODktODkxMTNmOWFiNDRkLmpwZw==",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/dncNg4ZWGOB9QEZql5ew7DfctGf.png",
-      "description": "Tomatometer 47%"
-    },
-    {
-      "id": "tt1536749",
-      "type": "series",
-      "name": "Let's Make a Deal",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7805542_b_v12_ae.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ojZdqcOI3PjVfeNAAtLoruT4Fpl.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/aceBQl9zIFXWux50eKALeT3YtI2.png",
-      "description": ""
-    },
-    {
-      "id": "tt12849834",
-      "type": "series",
-      "name": "Tyler Perry's Assisted Living",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18537710_b_v12_aj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3zAzYjSUMYjdeY5gBTe7HTP0sMt.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt21832056",
-      "type": "series",
-      "name": "Deep Waters",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32884904_b_v8_ab.jpg",
-      "background": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32884904_b_v8_ab.jpg",
-      "description": ""
-    },
-    {
-      "id": "tt16358384",
-      "type": "series",
-      "name": "Tulsa King",
-      "poster": "https://resizing.flixster.com/H3OOP7rKTbo-gSz4RS6y_Lo-MH4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvY2U1ZGQyNzMtMGFhZC00MzA2LWFjOWEtZDg2NTg2NDViYzM0LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xz9iVJuRbNsdD7KZhr9dfi8F7Gs.png",
-      "description": "Tomatometer 86%"
-    },
-    {
-      "id": "tt32268630",
-      "type": "series",
-      "name": "Sheriff Country",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27323255_b_v12_ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mhTIUNa9BI019NuXrUBYYCkZ199.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jXm6nUvztPNFjXTbEZNOe3x096Y.png",
-      "description": "Tomatometer 75%"
-    },
-    {
-      "id": "tt16098700",
-      "type": "series",
-      "name": "Fire Country",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22213607_b_v12_an.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r6jUY6q3ObYOeFFWxM7jemS7IWE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/p3ERm7hTttnkOSb57Yq5xOZRlA3.png",
-      "description": ""
-    },
-    {
-      "id": "tt35826715",
-      "type": "series",
-      "name": "Boston Blue",
-      "poster": "https://resizing.flixster.com/ALsb5VzKNv6FDJlOBaK2uuGNjNM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZGQ1YTUwMGQtOTYyYi00ZWM0LTg3YzAtYzBlZDQxMzg4ZjFjLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/lU3esiXkPlIccL8FUcrSE7LzOzy.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pH5p7NcPc86pWd0zvu0t8Jg8cfl.png",
-      "description": "Tomatometer 82%"
-    },
-    {
-      "id": "tt3121722",
-      "type": "series",
-      "name": "PAW Patrol",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10077400_b_v12_db.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fJqJEoKWozJIgPKiOCwcOFqwAIj.png",
-      "description": ""
-    },
-    {
-      "id": "tt30292502",
-      "type": "series",
-      "name": "Aussie Shore",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28407528_b_v8_ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8gB9SRbr0XXxGUUbSD8VzTKsrxw.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uozRNiPMkcN04MOtXX4RELP6ja7.png",
-      "description": ""
-    },
-    {
-      "id": "tt20859904",
-      "type": "series",
-      "name": "Mike Judge's Beavis and Butt-Head",
-      "poster": "https://resizing.flixster.com/Xf_r_scnLoZlerfYkIsrv8DhTUc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNzkyNDc4ZWUtZDk1NC00NTJkLThhNWUtODI0ODNiZDE3MGI1LmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/j9K1F7lWLHk0BsdDYRgP9V68HUm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/caRCqMwsn7vJTvlo3u4FSv59KEl.png",
-      "description": ""
-    },
-    {
-      "id": "tt7491982",
-      "type": "series",
-      "name": "FBI",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p15528073_b_v12_bf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/j9nU0GHNakbQhoFCDE61OrvMjTC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uGbXiqbgvxpz33n1jJn4AfctFgV.png",
-      "description": ""
-    },
-    {
-      "id": "tt35515227",
-      "type": "series",
-      "name": "CIA",
-      "poster": "https://resizing.flixster.com/cJ3ojqRz5ljsh5DfuHd8JiOTIj4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZWNiNjdhZTYtODFhNy00NGY1LWE2ODYtMmU2ZGJmMjIwZGJjLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/faxI8ewOUkQRy4z4vwP6kci8Ilk.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/enUFBYILCUcrvtEg6EJXu37V0vR.png",
-      "description": "Tomatometer 63%"
+      "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tt52395237",
@@ -658,6 +447,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/hgcqf6Rv4RhAw4UzypPyNS6Si7D.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/1ugVytfsMdJ4fIpVvW831mvmGCD.png",
       "description": "Twelve fan favorites drag queens from around the world will each represent their countries as they compete for the title of \"Queen of the Mothertucking World,\" a grand prize of $200,000, and a spot in the international pavilion at the Drag Race Hall of Fame.",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tt28521741",
+      "type": "series",
+      "name": "Tales of the Teenage Mutant Ninja Turtles",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//o0ZlpvK0Ewd3iJYUyYPfwAAeR88.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bTiPmPW4ZVmyFJNsxVK1UK3R96H.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4Z9CNuvglQwSuKmrhl3udpLSsd1.png",
+      "description": "The Turtles — Leo, Raph, Donnie and Mikey — each will go it alone for the first time. Faced with new threats and teaming up with old allies, the Turtles will discover who they really are when they don’t have their brothers at their sides.",
       "releaseInfo": "2024"
     },
     {
@@ -1101,6 +900,16 @@
       "releaseInfo": "2022"
     },
     {
+      "id": "tt16358384",
+      "type": "series",
+      "name": "Tulsa King",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xz9iVJuRbNsdD7KZhr9dfi8F7Gs.png",
+      "description": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+      "releaseInfo": "2022"
+    },
+    {
       "id": "tt14298658",
       "type": "series",
       "name": "Transformers: EarthSpark",
@@ -1150,6 +959,16 @@
       "releaseInfo": "2022"
     },
     {
+      "id": "tmdb:203489",
+      "type": "series",
+      "name": "Mike Judge's Beavis and Butt-Head",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//75am8jsmRHHcpIPkm4RyrMn851A.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/j9K1F7lWLHk0BsdDYRgP9V68HUm.jpg",
+      "description": "Two teenage heavy-metal music fans occasionally do idiotic things because they're bored. For them, everything is \"cool\" or \"sucks.\"",
+      "releaseInfo": "2022",
+      "logo": "https://image.tmdb.org/t/p/w500/caRCqMwsn7vJTvlo3u4FSv59KEl.png"
+    },
+    {
       "id": "tt20859150",
       "type": "series",
       "name": "All Star Shore",
@@ -1158,6 +977,183 @@
       "logo": "https://image.tmdb.org/t/p/w500/9b8laye06F8yQTMVAxftxcC3rSa.png",
       "description": "14 of the world’s biggest reality superstars from some of television’s most iconic series – “Jersey Shore,” “Love Is Blind,” “RuPaul’s Drag Race,” “Geordie Shore,” “Acapulco Shore,” “Rio Shore,” and “Bachelor in Paradise” – come together for an epic vacation at the ultimate shore house in the Canary Islands, to battle it out for a cash prize and global bragging rights.",
       "releaseInfo": "2022"
+    },
+    {
+      "id": "tt0068120",
+      "type": "series",
+      "name": "The Price Is Right",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183911_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/p0umYdTa7csDT9SkZX8DD52Sy4a.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/o6q4702ze6nvWJUn9nMWEkQZdWY.png",
+      "description": ""
+    },
+    {
+      "id": "tt32125269",
+      "type": "series",
+      "name": "Beyond the Gates",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28339808_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
+      "description": ""
+    },
+    {
+      "id": "tt0069658",
+      "type": "series",
+      "name": "The Young and the Restless",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183904_b_v12_ai.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9abMIArcm95q0CtTOTZnLdUIoSm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7kDWTV2oeNucKzSjyURtuoq7iFh.png",
+      "description": ""
+    },
+    {
+      "id": "tt1863526",
+      "type": "series",
+      "name": "Bar Rescue",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8692405_b_v12_af.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3lDciKqPmB8EcIr0YWekBdTK2mN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/AlIO8Wj7f5SSuZ61hkKIpt1DixL.png",
+      "description": ""
+    },
+    {
+      "id": "tt11097072",
+      "type": "series",
+      "name": "Tyler Perry's Ruthless",
+      "poster": "https://resizing.flixster.com/wsauMEDuMu_ZY0_xZ3Yzur6UlQ8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjY3Njc3My53ZWJw",
+      "background": "https://image.tmdb.org/t/p/w1280/vhQffuCmvj9LGl5ZaEdt90VjfcM.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt11097072/img",
+      "description": ""
+    },
+    {
+      "id": "tt4903514",
+      "type": "series",
+      "name": "Inside the Factory",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11719910_b_v8_bk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/x6oJ9xMFp9L8xqXwj26tSHocMnt.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8IRyZ0KlzXYaiRPL1Hlr4jx0zap.png",
+      "description": ""
+    },
+    {
+      "id": "tt36852013",
+      "type": "series",
+      "name": "Harlan Coben's Final Twist",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30177542_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cWpmxJNlQWOVF2wPH4TjzIozRZ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6QhPqTf8mtHV9NqEKwFZ4mhKn4P.png",
+      "description": ""
+    },
+    {
+      "id": "tt10827252",
+      "type": "series",
+      "name": "The Drew Barrymore Show",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18629596_b_v12_af.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zv0KJTB36V59qBfVPd4c5FADQOk.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fwch6KV8DBlIZkFK3RRlZjfroTr.svg",
+      "description": ""
+    },
+    {
+      "id": "tt4781664",
+      "type": "series",
+      "name": "48 Hours on ID",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8061133_b_v12_ab.jpg",
+      "background": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8061133_b_v12_ab.jpg",
+      "description": ""
+    },
+    {
+      "id": "tt0123338",
+      "type": "series",
+      "name": "60 Minutes",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184224_b_v12_ar.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/s4jP2FlmBlFn3BgQJ0tWACl4bZN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/oymXh0PRTAHhi7utBQzCgqBHqBn.png",
+      "description": ""
+    },
+    {
+      "id": "tt1536749",
+      "type": "series",
+      "name": "Let's Make a Deal",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7805542_b_v12_ae.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ojZdqcOI3PjVfeNAAtLoruT4Fpl.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/aceBQl9zIFXWux50eKALeT3YtI2.png",
+      "description": ""
+    },
+    {
+      "id": "tt12849834",
+      "type": "series",
+      "name": "Tyler Perry's Assisted Living",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18537710_b_v12_aj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3zAzYjSUMYjdeY5gBTe7HTP0sMt.jpg",
+      "description": ""
+    },
+    {
+      "id": "tt21832056",
+      "type": "series",
+      "name": "Deep Waters",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32884904_b_v8_ab.jpg",
+      "background": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32884904_b_v8_ab.jpg",
+      "description": ""
+    },
+    {
+      "id": "tt32268630",
+      "type": "series",
+      "name": "Sheriff Country",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27323255_b_v12_ad.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mhTIUNa9BI019NuXrUBYYCkZ199.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jXm6nUvztPNFjXTbEZNOe3x096Y.png",
+      "description": "Tomatometer 75%"
+    },
+    {
+      "id": "tt16098700",
+      "type": "series",
+      "name": "Fire Country",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p22213607_b_v12_an.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r6jUY6q3ObYOeFFWxM7jemS7IWE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/p3ERm7hTttnkOSb57Yq5xOZRlA3.png",
+      "description": ""
+    },
+    {
+      "id": "tt35826715",
+      "type": "series",
+      "name": "Boston Blue",
+      "poster": "https://resizing.flixster.com/ALsb5VzKNv6FDJlOBaK2uuGNjNM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZGQ1YTUwMGQtOTYyYi00ZWM0LTg3YzAtYzBlZDQxMzg4ZjFjLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/lU3esiXkPlIccL8FUcrSE7LzOzy.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pH5p7NcPc86pWd0zvu0t8Jg8cfl.png",
+      "description": "Tomatometer 82%"
+    },
+    {
+      "id": "tt3121722",
+      "type": "series",
+      "name": "PAW Patrol",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10077400_b_v12_db.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fJqJEoKWozJIgPKiOCwcOFqwAIj.png",
+      "description": ""
+    },
+    {
+      "id": "tt30292502",
+      "type": "series",
+      "name": "Aussie Shore",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28407528_b_v8_ad.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8gB9SRbr0XXxGUUbSD8VzTKsrxw.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uozRNiPMkcN04MOtXX4RELP6ja7.png",
+      "description": ""
+    },
+    {
+      "id": "tt7491982",
+      "type": "series",
+      "name": "FBI",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p15528073_b_v12_bf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/j9nU0GHNakbQhoFCDE61OrvMjTC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uGbXiqbgvxpz33n1jJn4AfctFgV.png",
+      "description": ""
+    },
+    {
+      "id": "tt35515227",
+      "type": "series",
+      "name": "CIA",
+      "poster": "https://resizing.flixster.com/cJ3ojqRz5ljsh5DfuHd8JiOTIj4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZWNiNjdhZTYtODFhNy00NGY1LWE2ODYtMmU2ZGJmMjIwZGJjLmpwZw==",
+      "background": "https://image.tmdb.org/t/p/w1280/faxI8ewOUkQRy4z4vwP6kci8Ilk.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/enUFBYILCUcrvtEg6EJXu37V0vR.png",
+      "description": "Tomatometer 63%"
     },
     {
       "id": "tt10521222",
@@ -1228,6 +1224,15 @@
       "poster": "https://resizing.flixster.com/GQegg6JgGUxUbj_LMFhnfvyaN50=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26467713_b_v12_ap.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mxq7PO5QCIqBEeU09xfthxx7wGY.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/AjFQsoR7MhvnVwHK96zZwgK0OZM.png",
+      "description": ""
+    },
+    {
+      "id": "tt0364845",
+      "type": "series",
+      "name": "NCIS",
+      "poster": "https://resizing.flixster.com/6mHn0rwp5i_CcsZz-fa3fhnIaMU=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184930_b_v12_ay.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c1aBrG5s5xFa6Tbnihu2Hhj4t2q.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bRUIbYZkAtGhDw2fWteAJkg7WjR.png",
       "description": ""
     },
     {

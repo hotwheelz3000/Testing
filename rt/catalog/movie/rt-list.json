@@ -7,8 +7,8 @@
       "releaseInfo": "",
       "description": "Christina Walker, a successful shop owner who has devoted her energy to her career at the expense of her dating life, goes on 12 dates in the 12 weeks leading up to Christmas hoping to find Mr. Right.",
       "poster": "https://image.tmdb.org/t/p/w500/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1K1mVHef4LIiuDQ3VdPcNS8Tk6G.png"
+      "background": "https://image.tmdb.org/t/p/w1280/eZLRj50bZPwP0EEW0X1GPD9CwXR.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qQLrO1yDXc3wCsD1o3rWvl4EYEx.png"
     },
     {
       "id": "tt49892305",
@@ -186,7 +186,7 @@
       "releaseInfo": "",
       "description": "Deep within the backwoods of rural Oklahoma, charismatic and musically gifted Amziah King herds a bluegrass-playing band of misfits while overseeing the premier honey-making operation in town. When Amziah’s estranged foster daughter unexpectedly returns, Amziah leaps at the possibility to renew connection and create a family business. But the honey game is ruthless, and Amziah’s rivals threaten to destroy everything he has built.",
       "poster": "https://image.tmdb.org/t/p/w500/xAdcsPCcW3I0bS4zUwDHWWZjSpd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nBSlvQrDX60rmngwcxMeMq33I9m.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lDRDylDTbloFPUOARNPGsfoDXre.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6eXy55BkHwua4TMmBedwbpx8O6z.png"
     },
     {
@@ -1185,16 +1185,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/wOablvaerc5HsZcMwgDpit8LTJC.png"
     },
     {
-      "id": "tt30954952",
-      "type": "movie",
-      "name": "Safe House",
-      "releaseInfo": "",
-      "description": "Trapped in a high-security safe house after a terrorist attack in downtown Los Angeles, six government agents realize they must survive not just the enemy outside, but the potential traitor among them.",
-      "poster": "https://image.tmdb.org/t/p/w500/jlQW7qPp9j6yGqiIEcB3uNYbjys.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ptHXfOc0gEIG8CrieQ3t8MUBuiP.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4lGSgXPUPBCVpJAqYYyOuaB28Jl.png"
-    },
-    {
       "id": "tt11344566",
       "type": "movie",
       "name": "No Me Sigas",
@@ -1986,6 +1976,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/50MxvHckUkNgPI4EzjMwcWAq7ea.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/nmNOhQeu2cTKigS4a3YL2qDxUBO.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt33294533/img"
+    },
+    {
+      "id": "tt32751543",
+      "type": "movie",
+      "name": "Barbara Walters: Tell Me Everything",
+      "releaseInfo": "",
+      "description": "Few American journalists have had a career as trailblazing and transformative as Barbara Walters, whose astonishing life and work are recounted in her own words in this raw, intimate, decades-spanning doc.",
+      "poster": "https://image.tmdb.org/t/p/w500/uDDGtHbgcgMnpWTSlS17LrZlUGj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/acSAHwMOaFpUf46Ec5BhkOftxcW.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dFyE9qVrN7VAdWFhmuTlFerrrM2.png"
     }
   ]
 }

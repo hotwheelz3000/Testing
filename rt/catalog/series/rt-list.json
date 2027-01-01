@@ -976,6 +976,42 @@
       "releaseInfo": "2024"
     },
     {
+      "id": "tt0369117",
+      "type": "series",
+      "name": "House Hunters",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185405_b_v12_dg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ao8nyHyawWnuwRXdAnGUXBsjHRm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ZhBMa4VggywIhCawgozzrVrvPP.png",
+      "description": ""
+    },
+    {
+      "id": "tt0072584",
+      "type": "series",
+      "name": "Wheel of Fortune",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184057_b_v12_aj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A6Sp44grqCnvKs5Plhy3oQncUrq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5DK56vvQumUDylf4YHrQA3szIQe.png",
+      "description": ""
+    },
+    {
+      "id": "tt4508624",
+      "type": "series",
+      "name": "My Lottery Dream Home",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11547416_b_v12_bw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9CuJKEBva4zIYByxGUOproULZyr.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mvXfPSzWlOIwabxiPVtj2vAKqmK.png",
+      "description": ""
+    },
+    {
+      "id": "tt0159881",
+      "type": "series",
+      "name": "Jeopardy!",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184056_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/55tcKzl0gZ0lR1q7TrVJm0h9lkT.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hXubFnO5leCpSielP3s6yt4x3t5.png",
+      "description": ""
+    },
+    {
       "id": "tt53711596",
       "type": "series",
       "name": "Megastructures: Behind the Build",
@@ -993,38 +1029,12 @@
       "description": ""
     },
     {
-      "id": "tt0159881",
-      "type": "series",
-      "name": "Jeopardy!",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184056_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/55tcKzl0gZ0lR1q7TrVJm0h9lkT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hXubFnO5leCpSielP3s6yt4x3t5.png",
-      "description": ""
-    },
-    {
       "id": "tt28306749",
       "type": "series",
       "name": "Disney Twisted-Wonderland: The Animation",
       "poster": "https://resizing.flixster.com/Oz9d0eBDGGrSjL6MBZ92uasGh14=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYjNlNGZiZDUtMjg5Mi00N2Q0LWExZmItMjZmYjQ4Nzk1NTMzLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/27ntwTTA3ygsktcwiJYcximegwb.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/rT6TyFco3KLRI6bRFV7oPCRSjti.png",
-      "description": ""
-    },
-    {
-      "id": "tt0369117",
-      "type": "series",
-      "name": "House Hunters",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185405_b_v12_dg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ao8nyHyawWnuwRXdAnGUXBsjHRm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ZhBMa4VggywIhCawgozzrVrvPP.png",
-      "description": ""
-    },
-    {
-      "id": "tt43717483",
-      "type": "series",
-      "name": "Rescue Babies",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34561312_b_v11_aa.jpg",
-      "background": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34561312_b_v11_aa.jpg",
       "description": ""
     },
     {
@@ -1037,6 +1047,15 @@
       "description": ""
     },
     {
+      "id": "tt4305162",
+      "type": "series",
+      "name": "Expedition Unknown",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11308404_b_v12_de.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9UIVlzVipr5tl7LKHmAi6ipJErM.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4R6qf5o5zAelBZPKzSzvDeIl9RY.png",
+      "description": ""
+    },
+    {
       "id": "tt0409591",
       "type": "series",
       "name": "Naruto",
@@ -1046,21 +1065,11 @@
       "description": ""
     },
     {
-      "id": "tt0072584",
+      "id": "tt43717483",
       "type": "series",
-      "name": "Wheel of Fortune",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p184057_b_v12_aj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/A6Sp44grqCnvKs5Plhy3oQncUrq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5DK56vvQumUDylf4YHrQA3szIQe.png",
-      "description": ""
-    },
-    {
-      "id": "tt4305162",
-      "type": "series",
-      "name": "Expedition Unknown",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11308404_b_v12_de.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9UIVlzVipr5tl7LKHmAi6ipJErM.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4R6qf5o5zAelBZPKzSzvDeIl9RY.png",
+      "name": "Rescue Babies",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34561312_b_v11_aa.jpg",
+      "background": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34561312_b_v11_aa.jpg",
       "description": ""
     },
     {
@@ -1130,7 +1139,7 @@
       "type": "series",
       "name": "The Simpsons",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183872_b_v12_ap.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8HHJUncPJ30rmYAuSRYjHpz2B3R.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/heDwFJx51IiBSJtjA1JYcWOXy7M.png",
       "description": ""
     },
@@ -1175,8 +1184,8 @@
       "type": "series",
       "name": "Mission: Yozakura Family",
       "poster": "https://resizing.flixster.com/rqDyf1GW59FyiXnmZlB4371KBYM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNjZmYjQ0MWQtZDY1NC00Y2JiLThhM2ItMjkyZDZkZDZmNjcwLnBuZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/r8mTtuEErutYLiyj7Cj9arOdNGD.png",
+      "background": "https://image.tmdb.org/t/p/w1280/ydMJoY627c69xlG8BqwKqCuGwb1.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/j8hCLqJNjfzkBk18xkYPYjFsG10.png",
       "description": ""
     },
     {
