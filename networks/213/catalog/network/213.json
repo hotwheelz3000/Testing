@@ -315,7 +315,7 @@
     {
       "id": "tmdb:326247",
       "name": "Fool Night",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2taKpSovb80aZxK5xtDGUWbkoJH.jpg",
       "type": "series",
       "releaseInfo": "26-11-2026",
       "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy."
@@ -427,7 +427,7 @@
     {
       "id": "tmdb:341603",
       "name": "Stars and Vows: Anele & Buzza",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lcCadlmIDtTdYbYfM2UlkCXhxEO.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xO9f9EpImwZDHe0Y68da2KWwLl4.jpg",
       "type": "series",
       "releaseInfo": "13-11-2026",
       "description": "Follow media darling Anele Mdoda and her royal fiance Buzza James from pre-wedding celebrations and tense family moments to their long-awaited \"I do.\""
@@ -790,14 +790,6 @@
       "type": "series",
       "releaseInfo": "30-09-2026",
       "description": "Ciryl Gane, Cédric Doumbè and Benoît Saint Denis put 38 amateur fighters through brutal trials and cage fights to win €100,000 and a professional MMA contract."
-    },
-    {
-      "id": "tmdb:290750",
-      "name": "Love Is Blind: Netherlands",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6zRBZpedwwbXmmPZbINZjVIyqBi.jpg",
-      "type": "series",
-      "releaseInfo": "30-09-2026",
-      "description": "The hit dating experiment lands in the Netherlands, where a group of Dutch singles date, fall in love and get engaged, all before meeting face-to-face."
     }
   ]
 }
