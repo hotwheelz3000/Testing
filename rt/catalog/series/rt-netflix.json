@@ -386,7 +386,7 @@
       "id": "tt43613803",
       "type": "series",
       "name": "Fool Night",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//2taKpSovb80aZxK5xtDGUWbkoJH.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/w8LXR83apLBS8YodzovrgpbRkA8.png",
       "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
@@ -524,8 +524,8 @@
       "id": "tt45857574",
       "type": "series",
       "name": "Stars and Vows: Anele & Buzza",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//lcCadlmIDtTdYbYfM2UlkCXhxEO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xaSO3ejty5l7NO2NSbIieOKWs5c.jpg",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//xO9f9EpImwZDHe0Y68da2KWwLl4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1joGI9YD5pwX7810rw27RIz5B7y.jpg",
       "description": "Follow media darling Anele Mdoda and her royal fiance Buzza James from pre-wedding celebrations and tense family moments to their long-awaited \"I do.\"",
       "releaseInfo": "2026"
     },
@@ -962,15 +962,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt38681829",
-      "type": "series",
-      "name": "Love Is Blind: Netherlands",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//6zRBZpedwwbXmmPZbINZjVIyqBi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dpqXlE4UN9KGG7vYvAISYQpD27B.jpg",
-      "description": "The hit dating experiment lands in the Netherlands, where a group of Dutch singles date, fall in love and get engaged, all before meeting face-to-face.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tt30817086",
       "type": "series",
       "name": "Old Dog, New Tricks",
@@ -992,7 +983,7 @@
       "id": "tt37140489",
       "type": "series",
       "name": "Purple Dahlia",
-      "poster": "https://images.fandango.com/cms/assets/688ae830-1663-11ec-a769-91f6c1f3c5b6--rtvideodefault.jpg",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34971414_b_v11_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cWzRjD18FjAkFPAkrJGPF7g7oWd.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/kuVGypF77XHSNUq03PQdZkO7w8r.png",
       "description": ""
@@ -1007,12 +998,30 @@
       "description": ""
     },
     {
+      "id": "tt32125269",
+      "type": "series",
+      "name": "Beyond the Gates",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28339808_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
+      "description": ""
+    },
+    {
       "id": "tt0437700",
       "type": "series",
       "name": "America's Test Kitchen",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p329265_b_v8_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/dXSZzDVE6bQ6Y8fwDRijYYaOrob.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fXaDdaR5t2idrHRlFZXk8C9yAIJ.png",
+      "description": ""
+    },
+    {
+      "id": "tt30888139",
+      "type": "series",
+      "name": "CoComelon Animal Time",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34339812_b_v12_aa.jpg",
+      "background": "https://images.metahub.space/background/medium/tt30888139/img",
+      "logo": "https://image.tmdb.org/t/p/w500/2bkOaEer26SD7lawRkHaxGidUMg.png",
       "description": ""
     },
     {
@@ -1127,7 +1136,7 @@
       "id": "tt36596607",
       "type": "series",
       "name": "The Melody of Love",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34756902_b_v8_aa.jpg",
+      "poster": "https://resizing.flixster.com/XgnQMF5Xag_jX_l2yHBPI4f_Oys=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34756902_b_v8_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3XmiavEtaIyfYPDSEGBgy3ToXCV.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/faqi3xJ9lkoyVFefUgvzKWpbg9e.png",
       "description": ""
@@ -1578,6 +1587,14 @@
       "description": "Tomatometer 90%"
     },
     {
+      "id": "tt38681829",
+      "type": "series",
+      "name": "Love Is Blind: Netherlands",
+      "poster": "https://resizing.flixster.com/FUTEf6lMtzWJqzEQaq8JaD7vK08=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34137504_b_v8_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dpqXlE4UN9KGG7vYvAISYQpD27B.jpg",
+      "description": ""
+    },
+    {
       "id": "tt0388629",
       "type": "series",
       "name": "One Piece",
@@ -1665,24 +1682,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/li2io9zeJYJNWAf41J7fQIPtBR5.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/yi4jwctlDxzahIbVQ8gAX9FmQGx.png",
       "description": ""
-    },
-    {
-      "id": "tt39640519",
-      "type": "series",
-      "name": "Chumbak",
-      "poster": "https://resizing.flixster.com/5fXv2go65YqxeCkKc3UqAJAyuI4=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33867342_b_v8_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2N1kH7314XUfMw80iLZh1d2UoHY.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt39640519/img",
-      "description": "Tomatometer 100%"
-    },
-    {
-      "id": "tt36258621",
-      "type": "series",
-      "name": "Wonka's the Golden Ticket",
-      "poster": "https://resizing.flixster.com/7ULEFQdpYtbTVesQMvkOBGY0A4c=/164x246/v2/https://resizing.flixster.com/dpx3xXo-4ZebHnt9EBOWv-c2JsY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNmFmYjA4ZGUtYTMzNi00YTU3LWJiYjEtZmQ2MThmZmQyMjFkLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/uJMtrJqeJQrOXzrhJmOtR34PpJo.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qGNycBalPBrAQRE4hUNEGHqRnoL.png",
-      "description": "Tomatometer 11%"
     }
   ]
 }

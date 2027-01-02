@@ -33,7 +33,7 @@
       "name": "Revenge",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt39384188/img",
-      "background": "https://image.tmdb.org/t/p/w1280/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cKXBKO9H18tOB7L4WBnj29gH0tO.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/p4J8WkSGfezqneLyymP3R1N78ij.png"
     },
     {
@@ -188,6 +188,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt40423349/img",
       "background": "https://image.tmdb.org/t/p/w1280/aywV4Q9GIm6Oo9nTlhaOuQC8dSy.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt40423349/img"
+    },
+    {
+      "id": "tt42115018",
+      "type": "movie",
+      "name": "Очень сказочные дела",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt42115018/img",
+      "background": "https://image.tmdb.org/t/p/w1280/sJSvyBoj292QYCh7gFY8GrFrJ5d.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt42115018/img"
     },
     {
       "id": "tt39107065",
@@ -1663,15 +1672,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt18316986/img",
       "background": "https://image.tmdb.org/t/p/w1280/qmAcOMXT6oyzHntXvPM5jVUYX2n.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/qLEIhXP5soL5NiGoAdUl57QoqSF.png"
-    },
-    {
-      "id": "tt35060353",
-      "type": "movie",
-      "name": "The Wrong Girls",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt35060353/img",
-      "background": "https://image.tmdb.org/t/p/w1280/opubkXrPWbXKXIv8hBsiamTmKoM.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/50Uw26nfG9grIsosp3M06aCWoOD.png"
     }
   ]
 }
