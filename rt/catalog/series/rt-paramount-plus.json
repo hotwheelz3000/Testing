@@ -988,6 +988,15 @@
       "description": ""
     },
     {
+      "id": "tt32125269",
+      "type": "series",
+      "name": "Beyond the Gates",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28339808_b_v12_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
+      "description": ""
+    },
+    {
       "id": "tt1863526",
       "type": "series",
       "name": "Bar Rescue",
@@ -1003,6 +1012,15 @@
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183904_b_v12_ai.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9abMIArcm95q0CtTOTZnLdUIoSm.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/7kDWTV2oeNucKzSjyURtuoq7iFh.png",
+      "description": ""
+    },
+    {
+      "id": "tt30888139",
+      "type": "series",
+      "name": "CoComelon Animal Time",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34339812_b_v12_aa.jpg",
+      "background": "https://images.metahub.space/background/medium/tt30888139/img",
+      "logo": "https://image.tmdb.org/t/p/w500/2bkOaEer26SD7lawRkHaxGidUMg.png",
       "description": ""
     },
     {

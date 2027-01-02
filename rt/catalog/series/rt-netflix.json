@@ -10,6 +10,15 @@
       "releaseInfo": "2027"
     },
     {
+      "id": "tmdb:345598",
+      "type": "series",
+      "name": "How To Lose It All",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//qgW7YguzxNtSDYqjjFZfXCQXl2z.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2fb7CLgT4oZlOZ1Jf3GBTnoJJIk.jpg",
+      "description": "A Facebook post supporting his pregnant daughter triggers Professor Pizarro's downfall, as he is canceled and drawn into others' desire-driven lives.",
+      "releaseInfo": "2027"
+    },
+    {
       "id": "tmdb:344580",
       "type": "series",
       "name": "Mark Rober's SCHOOLED!",
@@ -36,6 +45,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/4d524wEgiA1uSOJCEinwf5XlVHi.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/trABykF3ORQqFH8hhoHyVYddNTp.png",
       "description": "Drugs delivered on demand — and in just 30 minutes. Discover the stark reality behind South Korea's alarming drug crisis in this chilling docuseries.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt20859470",
+      "type": "series",
+      "name": "Jesse James West",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//oelJyqWiGEgg86qQeGyQd2rbSiX.jpg",
+      "background": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//oelJyqWiGEgg86qQeGyQd2rbSiX.jpg",
+      "description": "Jesse James West explores the world of fitness, health and gym culture through wild challenges, lifestyle explorations, investigations and showdowns.",
       "releaseInfo": "2026"
     },
     {
@@ -79,7 +97,7 @@
     {
       "id": "tt50276390",
       "type": "series",
-      "name": "Chiranjeevi's Megaverse",
+      "name": "Chiranjeevi’s Megaverse",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//67MbrgXNABnxDLjlUnhuwZZ6sUJ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rWITTWzAFe71WanMicnz6tgdXaE.jpg",
       "logo": "https://images.metahub.space/logo/medium/tt50276390/img",
@@ -160,7 +178,7 @@
       "type": "series",
       "name": "Tantara",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fnjmiEQmZo23SNKWQq2ByFakhze.png",
       "description": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
       "releaseInfo": "2026"
@@ -228,7 +246,7 @@
       "type": "series",
       "name": "Love Is Blind: South Africa",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//5vxweLB8xLb6QaQ2IUgH48gXOD4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iabXkrbSkMckiyyhoLJAuLIsWBo.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/aeliT8bttaAknTYbSYCE5F6FVDN.png",
       "description": "Is love blind in Mzansi? Dineo and Solo Langa host this love experiment where South African singles date and connect sight unseen, hoping to find forever.",
       "releaseInfo": "2026"
@@ -837,7 +855,7 @@
     {
       "id": "tmdb:338973",
       "type": "series",
-      "name": "Alas Roban: The Series",
+      "name": "Alas Roban The Series",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//ml4U8jtoxHAVkBGa44xL5eNixVx.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xGFtNFW7aruxJgcJ6lb9kagOaEE.jpg",
       "description": "When her husband vanishes on a perilous road, a mortuary worker uncovers a sinister pattern of deaths while working to secure her daughter's eye surgery.",
@@ -952,16 +970,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt38234547",
-      "type": "series",
-      "name": "The Arena",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2//j4vVFsUJMeCNewBipXsxshrvxS3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dQnXeGFUxQlirca33Ad5YJdodS.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/lDm3Am2U0aDfeeDlYNQZUyq3dQN.png",
-      "description": "Ciryl Gane, Cédric Doumbè and Benoît Saint Denis put 38 amateur fighters through brutal trials and cage fights to win €100,000 and a professional MMA contract.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tt30817086",
       "type": "series",
       "name": "Old Dog, New Tricks",
@@ -998,30 +1006,12 @@
       "description": ""
     },
     {
-      "id": "tt32125269",
-      "type": "series",
-      "name": "Beyond the Gates",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28339808_b_v12_aa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jv2B1jYptOkAAO4AhosLD0EZm2z.png",
-      "description": ""
-    },
-    {
       "id": "tt0437700",
       "type": "series",
       "name": "America's Test Kitchen",
       "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p329265_b_v8_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/dXSZzDVE6bQ6Y8fwDRijYYaOrob.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fXaDdaR5t2idrHRlFZXk8C9yAIJ.png",
-      "description": ""
-    },
-    {
-      "id": "tt30888139",
-      "type": "series",
-      "name": "CoComelon Animal Time",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34339812_b_v12_aa.jpg",
-      "background": "https://images.metahub.space/background/medium/tt30888139/img",
-      "logo": "https://image.tmdb.org/t/p/w500/2bkOaEer26SD7lawRkHaxGidUMg.png",
       "description": ""
     },
     {
@@ -1103,7 +1093,7 @@
       "poster": "https://resizing.flixster.com/xhURlRRiKYTtjMgO4EJ5-7wr1zo=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzJjMjFhOTktZGRhZi00MWNjLTk4MDYtZTU1MTA0NjUyNTMyLmpwZw==",
       "background": "https://image.tmdb.org/t/p/w1280/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ituJmU0BgXUSPmTAeVi0j0zHI5u.svg",
-      "description": "Tomatometer 66%"
+      "description": "Tomatometer 65%"
     },
     {
       "id": "tt21433690",
@@ -1127,7 +1117,7 @@
       "id": "tt32766897",
       "type": "series",
       "name": "Ranma 1/2",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28175579_b_v8_ab.jpg",
+      "poster": "https://resizing.flixster.com/PelKzcnZLDyYX7vSwsaNP2vNBOg=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28175579_b_v8_ab.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qWQVi9ScSAlU14ktjULqzFxSZPP.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ajJxeM5CIDV8fMQZU3sHSfTIVKb.png",
       "description": ""
@@ -1613,6 +1603,15 @@
       "description": "Tomatometer 93%"
     },
     {
+      "id": "tt38234547",
+      "type": "series",
+      "name": "The Arena",
+      "poster": "https://resizing.flixster.com/pi5UAWsLyjN-yDY230XvFPCxtGA=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34079241_b_v8_aa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dQnXeGFUxQlirca33Ad5YJdodS.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/lDm3Am2U0aDfeeDlYNQZUyq3dQN.png",
+      "description": ""
+    },
+    {
       "id": "tt21364468",
       "type": "series",
       "name": "Champion",
@@ -1673,15 +1672,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/mL5qHLgVWqeoH5bbj6Q1gdyldhM.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/uUwB0QUS206JD0RUwmDlsFWscv4.png",
       "description": "Tomatometer 83%"
-    },
-    {
-      "id": "tt37694172",
-      "type": "series",
-      "name": "Physical 100: Italy",
-      "poster": "https://resizing.flixster.com/TMHGp0PDoQH_3PxlT7yj_EKy-m0=/164x246/v2/https://resizing.flixster.com/w34sWeZFNdsFjNYLMZr82sd129M=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMTEwOWIzZjItOWY2ZS00NTM4LTliYjUtYTYwYzEyYzhlNjcwLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/li2io9zeJYJNWAf41J7fQIPtBR5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yi4jwctlDxzahIbVQ8gAX9FmQGx.png",
-      "description": ""
     }
   ]
 }

@@ -10,6 +10,14 @@
       "logo": "https://image.tmdb.org/t/p/w500/qQLrO1yDXc3wCsD1o3rWvl4EYEx.png"
     },
     {
+      "id": "tt54085160",
+      "type": "movie",
+      "name": "The Dootle Dots Present: Our Golden Pond",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt54085160/img",
+      "background": "https://image.tmdb.org/t/p/w1280/bSfK5YUKcZztn5lAnpDYKjmF9EB.jpg"
+    },
+    {
       "id": "tt38958590",
       "type": "movie",
       "name": "Mission: Cross 2",
@@ -163,15 +171,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt50662545/img"
     },
     {
-      "id": "tt50901529",
-      "type": "movie",
-      "name": "Fraggle Rock: A Holiday Gift",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt50901529/img",
-      "background": "https://image.tmdb.org/t/p/w1280/72GEYmf40psyPIQIRkjQKkv3900.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5r2SfxPQSHggmDPNb1N3GgPC3lT.png"
-    },
-    {
       "id": "tt43731538",
       "type": "movie",
       "name": "Alias Rukmini",
@@ -269,6 +268,14 @@
       "poster": "https://images.metahub.space/poster/medium/tt39139918/img",
       "background": "https://image.tmdb.org/t/p/w1280/ravPP5uoZIHsjp4ed6qw38MSOaw.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/pGfSuswi7YQHQtteu8oUzTvSiWW.png"
+    },
+    {
+      "id": "tt50017070",
+      "type": "movie",
+      "name": "Andrew Lloyd Webber's Starlight Express: Live On-Stage",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt50017070/img",
+      "background": "https://image.tmdb.org/t/p/w1280/hu0kzpG1FqFqJJquU8QSu49JQHx.jpg"
     },
     {
       "id": "tt44866108",
@@ -1490,7 +1497,7 @@
     {
       "id": "tt38201949",
       "type": "movie",
-      "name": "Operation: Pickpocket Party",
+      "name": "Operation: Pickpockets",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt38201949/img",
       "background": "https://image.tmdb.org/t/p/w1280/zj0UjmCotGH7BnMRbKEr5ZxQUZE.jpg",
@@ -1663,15 +1670,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt35836025/img",
       "background": "https://image.tmdb.org/t/p/w1280/nfNaAiiILjYRc2CKkId1ZfPTtlh.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/5FnZhpZnin98YQF6ZqMTYC4jQS7.png"
-    },
-    {
-      "id": "tt18316986",
-      "type": "movie",
-      "name": "All Night Wrong",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt18316986/img",
-      "background": "https://image.tmdb.org/t/p/w1280/qmAcOMXT6oyzHntXvPM5jVUYX2n.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qLEIhXP5soL5NiGoAdUl57QoqSF.png"
     }
   ]
 }

@@ -943,8 +943,17 @@
       "type": "series",
       "name": "It's Florida, Man",
       "poster": "https://resizing.flixster.com/E7ajOn3sJ7NvdFEgAoTg3IGN8G0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNWVjNGIwYzctZjI5OC00NjdkLThhMDEtMGRlZGU3M2YxNGUwLmpwZw==",
-      "background": "https://image.tmdb.org/t/p/w1280/hbWqmgF9NYU2ATBWqvhLnOCeW2V.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mlg3m679QXhltMKv6r5ohzbPZV5.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6mddSQ09Intb2KXv9JXiejmD5tN.png",
+      "description": ""
+    },
+    {
+      "id": "tt1800864",
+      "type": "series",
+      "name": "Gold Rush",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8825082_b_v12_bb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7phPrvswZeLQDc0n381q6xmgJGw.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dhoW3tgHqolJ862K0xHpaylgGYm.png",
       "description": ""
     },
     {
@@ -1049,7 +1058,7 @@
       "id": "tt1454824",
       "type": "series",
       "name": "Monsters Inside Me",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p3542051_b_v12_ad.jpg",
+      "poster": "https://resizing.flixster.com/errbogJWMKLk5A9tyuP9Sf5Ol3E=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p3542051_b_v12_ad.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zPwurtClWPxo5xlVOGnwzRsd4EI.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/7kQlZCi1lecidc17ibHTHuBWQFK.png",
       "description": ""
@@ -1058,7 +1067,7 @@
       "id": "tt11992456",
       "type": "series",
       "name": "Elinor Wonders Why",
-      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18560222_b_v12_aa.jpg",
+      "poster": "https://resizing.flixster.com/VYTzJ3bis3_gz37tME2N5S8Z0tM=/164x246/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18560222_b_v12_aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jxA4VAeT6fA11OjmeQ8EsrzzVCw.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/d7QtP5572yZmj5SSBu4ZpCcWjdo.png",
       "description": ""
