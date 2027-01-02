@@ -9,6 +9,14 @@
       "description": "Unscripted, unfiltered, unpredictable. Matsuko Deluxe's first Netflix talk show is all real talk with good food and good company. Served fresh weekly."
     },
     {
+      "id": "tmdb:345598",
+      "name": "How To Lose It All",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qgW7YguzxNtSDYqjjFZfXCQXl2z.jpg",
+      "type": "series",
+      "releaseInfo": "01-01-2027",
+      "description": "A Facebook post supporting his pregnant daughter triggers Professor Pizarro's downfall, as he is canceled and drawn into others' desire-driven lives."
+    },
+    {
       "id": "tmdb:344580",
       "name": "Mark Rober's SCHOOLED!",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/c4uU7b8KPDh2xkSvHqzh0izUfYO.jpg",
@@ -31,6 +39,14 @@
       "type": "series",
       "releaseInfo": "29-12-2026",
       "description": "Drugs delivered on demand — and in just 30 minutes. Discover the stark reality behind South Korea's alarming drug crisis in this chilling docuseries."
+    },
+    {
+      "id": "tmdb:347780",
+      "name": "Jesse James West",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/oelJyqWiGEgg86qQeGyQd2rbSiX.jpg",
+      "type": "series",
+      "releaseInfo": "28-12-2026",
+      "description": "Jesse James West explores the world of fitness, health and gym culture through wild challenges, lifestyle explorations, investigations and showdowns."
     },
     {
       "id": "tmdb:346145",
@@ -66,7 +82,7 @@
     },
     {
       "id": "tmdb:340391",
-      "name": "Chiranjeevi's Megaverse",
+      "name": "Chiranjeevi’s Megaverse",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/67MbrgXNABnxDLjlUnhuwZZ6sUJ.jpg",
       "type": "series",
       "releaseInfo": "18-12-2026",
@@ -689,7 +705,7 @@
     },
     {
       "id": "tmdb:338973",
-      "name": "Alas Roban: The Series",
+      "name": "Alas Roban The Series",
       "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ml4U8jtoxHAVkBGa44xL5eNixVx.jpg",
       "type": "series",
       "releaseInfo": "14-10-2026",
@@ -782,14 +798,6 @@
       "type": "series",
       "releaseInfo": "01-10-2026",
       "description": "In the early 1900s, a fiercely independent woman drives a rift between two brothers, igniting a saga that unfolds across two generations."
-    },
-    {
-      "id": "tmdb:331669",
-      "name": "The Arena",
-      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/j4vVFsUJMeCNewBipXsxshrvxS3.jpg",
-      "type": "series",
-      "releaseInfo": "30-09-2026",
-      "description": "Ciryl Gane, Cédric Doumbè and Benoît Saint Denis put 38 amateur fighters through brutal trials and cage fights to win €100,000 and a professional MMA contract."
     }
   ]
 }
